@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-28T18:47:57.848Z",
+ "generatedAt": "2026-11-28T19:47:45.122Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1324,
+  "exact": 1321,
   "syndicated": 62,
   "similar": 336,
-  "syndicatedTotal": 434,
-  "syndicatedLeft": 27
+  "syndicatedTotal": 433,
+  "syndicatedLeft": 26
  },
  "calendar": [
   {
@@ -10244,11 +10244,11 @@
    "name": "Game*Spark",
    "kind": "specialist",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 502",
-   "fetched": 0,
-   "archived": 1158,
-   "accepted": 1132
+   "ok": true,
+   "error": null,
+   "fetched": 50,
+   "archived": 1157,
+   "accepted": 1131
   },
   {
    "id": "inside-games",
@@ -10302,8 +10302,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 586,
-   "accepted": 448
+   "archived": 588,
+   "accepted": 450
   },
   {
    "id": "gnews-dengeki",
@@ -10324,8 +10324,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 618,
-   "accepted": 570
+   "archived": 616,
+   "accepted": 568
   },
   {
    "id": "gnews-switch2",
@@ -10335,8 +10335,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1340,
-   "accepted": 1142
+   "archived": 1338,
+   "accepted": 1140
   },
   {
    "id": "gnews-ps5",
@@ -10346,8 +10346,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 778,
-   "accepted": 702
+   "archived": 780,
+   "accepted": 704
   },
   {
    "id": "gnews-update",
@@ -10356,9 +10356,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 91,
-   "archived": 394,
-   "accepted": 319
+   "fetched": 89,
+   "archived": 392,
+   "accepted": 318
   },
   {
    "id": "prtimes",
@@ -10368,7 +10368,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25910,
+   "archived": 25908,
    "accepted": 399
   },
   {
@@ -10412,8 +10412,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 276,
-   "accepted": 276
+   "archived": 273,
+   "accepted": 273
   },
   {
    "id": "nintendolife",
@@ -10434,11 +10434,65 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 604,
-   "accepted": 604
+   "archived": 602,
+   "accepted": 602
   }
  ],
  "items": [
+  {
+   "title": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever for Black Friday",
+   "summary": "Saving the best Black Friday OLED TV deal for after Black Friday.",
+   "link": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026",
+   "pubDate": "2026-11-28T19:20:00.000Z",
+   "firstSeen": "2026-11-28T19:47:32.580Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/28/lgc5oled2-1795890317766.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026"
+    }
+   ]
+  },
+  {
+   "title": "Dune: Part 3 Director Denis Villeneuve Responds to Book Purists: 'When You Adapt, You Kill'",
+   "summary": "Denis Villeneuve has explained why he didn't worry about upsetting book purists when making Dune: Part 3, saying, \"It is not the book. It is…",
+   "link": "https://www.ign.com/articles/dune-part-3-director-denis-villeneuve-responds-to-book-purists-when-you-adapt-you-kill",
+   "pubDate": "2026-11-28T18:50:45.000Z",
+   "firstSeen": "2026-11-28T19:47:32.580Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/28/denis-villeneuve-book-purists-1795891781095.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/dune-part-3-director-denis-villeneuve-responds-to-book-purists-when-you-adapt-you-kill"
+    }
+   ]
+  },
   {
    "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
    "summary": "Try it while you can.",
@@ -13289,7 +13343,7 @@
    "firstSeen": "2026-11-28T03:47:33.556Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -13305,9 +13359,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1NEQ1I2RDhON0QyXzdXUGs1aE5yUUhMT2MxTnVPTFNMMDZ4amdSTFRfLWhSVTdVLW9xRVlIY3pqTDlZbnNielVDQnB5ZkRGTWszN2V5UQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -20186,6 +20240,36 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/869/G086971/20261127037/"
+    }
+   ]
+  },
+  {
+   "title": "Nintendo Switch Sports Resort ゲーム運動会 シニアボウリングトーナメント2027 | Nintendo Switch 2 | 任天堂",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SZmRhY0JBcFpTQ3RFdlprYzBfcHdyZTZTRW1Fb0lEeEtMejBoYnhOVkZ6ZTVsWWFDcGt2bHVpRXdwcTlfY3RJTXB1RTlCSlZQMjUweG93QkRtMzlyZ2pFU1pIYWtJb0lwamRz?oc=5",
+   "pubDate": "2026-11-27T09:20:14.000Z",
+   "firstSeen": "2026-11-28T19:47:32.580Z",
+   "image": null,
+   "source": "Nintendo",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 26,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SZmRhY0JBcFpTQ3RFdlprYzBfcHdyZTZTRW1Fb0lEeEtMejBoYnhOVkZ6ZTVsWWFDcGt2bHVpRXdwcTlfY3RJTXB1RTlCSlZQMjUweG93QkRtMzlyZ2pFU1pIYWtJb0lwamRz?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -29863,7 +29947,7 @@
    "firstSeen": "2026-11-26T15:47:34.595Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -29882,9 +29966,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVekJ4QTJvZnRENU5HS2JZV0Q2OUpJaVZEcUVGNFpQUnZiN1JVby1LRzVIRktwMHJfRDJkMUNuQ1pIVTNTWHNSdDBxZUJkekJNcFpTWFlQZw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -49203,7 +49287,7 @@
    "firstSeen": "2026-11-25T09:47:32.562Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -49222,9 +49306,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ibTlYOHJyd3dpZzFiR2hYM1JXTlpPbUFiVjNaWDVLam9Pdm5XazBMRS1QTTNLdjJOYUFRczkybkNES3dpc25fQkc2VHRCTy1WdjhWWk1tWQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -78810,7 +78894,7 @@
    "firstSeen": "2026-11-22T06:47:36.812Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-ps5",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -78830,9 +78914,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42bXRReDFIMl9iR29SZEFHVjRsR1VfbkZ4NzRqaXdsNFNobDdPR0xNakNGUlprSUZKODNMY1ZucU80Si10czFtd1ZRSm95Xy16SU5RcmFfVQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -188036,103 +188120,6 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/041/G104129/20261112026/"
-    }
-   ]
-  },
-  {
-   "title": "『ロマンシング サガ3』リメイク版は異例の発売日変更 来年2月4日に前倒し「当初の予定より早く本作をお届け」（オリコン）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ncmVsUVlGNHA1RkJTdkxWV1ZaM2VFckNQTElmdEFLaERwWnZwRG83WW1Cbmd0ekZiaDN4VUFRaXNScXdPOFczUmhwUmZ0ZlZzZl9Gc0FLNEZvdWlxcXVZSmVuZm5IRmtFc2FtZ3NsQmRDaDdySmdOMWJFOHRvN0E?oc=5",
-   "pubDate": "2026-11-12T07:53:40.000Z",
-   "firstSeen": "2026-11-16T02:47:35.540Z",
-   "image": null,
-   "source": "オリコン（Yahoo!ニュース）",
-   "sourceId": "gnews-switch2",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ロマンシング サガ3"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "オリコン（Yahoo!ニュース）",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ncmVsUVlGNHA1RkJTdkxWV1ZaM2VFckNQTElmdEFLaERwWnZwRG83WW1Cbmd0ekZiaDN4VUFRaXNScXdPOFczUmhwUmZ0ZlZzZl9Gc0FLNEZvdWlxcXVZSmVuZm5IRmtFc2FtZ3NsQmRDaDdySmdOMWJFOHRvN0E?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ばよえ～ん『ぷよぷよ』アルルの“連鎖ボイス”で起こしてくれる「目覚まし時計」が発売決定！ 35周年記念「ムーンフェイズ腕時計」は、限定1,991点",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/12/190832.html",
-   "pubDate": "2026-11-12T07:50:02.000Z",
-   "firstSeen": "2026-11-12T08:47:33.367Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ぷよぷよ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/12/190832.html"
-    }
-   ]
-  },
-  {
-   "title": "『ロマサガ3 デスティニーユナイテッド』発売日が前倒しに。2月16日から2月4日へ変更、Switch2＆SwitchのDL版予約者は注意事項も",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRXZoQnBOUTRDa0EwNXJ1VDh5MHZiLTV3dTFsaGNKUzNxdktWLS1ybHRHeW1LTnUzUkNiTXdqRU9nZTVSNm1xcHJINzRObkxKQ2h4SnBDOVU0dw?oc=5",
-   "pubDate": "2026-11-12T07:49:00.000Z",
-   "firstSeen": "2026-11-12T12:47:33.044Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [
-    "ロマサガ3 デスティニーユナイテッド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRXZoQnBOUTRDa0EwNXJ1VDh5MHZiLTV3dTFsaGNKUzNxdktWLS1ybHRHeW1LTnUzUkNiTXdqRU9nZTVSNm1xcHJINzRObkxKQ2h4SnBDOVU0dw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   }
