@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-29T01:47:54.108Z",
+ "generatedAt": "2026-11-29T02:47:58.104Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1319,
-  "syndicated": 62,
-  "similar": 329,
-  "syndicatedTotal": 434,
+  "exact": 1306,
+  "syndicated": 61,
+  "similar": 328,
+  "syndicatedTotal": 432,
   "syndicatedLeft": 27
  },
  "calendar": [
@@ -5665,6 +5665,22 @@
   {
    "date": "2026-12-01",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "サブノーティカ2",
+   "title": "『サブノーティカ2』初の大型アプデは12月1日配信。『ホロウナイト シルクソング』の無料大型DLCは12月11日配信。今週の見逃せないゲーム記事7選",
+   "link": "https://automaton-media.com/articles/newsjp/20261129-481490/",
+   "source": "AUTOMATON",
+   "sources": 3,
+   "categories": [
+    "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-01",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": "鳴潮",
@@ -5690,24 +5706,6 @@
    "sources": 2,
    "categories": [
     "update"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-01",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "サブノーティカ2",
-   "title": "水中サバイバル『サブノーティカ２』初の大型アップデート「Tar Trek」が12月1日に配信。潜水艇に腕と脚をつけて壁も登れるカエル型パーツや、新たな巨大生物「コレクター・リヴァイアサン」が登場",
-   "link": "https://news.denfaminicogamer.jp/news/2611242c",
-   "source": "電ファミニコゲーマー",
-   "sources": 2,
-   "categories": [
-    "update",
-    "trailer",
-    "event"
    ],
    "platforms": [],
    "spoiler": false
@@ -7670,6 +7668,22 @@
    "link": "https://automaton-media.com/articles/newsjp/20261128-481421/",
    "source": "AUTOMATON",
    "sources": 4,
+   "categories": [
+    "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-11",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "サブノーティカ2",
+   "title": "『サブノーティカ2』初の大型アプデは12月1日配信。『ホロウナイト シルクソング』の無料大型DLCは12月11日配信。今週の見逃せないゲーム記事7選",
+   "link": "https://automaton-media.com/articles/newsjp/20261129-481490/",
+   "source": "AUTOMATON",
+   "sources": 1,
    "categories": [
     "update"
    ],
@@ -9694,26 +9708,6 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
-   "work": "にゃんこ大戦争",
-   "title": "カードになった「にゃんこ」で相手の城を撃破せよ！卓上で白熱の攻防が繰り広げられる『にゃんこ大戦争』発の新作トレーディングカードゲーム『にゃんこ・ザ・カードゲーム』2027年3月26日（金）発売！",
-   "link": "https://prtimes.jp/main/html/rd/p/000000801.000036495.html",
-   "source": "PR TIMES",
-   "sources": 3,
-   "categories": [
-    "new",
-    "mobile",
-    "business"
-   ],
-   "platforms": [
-    "mobile"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2027-03-26",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
    "work": null,
    "title": "人気タワーディフェンス「にゃんこ大戦争」がカードゲームに。新作TCG「にゃんこ・ザ・カードゲーム」が2027年3月26日発売へ",
    "link": "https://www.4gamer.net/games/058/G105814/20261112057/",
@@ -10017,8 +10011,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 885,
-   "accepted": 859
+   "archived": 882,
+   "accepted": 857
   },
   {
    "id": "4gamer-sp",
@@ -10039,8 +10033,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 501,
-   "accepted": 497
+   "archived": 500,
+   "accepted": 496
   },
   {
    "id": "denfaminico",
@@ -10050,8 +10044,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1138,
-   "accepted": 1004
+   "archived": 1132,
+   "accepted": 999
   },
   {
    "id": "gamewatch",
@@ -10061,8 +10055,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 585,
-   "accepted": 555
+   "archived": 582,
+   "accepted": 552
   },
   {
    "id": "gamespark",
@@ -10072,8 +10066,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1150,
-   "accepted": 1125
+   "archived": 1146,
+   "accepted": 1121
   },
   {
    "id": "inside-games",
@@ -10083,7 +10077,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1675,
+   "archived": 1673,
    "accepted": 1295
   },
   {
@@ -10116,8 +10110,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 116,
-   "accepted": 82
+   "archived": 115,
+   "accepted": 81
   },
   {
    "id": "gnews-famitsu",
@@ -10138,8 +10132,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 554,
-   "accepted": 326
+   "archived": 552,
+   "accepted": 324
   },
   {
    "id": "gnews-newgame",
@@ -10149,8 +10143,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 618,
-   "accepted": 570
+   "archived": 604,
+   "accepted": 559
   },
   {
    "id": "gnews-switch2",
@@ -10160,8 +10154,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1337,
-   "accepted": 1139
+   "archived": 1335,
+   "accepted": 1138
   },
   {
    "id": "gnews-ps5",
@@ -10171,8 +10165,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 777,
-   "accepted": 703
+   "archived": 776,
+   "accepted": 702
   },
   {
    "id": "gnews-update",
@@ -10181,9 +10175,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 86,
-   "archived": 388,
-   "accepted": 311
+   "fetched": 85,
+   "archived": 386,
+   "accepted": 309
   },
   {
    "id": "prtimes",
@@ -10193,7 +10187,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25678,
+   "archived": 25628,
    "accepted": 395
   },
   {
@@ -10204,8 +10198,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 272,
-   "accepted": 272
+   "archived": 271,
+   "accepted": 271
   },
   {
    "id": "ign",
@@ -10215,8 +10209,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1283,
-   "accepted": 1283
+   "archived": 1284,
+   "accepted": 1284
   },
   {
    "id": "eurogamer",
@@ -10264,6 +10258,227 @@
   }
  ],
  "items": [
+  {
+   "title": "ゲームボーイのカートリッジを差し込むと楽曲を鳴らせる不思議なスピーカーのクラウドファンディングが実施中",
+   "summary": "ゲームボーイのカートリッジを差し込むと楽曲を鳴らせるというスピーカー「RetroSongBird」のクラウドファンディングがKickstarterで行われている。ゲーム内の効果音も鳴らせるほか，懐かしの「ポケットカメラ」をPCに接続できるという。",
+   "link": "https://www.4gamer.net/games/999/G999902/20261129001/",
+   "pubDate": "2026-11-29T02:38:18.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G999902/20261129001/"
+    }
+   ]
+  },
+  {
+   "title": "しまむらの「頭文字D」福袋/ハッピーバッグが豪華！“藤原とうふ店（自家用）”ツールボックス入り10点セット、カー用品9点セットを用意",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/29/191752.html",
+   "pubDate": "2026-11-29T02:30:03.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/29/191752.html"
+    }
+   ]
+  },
+  {
+   "title": "「マンダロリアン・アンド・グローグー」ハッピーバッグがしまむらオンラインで先行販売！Tシャツやバッグ、ポーチなど豪華8点セット",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/29/191751.html",
+   "pubDate": "2026-11-29T02:10:03.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/29/191751.html"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』ほぼ紐な“規制なし”衣装のサブキャラがあまりにもセクシーすぎて話題に/時代を先取りしたオープンワールド推理ADV『ミザーナフォールズ』の凄さ/「板野サーカス」を意識した2DメカACT『Dark Side Void』【週刊スパラン11/20～】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/29/175428.html",
+   "pubDate": "2026-11-29T02:00:03.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA6",
+    "ミザーナフォールズ",
+    "Dark Side Void"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/29/175428.html"
+    }
+   ]
+  },
+  {
+   "title": "『ポケモン』いろんな表情をみせるピカチュウが可愛い！悩んだり、雪だるまで遊んだり全11種”ホリデー”マスコット＆ビスケットに注目",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/29/191750.html",
+   "pubDate": "2026-11-29T02:00:02.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ポケモン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/29/191750.html"
+    }
+   ]
+  },
+  {
+   "title": "『サブノーティカ2』初の大型アプデは12月1日配信。『ホロウナイト シルクソング』の無料大型DLCは12月11日配信。今週の見逃せないゲーム記事7選",
+   "summary": "今週のAUTOMATONにて反響の大きかったゲーム紹介系記事を中心に、7本の記事をピックアップ。今週は『サブノーティカ2』のほか、『ホロウナイト シルクソング』や『Drain The Pit』などが話題となった。",
+   "link": "https://automaton-media.com/articles/newsjp/20261129-481490/",
+   "pubDate": "2026-11-29T01:52:42.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/header-7.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "サブノーティカ2",
+    "ホロウナイト: シルクソング"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261129-481490/"
+    }
+   ]
+  },
+  {
+   "title": "Sail the Seas of Savings With These 6 Top LEGO One Piece Deals at Amazon Today",
+   "summary": "Score Black Friday LEGO discounts on One Piece: The Going Merry, Garp's Marine Battleship, Tony Tony Chopper, and more at Amazon. Here are t…",
+   "link": "https://www.ign.com/articles/sail-the-seas-of-savings-with-these-lego-one-piece-deals",
+   "pubDate": "2026-11-29T01:47:09.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": "https://assets-prd.ignimgs.com/2025/06/12/lego-one-piece-1749735222740.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/sail-the-seas-of-savings-with-these-lego-one-piece-deals"
+    }
+   ]
+  },
+  {
+   "title": "『ポケカ』の「福袋セット」が激アツ！30周年記念パックや「ストームエメラルダ」などを1BOXずつ収録",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/29/191749.html",
+   "pubDate": "2026-11-29T01:45:03.000Z",
+   "firstSeen": "2026-11-29T02:47:38.099Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ポケカ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/29/191749.html"
+    }
+   ]
+  },
   {
    "title": "【愛媛初】阪神タイガースグッズ自販機「阪神タイガースガチャCAN」が11月21日より松山・銀天街で販売開始",
    "summary": "",
@@ -17187,9 +17402,9 @@
     },
     {
      "name": "ファミ通",
-     "sourceId": "gnews-newgame",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GcURoLVdlTHQxbl81bTNJV2xIYWRQR1djSXpSekVsSVFrTU5HRnd5Z2l4SU0yTlNQZUw4dVdoOHFjeWlmTENJdlJHSDd1eDVkLVV1LXNpQQ?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -187632,280 +187847,6 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/2611123i"
-    }
-   ]
-  },
-  {
-   "title": "サービス終了予定の『モンスターハンターパズル アイルーアイランド』買い切り版発売、その名も『いつまでも版』。アイルーたちと、どこでもずっと一緒",
-   "summary": "カプコンは11月12日、パズルゲーム『モンスターハンターパズル アイルーアイランド いつまでも版』を配信した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261112-478924/",
-   "pubDate": "2026-11-12T09:10:32.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261112-478924-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "trouble"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "モンスターハンターパズル アイルーアイランド",
-    "いつまでも版"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261112-478924/"
-    }
-   ]
-  },
-  {
-   "title": "「ちいかわ」たちが舞妓さんや芸妓さんの姿に！「ちいかわもぐもぐ本舗」3周年記念グッズが11月13日販売開始",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/12/190838.html",
-   "pubDate": "2026-11-12T09:10:02.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/12/190838.html"
-    }
-   ]
-  },
-  {
-   "title": "エクスペリエンス『黄泉ヲ裂ク華』が1,232円！スイッチ向けDRPG4作が最大80%オフ。『デモンキルデモン』PS版パッケージ予約もスタート",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/12/174796.html",
-   "pubDate": "2026-11-12T09:05:02.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 80,
-    "free": false
-   },
-   "platforms": [],
-   "works": [
-    "黄泉ヲ裂ク華",
-    "デモンキルデモン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/12/174796.html"
-    }
-   ]
-  },
-  {
-   "title": "Switch 2版『地球防衛軍５』の大型DLC第1弾「追加ミッションパック1 エキストラチャレンジ」が配信開始！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5T21nOHhodHRKa29DcjBLMXBkZTlCVlJHMDR6X01LdmlacXo0UUlFVldIZGhKektPdkVPa2dvalhCRktMVXduTTlSZmJtNVdWeXRmeA?oc=5",
-   "pubDate": "2026-11-12T09:05:00.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": null,
-   "source": "ASCII.jp",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "地球防衛軍5"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ASCII.jp",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5T21nOHhodHRKa29DcjBLMXBkZTlCVlJHMDR6X01LdmlacXo0UUlFVldIZGhKektPdkVPa2dvalhCRktMVXduTTlSZmJtNVdWeXRmeA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "週刊アスキー",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DLWVYOGRpRUdCUWhEVHJiQWwzNmxDZGFHZ05lV2xTSTFoajhJaW1KYXZYQzF3VFo1d0UtdkZPTmY0UlRDeTN6TlcxSEhQX24wNVAwb2RyYXAzRzNfR1E?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "カードになった「にゃんこ」で相手の城を撃破せよ！卓上で白熱の攻防が繰り広げられる『にゃんこ大戦争』発の新作トレーディングカードゲーム『にゃんこ・ザ・カードゲーム』2027年3月26日（金）発売！",
-   "summary": "ポノス株式会社（本社：京都府京都市、代表取締役：辻子依旦、以下「ポノス」）は、全世界累計1億2000万DLを突破したスマートフォン向けゲームアプリ『にゃんこ大戦争』を題材としたトレーディングカードゲーム『...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000801.000036495.html",
-   "pubDate": "2026-11-12T09:01:53.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "mobile",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [
-    "にゃんこ大戦争",
-    "にゃんこ・ザ・カードゲーム"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000801.000036495.html"
-    },
-    {
-     "name": "ポノス株式会社",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPTU00aWhNUWgzbzBlcEVoWHpwMHlqQXB6S2IwVUg1clhLaUlfY2FhVjZjTjRUdENUeG1TcmNYaWJ1NDYtc2RLcVZya1Q1NDV3cmg3UDctdVlmdDhUZXBiU0wtUkItUER3T2ZWVDlndnZVa0ZBSnFpVWhxUmdGWUpBYXljV3VJejV4aHZkM084TG9WVVFyZ09xX1Qxd29PUzNtZzFhZ0FkVXFNaGduZ192aTlCY2UzU2FzMVdIdElRd0pVamN0RERQd2xUZDZyQUpxaTZ5eEVlXzRCSmRZT2Jpd1huc2JXb3dOLVBQRmZJLVFLcjZvaURBTlczZkZmOHVPMmp0YWpUN3BrdXZIWWV4VW4zZUNpTGg5MnVqbDJSRUF4SXE3cV9RNWc1bzNYTV8xWjRfRUkwaDAyN0R3MTY2TElFT3RhNXplTlhJWDBLSzdaaUE?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    },
-    {
-     "name": "にゃんこポータル",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zLVhwMEpneDlvLXBER2NZMnBIQ0xKS0N2dktNVjRFc09SZXg5bVdKbmQ4c0FQa0M1NVIwRjNYOTNzQUFiTy1QQWJPVlV4bXdXYUR1bm50SldwNjBJ?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "『めっちゃカメレオン』のリアルイベントが東京・神保町の書泉グランデにて開催決定。棚やサインに“擬態”した約40体のカメレオンを探し出す",
-   "summary": "11月12日、株式会社TwoGateは、「リアルめっちゃカメレオン in 書泉グランデ 神保町」を、11月20日から12月31日まで、東京・神保町の書泉グランデにて開催することを発表した。 同イベントは、書店内のさまざまな場所に擬態して隠れた真っ白なキャラクター（カメレオン）を探…",
-   "link": "https://news.denfaminicogamer.jp/news/2611123u",
-   "pubDate": "2026-11-12T09:00:50.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/f12f5d4413eedca0177ee946f569c37a-724x1024.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "めっちゃカメレオン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611123u"
-    }
-   ]
-  },
-  {
-   "title": "死んだクラスメイトを蘇生して部隊を組むダンジョンRPG『デモンキルデモン ～黄泉１９８４～』のPS5／PS4パッケージ版が予約受付開始",
-   "summary": "異界へ転移させられた生徒たちが、生き残るために迷宮を探索する。迷宮探索や異界の存在〈デモン〉との戦いを重ね、部隊を強化していく",
-   "link": "https://news.denfaminicogamer.jp/news/261112a",
-   "pubDate": "2026-11-12T09:00:46.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/4a52790cf8e3ee235e5eb4735ed458f8cfc8595d85bf672bc95a095141c1db39-1024x576.webp",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 28,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "ps4"
-   ],
-   "works": [
-    "デモンキルデモン ~黄泉1984~"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261112a"
-    }
-   ]
-  },
-  {
-   "title": "『超かぐや姫！』まだまだ終わらない。「SCREENXアンコール上映」を1週間限定で実施へ、視界の270度まで広がる3面ワイドスクリーンにより“かぐや道”が深まる特別フォーマット",
-   "summary": "視界の270度まで広がる3面ワイドスクリーンにより、“かぐや道”が深まる特別フォーマット。復活上映では最多の動員数を記録していたという。累計興行収入が36億円を突破したことも明らかに",
-   "link": "https://news.denfaminicogamer.jp/news/2611123c",
-   "pubDate": "2026-11-12T09:00:19.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HRmGP_jawAAEwu4-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "超かぐや姫!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611123c"
     }
    ]
   }
