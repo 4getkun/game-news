@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-29T03:47:47.883Z",
+ "generatedAt": "2026-11-29T04:52:26.194Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1300,
+  "exact": 1294,
   "syndicated": 61,
-  "similar": 323,
-  "syndicatedTotal": 431,
+  "similar": 322,
+  "syndicatedTotal": 429,
   "syndicatedLeft": 27
  },
  "calendar": [
@@ -4247,20 +4247,6 @@
    "categories": [
     "collab"
    ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-11-27",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "ハドウシーカー",
-   "title": "【ポケカ】『ハドウシーカー』SAR/AR/SRまとめ。メガルカリオZexや『北斗の拳』の原哲夫先生が描くマキシの熱血を収録【11月27日発売】",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90R1hSTGlBMnNCRGxQRUtUWVd4MURabUpWeVpXU251RW5pOHZnLUdKWlhKWER4c1VLVENTVGh3T2NUTUlQWWlKTVV4RldRYkNJb0xtSzdyRQ?oc=5",
-   "source": "ファミ通",
-   "sources": 1,
-   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -10011,8 +9997,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 874,
-   "accepted": 850
+   "archived": 869,
+   "accepted": 845
   },
   {
    "id": "4gamer-sp",
@@ -10033,8 +10019,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 497,
-   "accepted": 493
+   "archived": 494,
+   "accepted": 490
   },
   {
    "id": "denfaminico",
@@ -10044,8 +10030,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1121,
-   "accepted": 990
+   "archived": 1118,
+   "accepted": 987
   },
   {
    "id": "gamewatch",
@@ -10055,8 +10041,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 575,
-   "accepted": 545
+   "archived": 573,
+   "accepted": 543
   },
   {
    "id": "gamespark",
@@ -10066,8 +10052,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1142,
-   "accepted": 1118
+   "archived": 1141,
+   "accepted": 1117
   },
   {
    "id": "inside-games",
@@ -10077,8 +10063,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1672,
-   "accepted": 1295
+   "archived": 1670,
+   "accepted": 1293
   },
   {
    "id": "ps-blog",
@@ -10118,20 +10104,20 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 576,
-   "accepted": 441
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 575,
+   "accepted": 440
   },
   {
    "id": "gnews-dengeki",
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 549,
    "accepted": 322
   },
@@ -10140,43 +10126,43 @@
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 77,
-   "archived": 598,
-   "accepted": 554
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 592,
+   "accepted": 549
   },
   {
    "id": "gnews-switch2",
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1334,
-   "accepted": 1137
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1327,
+   "accepted": 1130
   },
   {
    "id": "gnews-ps5",
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 776,
-   "accepted": 702
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 773,
+   "accepted": 699
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 383,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 381,
    "accepted": 305
   },
   {
@@ -10187,8 +10173,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25556,
-   "accepted": 394
+   "archived": 25525,
+   "accepted": 391
   },
   {
    "id": "gematsu",
@@ -10209,8 +10195,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1284,
-   "accepted": 1284
+   "archived": 1286,
+   "accepted": 1286
   },
   {
    "id": "eurogamer",
@@ -10242,8 +10228,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 343,
-   "accepted": 343
+   "archived": 342,
+   "accepted": 342
   },
   {
    "id": "pcgamer",
@@ -10258,6 +10244,115 @@
   }
  ],
  "items": [
+  {
+   "title": "クトゥルフ神話ものなど5冊のゲームブックをデジタル化するクラウドファンディングが展開中。選択肢を選ぶだけで細かな計算はお任せ，ゲームブックとデジタルのいいとこ取りだ",
+   "summary": "クトゥルフ神話やファンタジーのゲームブック5冊をデジタルで楽しめる「FoundryVTT」向けモジュールのクラウドファンディングが行われている。プレイヤーは文章を読んで選択肢を選び，ダイスを振るだけで，細かな計算や管理はシステム側が行ってくれる。ゲームブックの面白さとデジタルの便…",
+   "link": "https://www.4gamer.net/games/999/G999901/20261129004/",
+   "pubDate": "2026-11-29T04:39:14.000Z",
+   "firstSeen": "2026-11-29T04:52:11.339Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G999901/20261129004/"
+    }
+   ]
+  },
+  {
+   "title": "「不思議の国のアリス」をダークファンタジーとして再解釈。脱出要素もある美少女ソウルライクACT『Project Rabbit』がマルチプレイにも対応して開発中【今週のインディー3選】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/29/175431.html",
+   "pubDate": "2026-11-29T04:00:03.000Z",
+   "firstSeen": "2026-11-29T04:52:11.339Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "indie"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Project Rabbit"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/29/175431.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむらの「ポケモン」福袋/ハッピーバッグに備えて！メンズルームウェアセット、キッズのアパレル4点セットなど用意",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/29/191757.html",
+   "pubDate": "2026-11-29T04:00:03.000Z",
+   "firstSeen": "2026-11-29T04:52:11.339Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/29/191757.html"
+    }
+   ]
+  },
+  {
+   "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
+   "summary": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
+   "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
+   "pubDate": "2026-11-29T03:47:53.000Z",
+   "firstSeen": "2026-11-29T04:52:11.339Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps"
+    }
+   ]
+  },
   {
    "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
    "summary": "『アークナイツ：エンドフィールド』がサービス開始から何を描いてきたのか、何をプレイヤーに遊ばせてきたのかを振り返る。",
@@ -10338,6 +10433,32 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/29/175430.html"
+    }
+   ]
+  },
+  {
+   "title": "John Carpenter and William Shatner Trade Messages After Horror Director Called Star Trek Actor a 'Piece of S**t'",
+   "summary": "John Carpenter and William Shatner appear to have buried the hatchet after an unpleasant convention interaction resulted in the horror filmm…",
+   "link": "https://www.ign.com/articles/john-carpenter-and-william-shatner-trade-messages-after-horror-director-called-star-trek-actor-a-piece-of-st",
+   "pubDate": "2026-11-29T03:28:52.000Z",
+   "firstSeen": "2026-11-29T04:52:11.339Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/29/william-shatner-1795922352927.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/john-carpenter-and-william-shatner-trade-messages-after-horror-director-called-star-trek-actor-a-piece-of-st"
     }
    ]
   },
@@ -29727,36 +29848,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/11/27/191619.html"
-    }
-   ]
-  },
-  {
-   "title": "【ポケカ】『ハドウシーカー』SAR/AR/SRまとめ。メガルカリオZexや『北斗の拳』の原哲夫先生が描くマキシの熱血を収録【11月27日発売】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90R1hSTGlBMnNCRGxQRUtUWVd4MURabUpWeVpXU251RW5pOHZnLUdKWlhKWER4c1VLVENTVGh3T2NUTUlQWWlKTVV4RldRYkNJb0xtSzdyRQ?oc=5",
-   "pubDate": "2026-11-26T21:30:00.000Z",
-   "firstSeen": "2026-11-26T23:47:32.413Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ハドウシーカー",
-    "北斗の拳"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90R1hSTGlBMnNCRGxQRUtUWVd4MURabUpWeVpXU251RW5pOHZnLUdKWlhKWER4c1VLVENTVGh3T2NUTUlQWWlKTVV4RldRYkNJb0xtSzdyRQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -187719,122 +187810,6 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/newsjp/20261112-478941/"
-    }
-   ]
-  },
-  {
-   "title": "XBOX 360向けインディーゲームの大ヒット作をリメイクした『CastleMiner Z : Resurrection』トレイラー！",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/12/174797.html",
-   "pubDate": "2026-11-12T09:30:03.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 28,
-   "categories": [
-    "new",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [
-    "CastleMiner Z : Resurrection"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/12/174797.html"
-    }
-   ]
-  },
-  {
-   "title": "モンスターハンターのパズルゲームが“いつでも、どこでも、いつまでも”プレイできる『モンスターハンターパズル アイルーアイランド いつまでも版』登場！！",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000006146.000013450.html",
-   "pubDate": "2026-11-12T09:30:00.000Z",
-   "firstSeen": "2026-11-12T09:47:42.379Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "モンスターハンターパズル アイルーアイランド いつまでも版"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000006146.000013450.html"
-    }
-   ]
-  },
-  {
-   "title": "『鳴潮』Ver.3.8で描かれるリリー（声：高森奈津美）の優しくも切ない物語。過酷な戦争を生き抜いた少女の過去に迫る。ネオユニオンの新情報も明らかに（ネタバレ注意）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aSnBUb3JMcEtVaHJKYUtGbDJRSVk4ZXpWX1VSRWp0Q2Q3UC1vNFg1Y2dLX1V3RWZZOTRZTFQtdFR6cUNIMldMMWpaUGt0NTNHZEdTQ0ZUOA?oc=5",
-   "pubDate": "2026-11-12T09:30:00.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "鳴潮"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aSnBUb3JMcEtVaHJKYUtGbDJRSVk4ZXpWX1VSRWp0Q2Q3UC1vNFg1Y2dLX1V3RWZZOTRZTFQtdFR6cUNIMldMMWpaUGt0NTNHZEdTQ0ZUOA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Newegg Has Slashed $32 off a Nintendo eShop $200 Gift Card, but Not for Long",
-   "summary": "Newegg is offering a limited-time deal on a Nintendo eShop $200 Gift Card, knocking $32 off its original cost to bring it down to $168 with…",
-   "link": "https://www.ign.com/articles/newegg-has-slashed-32-off-a-nintendo-eshop-200-gift-card-but-not-for-long",
-   "pubDate": "2026-11-12T09:28:57.000Z",
-   "firstSeen": "2026-11-12T10:47:35.533Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/11/newegg-nintendo-eshop-gift-card-deal-1794406787702.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/newegg-has-slashed-32-off-a-nintendo-eshop-200-gift-card-but-not-for-long"
     }
    ]
   }
