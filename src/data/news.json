@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-30T02:47:54.619Z",
+ "generatedAt": "2026-11-30T03:52:20.883Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1294,
+  "exact": 1293,
   "syndicated": 63,
   "similar": 309,
   "syndicatedTotal": 434,
@@ -7170,6 +7170,20 @@
   {
    "date": "2026-12-08",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "「どん兵衛」がアイスに！ セブンにて「日清のどん兵衛 おあげ風アイス」12月8日発売温か“おだし”の「出汁缶」は12月2日",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160401.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-08",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "UNKNOWN PASSENGER 47",
@@ -7994,6 +8008,20 @@
    "title": "鉄道ゲーム向けコントローラ「ズイキマスコンPRO」，ブラックモデルを12月17日に一般発売。15段階ノッチ対応。専用の警笛ペダルも登場",
    "link": "https://www.4gamer.net/games/999/G999902/20261113035/",
    "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-18",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "ゲーム世界のような「勇者の宴」や魔女のレストランも！全館撮影OKの合同作品展「ミニチュアビストロの世界展 2026」が12月18日より開催",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191783.html",
+   "source": "インサイド",
    "sources": 1,
    "categories": [],
    "platforms": [],
@@ -9205,6 +9233,20 @@
   {
    "date": "2027-02-26",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "ホロライブ「雪花ラミィ」の1stソロライブ「Promesse de neige」が2027年2月26日に東京ガーデンシアターで開催",
+   "link": "https://www.4gamer.net/games/760/G076029/20261130009/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-26",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "カウボーイビバップ",
@@ -10102,8 +10144,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 845,
-   "accepted": 821
+   "archived": 846,
+   "accepted": 822
   },
   {
    "id": "4gamer-sp",
@@ -10114,7 +10156,7 @@
    "error": null,
    "fetched": 50,
    "archived": 208,
-   "accepted": 198
+   "accepted": 197
   },
   {
    "id": "automaton",
@@ -10124,8 +10166,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 484,
-   "accepted": 480
+   "archived": 486,
+   "accepted": 482
   },
   {
    "id": "denfaminico",
@@ -10135,7 +10177,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1104,
+   "archived": 1106,
    "accepted": 973
   },
   {
@@ -10157,8 +10199,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1113,
-   "accepted": 1089
+   "archived": 1117,
+   "accepted": 1093
   },
   {
    "id": "inside-games",
@@ -10168,8 +10210,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1637,
-   "accepted": 1262
+   "archived": 1642,
+   "accepted": 1266
   },
   {
    "id": "ps-blog",
@@ -10201,7 +10243,7 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 113,
+   "archived": 114,
    "accepted": 80
   },
   {
@@ -10209,9 +10251,9 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 586,
    "accepted": 445
   },
@@ -10220,20 +10262,20 @@
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 554,
-   "accepted": 325
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 551,
+   "accepted": 323
   },
   {
    "id": "gnews-newgame",
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 81,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 592,
    "accepted": 552
   },
@@ -10242,10 +10284,10 @@
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1311,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1310,
    "accepted": 1119
   },
   {
@@ -10253,22 +10295,22 @@
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 752,
-   "accepted": 683
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 751,
+   "accepted": 682
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 374,
-   "accepted": 299
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 372,
+   "accepted": 297
   },
   {
    "id": "prtimes",
@@ -10278,8 +10320,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 24677,
-   "accepted": 362
+   "archived": 24737,
+   "accepted": 365
   },
   {
    "id": "gematsu",
@@ -10289,8 +10331,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 271,
-   "accepted": 271
+   "archived": 272,
+   "accepted": 272
   },
   {
    "id": "ign",
@@ -10300,8 +10342,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1244,
-   "accepted": 1244
+   "archived": 1243,
+   "accepted": 1243
   },
   {
    "id": "eurogamer",
@@ -10350,6 +10392,813 @@
  ],
  "items": [
   {
+   "title": "帽子じゃなくて頭蓋骨を投げる！『マリオ オデッセイ』流の発想が生んだ、ハロウィン＆アメコミ風な骸骨アクション『Bonehearts』",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175449.html",
+   "pubDate": "2026-11-30T03:45:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "マリオ オデッセイ",
+    "Bonehearts"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175449.html"
+    }
+   ]
+  },
+  {
+   "title": "Ratatan sales top 200,000",
+   "summary": "Total sales for rhythmic roguelike action game Ratatan have surpassed 200,000 copies worldwide, publisher Game …",
+   "link": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000",
+   "pubDate": "2026-11-30T03:43:44.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Ratatan-Sales_11-29-26_Top.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000"
+    }
+   ]
+  },
+  {
+   "title": "もちもち子犬と冒険アクション『ワルツとジャム』は「死後の世界」で七つの大罪を巡る、でも妙にユルい。謎解きもボス戦も骨太、ほんわか過酷旅",
+   "summary": "プラットフォーマー・アクションアドベンチャー『ワルツとジャム』のプレイレポをお届けする。",
+   "link": "https://automaton-media.com/articles/reportjp/wj-20261130-481635/",
+   "pubDate": "2026-11-30T03:43:31.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/wj-20261130-481635-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ワルツとジャム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/reportjp/wj-20261130-481635/"
+    }
+   ]
+  },
+  {
+   "title": "IPごとに、売り方も楽しみ方も設計。オンラインガチャ「ガチャノワ」始動、第1弾は「エガちゃんねる」",
+   "summary": "株式会社Far East Innovators（本社：東京都渋谷区、代表取締役：笠松 晃太郎、以下「FEI」）は、IPの特性や企画の目的に合わせて料金・販売施策・演出をオーダーメイドで設計できるオンラインガチャサービス「ガ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000008.000085478.html",
+   "pubDate": "2026-11-30T03:41:25.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000008.000085478.html"
+    }
+   ]
+  },
+  {
+   "title": "DetonatioN FocusMe 格闘ゲーム部門 GO1選手SNK格闘ゲームの世界大会「SNK World Championship 2026 Finals」で優勝",
+   "summary": "株式会社GameWith（本社：東京都港区、代表取締役社長：今泉 卓也）の子会社である株式会社DetonatioN（本社：東京都港区、代表取締役社長：今泉卓也）は、運営するプロeスポーツチーム「DetonatioN FocusMe」（...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000314.000030431.html",
+   "pubDate": "2026-11-30T03:41:25.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000314.000030431.html"
+    }
+   ]
+  },
+  {
+   "title": "「やよい軒」20周年!! 公式アプリ限定！Nintendo Switch 2（日本語・国内専用）を含む豪華福袋が当たる20周年よいもの祭『年末の福袋感謝祭』",
+   "summary": "株式会社プレナスは、定食レストラン「やよい軒」を、日本国内にて2026年10月末現在382店舗展開しております。「やよい軒」では公式SNS『X・Instagram・LINE』でも新商品情報を配信しております。(＃やよい軒) ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000001756.000054093.html",
+   "pubDate": "2026-11-30T03:41:25.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "mobile"
+   ],
+   "works": [
+    "年末の福袋感謝祭"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000001756.000054093.html"
+    }
+   ]
+  },
+  {
+   "title": "『オーバーロード』原作のスマホゲーム「MASS FOR THE DEAD」でイベント『赤華シャルのシットマス』を開催！【赤華ドレスの執行者】シャルティアが新登場！",
+   "summary": "■イベント『赤華シャルのシットマス』開催！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000054.000121834.html",
+   "pubDate": "2026-11-30T03:41:25.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "event",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "オーバーロード",
+    "赤華シャルのシットマス",
+    "MASS FOR THE DEAD"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000054.000121834.html"
+    }
+   ]
+  },
+  {
+   "title": "なんという美尻…！漫画家・桂正和先生が描く「お尻」だけを集めた画集が、色々とスゴい",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191789.html",
+   "pubDate": "2026-11-30T03:35:02.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191789.html"
+    }
+   ]
+  },
+  {
+   "title": "【ポケモン】ベロリンガのダイカットタオルがポケセンに登場タオルラックにかけるとベロリンガがぶら下がったように見える！",
+   "summary": "ポケモンは、「ダイカットタオル ベロリンガ」をポケモンセンターにて12月3日10時より発売する。価格は2,970円。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160410.html",
+   "pubDate": "2026-11-30T03:34:30.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160410.html"
+    }
+   ]
+  },
+  {
+   "title": "Nintendo Switch 2/Switch向けセールに約230本追加。『オクトパストラベラー0』が半額、『キングダムハーツ』“履修向けセット”は40％オフ、『牧場物語』『ルンファク』も最安値級いろいろ",
+   "summary": "ニンテンドーeショップにて11月30日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルは約230本。本記事では、その中から注目タイトルをいくつか紹介 […]",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481634/",
+   "pubDate": "2026-11-30T03:30:11.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481634-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "nintendo"
+    ],
+    "off": 40,
+    "free": false
+   },
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [
+    "オクトパストラベラー0",
+    "キングダムハーツ",
+    "牧場物語",
+    "ルンファク"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261130-481634/"
+    }
+   ]
+  },
+  {
+   "title": "『ボンバーマン』×スラヴ神話の異色アクション『BABA YAGA』を試遊！日本語対応にも前向きな開発者に話を聞いた",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175448.html",
+   "pubDate": "2026-11-30T03:30:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "demo",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ボンバーマン",
+    "BABA YAGA"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175448.html"
+    }
+   ]
+  },
+  {
+   "title": "「どん兵衛」がアイスに！ セブンにて「日清のどん兵衛 おあげ風アイス」12月8日発売温か“おだし”の「出汁缶」は12月2日",
+   "summary": "日清食品は、「日清の飲むどん兵衛 出汁缶」と「日清のどん兵衛 おあげ風アイス」を、全国のセブン-イレブン (一部店舗を除く)にて発売する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160401.html",
+   "pubDate": "2026-11-30T03:26:06.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160401.html"
+    }
+   ]
+  },
+  {
+   "title": "「ちいかわ」の便利なトートバッグ！「ちいかわクリニック」を可愛くデザイン",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191787.html",
+   "pubDate": "2026-11-30T03:25:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191787.html"
+    }
+   ]
+  },
+  {
+   "title": "ホロライブ「雪花ラミィ」の1stソロライブ「Promesse de neige」が2027年2月26日に東京ガーデンシアターで開催",
+   "summary": "2026年11月29日，カバーは，ホロライブ所属VTuberの雪花ラミィによる初のソロライブ「雪花ラミィ1stLIVE“Promessedeneige”SupportedBy明利酒類」を，2027年2月26日に「東京ガーデンシアター」で開催すると発表した。",
+   "link": "https://www.4gamer.net/games/760/G076029/20261130009/",
+   "pubDate": "2026-11-30T03:20:33.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/760/G076029/20261130009/"
+    }
+   ]
+  },
+  {
+   "title": "ポーランドで見たアジア進出狙うインディーゲームの熱烈売り込み！「船がデッキ」のローグライクから、搾取される社員の深海ホラーまで",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175447.html",
+   "pubDate": "2026-11-30T03:15:02.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "indie"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175447.html"
+    }
+   ]
+  },
+  {
+   "title": "「パンどろぼう」「名探偵プリキュア」「ディズニー」まで！しまむら・バースデイのハッピーバッグが見逃せない",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191786.html",
+   "pubDate": "2026-11-30T03:15:02.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191786.html"
+    }
+   ]
+  },
+  {
+   "title": "PS5、PS4のインディータイトルが最大80%OFF！ 「8番出口」「ヴァンサバ」「溶鉄のマルフーシャ」など名作がずらり",
+   "summary": "ソニー・インタラクティブエンタテインメント（SIE）は、PlayStation Store（PSストア）にて「PLAYSTATION INDIES」セールを開催している。期間は12月21日まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160389.html",
+   "pubDate": "2026-11-30T03:13:43.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 17,
+   "categories": [
+    "indie",
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "ps"
+    ],
+    "off": 80,
+    "free": false
+   },
+   "platforms": [
+    "ps5",
+    "ps4"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160389.html"
+    }
+   ]
+  },
+  {
+   "title": "「Garry's Mod」がSteam版発売20周年。プレイヤーが生み出す遊びが，サンドボックスを支えてきた長い歴史",
+   "summary": "「Garry'sMod」が2026年11月29日にSteam版発売20周年を迎えた。「Half-Life2」の無料Modとして誕生した物理サンドボックスで，「PropHunt」などプレイヤー発の多様な遊びが広がった。累計販売2500万本を超え，開発元が「Rust」「s&box」を…",
+   "link": "https://www.4gamer.net/games/062/G106237/20261130008/",
+   "pubDate": "2026-11-30T03:13:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/062/G106237/20261130008/"
+    }
+   ]
+  },
+  {
+   "title": "パッケージ風の『ドラクエ』フィギュアにテンション上がる！おまけ付きお菓子「チョコボックス」発売、スライムやはぐれメタルなどを収録",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191785.html",
+   "pubDate": "2026-11-30T03:10:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドラクエ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191785.html"
+    }
+   ]
+  },
+  {
+   "title": "高騰続くメモリ価格に朗報？2027年後半には横ばい＆2028年は下落の可能性も―需要の伸び鈍化と供給量増加を海外調査会社が予測",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175446.html",
+   "pubDate": "2026-11-30T03:00:33.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175446.html"
+    }
+   ]
+  },
+  {
+   "title": "「ランスロット・アルビオン」が20周年記念モデルとしてMETAL BUILD化！ゴールドメッキなど彩色を刷新、翼を広げた姿もカッコイイ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191784.html",
+   "pubDate": "2026-11-30T03:00:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 1,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191784.html"
+    }
+   ]
+  },
+  {
+   "title": "「続ポートピア連続殺人事件:忘却の埋葬」，3つの捜査ファイルを紹介するフルボイスの新映像を公開。柏木宗介役はてらそままさきさん",
+   "summary": "ジー・モードは本日，「続ポートピア連続殺人事件:忘却の埋葬」の3つの捜査ファイルを紹介するフルボイスの新映像を公開した。あわせて，祖父の死の真相を追う新聞記者を主人公とした新シナリオ「捜査ファイル：柏木宗介」のあらすじや登場人物，担当声優も発表している。",
+   "link": "https://www.4gamer.net/games/041/G104110/20261127049/",
+   "pubDate": "2026-11-30T03:00:00.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/041/G104110/20261127049/"
+    }
+   ]
+  },
+  {
+   "title": "「RATATAN」の累計販売本数が20万本を突破。「INDIE Live Expo 2026.12.1」への出展とセール，大型アップデートの情報も公開に",
+   "summary": "GameSourceEntertainmentは本日（2026年11月30日），リズムローグライクアクション「RATATAN」の累計販売本数が20万本を突破したと発表した。また，「INDIELiveExpo2026.12.1」への出展や，それに合わせたセールの実施，12月中に配信…",
+   "link": "https://www.4gamer.net/games/724/G072426/20261127052/",
+   "pubDate": "2026-11-30T03:00:00.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 11,
+   "categories": [
+    "update",
+    "indie",
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/724/G072426/20261127052/"
+    }
+   ]
+  },
+  {
+   "title": "『マインクラフト』の視点変更ボタンどれ……は「Stream Deck」で解決。ワープも時間操作もポチッと一発、マイクラ生活はかどる",
+   "summary": "複雑なコマンド入力などをワンタップで実行できるので、建築にかかる時間やストレスが大幅に削減されるのを感じた。冒険においても、カスタマイズ次第でさまざまな活用ができそうなので、ぜひ導入して、使い方を研究してみてほしい。",
+   "link": "https://automaton-media.com/articles/guide/20261130-481578/",
+   "pubDate": "2026-11-30T03:00:00.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481578-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "マインクラフト"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/guide/20261130-481578/"
+    }
+   ]
+  },
+  {
+   "title": "【PS5/PS4】PSストアで最大80％OFF！「歳末感謝セール」2,240点対象に開催「RDR2」「デススト2」「ブラッドボーン」「魔法使いの夜」など",
+   "summary": "ソニー・インタラクティブエンタテインメント（SIE）は、PlayStation Storeにて「歳末感謝セール」を開催している。期間は12月21日まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160373.html",
+   "pubDate": "2026-11-30T02:58:41.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 17,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "ps"
+    ],
+    "off": 80,
+    "free": false
+   },
+   "platforms": [
+    "ps5",
+    "ps4"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160373.html"
+    }
+   ]
+  },
+  {
+   "title": "スタバ、ケーキを味わうようなフラペチーノ新商品！「ストロベリー ルージュ フラペチーノ」を12月4日より販売リワード会員限定で12月2日より先行販売も実施",
+   "summary": "スターバックス コーヒー ジャパンは、「ストロベリー ルージュ フラペチーノ」を12月4日より全国のスターバックス店舗（一部店舗を除く）で発売する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160368.html",
+   "pubDate": "2026-11-30T02:52:54.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160368.html"
+    }
+   ]
+  },
+  {
+   "title": "PS5、PS4タイトルがお買い得！ PSストア「2,000円以下セール」12月21日まで開催10周年を迎えた「FF15」追加コンテンツが半額に！",
+   "summary": "ソニー・インタラクティブエンタテインメント（SIE）は、PlayStation Store（PSストア）にて「2,000円以下セール」を開催している。期間は12月21日まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160370.html",
+   "pubDate": "2026-11-30T02:50:25.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 19,
+   "categories": [
+    "update",
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "ps"
+    ],
+    "off": null,
+    "free": false
+   },
+   "platforms": [
+    "ps5",
+    "ps4"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160370.html"
+    }
+   ]
+  },
+  {
    "title": "「図書委員」シリーズのゲーム『本と鍵の季節』来年1月28日発売へ。「氷菓」など手がけた米澤穂信氏の青春ミステリーの世界に入り込み、自ら選択するフルボイス謎解きドラマ",
    "summary": "集英社ゲームズは11月30日、米澤穂信（よねざわ ほのぶ）氏の小説『本と鍵の季節』（集英社文庫刊）を原作とするアドベンチャーゲーム『本と鍵の季節』を2027年1月28日に発売すると発表した。",
    "link": "https://automaton-media.com/articles/newsjp/20261130-481606/",
@@ -10374,6 +11223,32 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/newsjp/20261130-481606/"
+    }
+   ]
+  },
+  {
+   "title": "ゲーム世界のような「勇者の宴」や魔女のレストランも！全館撮影OKの合同作品展「ミニチュアビストロの世界展 2026」が12月18日より開催",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191783.html",
+   "pubDate": "2026-11-30T02:45:03.000Z",
+   "firstSeen": "2026-11-30T03:52:06.478Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191783.html"
     }
    ]
   },
@@ -187187,829 +188062,6 @@
      "name": "Gematsu",
      "sourceId": "gematsu",
      "link": "https://www.gematsu.com/2026/11/sonic-the-hedgehog-35th-anniversary-animation-memories-and-beyond"
-    }
-   ]
-  },
-  {
-   "title": "Herdling – Nintendo Switch 2 Edition now available",
-   "summary": "Publisher Panic and developer Okomotive have released Herdling – Nintendo Switch 2 Edition. It is …",
-   "link": "https://www.gematsu.com/2026/11/herdling-nintendo-switch-2-edition-now-available",
-   "pubDate": "2026-11-12T17:03:59.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Herdling-Switch-2_11-12-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/herdling-nintendo-switch-2-edition-now-available"
-    }
-   ]
-  },
-  {
-   "title": "早期アクセスのロードマップが完結し新クラスも参戦！じゃんけん×ローグライトデッキ構築『Handmancers』Steamにて正式リリース",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/13/174816.html",
-   "pubDate": "2026-11-12T17:00:03.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 24,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Handmancers"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/13/174816.html"
-    }
-   ]
-  },
-  {
-   "title": "行動をプログラムしたゴーレムでダンジョンを攻略するRPG「Algolemeth」，発売日が2027年1月26日に決定。戦闘も探索も全自動",
-   "summary": "架け橋ゲームズとRawFuryは本日，PCゲーム「Algolemeth」の発売日が2027年1月26日に決定したと発表した。本作は，行動をプログラムしたゴーレムを送り込んでダンジョンを攻略するRPGだ。プレイヤーは錬金術師となり，ゴーレムでパーティを編成して，汚染の塔「タワー・オ…",
-   "link": "https://www.4gamer.net/games/724/G072455/20261112028/",
-   "pubDate": "2026-11-12T17:00:00.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/Screenshot_01-Japanese-1024x576.jpg",
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 23,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Algolemeth"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/724/G072455/20261112028/"
-    },
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261113o"
-    },
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yaUlQeFdSTWRaRUdlUDFIRE04UDRLbHk5Z0hLdTN1TzdhMnNYZlYzRXRpRFh0OFRXTnR0YWRmZTZsQU04MUJBUk5sMEdudzdkS2czclF1OA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Ebenezer Review",
-   "summary": "Ti West’s Ebenezer does a respectable enough job taking a more horror-forward approach to A Christmas Carol, but the busy Johnny Depp perfor…",
-   "link": "https://www.ign.com/articles/ebenezer-review",
-   "pubDate": "2026-11-12T17:00:00.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/ebenezeroo-1794446499510.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/ebenezer-review"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia's CEO Jensen Huang Resigns Following Infidelity Scandal",
-   "summary": "Company produces custom processor for Switch 2. Nvidia, one of the largest tech firms in the world and the company responsible for the Switc…",
-   "link": "https://www.nintendolife.com/news/2026/11/nvidias-ceo-jensen-huang-resigns-following-infidelity-scandal",
-   "pubDate": "2026-11-12T17:00:00.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://images.nintendolife.com/4c6081233fb13/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/nvidias-ceo-jensen-huang-resigns-following-infidelity-scandal"
-    }
-   ]
-  },
-  {
-   "title": "Who is Colette Kress, Nvidia's new interim CEO?",
-   "summary": "With Jensen Huang gone, someone has to fill his boots. That's Kress, for the time being.",
-   "link": "https://www.pcgamer.com/hardware/who-is-colette-kress-nvidias-new-interim-ceo/",
-   "pubDate": "2026-11-12T16:52:12.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/gb46QCcSK6ftDhhV9hG3j9-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/who-is-colette-kress-nvidias-new-interim-ceo/"
-    }
-   ]
-  },
-  {
-   "title": "Disney Marking Star Wars 50th Anniversary With Fresh A New Hope Making Of Documentary",
-   "summary": "Disney has announced its plans for the 50th anniversary of Star Wars, which will include a fresh documentary detailing the making of A New H…",
-   "link": "https://www.ign.com/articles/disney-marking-star-wars-50th-anniversary-with-fresh-a-new-hope-making-of-documentary",
-   "pubDate": "2026-11-12T16:51:20.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/903697751-2245543116345050-7424232245484262359-n-1794501589029.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/disney-marking-star-wars-50th-anniversary-with-fresh-a-new-hope-making-of-documentary"
-    }
-   ]
-  },
-  {
-   "title": "The Internet Reacts To Jensen Huang’s Resignation From Nvidia",
-   "summary": "It's the end of an era for Nvidia, as its founder and longtime CEO, Jensen Huang, has resigned effective immediately. The face of one of the…",
-   "link": "https://www.gamespot.com/articles/the-internet-reacts-to-jensen-huang-resignation-from-nvidia/",
-   "pubDate": "2026-11-12T16:39:44.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/Nvidia-Keynote-Huang.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/the-internet-reacts-to-jensen-huang-resignation-from-nvidia/"
-    }
-   ]
-  },
-  {
-   "title": "Trump says the only man who should replace ex-Nvidia CEO Jensen Huang is Tim Cook of Apple fame",
-   "summary": "CEO of Apple and Nvidia would be one hell of a resume.",
-   "link": "https://www.pcgamer.com/hardware/trump-says-the-only-man-who-should-replace-ex-nvidia-ceo-jensen-huang-is-tim-cook-of-apple-fame/",
-   "pubDate": "2026-11-12T16:35:11.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/B9PhRTmLAUceNg3q3vpUDh-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/trump-says-the-only-man-who-should-replace-ex-nvidia-ceo-jensen-huang-is-tim-cook-of-apple-fame/"
-    }
-   ]
-  },
-  {
-   "title": "As Xbox Turns 25, CEO Asha Sharma Says 'A Single Person Will Soon Be Able to Wield Capabilities That Once Required Entire Nations'",
-   "summary": "Xbox chief Asha Sharma has discussed her vision of the video games industry's next 25 years, and suggested its future lies in small teams or…",
-   "link": "https://www.ign.com/articles/as-xbox-turns-25-ceo-asha-sharma-says-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations",
-   "pubDate": "2026-11-12T16:32:17.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/gettyimages-2279118333-1794498248487.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/as-xbox-turns-25-ceo-asha-sharma-says-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations"
-    },
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/software/ai/xbox-ceo-looks-to-the-future-as-microsofts-console-turns-25-a-single-person-will-soon-be-able-to-wield-capabilities-that-once-required-entire-nations/"
-    }
-   ]
-  },
-  {
-   "title": "Dome Keeper coming to PS5, Switch on December 14",
-   "summary": "Publisher Raw Fury and developer Bippinbits will release roguelike action mining game Dome Keeper for …",
-   "link": "https://www.gematsu.com/2026/11/dome-keeper-coming-to-ps5-switch-on-december-14",
-   "pubDate": "2026-11-12T16:31:40.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/03/Dome-Keeper_11-12-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/dome-keeper-coming-to-ps5-switch-on-december-14"
-    }
-   ]
-  },
-  {
-   "title": "商人か海賊か探検家か。5つの生き方を選べる宇宙交易シム『Warp to Sector One』正式リリース。2,000セクターの銀河で交易・戦闘・探索",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/13/174815.html",
-   "pubDate": "2026-11-12T16:30:03.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Warp to Sector One"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/13/174815.html"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever players in Australia and New Zealand are struggling to get sunlight, and not for the usual MMO reasons",
-   "summary": "World of Warcraft: Forever players are having a blast in the new MMO, but not everyone is basking in the rays of its successful launch. Play…",
-   "link": "https://www.eurogamer.net/world-of-warcraft-forever-oceania-sunlight",
-   "pubDate": "2026-11-12T16:30:00.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://assetsio.gnwcdn.com/WoW_Camelot_Announce_Zones_Riverglades_040.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/world-of-warcraft-forever-oceania-sunlight"
-    }
-   ]
-  },
-  {
-   "title": "Nab A Free Shiny Legendary With Pokémon Legends: Z-A's New Limited-Time Mystery Gift Code",
-   "summary": "Free Bucks. The Pokémon Company is keeping the 30th Anniversary celebrations coming, as it has today announced a brand new Mystery Gift even…",
-   "link": "https://www.nintendolife.com/news/2026/11/nab-a-free-shiny-legendary-with-pokemon-legends-z-as-new-limited-time-mystery-gift-code",
-   "pubDate": "2026-11-12T16:30:00.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://images.nintendolife.com/e87ea648b0a57/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/nab-a-free-shiny-legendary-with-pokemon-legends-z-as-new-limited-time-mystery-gift-code"
-    }
-   ]
-  },
-  {
-   "title": "GTA 4’s Three Leaf Clover Heist Showed How Not to Rob a Bank – Art of the Level",
-   "summary": "This is how Michael Mann’s Heat inspired GTA 4’s legendary Three Leaf Clover mission, shaping Rockstar’s realistic sound design and the futu…",
-   "link": "https://www.ign.com/articles/gta-4-michael-mann-heat-heist",
-   "pubDate": "2026-11-12T16:30:00.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/11/blog-1794413799371.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-4-michael-mann-heat-heist"
-    }
-   ]
-  },
-  {
-   "title": "Saros Gets $20 Discount at Amazon Ahead of Black Friday, Returning to Its Lowest Price Point There",
-   "summary": "Physical copies of Saros on PS5 are $20 off at Amazon ahead of Black Friday sales, returning the game to its lowest price point there of $49…",
-   "link": "https://www.ign.com/articles/saros-gets-20-discount-at-amazon-ahead-of-black-friday-returning-to-its-lowest-price-point-there",
-   "pubDate": "2026-11-12T16:29:37.000Z",
-   "firstSeen": "2026-11-12T17:47:33.154Z",
-   "image": "https://assets-prd.ignimgs.com/2026/04/29/saros5-1777427936279.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "business"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/saros-gets-20-discount-at-amazon-ahead-of-black-friday-returning-to-its-lowest-price-point-there"
-    }
-   ]
-  },
-  {
-   "title": "KuloNiku: Bowl Up! coming to Switch 2, Switch on November 26",
-   "summary": "Publisher Raw Fury and developer Gambir Studio will release cooking game KuloNiku: Bowl Up! for …",
-   "link": "https://www.gematsu.com/2026/11/kuloniku-bowl-up-coming-to-switch-2-switch-on-november-26",
-   "pubDate": "2026-11-12T16:24:16.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/KuloNiku-Switch_11-12-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/kuloniku-bowl-up-coming-to-switch-2-switch-on-november-26"
-    }
-   ]
-  },
-  {
-   "title": "PC Gaming Show 2026: Most Wanted set for December 3",
-   "summary": "PC Gamer will host PC Gaming Show 2026: Most Wanted on December 3 at 12:00 …",
-   "link": "https://www.gematsu.com/2026/11/pc-gaming-show-2026-most-wanted-set-for-december-3",
-   "pubDate": "2026-11-12T16:23:41.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/PC-Gaming-Show-Ann_11-12-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/pc-gaming-show-2026-most-wanted-set-for-december-3"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』11月19日13時よりYouTubeで24時間のライブストリーム配信が決定！ ゲームプレイなど有名ストリーマーによる企画に“赤髪のとも”氏も参加。サプライズ情報も!?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yWFpoM1piTmctaUZ3TU1zcUN4MUM0dWVCM2RNRTRpVW82TXFDNnNfNlYxeHo4LXBjN2xuRWxZQXdqbUdJRTBxaTNFVUtLTGRMZWNlZXV2QQ?oc=5",
-   "pubDate": "2026-11-12T16:15:00.000Z",
-   "firstSeen": "2026-11-13T07:47:33.137Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yWFpoM1piTmctaUZ3TU1zcUN4MUM0dWVCM2RNRTRpVW82TXFDNnNfNlYxeHo4LXBjN2xuRWxZQXdqbUdJRTBxaTNFVUtLTGRMZWNlZXV2QQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Asda Is Now Offering The Best Deal on Grand Theft Auto for PS5 in the UK",
-   "summary": "Asda is offering gamers a discount on Grand Theft Auto 6 for PS5 in a new limited-time preorder deal. Here's how you can claim the promo cou…",
-   "link": "https://www.ign.com/articles/grand-theft-auto-6-ps5-best-preorder-deals-uk",
-   "pubDate": "2026-11-12T16:12:50.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/gta-6-ps5-best-deals-uk-1794499682853.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/grand-theft-auto-6-ps5-best-preorder-deals-uk"
-    }
-   ]
-  },
-  {
-   "title": "「にゃんこ大商店」に『にゃんこ大戦争』14周年記念グッズが登場！ゲーム内イベント「脱獄物語」のビジュアルを使用したぬいぐるみやアパレルなど、全7商品を発売！",
-   "summary": "ポノス株式会社（本社：京都府京都市、代表取締役：辻子依旦、以下「ポノス」）は、本日2026年11月12日（木）から、ポノス直営の自社ECサイト「にゃんこ大商店オンライン」にて、スマートフォン向けゲームアプリ...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000800.000036495.html",
-   "pubDate": "2026-11-12T16:10:03.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "event",
-    "mobile",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [
-    "にゃんこ大戦争"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000800.000036495.html"
-    }
-   ]
-  },
-  {
-   "title": "As low-effort AI slop continues to flood Steam, yet more developers announce game delays caused by Valve's growing approval backlog",
-   "summary": "More indie developers say they've been forced to delay the impending release of their games as a result of Steam's growing approvals backlog…",
-   "link": "https://www.eurogamer.net/steam-game-submission-review-backlog-ai-slop-approval-delays",
-   "pubDate": "2026-11-12T16:06:20.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://assetsio.gnwcdn.com/australia-did-it-keyart-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/steam-game-submission-review-backlog-ai-slop-approval-delays"
-    }
-   ]
-  },
-  {
-   "title": "Tinker Islands launches in Early Access on December 10",
-   "summary": "Cozy multiplayer sandbox game Tinker Islands will launch in Early Access for PC via Steam …",
-   "link": "https://www.gematsu.com/2026/11/tinker-islands-launches-in-early-access-on-december-10",
-   "pubDate": "2026-11-12T16:05:34.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Tinker-Islands-EA-Date_11-12-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/tinker-islands-launches-in-early-access-on-december-10"
-    }
-   ]
-  },
-  {
-   "title": "【1,460円→0円】自動戦闘のローグライク・ストラテジー『Knightica』セール開催中のEpic Gamesストアにて11月20日まで無料配布",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/13/174814.html",
-   "pubDate": "2026-11-12T16:00:43.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "epic"
-    ],
-    "off": null,
-    "free": true
-   },
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Knightica"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/13/174814.html"
-    }
-   ]
-  },
-  {
-   "title": "GRIME II coming to Switch 2, Switch on November 27 alongside ‘A Final Coda’ update",
-   "summary": "Publisher Kwalee and developer Clover Bite will release Metroidvania game sequel GRIME II for Switch …",
-   "link": "https://www.gematsu.com/2026/11/grime-ii-coming-to-switch-2-switch-on-november-27-alongside-a-final-coda-update",
-   "pubDate": "2026-11-12T16:00:22.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/GRIME-2-Switch_11-06-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [
-    "new",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/grime-ii-coming-to-switch-2-switch-on-november-27-alongside-a-final-coda-update"
-    }
-   ]
-  },
-  {
-   "title": "Talking Point: What's Your Favourite Tiny Tweak In Zelda: Ocarina Of Time?",
-   "summary": "Tweik. While the Ocarina of Time we see on Switch 2 is undoubtedly the same game we all know from the N64, there are enough tweaks in there…",
-   "link": "https://www.nintendolife.com/features/talking-point-whats-your-favourite-tiny-tweak-in-zelda-ocarina-of-time",
-   "pubDate": "2026-11-12T16:00:00.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://images.nintendolife.com/814039a56942c/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/features/talking-point-whats-your-favourite-tiny-tweak-in-zelda-ocarina-of-time"
-    }
-   ]
-  },
-  {
-   "title": "Every nominee for the PC Gaming Show: Most Wanted's top 20 upcoming games",
-   "summary": "Here are all the games The Council voted on.",
-   "link": "https://www.pcgamer.com/gaming-industry/events-conferences/every-nominee-for-the-pc-gaming-show-most-wanteds-top-20-upcoming-games/",
-   "pubDate": "2026-11-12T16:00:00.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/PdjqDpDpv3yYGPNiyPZPj5-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/gaming-industry/events-conferences/every-nominee-for-the-pc-gaming-show-most-wanteds-top-20-upcoming-games/"
-    }
-   ]
-  },
-  {
-   "title": "Award-winning presenter Frankie Ward returns to bring you this year's PC Gaming Show: Most Wanted",
-   "summary": "Frankie Ward will countdown the 20 Most Wanted PC games, as decided by The Council.",
-   "link": "https://www.pcgamer.com/gaming-industry/events-conferences/award-winning-presenter-frankie-ward-returns-to-bring-you-this-years-pc-gaming-show-most-wanted/",
-   "pubDate": "2026-11-12T16:00:00.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/PdjqDpDpv3yYGPNiyPZPj5-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/gaming-industry/events-conferences/award-winning-presenter-frankie-ward-returns-to-bring-you-this-years-pc-gaming-show-most-wanted/"
     }
    ]
   }
