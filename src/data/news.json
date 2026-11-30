@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:52:25.019Z",
+ "generatedAt": "2026-11-30T19:47:45.250Z",
  "count": 6000,
  "dedupe": {
   "exact": 1316,
@@ -1850,20 +1850,6 @@
    "title": "バーミヤン創業40周年記念ブックが11月20日発売。“桃ロゴ”を立体化したシリコンポーチと総柄エコバッグがかわいい",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlQ2xDVFNPZ2I5enlaQ2VabS1DekVXbjdRaGpvNVlsN3JvckVsM0ZtSDVxWUVsSWY2LXp2Nnk4dUN3b19WbWJPeHJCV19UTm16cWhTUUtBdw?oc=5",
    "source": "ファミ通",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-11-20",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "「たまごっち」30周年記念「スクラッチカードダス」が11月20日発売！スクラッチを削って”当たり”がでると豪華景品をプレゼント",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190904.html",
-   "source": "インサイド",
    "sources": 1,
    "categories": [],
    "platforms": [],
@@ -10339,9 +10325,9 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
    "archived": 599,
    "accepted": 452
   },
@@ -10350,55 +10336,55 @@
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 555,
-   "accepted": 325
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 558,
+   "accepted": 328
   },
   {
    "id": "gnews-newgame",
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 604,
-   "accepted": 562
+   "ok": true,
+   "error": null,
+   "fetched": 78,
+   "archived": 605,
+   "accepted": 563
   },
   {
    "id": "gnews-switch2",
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 1329,
-   "accepted": 1137
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 1328,
+   "accepted": 1136
   },
   {
    "id": "gnews-ps5",
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 757,
-   "accepted": 688
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 758,
+   "accepted": 689
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 376,
-   "accepted": 301
+   "ok": true,
+   "error": null,
+   "fetched": 75,
+   "archived": 377,
+   "accepted": 302
   },
   {
    "id": "prtimes",
@@ -10408,7 +10394,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25429,
+   "archived": 25453,
    "accepted": 374
   },
   {
@@ -10419,8 +10405,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 275,
-   "accepted": 275
+   "archived": 276,
+   "accepted": 276
   },
   {
    "id": "ign",
@@ -10430,8 +10416,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1278,
-   "accepted": 1278
+   "archived": 1280,
+   "accepted": 1280
   },
   {
    "id": "eurogamer",
@@ -10441,8 +10427,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 320,
-   "accepted": 320
+   "archived": 321,
+   "accepted": 321
   },
   {
    "id": "gamespot",
@@ -10463,8 +10449,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 343,
-   "accepted": 343
+   "archived": 344,
+   "accepted": 344
   },
   {
    "id": "pcgamer",
@@ -10474,11 +10460,148 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 589,
-   "accepted": 589
+   "archived": 587,
+   "accepted": 587
   }
  ],
  "items": [
+  {
+   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
+   "summary": "Gears of War: E-Day's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversa…",
+   "link": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
+   "pubDate": "2026-11-30T19:45:10.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://assetsio.gnwcdn.com/Gears-of-War-E-Day-(3).jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters"
+    }
+   ]
+  },
+  {
+   "title": "Phantom Blade Zero “new gameplay content” in development",
+   "summary": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a …",
+   "link": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
+   "pubDate": "2026-11-30T19:21:11.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Phantom-Blade-Zero_11-30-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development"
+    }
+   ]
+  },
+  {
+   "title": "Work and Game in Comfort With This Capable Eureka Typhon II Gaming Chair That's $50 Off for Cyber Monday",
+   "summary": "A handy discount on a solid ergonomic chair.",
+   "link": "https://www.ign.com/articles/save-50-and-work-and-game-in-comfort-with-this-capable-eureka-typhon-ii-gaming-chair",
+   "pubDate": "2026-11-30T19:06:23.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/typhon-ii-hybrid-ergonomic-gaming-chair-blogroll-1796065444697.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/save-50-and-work-and-game-in-comfort-with-this-capable-eureka-typhon-ii-gaming-chair"
+    }
+   ]
+  },
+  {
+   "title": "Bethesda Reveals Retro New Logo and Animation for 40th Anniversary",
+   "summary": "Bethesda Softworks has revealed its retro new logo and animation as the latest in a series of changes surrounding its 40th anniversary.",
+   "link": "https://www.ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary",
+   "pubDate": "2026-11-30T18:46:06.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://assets-prd.ignimgs.com/2024/04/29/fo3-1280-1714420134314.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary"
+    }
+   ]
+  },
+  {
+   "title": "Guide: Here Are The Best 24 Games To Check Out In Nintendo's 'Cyber Deals' eShop Sale (Europe)",
+   "summary": "Yep, another one. Now, we know what you're thinking. Hold on, didn't Nintendo just have a sale on the European eShop? Yes, that is correct.…",
+   "link": "https://www.nintendolife.com/guides/here-are-the-best-24-games-to-check-out-in-nintendos-cyber-deals-eshop-sale-europe",
+   "pubDate": "2026-11-30T18:45:00.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://images.nintendolife.com/898e53bece0e6/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/guides/here-are-the-best-24-games-to-check-out-in-nintendos-cyber-deals-eshop-sale-europe"
+    }
+   ]
+  },
   {
    "title": "HoYoverse最新作『プチプラネット』リリース直前生放送、12月3日（木）20時より配信決定！",
    "summary": "グローバルエンターテインメントブランドHoYoverseは、2026年12月4日（金）に正式リリースを予定しているキミの星をつくるスローライフゲーム『プチプラネット』の特別番組「引っ越し準備特番～リリース直前生放...",
@@ -10507,6 +10630,63 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000471.000096124.html"
+    }
+   ]
+  },
+  {
+   "title": "Everything Coming to Prime Video in December",
+   "summary": "",
+   "link": "https://www.ign.com/articles/whats-new-on-amazon-prime-video-december-2026",
+   "pubDate": "2026-11-30T18:30:25.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://assets-prd.ignimgs.com/2025/03/20/karl-urban-johnny-cage-thumb-1742432130553.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/whats-new-on-amazon-prime-video-december-2026"
+    }
+   ]
+  },
+  {
+   "title": "iFixit分解調査：改良版Switch 2のバッテリー交換はプラスドライバー1本で可能に",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XYzZtSldKelg2QWdwcExBclFuSXR3UlF2X1g5MHFNQWpTMExNbi1IbVVUVkFFYmFoVnNub2ZfRU1BcDM5eUlUd3NmLUFyUW5XZklTa2NuOVhSV1Z4aVNRTlRGN193dzZTY0VkMkplODFKdHhk?oc=5",
+   "pubDate": "2026-11-30T18:25:00.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": null,
+   "source": "BigGo ファイナンス",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "BigGo ファイナンス",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XYzZtSldKelg2QWdwcExBclFuSXR3UlF2X1g5MHFNQWpTMExNbi1IbVVUVkFFYmFoVnNub2ZfRU1BcDM5eUlUd3NmLUFyUW5XZklTa2NuOVhSV1Z4aVNRTlRGN193dzZTY0VkMkplODFKdHhk?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -10589,6 +10769,32 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/hardware/gaming-pcs/exclusive-deal-score-a-5-discount-on-ccl-gaming-pcs-including-systems-with-the-rtx-5070-rtx-5080-and-ryzen-9800x3d/"
+    }
+   ]
+  },
+  {
+   "title": "Apple's Cyber Monday Deals Are Live",
+   "summary": "Cyber Monday is here, and you can save a bundle on Apple products like AirPods Max, iPad Mini, Apple Watch, and more.",
+   "link": "https://www.ign.com/articles/apple-cyber-monday-deals-2026",
+   "pubDate": "2026-11-30T18:05:51.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/29/apple-black-friday-2026-1795970976162.jpeg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/apple-cyber-monday-deals-2026"
     }
    ]
   },
@@ -10923,7 +11129,7 @@
    ]
   },
   {
-   "title": "Disney Debuts First Actual Star Wars Starfighter Trailer, Shows Matt Smith With a Computer Stapled to His Face",
+   "title": "Disney Debuts First Actual Star Wars: Starfighter Trailer, Shows Matt Smith With a Computer Stapled to His Face",
    "summary": "Star Wars: Starfighter is coming May 28, 2027, and Disney just dropped the second teaser, and the first one with actual footage from the upc…",
    "link": "https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
    "pubDate": "2026-11-30T17:07:28.000Z",
@@ -12126,6 +12332,35 @@
    ]
   },
   {
+   "title": "『ちいかわ』更新（11/30）。ハチワレ絶叫「それはやめて」",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zTV82ZEpwQ2c1QmxsOU8zUVdYTERUNW1tTEtPMzloZ3FnTTFIbGhfVzdBMEVNWHU2Y2h6OWNtWXBrYXNUY29ydFJwN2dEV2NNd2FNcDh4V3Rvdw?oc=5",
+   "pubDate": "2026-11-30T14:18:00.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ちいかわ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zTV82ZEpwQ2c1QmxsOU8zUVdYTERUNW1tTEtPMzloZ3FnTTFIbGhfVzdBMEVNWHU2Y2h6OWNtWXBrYXNUY29ydFJwN2dEV2NNd2FNcDh4V3Rvdw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
    "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new G…",
    "link": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
@@ -12432,6 +12667,37 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/"
+    }
+   ]
+  },
+  {
+   "title": "ソニー、PS5版のGTA 6で異例の返金対応、初回アップデート後もクラッシュ不具合が解消せず",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vUmIwY2pBUkZRb2xRN2hoamdkdUM4UDVyT1hRcTZxYnppdTE2aHBnVHUtSjMzTXhHOUxuRVk5b3BaV18yYnM4RQ?oc=5",
+   "pubDate": "2026-11-30T13:34:08.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": null,
+   "source": "スマホダイジェスト",
+   "sourceId": "gnews-update",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "スマホダイジェスト",
+     "sourceId": "gnews-update",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vUmIwY2pBUkZRb2xRN2hoamdkdUM4UDVyT1hRcTZxYnppdTE2aHBnVHUtSjMzTXhHOUxuRVk5b3BaV18yYnM4RQ?oc=5",
+     "via": "Googleニュース「ゲーム アップデート」"
     }
    ]
   },
@@ -13174,6 +13440,36 @@
    ]
   },
   {
+   "title": "発売週、GTA 6は米国のPS5と世界のXbox Seriesにおけるプレイ時間の40%を占めた",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0JXWlhNTVNjS2FNU0dmWGFRZW81WmUzbGo1WnBsa2hWcXZMSWxYY210d21xcGowMVNTbllNNm80UFNtb2dsUlJBRXdueU1lYUFoU19Za2g5Wlc1YmFadHR2MFJDd1o0dG1hMTUyemZONVBMY3lmYWVha1ZDZ2twem1Mc2YyZw?oc=5",
+   "pubDate": "2026-11-30T11:41:00.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": null,
+   "source": "Mezha.net",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Mezha.net",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa0JXWlhNTVNjS2FNU0dmWGFRZW81WmUzbGo1WnBsa2hWcXZMSWxYY210d21xcGowMVNTbllNNm80UFNtb2dsUlJBRXdueU1lYUFoU19Za2g5Wlc1YmFadHR2MFJDd1o0dG1hMTUyemZONVBMY3lmYWVha1ZDZ2twem1Mc2YyZw?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
    "title": "The Sonos Cyber Monday Sale Is the Best Time of Year to Upgrade Your Home Theater Audio",
    "summary": "",
    "link": "https://www.ign.com/articles/sonos-cyber-monday-sale-is-the-best-time-of-year-to-upgrade-your-home-theater-audio",
@@ -13652,6 +13948,37 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/new-avengers-doomsday-tv-spot-shows-thor-cyclops-and-gambit-co-op-versus-sentinels"
+    }
+   ]
+  },
+  {
+   "title": "iFixitの分解調査、改良版Nintendo Switch 2の修理しやすさ向上は限定的と判定",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFNmTVBMWG1fQ1FYSWZVaW1LZnJpVDRRbzMzM3VlRnM5S3J0V3ROaDZ4Sk9sYXRJTVN6dXA3TVNuYkFSNWZxdG80dXoxTGdRT2p6UFlGS1hEUjhpa1cwZDBFdjdoOEtFVG9WODktZzZ1Ym5QVTc4eGlCRzBDaDJMNzNyS0pLdTYtSFY4YXE0N1ZKSDdtNklORnZjOVJHc1hjdjhZMnV4WlNNck5uUDZj?oc=5",
+   "pubDate": "2026-11-30T11:02:00.000Z",
+   "firstSeen": "2026-11-30T19:47:33.392Z",
+   "image": null,
+   "source": "Mezha.net",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Mezha.net",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSFNmTVBMWG1fQ1FYSWZVaW1LZnJpVDRRbzMzM3VlRnM5S3J0V3ROaDZ4Sk9sYXRJTVN6dXA3TVNuYkFSNWZxdG80dXoxTGdRT2p6UFlGS1hEUjhpa1cwZDBFdjdoOEtFVG9WODktZzZ1Ym5QVTc4eGlCRzBDaDJMNzNyS0pLdTYtSFY4YXE0N1ZKSDdtNklORnZjOVJHc1hjdjhZMnV4WlNNck5uUDZj?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -17372,7 +17699,7 @@
    "firstSeen": "2026-11-30T06:47:34.240Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -17387,9 +17714,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNGx4eGFmSk05YktWN19OWkkzNkt2bmprUVJsM0lEWVF4NDNHZ3dadVlXYVJzcTRsaXlZaFMyNDdyTVlLMkxVeGxfVUt2eTY5VlZSX2VrcU1LUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -18851,7 +19178,7 @@
    "firstSeen": "2026-11-30T04:47:32.440Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -18868,9 +19195,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fT3lpUFExUGFQZkxDLXdGWXBZcHR6QjBsMVJXbXppR2pvdm1TRG5WNUtwUWJHU3JTRE1ReUgyNUp3dWx3ejFVOHg2b3VNeUp6VUxQTko3bmRkdw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -187778,365 +188105,6 @@
      "name": "GameWith",
      "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhYWJjNGNvNXJsVVpwNEVIZEQxS19nX3k1WWEzbk9Bb2RkWlU2WDVwalRJVi1pVEJRZGM1YVU5Ymk1dzN0UXVpa0h2LTdEMVZKRTdEZC1nNEFSU2M?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『モンハン』あの古龍の二つ名にも使われる“赫耀“の読み方は？【ゲーム漢字検定】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1udGpQcm5NclVRbUFBOHBGQ1VFdzc0RHdQX0x3X0hhU25zS0ZTQ3c2aGoySmQyS21WQTJyWUUyX0xIS2RSNm0ySDdHYndZWHowTGk0M1ZuYmRnQQ?oc=5",
-   "pubDate": "2026-11-13T08:55:00.000Z",
-   "firstSeen": "2026-11-13T13:47:35.952Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 14,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "モンハン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1udGpQcm5NclVRbUFBOHBGQ1VFdzc0RHdQX0x3X0hhU25zS0ZTQ3c2aGoySmQyS21WQTJyWUUyX0xIS2RSNm0ySDdHYndZWHowTGk0M1ZuYmRnQQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "「ウマ娘」、中止となったLA公演の返金に関する詳細な案内を公開宿泊費や渡航運賃、キャンセル費などを返金。グッズの通販もアナウンス",
-   "summary": "Cygamesは11月13日、「『7th EVENT in LOS ANGELES』返金と公演グッズの通信販売に関するご案内」を公開した。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2156392.html",
-   "pubDate": "2026-11-13T08:52:06.000Z",
-   "firstSeen": "2026-11-13T09:47:36.519Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 3,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2156392.html"
-    }
-   ]
-  },
-  {
-   "title": "ホロライブ・博衣こより×『PUBG MOBILE』コラボ開始！衣装スキンや助手くん、もふこよデザインのアイテムも",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190906.html",
-   "pubDate": "2026-11-13T08:50:02.000Z",
-   "firstSeen": "2026-11-13T09:47:36.519Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "mobile",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "PUBG MOBILE"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/13/190906.html"
-    }
-   ]
-  },
-  {
-   "title": "スタジオの整備やスタッフの育成を進めながら，チャンネルを成長させていく。コンテンツ制作会社の経営シム「クリエイター・タイクーン」，体験版配信中",
-   "summary": "MyroomGStudioは本日，PC向け経営シミュレーション「クリエイター・タイクーン」の体験版をSteamで配信した。本作は，コンテンツ制作会社を経営し，スタジオの整備やスタッフの育成を進めながら，チャンネルの成長と事業の拡大を目指すゲームだ。",
-   "link": "https://www.4gamer.net/games/058/G105827/20261113029/",
-   "pubDate": "2026-11-13T08:46:46.000Z",
-   "firstSeen": "2026-11-13T09:47:36.519Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 13,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/058/G105827/20261113029/"
-    }
-   ]
-  },
-  {
-   "title": "『スレスパ2』の新カード「神話化」の性能と見た目が話題に。おなじみのキャラにくわえ、前作の「ウォッチャー」や公認MODの「ハーミット」たちの強力なタロットカードを毎ターン生成",
-   "summary": "生成されるカードはランダムながら超強力。ウォッチャーの「審判」のような効果を懐かしむ声も",
-   "link": "https://news.denfaminicogamer.jp/news/2611132i",
-   "pubDate": "2026-11-13T08:43:16.000Z",
-   "firstSeen": "2026-11-13T09:47:36.519Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/20261113165326_1-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スレスパ2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611132i"
-    }
-   ]
-  },
-  {
-   "title": "PCを使う時間をホロライブタレントと過ごす，ルームカスタマイズゲーム「HoloCozy」，本日発売",
-   "summary": "CCMCは本日（2026年11月13日），ホロライブプロダクションの二次創作ゲームブランド「holoIndie（ホロインディー）」より，NinthGamesが開発するPCゲーム「HoloCozy」を発売した。本作は，ホロライブ所属タレントと時間を共に過ごすデスクトップ常駐型のルー…",
-   "link": "https://www.4gamer.net/games/034/G103436/20261113031/",
-   "pubDate": "2026-11-13T08:42:07.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "release",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "HoloCozy"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/034/G103436/20261113031/"
-    }
-   ]
-  },
-  {
-   "title": "「見ざる」「聞かざる」「言わざる」の3人協力爆弾解除ゲーム『BOMBANANA!』のPS5、Xbox Series X|S、Xbox One版が本日発売。「圧倒的に好評」を獲得し、販売本数は200万本を超える話題作",
-   "summary": "ジェスチャー、声、ビンタなどのアクションで情報を伝え合い爆弾解除を目指す話題作。Steamでは「圧倒的に好評」を獲得、販売本数は200万本を超える",
-   "link": "https://news.denfaminicogamer.jp/news/2611132e",
-   "pubDate": "2026-11-13T08:40:00.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/Screen1-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 28,
-   "categories": [
-    "release",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox",
-    "pc"
-   ],
-   "works": [
-    "BOMBANANA!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611132e"
-    }
-   ]
-  },
-  {
-   "title": "自由度高めスキー場建設シム『ゲレンデ社長！伝説のスキーリゾート経営』初日から高評価続々。「リアル積雪システム」搭載、雪が降らなきゃ自分で降らす",
-   "summary": "Falling Damage Gamesは11月13日、スキー場建設・経営シミュレーションゲーム『ゲレンデ社長！伝説のスキーリゾート経営』の早期アクセス配信を開始した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261113-479144/",
-   "pubDate": "2026-11-13T08:35:43.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261113-479144-header.jpeg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ゲレンデ社長!伝説のスキーリゾート経営"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261113-479144/"
-    }
-   ]
-  },
-  {
-   "title": "「Suicaのペンギンと旅するマルチWAYバッグ」が11月19日に販売開始",
-   "summary": "JR東日本クロスステーション デベロップメントカンパニーは、「Suicaのペンギンと旅するマルチWAYバッグ」を11月19日12時に通販サイトECショップ「GRANSTA MALL」にて発売する。価格は各35,000円。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2156382.html",
-   "pubDate": "2026-11-13T08:30:26.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2156382.html"
-    }
-   ]
-  },
-  {
-   "title": "全人類82億人を迎え入れろ！群衆の上限は100万人、回転ドア1つに群がるインクリメンタル『Round and Round Inc.』Steam配信開始",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/13/174835.html",
-   "pubDate": "2026-11-13T08:30:03.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Round and Round Inc."
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/13/174835.html"
-    }
-   ]
-  },
-  {
-   "title": "「たまごっち」30周年記念「スクラッチカードダス」が11月20日発売！スクラッチを削って”当たり”がでると豪華景品をプレゼント",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190904.html",
-   "pubDate": "2026-11-13T08:30:03.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/13/190904.html"
-    }
-   ]
-  },
-  {
-   "title": "『HANDS OVER』早期アクセス版がリリース！相手を出し抜いて生き残り続けるホラーカードゲーム",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FeEstMllHc1B3ZUFQektWaFo1N2JVVWliV0VBSmNlVFdLSkFYS0UzOWlsdVI2Tk5xZ3YzbF9jR2lxV2NkVG1fOFBpTVRVVHdzM3BBb0lQNXNicjA?oc=5",
-   "pubDate": "2026-11-13T08:27:56.000Z",
-   "firstSeen": "2026-11-13T08:47:41.452Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "HANDS OVER"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FeEstMllHc1B3ZUFQektWaFo1N2JVVWliV0VBSmNlVFdLSkFYS0UzOWlsdVI2Tk5xZ3YzbF9jR2lxV2NkVG1fOFBpTVRVVHdzM3BBb0lQNXNicjA?oc=5",
      "via": "Googleニュース「PS5 発売」"
     }
    ]
