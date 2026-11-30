@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-11-30T07:47:52.714Z",
+ "generatedAt": "2026-11-30T08:48:00.616Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1305,
+  "exact": 1306,
   "syndicated": 63,
   "similar": 310,
-  "syndicatedTotal": 437,
-  "syndicatedLeft": 27
+  "syndicatedTotal": 439,
+  "syndicatedLeft": 28
  },
  "calendar": [
   {
@@ -7283,6 +7283,22 @@
   {
    "date": "2026-12-08",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "鬼滅の刃",
+   "title": "『鬼滅の刃』×丸亀製麺コラボが12月8日より開催。炭治郎たちをモチーフにした天ぷらを提供。うどんとともに注文すると麺職人姿の限定グッズがもらえる",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03eVlQSzFiekR3TTFDTFhDWDRkUUIwUVY3ZkpwQmdpUWJoQ1JGUi1YN0hVbWVjX0JlVDJxS24tRzZ1dTBPZmJTMlhGcTlEaDdrTnlaZy0yMA?oc=5",
+   "source": "ファミ通",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-08",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -7623,6 +7639,24 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": "カムカム ニンジャ パーティー",
+   "title": "ゲーム周辺機器メーカー・ホリが手掛けるSwitch 2用タイトル『カムカム ニンジャ パーティー』12月10日発売。カメラの前で体を動かすニンジャ修行パーティー",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZW1zMmNqV2s1dVFkdHVNR2I2Z2xQQVJEXzZYWnlGWUItM3A3aEpsWU5nVTNGenFPUVJGQjY3ZURlRHlOUi1md0J1UjB5Y19UdUFQN2cyNA?oc=5",
+   "source": "ファミ通",
+   "sources": 1,
+   "categories": [
+    "hardware"
+   ],
+   "platforms": [
+    "switch2"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": null,
    "title": "新型PS Portalの新CM公開、PS5なしでもクラウドで遊べる【12月10日発売】",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56V2p2QnlhdEpjZmZUUDEzNENwSFpySkk4aXJfa1c5SG1xYlp3YlgyR1VjRnVEUnpvT2djcXI2dE9jSHZJVzBXZg?oc=5",
@@ -7770,6 +7804,22 @@
    "sources": 4,
    "categories": [
     "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-11",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "EGO DESCENT",
+   "title": "最大4人協力・“煉獄ライク”ロボハクスラ『EGO DESCENT』12月11日配信へ。敵のパーツを“奪って”換装、ただ「最強の兵器」を作らんがために",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481728/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [
+    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -10365,8 +10415,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 208,
-   "accepted": 197
+   "archived": 209,
+   "accepted": 198
   },
   {
    "id": "automaton",
@@ -10387,7 +10437,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1106,
+   "archived": 1105,
    "accepted": 971
   },
   {
@@ -10398,7 +10448,7 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 567,
+   "archived": 568,
    "accepted": 537
   },
   {
@@ -10409,8 +10459,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1119,
-   "accepted": 1095
+   "archived": 1122,
+   "accepted": 1098
   },
   {
    "id": "inside-games",
@@ -10420,8 +10470,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1657,
-   "accepted": 1277
+   "archived": 1663,
+   "accepted": 1282
   },
   {
    "id": "ps-blog",
@@ -10464,8 +10514,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 589,
-   "accepted": 446
+   "archived": 590,
+   "accepted": 447
   },
   {
    "id": "gnews-dengeki",
@@ -10475,8 +10525,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 549,
-   "accepted": 321
+   "archived": 547,
+   "accepted": 320
   },
   {
    "id": "gnews-newgame",
@@ -10485,9 +10535,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 75,
-   "archived": 597,
-   "accepted": 555
+   "fetched": 76,
+   "archived": 599,
+   "accepted": 557
   },
   {
    "id": "gnews-switch2",
@@ -10497,7 +10547,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1323,
+   "archived": 1324,
    "accepted": 1132
   },
   {
@@ -10508,8 +10558,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 753,
-   "accepted": 684
+   "archived": 754,
+   "accepted": 685
   },
   {
    "id": "gnews-update",
@@ -10530,8 +10580,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 24981,
-   "accepted": 366
+   "archived": 24996,
+   "accepted": 367
   },
   {
    "id": "gematsu",
@@ -10552,8 +10602,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1242,
-   "accepted": 1242
+   "archived": 1244,
+   "accepted": 1244
   },
   {
    "id": "eurogamer",
@@ -10563,8 +10613,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 319,
-   "accepted": 319
+   "archived": 318,
+   "accepted": 318
   },
   {
    "id": "gamespot",
@@ -10585,8 +10635,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 338,
-   "accepted": 338
+   "archived": 337,
+   "accepted": 337
   },
   {
    "id": "pcgamer",
@@ -10596,11 +10646,525 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 589,
-   "accepted": 589
+   "archived": 590,
+   "accepted": 590
   }
  ],
  "items": [
+  {
+   "title": "高難度メトロイドヴァニア『Blasphemous』日本語版、実は規制されてた。カットシーンのピクセルアートを手がけた開発者が違いを明かす",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175463.html",
+   "pubDate": "2026-11-30T08:45:02.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Blasphemous"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175463.html"
+    }
+   ]
+  },
+  {
+   "title": "アベイルの「サンリオキャラクターズ」福袋がオンライン先行販売！ハローキティやクロミたちのお顔バック付きアパレル6点セットなど",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191815.html",
+   "pubDate": "2026-11-30T08:40:02.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191815.html"
+    }
+   ]
+  },
+  {
+   "title": "最大4人協力・“煉獄ライク”ロボハクスラ『EGO DESCENT』12月11日配信へ。敵のパーツを“奪って”換装、ただ「最強の兵器」を作らんがために",
+   "summary": "RAIDENWORKSは11月29日、『EGO DESCENT』を12月11日に配信開始すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481728/",
+   "pubDate": "2026-11-30T08:35:39.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481728-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "EGO DESCENT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261130-481728/"
+    }
+   ]
+  },
+  {
+   "title": "総額224億円の被害相談、なぜオンラインオリパは野放しになっているのか―弁護士法人 響に訊くオリパの危険性とトレカ協会に期待すること",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175462.html",
+   "pubDate": "2026-11-30T08:30:03.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175462.html"
+    }
+   ]
+  },
+  {
+   "title": "「スヌーピー」干支“羊”ハッピーバッグ2種と四季折々のプレートセットが、しまむらパーク（オンラインストア）にて予約販売！",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191814.html",
+   "pubDate": "2026-11-30T08:30:03.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191814.html"
+    }
+   ]
+  },
+  {
+   "title": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50",
+   "summary": "The PC gamer in your life could be you, that's okay, too.",
+   "link": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
+   "pubDate": "2026-11-30T08:28:09.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/pR8MCQF3xqHu9vZk7cXK9b-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/"
+    }
+   ]
+  },
+  {
+   "title": "マンダロリアン・グローグーを可愛らしくデザイン！「スター・ウォーズ」 メンズルームウェア福袋3点セットがアベイルで販売",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191813.html",
+   "pubDate": "2026-11-30T08:25:02.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191813.html"
+    }
+   ]
+  },
+  {
+   "title": "The Newest Amazon Kindle Gets Its First Discount for Cyber Monday",
+   "summary": "",
+   "link": "https://www.ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026",
+   "pubDate": "2026-11-30T08:22:50.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/kindle-deal-1796026839021.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026"
+    }
+   ]
+  },
+  {
+   "title": "「補助金おたよりくん」事前登録を開始。会社ごとに合う補助金を1年分の予定表とLINEのお知らせで届け、補助金を毎年うまく使える会社へ",
+   "summary": "補助金おたよりくんとは、株式会社あすなろクリエイトが提供する、中小企業・小規模事業者・個人事業主向けの補助金のお知らせサービスです。中小企業診断士・行政書士の代表が会社ごとに合う補助金・助成金・認...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000188201.html",
+   "pubDate": "2026-11-30T08:15:21.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000002.000188201.html"
+    }
+   ]
+  },
+  {
+   "title": "【リサーチ】『あなたが最も期待する2027年新作ゲーム』回答受付中！",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175461.html",
+   "pubDate": "2026-11-30T08:15:03.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "あなたが最も期待する2027年新作ゲーム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175461.html"
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQUM2WnBremt5U0k3a21Yam9yRXZRQTRCVWtQMDM4WlpXWEN2N2ZnZC01QTdEMDl2aTB3V0xaU0pnYnAwQnBINjhJazF3ZVB3VnpwclNDa0FRRkhjcVZYNnRaRQ?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "自分の言葉で物語を動かすAI対話型ノベルゲーム「カタリス」，配信開始。お気に入りのキャラクターと別の物語を冒険することも",
+   "summary": "Katariteは本日，AI対話型ノベルゲーム「カタリス（Kataris）」の配信を開始した。本作は，あらかじめ用意された選択肢だけでなく，自分の言葉でキャラクターに語りかけることでも，物語の展開や登場人物との関係が変化するのが特徴だ。毎日一定回数まで無料で遊べる。",
+   "link": "https://www.4gamer.net/games/044/G104423/20261130018/",
+   "pubDate": "2026-11-30T08:12:51.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "カタリス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/044/G104423/20261130018/"
+    }
+   ]
+  },
+  {
+   "title": "サンリオ「2027年福袋」予約開始は12月1日から！干支のヒツジぬいぐるみやトートバッグなどの豪華セット",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191812.html",
+   "pubDate": "2026-11-30T08:10:03.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191812.html"
+    }
+   ]
+  },
+  {
+   "title": "Amazon Saved Its Best LEGO Deals for Cyber Monday This Year",
+   "summary": "",
+   "link": "https://www.ign.com/articles/amazon-cyber-monday-lego-deals-for-2026",
+   "pubDate": "2026-11-30T08:00:41.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": "https://assets-prd.ignimgs.com/2026/02/25/pokemon-lego-1768316454706-1772048955794.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/amazon-cyber-monday-lego-deals-for-2026"
+    }
+   ]
+  },
+  {
+   "title": "【大喜利】『ビデオカードのドライバ更新でとんでもない不具合発生！ 何が起きた？』審査結果発表！",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175460.html",
+   "pubDate": "2026-11-30T08:00:03.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ビデオカードのドライバ更新でとんでもない不具合発生! 何が起きた?"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175460.html"
+    }
+   ]
+  },
+  {
+   "title": "ゲーム周辺機器メーカー・ホリが手掛けるSwitch 2用タイトル『カムカム ニンジャ パーティー』12月10日発売。カメラの前で体を動かすニンジャ修行パーティー",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZW1zMmNqV2s1dVFkdHVNR2I2Z2xQQVJEXzZYWnlGWUItM3A3aEpsWU5nVTNGenFPUVJGQjY3ZURlRHlOUi1md0J1UjB5Y19UdUFQN2cyNA?oc=5",
+   "pubDate": "2026-11-30T08:00:00.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "カムカム ニンジャ パーティー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZW1zMmNqV2s1dVFkdHVNR2I2Z2xQQVJEXzZYWnlGWUItM3A3aEpsWU5nVTNGenFPUVJGQjY3ZURlRHlOUi1md0J1UjB5Y19UdUFQN2cyNA?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『GTA 6』発売初週に推定5,300万本販売、売上高47億ドル（約7,500億円）突破",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jQWNUYl9welJsb21BM19YemFxWFBXeGl3MEJfZFVkYTJMUVh0OVM5ZFRqWmtxS2NHNjVPZFBtUl95aXoyTzlvQTlGQlpSMDkzN0xGUWZ2RmFBdWl1NHRmMmhOdUtTT0x1N2RXYlhSMjRsX0Qz?oc=5",
+   "pubDate": "2026-11-30T07:55:00.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "BigGo ファイナンス",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "BigGo ファイナンス",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jQWNUYl9welJsb21BM19YemFxWFBXeGl3MEJfZFVkYTJMUVh0OVM5ZFRqWmtxS2NHNjVPZFBtUl95aXoyTzlvQTlGQlpSMDkzN0xGUWZ2RmFBdWl1NHRmMmhOdUtTT0x1N2RXYlhSMjRsX0Qz?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "【数量限定】「Suicaのペンギン福袋2027」、12月1日正午より予約開始この福袋のために作られた新商品7点入り",
+   "summary": "アサミズカンパニーは、「Suicaのペンギン福袋2027」を12月1日正午より数量限定で予約販売する。価格は9,900円。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160552.html",
+   "pubDate": "2026-11-30T07:51:41.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160552.html"
+    }
+   ]
+  },
+  {
+   "title": "新たなRPG開発ツール「RPG-Cobo」早期アクセスは少し延期に、まだ“勝算が薄い”ので。でも「RPGツクールU2U」も来ちゃうし葛藤",
+   "summary": "株式会社スーパーシャークは11月30日、11月中に予定していたRPG開発ツール「RPG-Cobo」の早期アクセス開始を、少しの間延期すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481707/",
+   "pubDate": "2026-11-30T07:49:14.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481707-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261130-481707/"
+    }
+   ]
+  },
   {
    "title": "でもフリューだしな…とはもう言わせない！？サバイバルTPS『アノマリス』最近のSteamユーザーレビューが「非常に好評」。精力的なアプデの成果か",
    "summary": "",
@@ -10630,6 +11194,62 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/30/175459.html"
+    }
+   ]
+  },
+  {
+   "title": "「頭文字D」福袋がユニーク！”藤原とうふ店（自家用）”デザインのサングラスも入った6点セット",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191810.html",
+   "pubDate": "2026-11-30T07:45:03.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191810.html"
+    }
+   ]
+  },
+  {
+   "title": "やよい軒の福袋が豪華…Switch 2に食事券1万円分、さらに「純金お茶碗」も 12月1日から応募受付",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zVnFld21IT0cwWmVxc2dPV084YWJQUnYzNmZuUXRaRjRkaEJkaEZBX0RsWGtfNjFnampiUkRWM1kxZVNZX1JHRlNwclBRUDlDcFBicnNWdV9hb1lxa3lZZXJuRDFWc1hMT3BnTUln?oc=5",
+   "pubDate": "2026-11-30T07:45:00.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "au Webポータル",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "au Webポータル",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zVnFld21IT0cwWmVxc2dPV084YWJQUnYzNmZuUXRaRjRkaEJkaEZBX0RsWGtfNjFnampiUkRWM1kxZVNZX1JHRlNwclBRUDlDcFBicnNWdV9hb1lxa3lZZXJuRDFWc1hMT3BnTUln?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -11058,6 +11678,37 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vSXFsOGh2eVpua05kLWlnRHpCSWh6SHNYR3Fab0tGRlg5VGJyQ3E3TVVqX1JVZVBTbVpqRHBzMWUxRnZoS3RHZFM0c19FMklvSmNqc0JCXzlTcXhXbm5nVA?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『鬼滅の刃』×丸亀製麺コラボが12月8日より開催。炭治郎たちをモチーフにした天ぷらを提供。うどんとともに注文すると麺職人姿の限定グッズがもらえる",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03eVlQSzFiekR3TTFDTFhDWDRkUUIwUVY3ZkpwQmdpUWJoQ1JGUi1YN0hVbWVjX0JlVDJxS24tRzZ1dTBPZmJTMlhGcTlEaDdrTnlaZy0yMA?oc=5",
+   "pubDate": "2026-11-30T06:30:00.000Z",
+   "firstSeen": "2026-11-30T08:47:46.561Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "鬼滅の刃"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03eVlQSzFiekR3TTFDTFhDWDRkUUIwUVY3ZkpwQmdpUWJoQ1JGUi1YN0hVbWVjX0JlVDJxS24tRzZ1dTBPZmJTMlhGcTlEaDdrTnlaZy0yMA?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -22444,7 +23095,7 @@
    "firstSeen": "2026-11-28T03:47:33.556Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -22460,9 +23111,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1NEQ1I2RDhON0QyXzdXUGs1aE5yUUhMT2MxTnVPTFNMMDZ4amdSTFRfLWhSVTdVLW9xRVlIY3pqTDlZbnNielVDQnB5ZkRGTWszN2V5UQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -187875,604 +188526,6 @@
      "name": "Gematsu",
      "sourceId": "gematsu",
      "link": "https://www.gematsu.com/2026/11/wolfenstein-3-announced"
-    }
-   ]
-  },
-  {
-   "title": "Wolfenstein 3 Confirmed to Be in Development at MachineGames",
-   "summary": "As part of the Xbox's 25th anniversary celebration at Xbox Fanfest in Seattle today, developer MachineGames confirmed what had long been rum…",
-   "link": "https://www.ign.com/articles/wolfenstein-3-confirmed-to-be-in-development-at-machinegames",
-   "pubDate": "2026-11-13T00:01:13.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/10/image-2-1794348771186.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/wolfenstein-3-confirmed-to-be-in-development-at-machinegames"
-    }
-   ]
-  },
-  {
-   "title": "都市型オープンワールド「NTE」を，PCでもモバイルでもスムーズに動かす舞台裏。読み込みの1msまで制御する，ロード，NPC，影の最適化［Unreal Fest Tokyo 2026］",
-   "summary": "「UnrealFestTokyo2026」で，「NTE」の巨大な街をPCとモバイルで動かすための最適化が解説された。シームレスなテレポートやNPCの制御，影のキャッシュといった工夫を紹介する。",
-   "link": "https://www.4gamer.net/games/817/G081722/20261111021/",
-   "pubDate": "2026-11-13T00:00:00.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/817/G081722/20261111021/"
-    }
-   ]
-  },
-  {
-   "title": "3D言語解読パズルアドベンチャー「ピックアドベンチャー」，全世界でのパブリッシングを松竹ゲームズが担当",
-   "summary": "松竹ゲームズは2026年11月13日，「ピックアドベンチャー」について，全世界でのパブリッシングを担当すると発表した。本作は，イタリア・ミラノを拠点とする個人のインディーゲームスタジオ「PikkuStudios」が開発する3D言語解読パズルアドベンチャーだ。",
-   "link": "https://www.4gamer.net/games/989/G098948/20261112046/",
-   "pubDate": "2026-11-13T00:00:00.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/989/G098948/20261112046/"
-    }
-   ]
-  },
-  {
-   "title": "【ポケカ】楽天で抽選販売。ハドウシーカーやスペシャルデッキセットMEGA、30周年パックなど。応募期間は11月18日まで",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
-   "pubDate": "2026-11-13T00:00:00.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Xの投稿に添付できる画像・動画が4枚から「20枚」に増加、10年間つづいた4枚制限がついに変更へ。Xのモバイルエンジニアリングリードが大量に風景写真を添付して告知",
-   "summary": "約10年間づついた4件表示の上限がついに変更へ。XのモバイルエンジニアリングリードであるJonah Katz氏は、「投稿をお楽しみください」とコメント",
-   "link": "https://news.denfaminicogamer.jp/news/261113h",
-   "pubDate": "2026-11-12T23:50:24.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/Snapshot_1-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261113h"
-    }
-   ]
-  },
-  {
-   "title": "XBOXの「広告を見れば無料で遊べる」クラウドゲーミングサービス、正式発表。3分間広告を見れば30分間プレイ可能",
-   "summary": "マイクロソフトは11月13日、広告付きのクラウドゲーミングサービスを利用した「XBOX Video for Brands」を広告主向けに正式発表した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261113-479008/",
-   "pubDate": "2026-11-12T23:45:51.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/07/20260702-452949-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261113-479008/"
-    }
-   ]
-  },
-  {
-   "title": "『Slay the Spire 2』に超大型ベータアプデ到来、待望の新キャラ「フール」実装。さらに新ゲームモードが2つも追加、サクッと遊べるor超高難度",
-   "summary": "のMega Critは11月13日、『Slay the Spire 2』ベータブランチ向けのアップデートv0.113.0を配信した。過去最大規模のアップデートなっている。",
-   "link": "https://automaton-media.com/articles/newsjp/20261113-479009/",
-   "pubDate": "2026-11-12T23:40:26.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261113-479009-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 13,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Slay the Spire 2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261113-479009/"
-    }
-   ]
-  },
-  {
-   "title": "『スターセイヴァー』1周年記念アップデートを実施！ 最大200回分の無料観測とSSR「執行者：ギーレ」を獲得できる記念イベントも開催",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzVHg2MzFKTjl2dFB0dzVjZXZQWW1jSTllS254UEdiOVlNT1VwWmNFRkZvSkYzUjVTbXdIVEhrazVKc0V5ZFJsQjZWc3g0NnRPWkYzMW5yS2x0dFFhOUVIcQ?oc=5",
-   "pubDate": "2026-11-12T23:34:45.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": null,
-   "source": "AppBank",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "update",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スターセイヴァー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AppBank",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzVHg2MzFKTjl2dFB0dzVjZXZQWW1jSTllS254UEdiOVlNT1VwWmNFRkZvSkYzUjVTbXdIVEhrazVKc0V5ZFJsQjZWc3g0NnRPWkYzMW5yS2x0dFFhOUVIcQ?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "The Dungeon Crawler Carl Books and Graphic Novels Are on Sale Before Black Friday",
-   "summary": "",
-   "link": "https://www.ign.com/articles/the-dungeon-crawler-carl-books-sale-black-friday-2026",
-   "pubDate": "2026-11-12T23:31:07.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": "https://assets-prd.ignimgs.com/2026/10/09/dungeon-crawler-carl-deal-ign-1791541768751.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/the-dungeon-crawler-carl-books-sale-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "A PlayStation 5 Compatible SSD With Heatsink Dropped to Possibly the Lowest Price We'll See for Black Friday",
-   "summary": "Grand Theft Auto 6 alone will eat up over 200GB of your total storage.",
-   "link": "https://www.ign.com/articles/ps5-ssd-deal-november-2026",
-   "pubDate": "2026-11-12T23:20:00.000Z",
-   "firstSeen": "2026-11-13T00:47:37.364Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/verbatimps5ssd-1794525202727.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/ps5-ssd-deal-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "「新作を現行プレイできる幸せ」――『FE万紫千紅』134万本、発売2週間の数字が示すもの",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMlZTUUNmZ2RacXQ3OUgtWklSSFRfZlV5Z2tpNWs5ajdBMExIRUlsSlUtNnUwQTVjVzg3WEZPTTZGVVpF?oc=5",
-   "pubDate": "2026-11-12T23:12:50.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": null,
-   "source": "shiritomo",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "new",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FE万紫千紅"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "shiritomo",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1tMlZTUUNmZ2RacXQ3OUgtWklSSFRfZlV5Z2tpNWs5ajdBMExIRUlsSlUtNnUwQTVjVzg3WEZPTTZGVVpF?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "開発終盤でもう大きな変更はできない。「モンギル」のリリース半年前に合流したテクニカルアーティストは，アニメ調の魅力をどう足したのか［Unreal Fest Tokyo 2026］",
-   "summary": "「モンギル：STARDIVE」のアニメ調表現の舞台裏。リリース前の制約の中，いかに魅力を高めていったのか，UnrealFestTokyo2026での講演をレポート。",
-   "link": "https://www.4gamer.net/games/857/G085718/20261111006/",
-   "pubDate": "2026-11-12T23:00:00.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/857/G085718/20261111006/"
-    }
-   ]
-  },
-  {
-   "title": "『バン！バン！バンディッツ』Switch2版の無料体験版が配信開始。弾数制限なし＆フルオート移動で遊べるパーティー系ガンシューティング",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtOGVCRlRhQWt6eUZzZS02ZDF6R2otT0tSeE0ydHZRVlNjX3FMckNvc3J0UTJuTnJHd1QtWG9RTmV0b0tYbkdSSHpDeUppV2pPRHRacDFtbw?oc=5",
-   "pubDate": "2026-11-12T23:00:00.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "release",
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "バン!バン!バンディッツ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtOGVCRlRhQWt6eUZzZS02ZDF6R2otT0tSeE0ydHZRVlNjX3FMckNvc3J0UTJuTnJHd1QtWG9RTmV0b0tYbkdSSHpDeUppV2pPRHRacDFtbw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "Save $200 Off the Latest 2026 MacBook Air With New Apple M5 Processor for Black Friday",
-   "summary": "Biggest price drop of the year.",
-   "link": "https://www.ign.com/articles/2026-apple-macbook-air-laptop-deal-november-2026",
-   "pubDate": "2026-11-12T23:00:00.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/macbookair-1794523784268.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/2026-apple-macbook-air-laptop-deal-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "Skydance Owning Both Warner Bros. and Paramount Could Open the Door to a Future of Crossover Slop",
-   "summary": "Skydance owning the IP of both Warner Bros. and Paramount opens the door to them possibly doing crossover films one day, a future where $300…",
-   "link": "https://www.ign.com/articles/skydance-owning-both-warner-bros-and-paramount-could-open-the-door-to-a-future-of-crossover-slop",
-   "pubDate": "2026-11-12T22:51:29.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/batman-vs-teenage-mutant-ninja-turtles-review-t1b-1794522020850.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/skydance-owning-both-warner-bros-and-paramount-could-open-the-door-to-a-future-of-crossover-slop"
-    }
-   ]
-  },
-  {
-   "title": "New 4-minute Fable gameplay trailer shows a game that doesn't look much like Fable",
-   "summary": "Maybe it's just me. Is it just me?",
-   "link": "https://www.pcgamer.com/games/rpg/new-4-minute-fable-gameplay-trailer-shows-a-game-that-doesnt-look-much-like-fable/",
-   "pubDate": "2026-11-12T22:43:21.000Z",
-   "firstSeen": "2026-11-12T22:47:35.763Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/vQV33tgAikCCCHGpnBucEo-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/rpg/new-4-minute-fable-gameplay-trailer-shows-a-game-that-doesnt-look-much-like-fable/"
-    }
-   ]
-  },
-  {
-   "title": "家系図をひもといて「真の王位継承者」を見つける推理パズルゲーム『The Archives of Trevosa』が発表。架空の言語「トレヴォサ語」を解読していく",
-   "summary": "王の命令を記した文書や手紙を調べよう。肖像画が並ぶ70人の家系図の空欄に、推測した名前と称号を書き込むとドラマが浮かび上がる",
-   "link": "https://news.denfaminicogamer.jp/news/261113d",
-   "pubDate": "2026-11-12T22:32:51.000Z",
-   "firstSeen": "2026-11-12T22:47:35.763Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/ss_38576165617b900740f2d4371688c23982604452.1920x1080-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Archives of Trevosa"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261113d"
-    }
-   ]
-  },
-  {
-   "title": "「ちいかわ」即完売の“毛量シリーズ”グッズ、追加生産は11月13日18時から！うさぎの髪がファサ…ってしてる大人気デザイン",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190863.html",
-   "pubDate": "2026-11-12T22:30:02.000Z",
-   "firstSeen": "2026-11-12T22:47:35.763Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/13/190863.html"
-    }
-   ]
-  },
-  {
-   "title": "Former Nvidia CEO Jensen Huang Reportedly Had Third Affair With Another Employee",
-   "summary": "Former Nvidia CEO Jensen Huang resigned today amid a scandal involving an affair with a suspected Chinese spy and an executive that reported…",
-   "link": "https://www.ign.com/articles/former-nvidia-ceo-jensen-huang-reportedly-had-third-affair-with-another-employee",
-   "pubDate": "2026-11-12T22:21:24.000Z",
-   "firstSeen": "2026-11-12T23:47:35.611Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/08/nvidia-ceo-jensen-huang-1794177110571.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/former-nvidia-ceo-jensen-huang-reportedly-had-third-affair-with-another-employee"
-    }
-   ]
-  },
-  {
-   "title": "『スレスパ2』“弓矢”で戦う新キャラ「フール」が発表！過去最大規模のベータパッチが本日より配信開始",
-   "summary": "「弓力」で威力を高め、限られた矢をやりくりする戦い方が特徴。デッキ構築に重点を置いた新モード「ブリッツ」にくわえ、高難度モード「ドレッド」も追加",
-   "link": "https://news.denfaminicogamer.jp/news/261113e",
-   "pubDate": "2026-11-12T22:20:40.000Z",
-   "firstSeen": "2026-11-12T22:47:35.763Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/75c39dbc69229f90eb2f7f183584dcad-1-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スレスパ2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261113e"
-    }
-   ]
-  },
-  {
-   "title": "Shikhondo: Blue Pieta for PS5, Switch 2, and Switch launches December 10",
-   "summary": "Fantasy bullet hell shoot ’em up game Shikhondo: Blue Pieta will launch for PlayStation 5, …",
-   "link": "https://www.gematsu.com/2026/11/shikhondo-blue-pieta-for-ps5-switch-2-and-switch-launches-december-10",
-   "pubDate": "2026-11-12T22:17:34.000Z",
-   "firstSeen": "2026-11-12T22:47:35.763Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Shikhondo-Blue-Pieta-Consoles-Date_11-11-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 21,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch",
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/shikhondo-blue-pieta-for-ps5-switch-2-and-switch-launches-december-10"
     }
    ]
   }
