@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:47:53.175Z",
+ "generatedAt": "2026-11-30T02:47:54.619Z",
  "count": 6000,
  "dedupe": {
   "exact": 1294,
@@ -5690,6 +5690,20 @@
   {
    "date": "2026-12-01",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "チョコ好き必見！ 「ファミマがチョコだらけ！」キャンペーンが12月1日から全国のファミマで開催チョコを贅沢に楽しめる過去最大の全15種類が展開",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160295.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-01",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "アナザーエデン",
@@ -6600,6 +6614,20 @@
   {
    "date": "2026-12-04",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "3COINS、イヤホンとヘッドフォンの新商品4種を12月4日に発売心地いい装着感のファブリックヘッドフォンなど",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160330.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-04",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": null,
@@ -6866,6 +6894,22 @@
    "platforms": [
     "pc"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-05",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "ルパンのしましまパンツも買えちゃう！？アベイルで「ルパン三世」グッズが12月5日発売",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191779.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -7664,6 +7708,22 @@
    "categories": [
     "update",
     "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-14",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "ユニクロから「ミッフィー」の新作UTが12月14日発売！上品でモダンなデザインの全4種",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191782.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "new"
    ],
    "platforms": [],
    "spoiler": false
@@ -8776,6 +8836,36 @@
     "new",
     "release",
     "demo"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-28",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "本と鍵の季節",
+   "title": "「図書委員」シリーズのゲーム『本と鍵の季節』来年1月28日発売へ。「氷菓」など手がけた米澤穂信氏の青春ミステリーの世界に入り込み、自ら選択するフルボイス謎解きドラマ",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481606/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-28",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "氷菓",
+   "title": "『氷菓』米澤穂信氏が原作のゲーム『本と鍵の季節』2027年1月28日に発売決定。書き下ろしエピソード「ユーズド奇譚」を収録",
+   "link": "https://news.denfaminicogamer.jp/news/261130k",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -10023,8 +10113,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 207,
-   "accepted": 197
+   "archived": 208,
+   "accepted": 198
   },
   {
    "id": "automaton",
@@ -10034,8 +10124,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 483,
-   "accepted": 479
+   "archived": 484,
+   "accepted": 480
   },
   {
    "id": "denfaminico",
@@ -10045,8 +10135,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1102,
-   "accepted": 971
+   "archived": 1104,
+   "accepted": 973
   },
   {
    "id": "gamewatch",
@@ -10056,8 +10146,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 564,
-   "accepted": 535
+   "archived": 565,
+   "accepted": 536
   },
   {
    "id": "gamespark",
@@ -10067,8 +10157,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1112,
-   "accepted": 1088
+   "archived": 1113,
+   "accepted": 1089
   },
   {
    "id": "inside-games",
@@ -10078,8 +10168,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1635,
-   "accepted": 1261
+   "archived": 1637,
+   "accepted": 1262
   },
   {
    "id": "ps-blog",
@@ -10111,8 +10201,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 112,
-   "accepted": 79
+   "archived": 113,
+   "accepted": 80
   },
   {
    "id": "gnews-famitsu",
@@ -10122,8 +10212,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 585,
-   "accepted": 444
+   "archived": 586,
+   "accepted": 445
   },
   {
    "id": "gnews-dengeki",
@@ -10133,7 +10223,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 555,
+   "archived": 554,
    "accepted": 325
   },
   {
@@ -10143,9 +10233,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 100,
+   "fetched": 81,
    "archived": 592,
-   "accepted": 551
+   "accepted": 552
   },
   {
    "id": "gnews-switch2",
@@ -10155,8 +10245,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1313,
-   "accepted": 1121
+   "archived": 1311,
+   "accepted": 1119
   },
   {
    "id": "gnews-ps5",
@@ -10166,8 +10256,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 756,
-   "accepted": 686
+   "archived": 752,
+   "accepted": 683
   },
   {
    "id": "gnews-update",
@@ -10188,8 +10278,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 24667,
-   "accepted": 364
+   "archived": 24677,
+   "accepted": 362
   },
   {
    "id": "gematsu",
@@ -10210,8 +10300,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1245,
-   "accepted": 1245
+   "archived": 1244,
+   "accepted": 1244
   },
   {
    "id": "eurogamer",
@@ -10260,6 +10350,436 @@
  ],
  "items": [
   {
+   "title": "「図書委員」シリーズのゲーム『本と鍵の季節』来年1月28日発売へ。「氷菓」など手がけた米澤穂信氏の青春ミステリーの世界に入り込み、自ら選択するフルボイス謎解きドラマ",
+   "summary": "集英社ゲームズは11月30日、米澤穂信（よねざわ ほのぶ）氏の小説『本と鍵の季節』（集英社文庫刊）を原作とするアドベンチャーゲーム『本と鍵の季節』を2027年1月28日に発売すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481606/",
+   "pubDate": "2026-11-30T02:45:42.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481606-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "本と鍵の季節"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261130-481606/"
+    }
+   ]
+  },
+  {
+   "title": "『ペルソナ3』が成功しなければそこで終わっていたかもしれない――和田和久が語る「ペルソナ」の歴史と未来",
+   "summary": "「ペルソナ」シリーズが永遠に続いていくことを願って 『ペルソナ2 罰』から今後発売される『ペルソナ6』まで、アトラスのP-STUDIOで総合プロデューサーを務める和田和久氏は、派生作品からアトラスの主力シリーズへと成長した「ペルソナ」の歴史に携わってきた。30年以上のキャリアを持…",
+   "link": "https://jp.ign.com/persona-4-revival/84687/3",
+   "pubDate": "2026-11-30T02:37:33.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": "https://sm.ign.com/ign_jp/interview/t/the-past-p/the-past-present-and-future-of-persona-with-p-studio-head-ka_v2yj.jpg",
+   "source": "IGN Japan",
+   "sourceId": "ign-jp",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ペルソナ3"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN Japan",
+     "sourceId": "ign-jp",
+     "link": "https://jp.ign.com/persona-4-revival/84687/3"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonブラックフライデー】ASUSのゲーミングモニター「ROG Strix OLED」が25%OFFでセールに登場【2026.11】セール価格から5,000円オフになるクーポンも",
+   "summary": "Amazonにて開催されているセール「Amazon ブラックフライデー 2026」の対象商品に、ASUSのゲーミングモニター「ROG Strix OLED」が追加された。セール期間は12月7日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160357.html",
+   "pubDate": "2026-11-30T02:37:05.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160357.html"
+    }
+   ]
+  },
+  {
+   "title": "『氷菓』米澤穂信氏が原作のゲーム『本と鍵の季節』2027年1月28日に発売決定。書き下ろしエピソード「ユーズド奇譚」を収録",
+   "summary": "11月30日、株式会社集英社ゲームズは、iMel株式会社が開発する『本と鍵の季節』の発売日が、2027年1月28日に決定したことを発表した。 同作は、『氷菓』などで知られる米澤穂信氏の同名小説を原作とするドラマライクアドベンチャーだ。対応プラットフォームはNintendo Swi…",
+   "link": "https://news.denfaminicogamer.jp/news/261130k",
+   "pubDate": "2026-11-30T02:35:12.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/main-42-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "氷菓",
+    "本と鍵の季節"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261130k"
+    }
+   ]
+  },
+  {
+   "title": "【3本で150円】3人協力PvE『FBC: Firebreak』含むSteamソフト3本バンドルが安い。『Killing Floor 2』『Chivalry 2』など全12アイテム入りなら1,500円",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175445.html",
+   "pubDate": "2026-11-30T02:30:03.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "FBC: Firebreak",
+    "Killing Floor 2",
+    "Chivalry 2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175445.html"
+    }
+   ]
+  },
+  {
+   "title": "ユニクロから「ミッフィー」の新作UTが12月14日発売！上品でモダンなデザインの全4種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191782.html",
+   "pubDate": "2026-11-30T02:30:03.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191782.html"
+    }
+   ]
+  },
+  {
+   "title": "「ポケモン」シリーズ30周年を記念した画集「ポケットモンスター ビジュアルアートブック」の中面が一部公開",
+   "summary": "オーバーラップは、12月18日に発売する「ポケットモンスター」30周年を記念した画集「ポケットモンスター ビジュアルアートブック 30th anniversary Art Book of Pokémon Video Games developed by GAME FREAK（以下…",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160347.html",
+   "pubDate": "2026-11-30T02:25:50.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160347.html"
+    }
+   ]
+  },
+  {
+   "title": "「シノビNEXUS - 閃乱カグラ -」，ストアの審査が完了せずサービス開始を延期。新たな開始日時は審査通過後に発表",
+   "summary": "「シノビNEXUS-閃乱カグラ-」の運営チームは，ストアの審査が完了していないことを理由に，サービス開始を延期した。本日（2026年11月30日）の状況報告によると，現在も審査通過を待っており，新たなサービス開始日時は審査通過後に発表するという。",
+   "link": "https://www.4gamer.net/games/954/G095477/20261130005/",
+   "pubDate": "2026-11-30T02:22:18.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/954/G095477/20261130005/"
+    }
+   ]
+  },
+  {
+   "title": "海の惑星で釣りをしながらゆったり暮らす美麗なピクセルアートのゲーム『オリオン・ブルー』がSteamで発売開始。かわいい・かっこいい住人と恋人同士にもなれる",
+   "summary": "幻想的な景色が広がるさまざまなエリアで、釣りライフを満喫できる。12月14日まで15%オフの2167円",
+   "link": "https://news.denfaminicogamer.jp/news/261130j",
+   "pubDate": "2026-11-30T02:15:08.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/ss_124e25bf68658a3003c268f9a893a08b79b20528.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "オリオン・ブルー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261130j"
+    }
+   ]
+  },
+  {
+   "title": "3COINS、イヤホンとヘッドフォンの新商品4種を12月4日に発売心地いい装着感のファブリックヘッドフォンなど",
+   "summary": "パルは、同社が運営する雑貨店「3COINS（スリーコインズ）」にて、イヤホンとヘッドフォンの新商品を12月4日に発売する。価格は「ピエゾドライバー搭載有線イヤホン」が1,980円など。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160330.html",
+   "pubDate": "2026-11-30T02:06:14.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160330.html"
+    }
+   ]
+  },
+  {
+   "title": "【最大4人協力】「スプーン3900万杯」分の水をじいちゃんに飲ませるゲーム『39 Million Spoons』が開発中。道具を強化してバケツやホースで水を運びまくり、湖の底に眠るお宝を見つけよう",
+   "summary": "バケツやホースなどを使って水を運びまくり、湖の底に眠るお宝を見つけよう。じいちゃんの居眠りやおしっこ、人魚の邪魔、ヤギの頭突きと言ったトラブルも",
+   "link": "https://news.denfaminicogamer.jp/news/261130f",
+   "pubDate": "2026-11-30T02:05:11.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/ss_170ff5c94aca17a6cec3b4b31265e0dfa0a5a5cc.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "39 Million Spoons"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261130f"
+    }
+   ]
+  },
+  {
+   "title": "チョコ好き必見！ 「ファミマがチョコだらけ！」キャンペーンが12月1日から全国のファミマで開催チョコを贅沢に楽しめる過去最大の全15種類が展開",
+   "summary": "ファミリーマートは、「ファミマがチョコだらけ！」キャンペーンを12月1日から全国のファミリーマート約16,500店にて実施する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160295.html",
+   "pubDate": "2026-11-30T02:00:00.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160295.html"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』の無許可PC版移植作業を「Claude」が拒否するようになったとの報告。AIに丸投げする“にわか開発者”も参入するなかで",
+   "summary": "Claudeが『GTA6』のリバースエンジニアリング作業への協力を拒否するようになったとの報告がおこなわれている。",
+   "link": "https://automaton-media.com/articles/newsjp/20261130-481595/",
+   "pubDate": "2026-11-30T01:57:18.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481595-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261130-481595/"
+    }
+   ]
+  },
+  {
+   "title": "コミュニティ発のデジタル版「桜降る代に決闘を 〜絢爛競演〜」，アーリーアクセスを開始。相手のキャラクターを見てデッキを組む対戦カードゲーム",
+   "summary": "TheSakuraScholarは本日（2026年11月30日），「桜降る代に決闘を〜絢爛競演〜」のアーリーアクセスをSteamで開始した。原作元の公認・監修を受けた対戦カードゲームで，相手のメガミを見てから10枚のデッキを構築するシステム「眼前構築」が最大の特徴だ。",
+   "link": "https://www.4gamer.net/games/982/G098246/20261130004/",
+   "pubDate": "2026-11-30T01:48:48.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "桜降る代に決闘を 〜絢爛競演〜"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/982/G098246/20261130004/"
+    }
+   ]
+  },
+  {
+   "title": "まるでアトラクションのHDR化！東京ディズニーシー「インディ・ジョーンズ」リニューアル版体験レポート",
+   "summary": "東京ディズニーシーは、アトラクション「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」を11月30日より運営再開した。本稿では、運営再開後、リニューアルした本アトラクションの体験レポートをお送りする。",
+   "link": "https://game.watch.impress.co.jp/docs/preview/2160318.html",
+   "pubDate": "2026-11-30T01:47:16.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/preview/2160318.html"
+    }
+   ]
+  },
+  {
    "title": "『The Elder Scrolls VI: Sentinel』は全面的な制作段階に入っている…トッド・ハワード氏が海外メディアのインタビューに答える",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/11/30/175444.html",
@@ -10286,6 +10806,34 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/30/175444.html"
+    }
+   ]
+  },
+  {
+   "title": "ルパンのしましまパンツも買えちゃう！？アベイルで「ルパン三世」グッズが12月5日発売",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/11/30/191779.html",
+   "pubDate": "2026-11-30T01:45:02.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/11/30/191779.html"
     }
    ]
   },
@@ -11089,6 +11637,35 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/954/G095479/20261129002/"
+    }
+   ]
+  },
+  {
+   "title": "『ドラクエ モンスターズ4』新情報にネットざわつく 場面カットも公開で「最後の1文たすかる」",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yUEpGR1pEaGRyMFhCek1QeEJMdFlGTmd3Z2NQRWRlRzZqQ19ncHlReF9mdEhXX3kyTURrdkFNV2tQU3pkY3M1SEFNd1JROUE?oc=5",
+   "pubDate": "2026-11-29T22:41:21.000Z",
+   "firstSeen": "2026-11-30T02:47:34.612Z",
+   "image": null,
+   "source": "オリコンニュース",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドラクエモンスターズ4"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "オリコンニュース",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yUEpGR1pEaGRyMFhCek1QeEJMdFlGTmd3Z2NQRWRlRzZqQ19ncHlReF9mdEhXX3kyTURrdkFNV2tQU3pkY3M1SEFNd1JROUE?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -13489,7 +14066,7 @@
    ]
   },
   {
-   "title": "『閃乱カグラ』シリーズの新作アプリゲーム『シノビNEXUS -閃乱カグラ-』がサービス開始の延期を発表。ストア審査が完了していないことを受けて",
+   "title": "『閃乱カグラ』シリーズの新作アプリゲーム『シノビNEXUS –閃乱カグラ–』がサービス開始の延期を発表。ストア審査が完了していないことを受けて",
    "summary": "状況は定期的に公式Xにて報告され、次回報告は30日11時ごろを予定。延期にともなうお詫び配布についても内容を検討",
    "link": "https://news.denfaminicogamer.jp/news/261129f",
    "pubDate": "2026-11-29T08:15:17.000Z",
@@ -13512,7 +14089,7 @@
    ],
    "works": [
     "閃乱カグラ",
-    "シノビNEXUS - 閃乱カグラ -"
+    "シノビNEXUS –閃乱カグラ–"
    ],
    "spoiler": false,
    "sources": [
@@ -51538,9 +52115,9 @@
     },
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94czN2aUg1T05OVXJmVTRjNFdIMGZkdzZ5ckZfNU9UejI5ZmtLQTUxMnFpMVdVX1lLSXhIeVAxaU9XV2N6TTBSM3dOekxSaDY4amIxM3JmZw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -54976,7 +55553,7 @@
    "firstSeen": "2026-11-25T13:47:35.202Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -54995,9 +55572,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Yk9kX1hwZE9qMHFrY1dOWGE5TnByZGR4by11THVhcDdzVEVFRnFWUXlYNW4wUFZpZVFYcEFmX2dmaUstM1dNVWltakIyRGllNHphdnJRTGhEZw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -187433,469 +188010,6 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/gaming-industry/events-conferences/award-winning-presenter-frankie-ward-returns-to-bring-you-this-years-pc-gaming-show-most-wanted/"
-    }
-   ]
-  },
-  {
-   "title": "Fear not, Nvidians, the man who wrote the book on Nvidia says the company's success doesn't rely on Jensen Huang",
-   "summary": "Tae Kim, author of The Nvidia Way, thinks there are some promising alternatives to Huang.",
-   "link": "https://www.pcgamer.com/hardware/fear-not-nvidians-the-man-who-wrote-the-book-on-nvidia-says-the-companys-success-doesnt-rely-on-jensen-huang/",
-   "pubDate": "2026-11-12T15:58:11.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/VE3dBZCG8wUwPxHWNzqwD9-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/fear-not-nvidians-the-man-who-wrote-the-book-on-nvidia-says-the-companys-success-doesnt-rely-on-jensen-huang/"
-    }
-   ]
-  },
-  {
-   "title": "Jensen Huang leaving Nvidia is not a good thing for PC gaming, and I’ll tell you why",
-   "summary": "We PC gamers are far from the belle of the AI ball.",
-   "link": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-leaving-nvidia-is-not-a-good-thing-for-pc-gaming-and-ill-tell-you-why/",
-   "pubDate": "2026-11-12T15:57:36.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/arypsdXmTz7vUuxPxsFcRZ-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-leaving-nvidia-is-not-a-good-thing-for-pc-gaming-and-ill-tell-you-why/"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Adds More Dates For The Zelda 40th Anniversary Concert Tour",
-   "summary": "Tickets go on sale this Friday. Following high demand for the Zelda 40th Anniversary concert tour, Nintendo has added fresh dates in Europe…",
-   "link": "https://www.nintendolife.com/news/2026/11/nintendo-adds-more-dates-for-the-zelda-40th-anniversary-concert-tour",
-   "pubDate": "2026-11-12T15:45:00.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": "https://images.nintendolife.com/716dec4598e95/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/nintendo-adds-more-dates-for-the-zelda-40th-anniversary-concert-tour"
-    }
-   ]
-  },
-  {
-   "title": "Palworld Developer Pocketpair Gives Employees 5 Days Off to Play GTA 6",
-   "summary": "Palworld developer Pocketpair is giving its staff five days off to make their way through GTA 6.",
-   "link": "https://www.ign.com/articles/pocketpair-gives-employees-five-days-leave-to-play-gta-6",
-   "pubDate": "2026-11-12T15:44:34.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://assets-prd.ignimgs.com/2026/10/29/gta-6-jason-and-lucia-drive-by-1793234705694.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/pocketpair-gives-employees-five-days-leave-to-play-gta-6"
-    }
-   ]
-  },
-  {
-   "title": "Conor McGregor picked up and flipped a Call of Duty dev during the making of Infinite Warfare: 'I wanted him to do something really physical, to demonstrate how capable he is'",
-   "summary": "The MMA fighter and failed Irish presidential candidate had a small role in the 2016 shooter.",
-   "link": "https://www.pcgamer.com/games/call-of-duty/conor-mcgregor-picked-up-and-flipped-a-call-of-duty-dev-during-the-making-of-infinite-warfare-i-wanted-him-to-do-something-really-physical-to-demonstrate-how-capable-he-is/",
-   "pubDate": "2026-11-12T15:43:03.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/7eeissVNyfbgehTuYCLKah-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/call-of-duty/conor-mcgregor-picked-up-and-flipped-a-call-of-duty-dev-during-the-making-of-infinite-warfare-i-wanted-him-to-do-something-really-physical-to-demonstrate-how-capable-he-is/"
-    }
-   ]
-  },
-  {
-   "title": "WoW: Forever's new Riverglades zone feels more like The Burning Crusade+ than Classic+, and you know what, I'm absolutely okay with that",
-   "summary": "Close enough. Welcome back, Nagrand.",
-   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-riverglades-zone-feels-more-like-the-burning-crusade-than-classic-and-you-know-what-im-absolutely-okay-with-that/",
-   "pubDate": "2026-11-12T15:36:38.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZmWwKGBMZ6WAgctzPJmq5A-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-riverglades-zone-feels-more-like-the-burning-crusade-than-classic-and-you-know-what-im-absolutely-okay-with-that/"
-    }
-   ]
-  },
-  {
-   "title": "「Pokémon LEGENDS Z-A」，色違いのゼルネアスが手に入る“あいことば”を公開。色違いのイベルタルは12月10日から配布スタート",
-   "summary": "ポケモンは本日（2026年11月12日），RPG「PokémonLEGENDSZ-A」で，「ふしぎなおくりもの」に入力すると色違いのゼルネアスが手に入る“あいことば”を公開した。12月10日からは，色違いのイベルタルも配布される予定だ。",
-   "link": "https://www.4gamer.net/games/897/G089789/20261113001/",
-   "pubDate": "2026-11-12T15:36:10.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/897/G089789/20261113001/"
-    }
-   ]
-  },
-  {
-   "title": "How Nvidia got into this mess: timeline of Jensen Huang scandal and geopolitics leading up to it",
-   "summary": "We're hearing a lot more about this now, but this story didn't totally begin with Jensen's admission of an affair.",
-   "link": "https://www.pcgamer.com/hardware/graphics-cards/how-nvidia-got-into-this-mess-timeline-of-jensen-huang-scandal-and-geopolitics-leading-up-to-it/",
-   "pubDate": "2026-11-12T15:31:12.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/sxkLR4XsfJmcFu7pMm3D89-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/graphics-cards/how-nvidia-got-into-this-mess-timeline-of-jensen-huang-scandal-and-geopolitics-leading-up-to-it/"
-    }
-   ]
-  },
-  {
-   "title": "最大8人プレイ対応の映画館経営シム『Cinema Manager Simulator』Steamにて配信―上映作品の選択、館内の整備や清掃など業務は大忙し！ときには猫と戯れよう",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/13/174813.html",
-   "pubDate": "2026-11-12T15:30:02.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Cinema Manager Simulator"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/13/174813.html"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo's Black Friday Sale Will Include $20 Off Switch 2 Games Like Donkey Kong Bananza",
-   "summary": "Nintendo has confirmed several Switch 2 exclusive games will be discounted during its upcoming, including $20 off Donkey Kong Bananza.",
-   "link": "https://www.ign.com/articles/nintendo-black-friday-sale-will-include-switch-2-games-like-donkey-kong-bananza",
-   "pubDate": "2026-11-12T15:21:41.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://assets-prd.ignimgs.com/2026/02/21/dk-bananza-deals-1771709264905.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/nintendo-black-friday-sale-will-include-switch-2-games-like-donkey-kong-bananza"
-    }
-   ]
-  },
-  {
-   "title": "しまむらで「たまごっち」グッズが発売！まめっち＆くちぱっちのアパレル、メラミン食器など豊富なデザイン",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190854.html",
-   "pubDate": "2026-11-12T15:20:02.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/13/190854.html"
-    }
-   ]
-  },
-  {
-   "title": "LEGO Star Wars: Darth Vader Wall Art and More Sets Announced for January 2027",
-   "summary": "LEGO has announced seven new LEGO Star Wars sets that are hitting shelves in early January, including a 2-in-1 Wall Art set of Darth Vader.",
-   "link": "https://www.ign.com/articles/lego-star-wars-sets-announced-for-january-2027",
-   "pubDate": "2026-11-12T15:19:14.000Z",
-   "firstSeen": "2026-11-12T16:47:39.565Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/12/lego-star-wars-january-2027-blogroll-1794496360798.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/lego-star-wars-sets-announced-for-january-2027"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Reveals Switch 2 Black Friday Deals (US)",
-   "summary": "The dis-countdown begins. Nintendo has revealed a bunch of offers in the US for this year's Black Friday in a hope to boost its sales ahead…",
-   "link": "https://www.nintendolife.com/news/2026/11/nintendo-reveals-switch-2-black-friday-deals-us",
-   "pubDate": "2026-11-12T15:15:00.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": "https://images.nintendolife.com/85418c07ec2b0/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "new",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/nintendo-reveals-switch-2-black-friday-deals-us"
-    }
-   ]
-  },
-  {
-   "title": "『ポケモン』イーブイフレンズが大集合！可愛いデザインのトートバッグ全8種、蓋付マグカップ全4種がプライズ展開",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190853.html",
-   "pubDate": "2026-11-12T15:10:03.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ポケモン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/13/190853.html"
-    }
-   ]
-  },
-  {
-   "title": "After days of controversy, Nvidia CEO Jensen Huang has resigned",
-   "summary": "Nvidia's founder and CEO Jensen Huang has resigned from his position as leader of one of the most valuable companies in the world. Read more",
-   "link": "https://www.eurogamer.net/nvidia-ceo-jensen-huang-resigns",
-   "pubDate": "2026-11-12T15:07:20.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": "https://assetsio.gnwcdn.com/jensen-huang-speaking.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/nvidia-ceo-jensen-huang-resigns"
-    }
-   ]
-  },
-  {
-   "title": "【Amazonセール】LGの4K有機ELテレビがお買い得！65インチモデルもラインナップ",
-   "summary": "Amazonにて、LG製のテレビが特別価格で販売されている。期間は11月26日23時59分まで。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2156035.html",
-   "pubDate": "2026-11-12T15:05:00.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2156035.html"
-    }
-   ]
-  },
-  {
-   "title": "【Amazonセール】ASUSのゲーミングモニターとスマートグラスがセール価格で登場",
-   "summary": "ASUSのゲーミングモニターとスマートグラスがAmazonにてセール価格で販売されている。期間は11月26日23時59分まで。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2156034.html",
-   "pubDate": "2026-11-12T15:05:00.000Z",
-   "firstSeen": "2026-11-12T15:47:37.539Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2156034.html"
     }
    ]
   }
