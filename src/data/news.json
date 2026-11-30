@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T14:47:45.126Z",
+ "generatedAt": "2026-11-30T15:48:25.577Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1311,
-  "syndicated": 61,
-  "similar": 314,
-  "syndicatedTotal": 436,
+  "exact": 1314,
+  "syndicated": 60,
+  "similar": 315,
+  "syndicatedTotal": 437,
   "syndicatedLeft": 28
  },
  "calendar": [
@@ -5684,6 +5684,25 @@
   {
    "date": "2026-12-01",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "ハコニワデンキ Hakoniwa Electric",
+   "title": "パズルゲーム「ハコニワデンキ Hakoniwa Electric」，Steamで本日発売。電気屋の新米店主が，パン屋や銭湯のミニチュアに明かりを灯す",
+   "link": "https://www.4gamer.net/games/984/G098494/20261130033/",
+   "source": "4Gamer.net",
+   "sources": 2,
+   "categories": [
+    "release",
+    "review"
+   ],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-01",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": "鳴潮",
@@ -5727,6 +5746,22 @@
     "new",
     "release",
     "indie"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-01",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "カタリス",
+   "title": "AI対話型ノベルゲーム「カタリス」本日配信開始――選択肢ではなく、あなたの言葉で物語が動く。毎日一定回数まで基本プレイ無料、新規登録でダイヤ300個プレゼント",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000189078.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -6019,22 +6054,6 @@
    "platforms": [
     "pc"
    ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-01",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "ハコニワデンキ Hakoniwa Electric",
-   "title": "ミニチュアのような世界でゆったりとした時間が過ごせるリラックスパズル探索ゲーム「ハコニワデンキ Hakoniwa Electric」，12月1日に発売",
-   "link": "https://www.4gamer.net/games/984/G098494/20261118003/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [
-    "review"
-   ],
-   "platforms": [],
    "spoiler": false
   },
   {
@@ -6668,6 +6687,22 @@
    "source": "PR TIMES",
    "sources": 2,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-04",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "風燕伝:Where Winds Meet",
+   "title": "『風燕伝：Where Winds Meet』史上最大規模の新エリア“江南” の詳細を公開！",
+   "link": "https://blog.ja.playstation.com/2026/12/01/20261201-wwm-post-launch-update-o/",
+   "source": "PlayStation.Blog",
+   "sources": 1,
+   "categories": [
+    "event"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -10228,8 +10263,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 853,
-   "accepted": 829
+   "archived": 854,
+   "accepted": 830
   },
   {
    "id": "4gamer-sp",
@@ -10261,8 +10296,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1115,
-   "accepted": 979
+   "archived": 1117,
+   "accepted": 981
   },
   {
    "id": "gamewatch",
@@ -10273,7 +10308,7 @@
    "error": null,
    "fetched": 29,
    "archived": 571,
-   "accepted": 539
+   "accepted": 538
   },
   {
    "id": "gamespark",
@@ -10283,8 +10318,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1136,
-   "accepted": 1112
+   "archived": 1139,
+   "accepted": 1115
   },
   {
    "id": "inside-games",
@@ -10305,8 +10340,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 28,
-   "accepted": 28
+   "archived": 29,
+   "accepted": 29
   },
   {
    "id": "xbox-wire",
@@ -10338,7 +10373,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 595,
+   "archived": 596,
    "accepted": 450
   },
   {
@@ -10349,8 +10384,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 556,
-   "accepted": 325
+   "archived": 557,
+   "accepted": 327
   },
   {
    "id": "gnews-newgame",
@@ -10359,9 +10394,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 77,
-   "archived": 601,
-   "accepted": 560
+   "fetched": 100,
+   "archived": 605,
+   "accepted": 563
   },
   {
    "id": "gnews-switch2",
@@ -10371,8 +10406,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1331,
-   "accepted": 1137
+   "archived": 1326,
+   "accepted": 1134
   },
   {
    "id": "gnews-ps5",
@@ -10381,9 +10416,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 96,
-   "archived": 757,
-   "accepted": 688
+   "fetched": 100,
+   "archived": 758,
+   "accepted": 689
   },
   {
    "id": "gnews-update",
@@ -10392,7 +10427,7 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 76,
+   "fetched": 80,
    "archived": 375,
    "accepted": 300
   },
@@ -10404,8 +10439,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25225,
-   "accepted": 370
+   "archived": 25277,
+   "accepted": 372
   },
   {
    "id": "gematsu",
@@ -10426,8 +10461,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1260,
-   "accepted": 1260
+   "archived": 1263,
+   "accepted": 1263
   },
   {
    "id": "eurogamer",
@@ -10459,8 +10494,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 340,
-   "accepted": 340
+   "archived": 341,
+   "accepted": 341
   },
   {
    "id": "pcgamer",
@@ -10470,11 +10505,504 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 593,
-   "accepted": 593
+   "archived": 592,
+   "accepted": 592
   }
  ],
  "items": [
+  {
+   "title": "【偽アプリ注意】ヤンデレ悪魔との飲みサバイバル『PUKEY GODDESS SHOT TRICK』、公式はGoogle Playでの配信を否定",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/01/175489.html",
+   "pubDate": "2026-11-30T15:40:31.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "PUKEY GODDESS SHOT TRICK"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/01/175489.html"
+    }
+   ]
+  },
+  {
+   "title": "『リネージュ クラシック』生放送で紹介したオリジナルクラス「ローグ」事前キャラクター作成開始！韓国で「TRIA: THE NEXT」懇談会を開催！シーズン2の開発方針やリネージュIPのビジョンを公開！",
+   "summary": "エヌ・シー・ジャパン株式会社(本社:東京都港区、代表取締役: 姜 定洙(カン ジョンス)、以下エヌシージャパン)は、2026年11月30日(月)に、『リネージュ クラシック』に登場するオリジナルクラス「ローグ」の事前...",
+   "link": "https://prtimes.jp/main/html/rd/p/000003113.000001868.html",
+   "pubDate": "2026-11-30T15:40:03.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リネージュ クラシック"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000003113.000001868.html"
+    }
+   ]
+  },
+  {
+   "title": "「PEANUTS」ルームウェア5点セットが、アベイルのオンラインで先行予約！スヌーピーたちを可愛くデザインしたメンズ/レディース3商品",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191843.html",
+   "pubDate": "2026-11-30T15:30:03.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191843.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむら「マンダロリアン・アンド・グローグー」ハッピーバッグ先行予約は、12月1日13時から！Tシャツやバッグ、ポーチなど豪華8点セット",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191842.html",
+   "pubDate": "2026-11-30T15:20:02.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191842.html"
+    }
+   ]
+  },
+  {
+   "title": "日野晃博が携わった往年のアクションADV『オーバーブラッド』がコレクション化！？PS5＆スイッチ版レーティング審査情報が掲載",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/01/175488.html",
+   "pubDate": "2026-11-30T15:18:51.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [
+    "オーバーブラッド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/01/175488.html"
+    }
+   ]
+  },
+  {
+   "title": "AI対話型ノベルゲーム「カタリス」本日配信開始――選択肢ではなく、あなたの言葉で物語が動く。毎日一定回数まで基本プレイ無料、新規登録でダイヤ300個プレゼント",
+   "summary": "Katarite Pte. Ltd.（本社：シンガポール、代表：He Liu）は、AI対話型ノベルゲーム 「カタリス（Kataris）」 の配信を、2026年11月30日（月）より開始しました。 選択肢から選ぶだけでなく、自分の言葉でキャラ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000189078.html",
+   "pubDate": "2026-11-30T15:10:02.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "カタリス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000002.000189078.html"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】エナジードリンク「モンスター」アソートセット2種×12本が特別価格で販売",
+   "summary": "Amazonにてエナジードリンク「モンスターエナジー」のアソートセットが特別価格で販売されている。期間は12月14日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2160600.html",
+   "pubDate": "2026-11-30T15:05:00.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2160600.html"
+    }
+   ]
+  },
+  {
+   "title": "Every Streaming Deal Still Available on Cyber Monday (and Who Can Save)",
+   "summary": "Most streaming services are sticking to the Black Friday branding for their annual deals, but Cyber Monday is your last chance to actually g…",
+   "link": "https://www.ign.com/articles/cyber-monday-streaming-deals-2026",
+   "pubDate": "2026-11-30T15:02:09.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/cybermondaystreaming-1796050074334.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/cyber-monday-streaming-deals-2026"
+    }
+   ]
+  },
+  {
+   "title": "『ドラクエモンスターズ4』アーリーアクセスが本日12月1日よりスタート！幼少期のビアンカとフローラの冒険を一足早く楽しめる",
+   "summary": "Steam版は12月2日2時より開始。新モンスター「おにぎりスライム」や巨大なモンスターに複数のパーティで挑む「共闘バトル」が登場するシリーズ最新作",
+   "link": "https://news.denfaminicogamer.jp/news/261201x",
+   "pubDate": "2026-11-30T15:00:28.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/ss_66074f0864b8f7d667aea58f265395f83290dac9.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "ドラクエモンスターズ4"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261201x"
+    }
+   ]
+  },
+  {
+   "title": "ちいさな電気屋さんになって、ミニチュアのような世界を探索するパズルゲーム『ハコニワデンキ』発売。パン屋さんや神社に銭湯、12種類のちいさな景色が登場",
+   "summary": "12月1日、ゲーム開発者の亜寝帯氏は、『ハコニワデンキ Hakoniwa Electric』をSteamにて発売した。 同作は、ちいさな電気屋さんになって、ミニチュアのような世界をのんびり楽しむリラックスパズル探索ゲームだ。発売を記念して、12月8日3時までの1週間限定で10%オ…",
+   "link": "https://news.denfaminicogamer.jp/news/261201v",
+   "pubDate": "2026-11-30T15:00:21.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HakoniwaElectric_JP_01_Stage_Cafe-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "ハコニワデンキ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261201v"
+    }
+   ]
+  },
+  {
+   "title": "パズルゲーム「ハコニワデンキ Hakoniwa Electric」，Steamで本日発売。電気屋の新米店主が，パン屋や銭湯のミニチュアに明かりを灯す",
+   "summary": "ゲーム開発者の亜寝帯氏は本日，PCゲーム「ハコニワデンキHakoniwaElectric」をSteamで発売した。本作は，ミニチュアのようなステージに明かりを灯し，壊れたものを直していくパズルゲームだ。プレイヤーは，電気屋を任された新米店主「アカリ」とともに，街の人々から寄せられ…",
+   "link": "https://www.4gamer.net/games/984/G098494/20261130033/",
+   "pubDate": "2026-11-30T15:00:00.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 21,
+   "categories": [
+    "release",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "ハコニワデンキ Hakoniwa Electric"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/984/G098494/20261130033/"
+    }
+   ]
+  },
+  {
+   "title": "『風燕伝：Where Winds Meet』史上最大規模の新エリア“江南” の詳細を公開！",
+   "summary": "『風燕伝：Where Winds Meet』史上最大規模の新エリア“江南”の詳細を公開！ 12月25日（金）に開放される水の都“杭州”から、新たな冒険が幕を開ける。さらに12月4日（金）には、今年最大規模の配信番組も！",
+   "link": "https://blog.ja.playstation.com/2026/12/01/20261201-wwm-post-launch-update-o/",
+   "pubDate": "2026-11-30T15:00:00.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://blog.ja.playstation.com/tachyon/sites/7/2026/12/4c0d209dab988579299fbce5092e83664f8dd48e.jpg",
+   "source": "PlayStation.Blog",
+   "sourceId": "ps-blog",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "風燕伝:Where Winds Meet"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PlayStation.Blog",
+     "sourceId": "ps-blog",
+     "link": "https://blog.ja.playstation.com/2026/12/01/20261201-wwm-post-launch-update-o/"
+    }
+   ]
+  },
+  {
+   "title": "Dragon Quest Monsters: The Withered World Review",
+   "summary": "Dragon Quest Monsters: The Withered World's story leaves much to be desired, but its deep and customizable monster-wrangling system and rewa…",
+   "link": "https://www.ign.com/articles/dragon-quest-monsters-the-withered-world-review",
+   "pubDate": "2026-11-30T15:00:00.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/27/dragon-quest-monsters-the-withered-world-blogroll-1795755438093.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/dragon-quest-monsters-the-withered-world-review"
+    }
+   ]
+  },
+  {
+   "title": "Review: Dragon Quest Monsters: The Withered World (Switch 2) - A Cute, Cosy Catch-'Em-All, But A Little Bare",
+   "summary": "Rise and shine. A few years ago, Square Enix released Dragon Quest Monsters: The Dark Prince for the Switch, marking the end of a somewhat l…",
+   "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/dragon-quest-monsters-the-withered-world",
+   "pubDate": "2026-11-30T15:00:00.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://images.nintendolife.com/a4743d9d60388/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/dragon-quest-monsters-the-withered-world"
+    }
+   ]
+  },
+  {
+   "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
+   "summary": "Stranger Than Heaven, the next game from Yakuza and Like a Dragon developer RGG Studio, has a particularly unusual control set-up for its br…",
+   "link": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
+   "pubDate": "2026-11-30T14:53:20.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://assetsio.gnwcdn.com/Stranger-Than-Heaven-Preview-3.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion"
+    }
+   ]
+  },
+  {
+   "title": "ゲームのカクつき原因は「RGBライティング」？ NVIDIAドライバーとGIGABYTE Control Centerの干渉が判明",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/11/30/175487.html",
+   "pubDate": "2026-11-30T14:49:34.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/11/30/175487.html"
+    }
+   ]
+  },
+  {
+   "title": "10 Cyber Monday Gaming Deals That You Wouldn't Want to Miss",
+   "summary": "Shop the 10 best Cyber Monday gaming deals still available today, including Switch 2 bundle discounts, PS5 Pro restocks, and $30 games.",
+   "link": "https://www.ign.com/articles/cyber-monday-best-gaming-deals-2026",
+   "pubDate": "2026-11-30T14:40:03.000Z",
+   "firstSeen": "2026-11-30T15:48:05.608Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/cyber-monday-gaming-deals-ign-1796049523022.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/cyber-monday-best-gaming-deals-2026"
+    }
+   ]
+  },
   {
    "title": "映像最後には『ポケモン ウインド・ウェーブ』の御三家も！ポケモン×ヒゲダンの30周年記念MV「エバーグリーン」が公開",
    "summary": "",
@@ -12326,6 +12854,13 @@
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMHZrNkI2RldkSUx2dzRUZ0I0Ykd2TDBuaDBveHJuUEpyYWMxNkpJdWdPcHloRU9QUE9CZ2J1NmRuNzd5aVc2T1dHWUJFclVNWjZXUU9ZT3NoNERLVzA3X2RUWi1lMTZPQk1uSXBON0ZWamx0U09pSmVSX3B6QU83UmxR0gGHAUFVX3lxTE5vVzFJWUMxanVKTG1BemdUbVBkekNha3JackotQ0FFSXppdTZKUW9rUTUycHpySUNQSF9rN29FQnhVTHJwUUc5Y3cwQjJJMDJ4RnVrNXB1N0lLeWRmdy1DMjNUSk1CYUMxWDBaRldnMmYzMjJmRDV3dVpfaFl0V2xCY0RBVHVIWQ?oc=5",
      "via": "Googleニュース「新作ゲーム」",
      "syndicated": true
+    },
+    {
+     "name": "インサイド（Yahoo!ニュース）",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NNlk4Tm0zUjl0VXpzUzZTbDk2SDBiVG1OYkk0NnZVMWRpWnRuQkN2U09WNVZST1drdG8zMnRtLWpDcUdFVS1ma3V6UFhKVGQyaDZSNVg4N21XUWFCMWNKdXhqbnFJcWVDUkc0WTQya2JrTHhuNWItYU1zSlpfcEU?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
     }
    ]
   },
@@ -12649,6 +13184,13 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0taUR0S1lQd2pwa0ZKVzh0SVZtZWdjX1MyOHdTT2hKajUtM1RMVGVaV0lXbFZvcmFhU2tPbWxTYTd3N05BTFNkc2YxV0tWOGhkOGhzbA?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hOGRObVoyWkwxX1I0bWdMd0tZNGh4UHBmMFBjU2R2R28zOVhZbjFOeUNvOUw4cUNhZDNSaDdmNzMweVZjNDg0R3hrLWVNT3RWY3NoSy1PbFRsZmFHM2hUQUk5bENTaU94?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -14463,6 +15005,12 @@
      "link": "http://www.gamespark.jp/article/2026/11/30/175461.html"
     },
     {
+     "name": "千葉テレビ放送株式会社",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14WDFxY1djbWktaGx5b05IbGRjSVRuSVJ0Q2tUVmlhTUpTeDE1WVNsRVYtNVJCR21mckcxOUdNVVJyZ2RtY21WeDROeE54YkVlSEYxR05naVFIeUhpUFJV?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
      "name": "Infoseek",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhQUM2WnBremt5U0k3a21Yam9yRXZRQTRCVWtQMDM4WlpXWEN2N2ZnZC01QTdEMDl2aTB3V0xaU0pnYnAwQnBINjhJazF3ZVB3VnpwclNDa0FRRkhjcVZYNnRaRQ?oc=5",
@@ -15856,7 +16404,7 @@
    "firstSeen": "2026-11-30T06:47:34.240Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -15871,9 +16419,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNGx4eGFmSk05YktWN19OWkkzNkt2bmprUVJsM0lEWVF4NDNHZ3dadVlXYVJzcTRsaXlZaFMyNDdyTVlLMkxVeGxfVUt2eTY5VlZSX2VrcU1LUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -17335,7 +17883,7 @@
    "firstSeen": "2026-11-30T04:47:32.440Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -17352,9 +17900,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fT3lpUFExUGFQZkxDLXdGWXBZcHR6QjBsMVJXbXppR2pvdm1TRG5WNUtwUWJHU3JTRE1ReUgyNUp3dWx3ejFVOHg2b3VNeUp6VUxQTko3bmRkdw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -187722,532 +188270,6 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/13/174830.html"
-    }
-   ]
-  },
-  {
-   "title": "『にゃんこ大戦争』ガシャポンフィギュア「カプキャラ」シリーズ14周年Special弾！オーロラ彩色のうしわか丸、メッキ仕様のメタルネコなど全4種",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/13/190897.html",
-   "pubDate": "2026-11-13T06:30:03.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "にゃんこ大戦争"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/13/190897.html"
-    }
-   ]
-  },
-  {
-   "title": "『Fable』あらゆる選択が旅路を作るオープンワールドアクションRPG、最新映像が公開。剣や弓、魔法を駆使したバトルシーンも",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaMEZWNUs2WnF5djQ3aFVyLS1oRkxmZzhiakZVYXZlamlTbzFqb1ZQUURBTzV4Q3dCUTlLVDJoOVRqOWd4eXg1cTRxOHR2MFZoOEY4OTg0bw?oc=5",
-   "pubDate": "2026-11-13T06:30:00.000Z",
-   "firstSeen": "2026-11-14T04:47:32.867Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Fable"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaMEZWNUs2WnF5djQ3aFVyLS1oRkxmZzhiakZVYXZlamlTbzFqb1ZQUURBTzV4Q3dCUTlLVDJoOVRqOWd4eXg1cTRxOHR2MFZoOEY4OTg0bw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『ポケモンレジェンズ Z-A』色違いゼルネアス＆イベルタル配布決定！ 同じあいことばで『ぽこポケ』のアイテムももらえる",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VTUdVZWdDdDZMUzJzQWJMRW80cFNtREJBUm1vbGY1eGdMeUozSU9RWjFrM2pGY2xsLVZfY2FvN0NWQW9mOUJ6NVR4d0p2MEVkQzg0MHlaTQ?oc=5",
-   "pubDate": "2026-11-13T06:29:00.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ポケモンレジェンズ Z-A",
-    "ぽこポケ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1VTUdVZWdDdDZMUzJzQWJMRW80cFNtREJBUm1vbGY1eGdMeUozSU9RWjFrM2pGY2xsLVZfY2FvN0NWQW9mOUJ6NVR4d0p2MEVkQzg0MHlaTQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "電話機に残された“通話音声”が世界の命運を握る？第四境界の体験型イベント『ひとのでんわ展』が本日11月13日より名古屋で開催。選択によって物語は2つのルートに分岐",
-   "summary": "東京開催時には「電話をかけないとチケットが買えない」仕掛けがSNSで大きな話題になり、2週間で2万件以上の着信を記録。選択によって物語は2つのルートに分岐する",
-   "link": "https://news.denfaminicogamer.jp/news/261113v",
-   "pubDate": "2026-11-13T06:18:40.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HSd1TZeboAALJz7-724x1024.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ひとのでんわ展"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261113v"
-    }
-   ]
-  },
-  {
-   "title": "「マイクラダンジョンズ II」初のDLC「The Humblers Awaken」発表",
-   "summary": "Mojangは、プレイステーション 5/XBOX Series X|S/Nintendo Switch 2/Nintendo Switch/PC用アクション「Minecraft Dungeons II（マインクラフトダンジョンズ II）」におけるダウンロードコンテンツ「The H…",
-   "link": "https://game.watch.impress.co.jp/docs/news/2156300.html",
-   "pubDate": "2026-11-13T06:16:34.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 26,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch",
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2156300.html"
-    }
-   ]
-  },
-  {
-   "title": "「GeForce 621.24 Driver」が登場。「Warhammer 40,000: Dawn of War IV」や既存ゲームのアップデートに対応する",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/022/G002210/20261113021/",
-   "pubDate": "2026-11-13T06:16:06.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/022/G002210/20261113021/"
-    }
-   ]
-  },
-  {
-   "title": "『ペルソナ５: The Phantom X』メインストーリー第4章完結！Ver.4.13アップデートで池波 星輝と加納 駿がパワーアップ",
-   "summary": "株式会社セガは、好評配信中のモバイル・PC向けゲーム『ペルソナ５: The Phantom X』（以下、『P5X』）について、Ver.4.13アップデートを実施しました。今回のアップデートではメインストーリーの第4章“誠実なる...",
-   "link": "https://prtimes.jp/main/html/rd/p/000007831.000005397.html",
-   "pubDate": "2026-11-13T06:15:24.000Z",
-   "firstSeen": "2026-11-13T09:47:36.519Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ペルソナ5: The Phantom X"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000007831.000005397.html"
-    }
-   ]
-  },
-  {
-   "title": "サイバーパンク世界の質屋経営シム「Probably Stolen」，3種類の開始シナリオの詳細を公開。ジャンク屋，臓器商人，屋台の店主としてプレイ可能に",
-   "summary": "QuestingGooseStudioは本日，質屋経営シミュレーション「ProbablyStolen-CyberpunkShopkeeperSim」の今後の無料アップデート計画の詳細を明らかにした。ジャンク屋，臓器商人，屋台の店主という3種類の開始シナリオが追加される予定だ。",
-   "link": "https://www.4gamer.net/games/030/G103004/20261113022/",
-   "pubDate": "2026-11-13T06:14:37.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/030/G103004/20261113022/"
-    }
-   ]
-  },
-  {
-   "title": "高性能かつ美しいガラス筐体「GALLERIA」スペシャルエディションが登場！ ゲーミングPC全27モデル販売開始",
-   "summary": "サードウェーブのゲーミングPCブランド「GALLERIA（ガレリア）」は、「GALLERIA スペシャルエディション」全27モデルを、全国のPC専門店「ドスパラ」各店舗、および「ドスパラ」通販サイトにて11月13日より販売開始した。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2156286.html",
-   "pubDate": "2026-11-13T06:13:25.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2156286.html"
-    }
-   ]
-  },
-  {
-   "title": "今度はトラックではなく長距離バスを運転。「Euro Truck Simulator 2」の新DLC「Coaches」配信開始。実在する3車種でヨーロッパを巡る",
-   "summary": "SCSSoftwareは，トラック運転シミュレーション「EuroTruckSimulator2」の新DLC「Coaches」をPC（Steam）向けに配信開始した。これまでの貨物輸送に加え，長距離バスによる旅客輸送を楽しめる。実在する3車種を運転し，時刻表に沿った定期運行や観光地…",
-   "link": "https://www.4gamer.net/games/203/G020311/20261113020/",
-   "pubDate": "2026-11-13T06:10:21.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 15,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/203/G020311/20261113020/"
-    }
-   ]
-  },
-  {
-   "title": "2D浮遊島クラフト・コロニーシム「雲ぐらしの民」大型アップデートが実施！ドローンでキャラクターが到達できない場所にも建設できるように",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wejNkUElJTGZZaDg5Zk1SeldoNEV4MGkzblFFSmNfM2xoajM4WkZGQjdVQW94SUJ6M1FoZjZoV1EyWENQekJaMDlPX2NuU2xLN3BpOA?oc=5",
-   "pubDate": "2026-11-13T06:05:00.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "Gamer",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gamer",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wejNkUElJTGZZaDg5Zk1SeldoNEV4MGkzblFFSmNfM2xoajM4WkZGQjdVQW94SUJ6M1FoZjZoV1EyWENQekJaMDlPX2NuU2xLN3BpOA?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "【好調】超かわいい不思議な生き物になって謎を解く2Dパズルゲーム『MONOMOON』が「非常に好評」スタート。発売1日でレビューが180件以上集まる",
-   "summary": "「今年遊んだ中で最高のゲーム」「雰囲気が抜群に良い」など絶賛の声が続々。最初の30分～1時間だけで夢中になる人も相次いぐ",
-   "link": "https://news.denfaminicogamer.jp/news/261113s",
-   "pubDate": "2026-11-13T06:04:41.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/PhotoshopExtension_Image_1-18-1024x577.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "MONOMOON"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261113s"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Switch 2版「ゼルダの伝説 時のオカリナ」のクリエイターが制作秘話を語る",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzZrN0U1YmtFS1BZUWxHWXI5UXFOcFR6bXVreFhSQ01SSEprQkktUjBVVEQ5cDM1NEpsYUQxNjg1d2dIR3pWOWRQYXMtZ19iYlVxWU43cWp5bWN5clFqWVBXUGliU3JTUVA1NXk0RjY2bDF0SWdaZFpKMW91QzdCZA?oc=5",
-   "pubDate": "2026-11-13T06:00:00.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "GIGAZINE",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "ゼルダの伝説 時のオカリナ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GIGAZINE",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzZrN0U1YmtFS1BZUWxHWXI5UXFOcFR6bXVreFhSQ01SSEprQkktUjBVVEQ5cDM1NEpsYUQxNjg1d2dIR3pWOWRQYXMtZ19iYlVxWU43cWp5bWN5clFqWVBXUGliU3JTUVA1NXk0RjY2bDF0SWdaZFpKMW91QzdCZA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "ライブドアニュース",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wM2pfRVNJZm5EQmpMeE5JZVprdWtxNDYxNXhKVWZZMndRWWFob0FRdmxTRm1VNkZYdE8wZ2xMUWwxUlV1QlF1QlRrOFVORlVtTkMwMFFnV1pQb2JzWjJ3?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    },
-    {
-     "name": "au Webポータル",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tNzk3ZkZzQjkyTVhHMHdqQzZsbTFEOHdHcVU2dnRQQlp0NzNFT0R0eWc1VU5ydWprU3hqZDVYd3E1RGxIaGdPLUxsUjNZMkxBckkxWUZjZENnaW1ycFY3T0lWRDR5NTktbmNnQzB3?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ソウル・トリアージ アドベンチャー『UN:Me』モーションキャプチャーのメイキング映像が公開！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3azhodkJHNWxHdm9ucjV2Q0N5NUg1ZGRpeWp0RHJMbnhxMENHenB0MDltYVdUSXNGTS0xRTctODZnQm1ubE5paGtZSjdDaVhmSWJLZk0xSXRKVFk?oc=5",
-   "pubDate": "2026-11-13T05:58:49.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "UN:Me"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3azhodkJHNWxHdm9ucjV2Q0N5NUg1ZGRpeWp0RHJMbnhxMENHenB0MDltYVdUSXNGTS0xRTctODZnQm1ubE5paGtZSjdDaVhmSWJLZk0xSXRKVFk?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "異世界転生した先で荒れ果てた土地を再建。ただし隣には魔王城が……。「ワロタ、俺の家のとなり魔王城www」，早期アクセス版を配信開始",
-   "summary": "ワンオアエイトは本日（2026年11月13日），TeamEARTHWARSとともに開発した新作タイトル「ワロタ、俺の家のとなり魔王城www」の早期アクセス版をSteamでリリースした。本作は，女神に救われて異世界へ転生した主人公が荒れ果てた土地で仲間たちと村を建て直していく，村づ…",
-   "link": "https://www.4gamer.net/games/002/G100241/20261113019/",
-   "pubDate": "2026-11-13T05:54:54.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 11,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/002/G100241/20261113019/"
-    }
-   ]
-  },
-  {
-   "title": "『モンスターハンターアウトランダーズ』スクリーンショット",
-   "summary": "",
-   "link": "https://jp.ign.com/monster-hunter-outlanders/84599/",
-   "pubDate": "2026-11-13T05:49:54.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": "https://sm.ign.com/ign_jp/gallery/m/monster-hu/monster-hunter-outlanders-screenshots_g777.jpg",
-   "source": "IGN Japan",
-   "sourceId": "ign-jp",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "モンスターハンターアウトランダーズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN Japan",
-     "sourceId": "ign-jp",
-     "link": "https://jp.ign.com/monster-hunter-outlanders/84599/"
-    }
-   ]
-  },
-  {
-   "title": "『モンスターハンターアウトランダーズ』レビュー モバイル向け「モンハン」の新たな狩猟体験は、シリーズの真髄を受け継いでいるものの、ガチャの影からは逃れられない",
-   "summary": "スマホ向け「モンハン」の新たな狩猟体験は、シリーズの真髄を受け継いでいるものの、ガチャの影からは逃れられない 「モンスターハンター」を定義づける要素がひとつあるとすれば、それはグラインド、周回作業だ。この大ヒットシリーズは誕生以来、周回という概念そのものを受け入れ、それを病みつき…",
-   "link": "https://jp.ign.com/monster-hunter-outlanders/84598/",
-   "pubDate": "2026-11-13T05:49:54.000Z",
-   "firstSeen": "2026-11-13T06:47:33.531Z",
-   "image": "https://sm.ign.com/ign_jp/review/m/monster-hu/monster-hunter-outlanders-review_frd2.jpg",
-   "source": "IGN Japan",
-   "sourceId": "ign-jp",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "mobile",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [
-    "モンスターハンターアウトランダーズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN Japan",
-     "sourceId": "ign-jp",
-     "link": "https://jp.ign.com/monster-hunter-outlanders/84598/"
     }
    ]
   }
