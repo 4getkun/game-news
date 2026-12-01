@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-01T03:47:42.465Z",
+ "generatedAt": "2026-12-01T04:47:44.561Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1325,
-  "syndicated": 61,
+  "exact": 1328,
+  "syndicated": 62,
   "similar": 314,
-  "syndicatedTotal": 436,
+  "syndicatedTotal": 437,
   "syndicatedLeft": 29
  },
  "calendar": [
@@ -5661,6 +5661,26 @@
   {
    "date": "2026-12-01",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "閃乱カグラ",
+   "title": "『閃乱カグラ』シリーズの新作アプリゲーム『シノビNEXUS –閃乱カグラ–』がストア審査の通過を確認。12月1日夕方のサービス開始に向け準備中",
+   "link": "https://news.denfaminicogamer.jp/news/2612012d",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "new",
+    "release",
+    "mobile"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-01",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": "【推しの子】",
@@ -6392,6 +6412,24 @@
   {
    "date": "2026-12-03",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "モンスターハンターワイルズ",
+   "title": "PS5やPS Portalリモートプレーヤー購入で『モンハンワイルズ』が80％オフに。12月3日よりキャンペーン開催",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZRzgwWTRCU3doN0tlRGd6b0JZVzI3UG9mVmRBQ0ZnOUpyV0RrM1lBaS1vckpOUlJGdU1KdEsxcTEwa3FFNGxVTVZYZ3Q3bUpuQW9IeTZhVQ?oc=5",
+   "source": "ファミ通",
+   "sources": 1,
+   "categories": [
+    "sale"
+   ],
+   "platforms": [
+    "ps5"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-03",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "プチプラネット",
@@ -7020,6 +7058,22 @@
    "sources": 1,
    "categories": [
     "esports"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-05",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "アベイルで「おしゃれキャット」グッズが12月5日発売！メラミンプレートやタンブラーに買い物かごも",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191883.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "collab"
    ],
    "platforms": [],
    "spoiler": false
@@ -7979,7 +8033,7 @@
    "title": "『ヴァイスシュヴァルツオンライン』のSteam体験版が、期間限定で12月14日23時59分まで配信開始。『五等分の花嫁』『東方Project』など8タイトル12種類のデッキでファイトできる",
    "link": "https://news.denfaminicogamer.jp/news/261201c",
    "source": "電ファミニコゲーマー",
-   "sources": 3,
+   "sources": 4,
    "categories": [
     "release",
     "demo",
@@ -9327,6 +9381,22 @@
    "precision": "month",
    "verb": "release",
    "label": "発売",
+   "work": null,
+   "title": "2027年2月発売の新作ゲーム",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YaXN5NExpN2F0NFMzdnY4VmVMSjVsZ2dGMGN4YnpmMmR4VE90NW1MbHJCUG1sS3hodmRfUVpwV0dlelZsQU53VEtQY3F6ZldLd21FR05WRUFuaXRkN2c?oc=5",
+   "source": "games.gg",
+   "sources": 1,
+   "categories": [
+    "new"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02",
+   "precision": "month",
+   "verb": "release",
+   "label": "発売",
    "work": "Calame",
    "title": "ターン制ストラテジー『Calame』最新ゲームプレイトレーラー公開 & 2027年2月発売予定と発表！",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90LXhBMDhUaWxjMnRMbVNvaUZPLTBONm1oTlRrUHJfai13QXFDQTU5NnlyX1NqdFQ4WTA1bGk1NGRXdlo5Y04wcy11YTVzWjFOMkVOa1lTRHpHaEk?oc=5",
@@ -10319,8 +10389,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 863,
-   "accepted": 839
+   "archived": 865,
+   "accepted": 841
   },
   {
    "id": "4gamer-sp",
@@ -10330,8 +10400,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 221,
-   "accepted": 207
+   "archived": 222,
+   "accepted": 208
   },
   {
    "id": "automaton",
@@ -10374,8 +10444,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1150,
-   "accepted": 1126
+   "archived": 1152,
+   "accepted": 1128
   },
   {
    "id": "inside-games",
@@ -10385,8 +10455,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1686,
-   "accepted": 1300
+   "archived": 1688,
+   "accepted": 1301
   },
   {
    "id": "ps-blog",
@@ -10440,8 +10510,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 561,
-   "accepted": 330
+   "archived": 559,
+   "accepted": 329
   },
   {
    "id": "gnews-newgame",
@@ -10450,9 +10520,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 80,
-   "archived": 607,
-   "accepted": 564
+   "fetched": 82,
+   "archived": 609,
+   "accepted": 566
   },
   {
    "id": "gnews-switch2",
@@ -10462,7 +10532,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1341,
+   "archived": 1340,
    "accepted": 1147
   },
   {
@@ -10472,9 +10542,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 93,
-   "archived": 760,
-   "accepted": 692
+   "fetched": 95,
+   "archived": 762,
+   "accepted": 694
   },
   {
    "id": "gnews-update",
@@ -10483,9 +10553,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 70,
+   "fetched": 71,
    "archived": 380,
-   "accepted": 304
+   "accepted": 303
   },
   {
    "id": "prtimes",
@@ -10495,7 +10565,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25764,
+   "archived": 25809,
    "accepted": 381
   },
   {
@@ -10550,8 +10620,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 347,
-   "accepted": 347
+   "archived": 348,
+   "accepted": 348
   },
   {
    "id": "pcgamer",
@@ -10561,11 +10631,457 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 590,
-   "accepted": 590
+   "archived": 589,
+   "accepted": 589
   }
  ],
  "items": [
+  {
+   "title": "「はむにぎり」イオン限定カラー「ひじき」が本日12月1日17時よりオンライン販売！数量限定5万個、購入上限は一人1点まで",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191886.html",
+   "pubDate": "2026-12-01T04:45:02.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191886.html"
+    }
+   ]
+  },
+  {
+   "title": "水着姿のルナマリアも！ 「ガンダムSEED」シリーズのカード付きウエハースが発売へー最新作「SEED FREEDOM ZERO」からもラインナップ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191885.html",
+   "pubDate": "2026-12-01T04:40:02.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "SEED FREEDOM ZERO"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191885.html"
+    }
+   ]
+  },
+  {
+   "title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
+   "summary": "\"The beginning of something new\". Epic's battle royale Fortnite is continually expanding, and the next major update on the way is \"something…",
+   "link": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
+   "pubDate": "2026-12-01T04:30:00.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": "https://images.nintendolife.com/afe713cf0fa32/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite"
+    }
+   ]
+  },
+  {
+   "title": "「アーケードアーカイブス」冬のセール開催中。「サムライスピリッツ零SPECIAL」や「ソニックウィングス」など20作品が最大50％オフ",
+   "summary": "ハムスターは，「アーケードアーカイブス冬のセール2026」を開催中だ。このセールでは，「餓狼伝説〜宿命の闘い〜」「サムライスピリッツ零SPECIAL」「ソニックウィングス」「スーパーバレーボール」など，計20作品を30〜50％オフで購入できる。期間は2026年12月21日まで。",
+   "link": "https://www.4gamer.net/games/801/G080129/20261201017/",
+   "pubDate": "2026-12-01T04:27:49.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 50,
+    "free": false
+   },
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/801/G080129/20261201017/"
+    }
+   ]
+  },
+  {
+   "title": "ガシャポン「スーパーマリオ めじるしアクセサリー 〜ヨッシーコレクション〜」，12月第4週に順次再販決定。価格は1回400円（税込）に",
+   "summary": "バンダイは本日，ガシャポン「スーパーマリオめじるしアクセサリー〜ヨッシーコレクション〜」を12月第4週に順次再販すると発表した。価格は1回400円（税込）。本商品は，「スーパーマリオ」シリーズに登場するヨッシーのめじるしアクセサリーだ。",
+   "link": "https://www.4gamer.net/games/945/G094530/20261201013/",
+   "pubDate": "2026-12-01T04:27:32.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/945/G094530/20261201013/"
+    }
+   ]
+  },
+  {
+   "title": "「薬屋のひとりごと 猫猫のマージパズル【まおまじ】」，スマホ/PC向けに2027年春リリース。猫猫の夢の中にある茶楼で，部屋を模様替えできる",
+   "summary": "イマジカインフォスは本日，新作タイトル「薬屋のひとりごと猫猫のマージパズル【まおまじ】」（iOS/Android/PC）を2027年春にリリースすると発表した。本作は，TVアニメ「薬屋のひとりごと」の主人公・猫猫の夢の中にある茶楼を舞台にしたパズルゲームだ。手に入れた家具で部屋を…",
+   "link": "https://www.4gamer.net/games/062/G106264/20261201016/",
+   "pubDate": "2026-12-01T04:25:04.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "mobile",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/062/G106264/20261201016/"
+    }
+   ]
+  },
+  {
+   "title": "アベイルで「おしゃれキャット」グッズが12月5日発売！メラミンプレートやタンブラーに買い物かごも",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191883.html",
+   "pubDate": "2026-12-01T04:25:02.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191883.html"
+    }
+   ]
+  },
+  {
+   "title": "『閃乱カグラ』シリーズの新作アプリゲーム『シノビNEXUS –閃乱カグラ–』がストア審査の通過を確認。12月1日夕方のサービス開始に向け準備中",
+   "summary": "『閃乱カグラ』シリーズの新作アプリゲーム『シノビNEXUS –閃乱カグラ–』がストア審査の通過を確認。12月1日夕方のサービス開始に向け準備中と発表",
+   "link": "https://news.denfaminicogamer.jp/news/2612012d",
+   "pubDate": "2026-12-01T04:20:19.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000376-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new",
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "閃乱カグラ",
+    "シノビNEXUS –閃乱カグラ–"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612012d"
+    }
+   ]
+  },
+  {
+   "title": "製品版125GBの『進撃の巨人3』PCデモ版は38.41GB―獣の巨人との戦いとキャラクリ遊べる体験版が配信。製品版は物語の“最初から最後まで”ある大ボリューム",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/01/175507.html",
+   "pubDate": "2026-12-01T04:15:02.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "進撃の巨人3"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/01/175507.html"
+    }
+   ]
+  },
+  {
+   "title": "『原神』の非公式サーバー運営者に「約5500万円」の賠償命令。“課金なし”でキャラ出し放題の無法サーバーに鉄槌下る",
+   "summary": "miHoYo法務部は11月30日、『原神』の不正な非公式サーバーの制作・販売をめぐる訴訟の決着を発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261201-481849/",
+   "pubDate": "2026-12-01T04:13:10.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261201-481849-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "原神"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261201-481849/"
+    }
+   ]
+  },
+  {
+   "title": "日本ファルコム、「10年後、20年後を担う未発表タイトル」開発中！『イース』『軌跡』の歩みと転換点、そして未来【Game*Spark20周年企画】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/01/175506.html",
+   "pubDate": "2026-12-01T04:00:03.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "イース",
+    "軌跡"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/01/175506.html"
+    }
+   ]
+  },
+  {
+   "title": "「ちいかわ」ふわふわクッションが12月中旬よりプライズ展開！両面にお顔をデザイン、絵柄の部分はエンボス加工で可愛い",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/01/191880.html",
+   "pubDate": "2026-12-01T04:00:03.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/01/191880.html"
+    }
+   ]
+  },
+  {
+   "title": "PS5やPS Portalリモートプレーヤー購入で『モンハンワイルズ』が80％オフに。12月3日よりキャンペーン開催",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZRzgwWTRCU3doN0tlRGd6b0JZVzI3UG9mVmRBQ0ZnOUpyV0RrM1lBaS1vckpOUlJGdU1KdEsxcTEwa3FFNGxVTVZYZ3Q3bUpuQW9IeTZhVQ?oc=5",
+   "pubDate": "2026-12-01T04:00:00.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 80,
+    "free": false
+   },
+   "platforms": [
+    "ps5"
+   ],
+   "works": [
+    "モンスターハンターワイルズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZRzgwWTRCU3doN0tlRGd6b0JZVzI3UG9mVmRBQ0ZnOUpyV0RrM1lBaS1vckpOUlJGdU1KdEsxcTEwa3FFNGxVTVZYZ3Q3bUpuQW9IeTZhVQ?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "「ドラゴンズドグマ 2：ダークアリズン」動作確認済みのゲーミングデスクトップPCがGALLERIAから",
+   "summary": "2026年12月1日，サードウェーブは，ゲーマー向けPCブランド「GALLERIA」から，アクションRPG「ドラゴンズドグマ2：ダークアリズン」の動作を独自に確認したデスクトップPCを発売した。税込価格は24万9980円だ。",
+   "link": "https://www.4gamer.net/games/029/G002975/20261201015/",
+   "pubDate": "2026-12-01T03:58:57.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/029/G002975/20261201015/"
+    }
+   ]
+  },
+  {
+   "title": "UFO，UMA，幽霊など，古今東西の都市伝説をモチーフにしたデッキ構築型ローグライト「ARCANATI CARD -アルカナティカード-」体験版配信開始",
+   "summary": "YUGIGAMESは本日，PC向けタイトル「ARCANATICARD-アルカナティカード-」の体験版をSteamで配信を開始した。本作は，古今東西の都市伝説をモチーフにしたデッキ構築型ローグライトだ。手札は存在せず，盤面にランダムに配置されるカードの位置関係が戦略の鍵となる。",
+   "link": "https://www.4gamer.net/games/981/G098108/20261201014/",
+   "pubDate": "2026-12-01T03:56:40.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/981/G098108/20261201014/"
+    }
+   ]
+  },
   {
    "title": "「鳴潮」とピザハットのコラボが本日スタート。オリジナルグッズと限定アイテムの引き換えコードがついた特別なセットを販売",
    "summary": "ピザハットは本日（2026年12月1日），KUROGAMESが手掛けるオープンワールドアクションRPG「鳴潮」とのコラボを開始した。本コラボでは期間中，オリジナルグッズと限定アイテムの引き換えコードがついた特別なセットの販売をはじめ，多数の施策が展開されている。",
@@ -10812,6 +11328,33 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/01/175505.html"
+    }
+   ]
+  },
+  {
+   "title": "今日のゲームニュース｜2026年12月1日（火）｜梅田慎介@AKIBA LOST ディレクター兼プロデューサー | IzanagiGames CEO",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwTUJvc2RkTFd1YmV2aVNHZjFsNlRwbnhhSzMwa2Nma2hPVjdHekpKcy1tTVV4TWxxMVh5b2wxd2ItVmNFUFdWNktvVUNQcWJyaGp1OGh3?oc=5",
+   "pubDate": "2026-12-01T03:23:21.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "note",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "note",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwTUJvc2RkTFd1YmV2aVNHZjFsNlRwbnhhSzMwa2Nma2hPVjdHekpKcy1tTVV4TWxxMVh5b2wxd2ItVmNFUFdWNktvVUNQcWJyaGp1OGh3?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -11279,6 +11822,11 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/01/191876.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/01/175508.html"
     }
    ]
   },
@@ -12649,6 +13197,13 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/01/191857.html"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QNnRBeWZnOGU2Wm5XZFRoME9XUDZlUUFPUWRKcGp3cERxY1FxRXFwM0xvNkJNZVhxZGpNNUxzTkV6X25zcjZ5V3RMUjV6bnZGTExKMDlKYzcxTEVPZk83ODRaQ2JybUU3RG80QXVuZnFvMmxuRVllM2dKTQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -12739,6 +13294,12 @@
      "name": "PlayStation.Blog",
      "sourceId": "ps-blog",
      "link": "https://blog.ja.playstation.com/2026/12/01/20261201-ps5-psportal-mhw-retail-promotion-s/"
+    },
+    {
+     "name": "PlayStation.Blog 日本語",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWRoNGdpc3BQaFdyZE40NXoxRDRtZnMtMURMUUlNRUJzNmJpdC1vUkMtelFJZ1ZDYnBHZnNXZFk0YWlhM08xZXk5ZFljbEdSckh1YldaejFiZmtNSk1rOEFSVk43VEtEakszODVBTFAzRmdkVXkyTU84TWROeTZ1cFFHYjE2U0VxVFNKT0lMcWVCdw?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -22583,6 +23144,35 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/newsjp/20261130-481683/"
+    }
+   ]
+  },
+  {
+   "title": "2027年2月発売の新作ゲーム",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YaXN5NExpN2F0NFMzdnY4VmVMSjVsZ2dGMGN4YnpmMmR4VE90NW1MbHJCUG1sS3hodmRfUVpwV0dlelZsQU53VEtQY3F6ZldLd21FR05WRUFuaXRkN2c?oc=5",
+   "pubDate": "2026-11-30T05:33:37.000Z",
+   "firstSeen": "2026-12-01T04:47:32.201Z",
+   "image": null,
+   "source": "games.gg",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "games.gg",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YaXN5NExpN2F0NFMzdnY4VmVMSjVsZ2dGMGN4YnpmMmR4VE90NW1MbHJCUG1sS3hodmRfUVpwV0dlelZsQU53VEtQY3F6ZldLd21FR05WRUFuaXRkN2c?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -187614,477 +188204,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/magic-the-gathering-nauctis-sunken-realm-where-to-buy"
-    }
-   ]
-  },
-  {
-   "title": "Flexispot Is Offering a Complete Electric Standing Desk and Cabinet Setup for Under $300 for Black Friday",
-   "summary": "All-in-one setup includes a desk frame, tabletop, and drawers plus two freestanding storage cabinets.",
-   "link": "https://www.ign.com/articles/flexispot-electric-standing-desk-complete-setup-deal-for-black-friday",
-   "pubDate": "2026-11-13T19:20:00.000Z",
-   "firstSeen": "2026-11-13T20:47:33.401Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/13/flexispotcubix-1794594796314.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/flexispot-electric-standing-desk-complete-setup-deal-for-black-friday"
-    }
-   ]
-  },
-  {
-   "title": "You Can Probably Guess WoW: Forever’s Most Popular Race, Class, And Faction",
-   "summary": "World of Warcraft: Forever has been in the wild for one week, and now we have all kinds of stats to sink our teeth into as they relate to th…",
-   "link": "https://www.gamespot.com/articles/you-can-probably-guess-wow-forevers-most-popular-race-class-and-faction/",
-   "pubDate": "2026-11-13T19:15:27.000Z",
-   "firstSeen": "2026-11-13T19:47:38.484Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/WoW-Forever-Launch-Stats-Undead-Paladin.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/you-can-probably-guess-wow-forevers-most-popular-race-class-and-faction/"
-    }
-   ]
-  },
-  {
-   "title": "Magic: The Gathering — 10 Most Valuable Star Trek Cards From the New Set",
-   "summary": "These are the 10 most valuable cards in Magic: The Gathering’s Star Trek set, led by Captain Jean-Luc Picard’s $300 Showcase card, Mr. Spock…",
-   "link": "https://www.ign.com/articles/mtg-star-trek-most-valuable-cards",
-   "pubDate": "2026-11-13T19:00:00.000Z",
-   "firstSeen": "2026-11-13T19:47:38.484Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/13/star-trek-mtg-most-valuable-cards-ign-1794587863501.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/mtg-star-trek-most-valuable-cards"
-    }
-   ]
-  },
-  {
-   "title": "This Legend of Zelda Triforce Brain Teaser Is Only $13 for Black Friday",
-   "summary": "You can grab this metal Zelda brain teaser puzzle on sale for the lowest price it's ever been, ahead of Black Friday.",
-   "link": "https://www.ign.com/articles/the-legend-of-zelda-triforce-brain-teaser-deal-black-friday-2026",
-   "pubDate": "2026-11-13T18:46:55.000Z",
-   "firstSeen": "2026-11-13T19:47:38.484Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/13/untitled-design-5-1794594422352.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/the-legend-of-zelda-triforce-brain-teaser-deal-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "Think you know videogame cats? Then name 17 of them",
-   "summary": "Talking cats, magic cats, scientific cats, and even cats that think they're people.",
-   "link": "https://www.pcgamer.com/games/think-you-know-videogame-cats-then-name-17-of-them/",
-   "pubDate": "2026-11-13T18:43:11.000Z",
-   "firstSeen": "2026-11-13T19:47:38.484Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/MYHuggpoMbx7C7cGki9bwh-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/think-you-know-videogame-cats-then-name-17-of-them/"
-    }
-   ]
-  },
-  {
-   "title": "Today’s Top Deals: Meta Quest 3S, 1TB SanDisk Portable SSD, and a 55\" LG B6E OLED Smart TV",
-   "summary": "And don’t miss more early Black Friday discounts at Best Buy, Walmart, and Amazon.",
-   "link": "https://www.ign.com/articles/best-deals-for-november-13-2026",
-   "pubDate": "2026-11-13T18:40:00.000Z",
-   "firstSeen": "2026-11-13T19:47:38.484Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/13/untitled-design-23-1794593715687.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [
-    "vr"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/best-deals-for-november-13-2026"
-    }
-   ]
-  },
-  {
-   "title": "Don't like AI in games? Crimson Desert studio Pearl Abyss ain't care: it's expanding AI use 'throughout our entire development pipeline'",
-   "summary": "Pearl Abyss apologized for the presence of AI-generated art in Crimson Desert earlier this year, but it's not slowing down.",
-   "link": "https://www.pcgamer.com/software/ai/dont-like-ai-in-games-crimson-desert-studio-pearl-abyss-aint-care-its-expanding-ai-use-throughout-our-entire-development-pipeline/",
-   "pubDate": "2026-11-13T18:29:00.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/nLRUSe282Y7dBidATad2pm-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/software/ai/dont-like-ai-in-games-crimson-desert-studio-pearl-abyss-aint-care-its-expanding-ai-use-throughout-our-entire-development-pipeline/"
-    },
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/crimson-desert-ai-pipeline-dokev-2028"
-    }
-   ]
-  },
-  {
-   "title": "MagicCon Atlanta Preview Panel Liveblog – Wizards of the Coast Revealed Some New Cards For Nauctis: The Sunken Realm",
-   "summary": "Wizards of the Coast hosted a preview panel at MagicCon Atlanta, showing off all the sets coming to Magic in 2027. While we know of most of…",
-   "link": "https://www.ign.com/articles/magiccon-atlanta-preview-panel-liveblog",
-   "pubDate": "2026-11-13T18:14:28.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/13/adh-107-01-preview-panel-live-1794511239611-1794596454792.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/magiccon-atlanta-preview-panel-liveblog"
-    }
-   ]
-  },
-  {
-   "title": "Vindictus: Defying Fate ‘Let the Righteous Judge’ cinematic trailer",
-   "summary": "NEXON has released a new cinematic trailer for medieval fantasy action RPG Vindictus: Defying Fate, …",
-   "link": "https://www.gematsu.com/2026/11/vindictus-defying-fate-let-the-righteous-judge-cinematic-trailer",
-   "pubDate": "2026-11-13T18:05:39.000Z",
-   "firstSeen": "2026-11-13T20:47:33.401Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Vindictus-PV_11-13-26.jpeg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/vindictus-defying-fate-let-the-righteous-judge-cinematic-trailer"
-    }
-   ]
-  },
-  {
-   "title": "ナマステ！『クレイジータクシー：ワールドツアー』最後のマップ「インド」が公開！",
-   "summary": "インドへようこそ！ ドライビングアクションゲーム『クレイジータクシー：ワールドツアー』に登場する最後のマップが明らかになった。アメリカ西海岸、ドイツ、日本（東京）、ブラジルに続き、本作の5つ目のマップはなんと、インドだ！ このマップではインドの多様な文化や特色を反映した3つのエリ…",
-   "link": "https://jp.ign.com/crazy-taxi-world-tour/84596/",
-   "pubDate": "2026-11-13T18:00:37.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://sm.ign.com/ign_jp/screenshot/default/ctz_1j6y.jpg",
-   "source": "IGN Japan",
-   "sourceId": "ign-jp",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "クレイジータクシー:ワールドツアー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN Japan",
-     "sourceId": "ign-jp",
-     "link": "https://jp.ign.com/crazy-taxi-world-tour/84596/"
-    }
-   ]
-  },
-  {
-   "title": "Sturmjager ‘Co-Op’ trailer",
-   "summary": "Byteproduct has released a new trailer for science-fiction shoot ’em up Sturmjager introducing the game’s …",
-   "link": "https://www.gematsu.com/2026/11/sturmjager-co-op-trailer",
-   "pubDate": "2026-11-13T18:00:35.000Z",
-   "firstSeen": "2026-11-13T20:47:33.401Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Sturmjager-Co-Op-PV_11-13-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/sturmjager-co-op-trailer"
-    }
-   ]
-  },
-  {
-   "title": "Crazy Taxi: World Tour Final Map Revealed",
-   "summary": "The next map confirmed for Crazy Taxi: World Tour is India, boasting three different zones that celebrate the country’s many cultures and ha…",
-   "link": "https://www.ign.com/articles/crazy-taxi-world-tour-final-map-revealed",
-   "pubDate": "2026-11-13T18:00:00.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/10/crazy-taxi-india-map-revealed-1794350622082.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/crazy-taxi-world-tour-final-map-revealed"
-    }
-   ]
-  },
-  {
-   "title": "The Lenovo Legion Pro 7i Combines Gaming, Versatility, and Portability in One Premium Package",
-   "summary": "",
-   "link": "https://www.ign.com/articles/the-lenovo-legion-pro-7i-combines-gaming-versatility-and-portability-in-one-premium-package",
-   "pubDate": "2026-11-13T18:00:00.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/03/20261102-ign-legionpro7i-02-1793737576907.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/the-lenovo-legion-pro-7i-combines-gaming-versatility-and-portability-in-one-premium-package"
-    }
-   ]
-  },
-  {
-   "title": "I cannot stop everyone staring at me in GTA 5",
-   "summary": "They're looking right at me, aren't they?",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/i-cannot-stop-everyone-staring-at-me-in-gta-5/",
-   "pubDate": "2026-11-13T18:00:00.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/95kFyAv4vSZo6cqGwp4mNK-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/i-cannot-stop-everyone-staring-at-me-in-gta-5/"
-    }
-   ]
-  },
-  {
-   "title": "Marvel Confirms the Avengers Team Lineup That Anthony Mackie's Captain America Will Lead in Doomsday",
-   "summary": "Marvel has confirmed the lineup of heroes that Anthony Mackie's Captain America will lead into battle when Avengers: Doomsday premieres next…",
-   "link": "https://www.ign.com/articles/marvel-confirms-the-avengers-team-lineup-that-anthony-mackies-captain-america-will-lead-in-doomsday",
-   "pubDate": "2026-11-13T17:51:14.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://assets-prd.ignimgs.com/2025/04/15/capthumb-1744733494446.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/marvel-confirms-the-avengers-team-lineup-that-anthony-mackies-captain-america-will-lead-in-doomsday"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo's On The Hunt For A Digital Archivist To Preserve Its Rich History",
-   "summary": "Keep the past present. With closing online storefronts, the move to digital media and the rise of streaming, there are few gaming industry t…",
-   "link": "https://www.nintendolife.com/news/2026/11/nintendos-on-the-hunt-for-a-digital-archivist-to-preserve-its-rich-history",
-   "pubDate": "2026-11-13T17:45:00.000Z",
-   "firstSeen": "2026-11-13T18:47:35.521Z",
-   "image": "https://images.nintendolife.com/7c6639207b0e3/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/nintendos-on-the-hunt-for-a-digital-archivist-to-preserve-its-rich-history"
-    }
-   ]
-  },
-  {
-   "title": "8BitDo Ultimate 3E wireless controller review",
-   "summary": "Is Xbox wireless connectivity and modularity really worth that price?",
-   "link": "https://www.pcgamer.com/hardware/controllers/8bitdo-ultimate-3e-review/",
-   "pubDate": "2026-11-13T17:20:13.000Z",
-   "firstSeen": "2026-11-13T17:47:38.282Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/HWw3vf4iqkz9VpWYQt7sA6-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "hardware",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/controllers/8bitdo-ultimate-3e-review/"
     }
    ]
   }
