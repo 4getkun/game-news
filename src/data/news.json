@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-02T16:47:50.156Z",
+ "generatedAt": "2026-12-02T17:48:01.125Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1381,
+  "exact": 1382,
   "syndicated": 65,
   "similar": 325,
   "syndicatedTotal": 459,
@@ -8350,6 +8350,23 @@
   {
    "date": "2026-12-11",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "NowLoadingが終わらない",
+   "title": "『NowLoadingが終わらない』12月11日発売決定、『利用規約に同意したい』作者の新作。今回はゲームを始めるため“ローディング”を攻略",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tR08wcmZDa0loaFU2cDNhS29CRVN2X1h2ZkxBUFExMWxnMlBIaVctVXBHU3NveTM3d0xWVFpvR3h4ajdhMURPMmlyTUlvc2RWeTZzVGh6Yw?oc=5",
+   "source": "ファミ通",
+   "sources": 1,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-11",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "利用規約に同意したい",
@@ -10010,23 +10027,6 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
-   "work": "Estella",
-   "title": "八角形のレーンを駆け巡る3D音楽リズムゲーム「Estella」が2027年1月29日にアーリーアクセス開始松竹ゲームズの新作。かめりあ氏やモリモリあつし氏の楽曲収録",
-   "link": "https://game.watch.impress.co.jp/docs/news/2157151.html",
-   "source": "GAME Watch",
-   "sources": 4,
-   "categories": [
-    "release",
-    "new"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-29",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
    "work": "まのさば",
    "title": "『まのさば』開発元最新作―裏アカ迷宮ノベルRPG『配信少女ノ裏垢迷宮』2027年1月29日リリース！最新スクリーンショットも公開",
    "link": "http://www.gamespark.jp/article/2026/11/27/175393.html",
@@ -10090,6 +10090,24 @@
     "new",
     "release",
     "trailer"
+   ],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-29",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "Estella",
+   "title": "最大32人対戦対応・新鋭リズムゲーム『Estella』来年1月29日にSteam早期アクセス配信へ。かめりあ氏、モリモリあつし氏など楽曲提供、ストーリーもたっぷり",
+   "link": "https://automaton-media.com/articles/newsjp/20261117-479608/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [
+    "release"
    ],
    "platforms": [
     "pc"
@@ -11492,8 +11510,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1191,
-   "accepted": 1167
+   "archived": 1192,
+   "accepted": 1168
   },
   {
    "id": "inside-games",
@@ -11547,8 +11565,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 610,
-   "accepted": 463
+   "archived": 611,
+   "accepted": 464
   },
   {
    "id": "gnews-dengeki",
@@ -11558,8 +11576,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 557,
-   "accepted": 331
+   "archived": 560,
+   "accepted": 333
   },
   {
    "id": "gnews-newgame",
@@ -11569,8 +11587,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 662,
-   "accepted": 619
+   "archived": 666,
+   "accepted": 622
   },
   {
    "id": "gnews-switch2",
@@ -11579,9 +11597,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 100,
-   "archived": 1382,
-   "accepted": 1181
+   "fetched": 0,
+   "archived": 1377,
+   "accepted": 1176
   },
   {
    "id": "gnews-ps5",
@@ -11590,9 +11608,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 94,
-   "archived": 763,
-   "accepted": 691
+   "fetched": 97,
+   "archived": 764,
+   "accepted": 692
   },
   {
    "id": "gnews-update",
@@ -11613,7 +11631,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26888,
+   "archived": 26873,
    "accepted": 398
   },
   {
@@ -11624,8 +11642,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 318,
-   "accepted": 318
+   "archived": 307,
+   "accepted": 307
   },
   {
    "id": "ign",
@@ -11635,8 +11653,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1341,
-   "accepted": 1341
+   "archived": 1339,
+   "accepted": 1339
   },
   {
    "id": "eurogamer",
@@ -11646,8 +11664,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 332,
-   "accepted": 332
+   "archived": 333,
+   "accepted": 333
   },
   {
    "id": "gamespot",
@@ -11657,8 +11675,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 282,
-   "accepted": 282
+   "archived": 281,
+   "accepted": 281
   },
   {
    "id": "nintendolife",
@@ -11668,8 +11686,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 364,
-   "accepted": 364
+   "archived": 363,
+   "accepted": 363
   },
   {
    "id": "pcgamer",
@@ -11684,6 +11702,203 @@
   }
  ],
  "items": [
+  {
+   "title": "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
+   "summary": "Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption…",
+   "link": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse",
+   "pubDate": "2026-12-02T17:32:20.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": "https://assetsio.gnwcdn.com/sam-houser-rockstar-absurd-ventures.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse"
+    }
+   ]
+  },
+  {
+   "title": "If you can read this text, you aren’t an AI",
+   "summary": "A team has developed a font that makes it harder for AI to scrape your text.",
+   "link": "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/",
+   "pubDate": "2026-12-02T17:22:11.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/Mowyvm8YPFjFY4wrX9G62U-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/if-you-can-read-this-text-you-arent-an-ai/"
+    }
+   ]
+  },
+  {
+   "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+   "summary": "The dhampir ain't dead yet.",
+   "link": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
+   "pubDate": "2026-12-02T17:15:16.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/9myP8AsVi8BsvzaJUUNaH4-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/"
+    }
+   ]
+  },
+  {
+   "title": "Bear Pirate Viking Queen: A Modern Classic Graphic Novel Returns",
+   "summary": "The cult-favorite graphic novel Bear Pirate Viking Queen is being reprinted at Clover Press, and IGN has an exclusive preview of this stunni…",
+   "link": "https://www.ign.com/articles/bear-pirate-viking-queen-exclusive-preview-clover-press",
+   "pubDate": "2026-12-02T17:00:00.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/mixcollage-01-dec-2026-04-59-pm-8997-1796162354685.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/bear-pirate-viking-queen-exclusive-preview-clover-press"
+    }
+   ]
+  },
+  {
+   "title": "Maximum X-Men #1 Review: The X-Men's Woes Continue",
+   "summary": "Despite the talented creative team and the intriguing cast of mutant heroes, Maximum X-Men #1 delivers a largely underwhelming start to the…",
+   "link": "https://www.ign.com/articles/maximum-x-men-1-review-marvel-comics",
+   "pubDate": "2026-12-02T16:58:48.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/maximum-x-men-review-blogroll-1796153614956.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/maximum-x-men-1-review-marvel-comics"
+    }
+   ]
+  },
+  {
+   "title": "EA Motive開発の新作『Marvel's Iron Man』日本時間12月4日午前1時に公式トレイラー公開",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/03/175608.html",
+   "pubDate": "2026-12-02T16:51:33.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Marvel's Iron Man"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/03/175608.html"
+    }
+   ]
+  },
+  {
+   "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+   "summary": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week.",
+   "link": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
+   "pubDate": "2026-12-02T16:49:00.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 6,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image"
+    }
+   ]
+  },
   {
    "title": "『アイアンマン』新作ゲーム、突然の続報。予告映像が12月4日に公開",
    "summary": "",
@@ -14696,7 +14911,7 @@
    "firstSeen": "2026-12-02T12:47:36.744Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -14717,9 +14932,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYVW1uTHI0allkMVR6Tk5COXU0Yy1ueGcyZXoxVkZyWldKY0NzUkFnOUY5OHpDR3hhNFZkRTlyTTNRLVhYeDI1NzhJTjNmYUpiZkxqeWFGRERVZw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -20241,7 +20456,7 @@
    "firstSeen": "2026-12-02T04:47:38.306Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -20260,9 +20475,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YSDQ0bXc3T3ZMbVlPaUpZS3doaWtUbVhtcElfWmFmRlpaNGVkLWJ3NEFrWkdqd20xSnRnMmdscnZ3RXl6cHBKYnZ2WEJuTEx1UllsQVpkNEQyQQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -22018,9 +22233,9 @@
     },
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Eb28wV2xsbml5enNnR1NqM0EwOGM1d0VtNTNlMXFUY1FVLUpjU2cybG9fUTV5X0hsTHo3dzBDTnlXQTV0U1pHaUV6VU5ab1BvM0IxYnI3UQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -31284,6 +31499,39 @@
    ]
   },
   {
+   "title": "『NowLoadingが終わらない』12月11日発売決定、『利用規約に同意したい』作者の新作。今回はゲームを始めるため“ローディング”を攻略",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tR08wcmZDa0loaFU2cDNhS29CRVN2X1h2ZkxBUFExMWxnMlBIaVctVXBHU3NveTM3d0xWVFpvR3h4ajdhMURPMmlyTUlvc2RWeTZzVGh6Yw?oc=5",
+   "pubDate": "2026-12-01T11:23:00.000Z",
+   "firstSeen": "2026-12-02T17:47:40.118Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NowLoadingが終わらない",
+    "利用規約に同意したい"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tR08wcmZDa0loaFU2cDNhS29CRVN2X1h2ZkxBUFExMWxnMlBIaVctVXBHU3NveTM3d0xWVFpvR3h4ajdhMURPMmlyTUlvc2RWeTZzVGh6Yw?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
    "title": "体験版“非常に好評”のローグライトピンボールアクション『PinKeep』日本語対応発表！台に見立てた領地を巧みなボール捌きで強固な砦に",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/12/01/175531.html",
@@ -32468,7 +32716,7 @@
    "firstSeen": "2026-12-01T18:47:34.329Z",
    "image": null,
    "source": "Sortir à Paris",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-newgame",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -32486,9 +32734,9 @@
    "sources": [
     {
      "name": "Sortir à Paris",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSDN3Y3JRbklyTlZfakNocmRlSkVaT3dJeXZhY2FtdFVtNjZOZnc0X1lMRVFSV0E4a2NSQ2xFLWcwNUlfSWR0SmpYUktkY0t5b3ZRaDBhVHBubWd2YXNwWk45elNkbzBObm15UzlvU2ZYVFVxc180ZDZMM3N6ektwZ2VGcHBFUUwydmxUZ2daNzZUNnlNc29RNTJDeDBhYlByNDNaZ0NwZVdiSFlQZ2tncmFZSUJfZk93OU83ZFFlbUZpa3Q0UVh0N1UzUXJJQWx3OXM0UDJoLVYyTm8yTEowNzJrdWh4N0FreWIzRTBCS3YzQkU?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -47864,7 +48112,7 @@
    "firstSeen": "2026-11-30T08:47:46.561Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -47883,9 +48131,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zZW1zMmNqV2s1dVFkdHVNR2I2Z2xQQVJEXzZYWnlGWUItM3A3aEpsWU5nVTNGenFPUVJGQjY3ZURlRHlOUi1md0J1UjB5Y19UdUFQN2cyNA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -189222,274 +189470,6 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/kikakuthetower/261117g"
-    }
-   ]
-  },
-  {
-   "title": "「戦わないMMO」はなぜ生まれたのか？→開発者「世の中の孤独を少しでも減らしたい」新作癒し系インディーMMO『クロスランド せいれいたちとつむぐせかい』はプレイヤーの“友達づくり”を全力で応援するゲームだった！？",
-   "summary": "戦闘も競争もない世界でプレイヤーの「出会い」と「繋がり」を促すよう入念に設計。\"友達づくり\"を全力で応援するゲームだった！？(PR)",
-   "link": "https://news.denfaminicogamer.jp/interview/261117c",
-   "pubDate": "2026-11-17T03:00:54.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/image7-9-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "new",
-    "indie",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "クロスランド せいれいたちとつむぐせかい"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/interview/261117c"
-    }
-   ]
-  },
-  {
-   "title": "“数万人規模”の軍勢を率いて不死の軍団と戦うゲーム『ヒア・カムズ・ザ・ホード』がSteamにて正式リリース。画面いっぱいの大軍勢がぶつかり合うさまは圧巻",
-   "summary": "呼び出した兵士たちは自動で敵と戦い、数百にもおよぶアップグレードで強化も可能。画面いっぱいの大軍勢がぶつかり合うさまは圧巻の一言",
-   "link": "https://news.denfaminicogamer.jp/news/261117z",
-   "pubDate": "2026-11-17T03:00:12.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/S_02-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "ヒア・カムズ・ザ・ホード"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261117z"
-    }
-   ]
-  },
-  {
-   "title": "八角形のレーンを駆け巡る3D音楽リズムゲーム「Estella」が2027年1月29日にアーリーアクセス開始松竹ゲームズの新作。かめりあ氏やモリモリあつし氏の楽曲収録",
-   "summary": "松竹ゲームズは、PC用リズムゲーム「Estella（エステラ）」のアーリーアクセスを2027年1月29日に配信開始する。価格は1,500円。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2157151.html",
-   "pubDate": "2026-11-17T03:00:04.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/KV_ReleaseDate_1200_675_JP-1024x576.png",
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "release",
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Estella"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2157151.html"
-    },
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261117s"
-    },
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000645.000053064.html"
-    }
-   ]
-  },
-  {
-   "title": "焚き火を囲んで誰かと合奏したら、世界に光が溢れた。買い切りで始められる、優しく自由なコージーMMO『クロスランド』【プレイレポ】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/17/174954.html",
-   "pubDate": "2026-11-17T03:00:03.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "クロスランド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/17/174954.html"
-    }
-   ]
-  },
-  {
-   "title": "美脚が極まる『鳴潮』カンタレラ！新衣装が可愛い『原神』やにじさんじまで、美麗レイヤーをピックアップ【写真50枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/17/191085.html",
-   "pubDate": "2026-11-17T03:00:03.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "鳴潮",
-    "原神"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/17/191085.html"
-    }
-   ]
-  },
-  {
-   "title": "Switch 2で遊べる新作コージーMMO『クロスランド』が11/17発売【電撃インディー#1547】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HOWNtYVZ2MlN6MEpBMERhOWZBZ2ZGd082eGNPNHNjdmRaWWRrY2dNcVgtQk9ZV0hrM0Y1S04yX3FqVHlQeTRKRHdMNjdPVVlHQ1VlT09YcDVRUQ?oc=5",
-   "pubDate": "2026-11-17T03:00:00.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "クロスランド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HOWNtYVZ2MlN6MEpBMERhOWZBZ2ZGd082eGNPNHNjdmRaWWRrY2dNcVgtQk9ZV0hrM0Y1S04yX3FqVHlQeTRKRHdMNjdPVVlHQ1VlT09YcDVRUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "タクティカルSRPG「マーセナリーズグレイス」PS5版を11月25日(水)に3,850円(税込)で発売",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42bjFRbU5QbVE0dnpueU5ha2hCeXJSV3U4X1ZpSVVHdGNaWDlvUkNNelVlQzZqU3ZMRXdqQURMRElYZzZRNnJyWXhySjIyUTYxa29PWjJTaGxlYlNkMHpJYjRvNA?oc=5",
-   "pubDate": "2026-11-17T03:00:00.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": null,
-   "source": "Excite エキサイト",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "マーセナリーズグレイス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42bjFRbU5QbVE0dnpueU5ha2hCeXJSV3U4X1ZpSVVHdGNaWDlvUkNNelVlQzZqU3ZMRXdqQURMRElYZzZRNnJyWXhySjIyUTYxa29PWjJTaGxlYlNkMHpJYjRvNA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    },
-    {
-     "name": "アットプレス",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zQllxeDRySWFXQ01tdGFXN2dfZERMV2RsS3RsVlA4TmRZcVNGS29RcTJsQXdQZmZHVDVIUjdtT0ZjZjhFWUUtMzBBbXVZQQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    },
-    {
-     "name": "2026年11月17日掲載（ライブドアニュース）",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EVnhaNUN2Q1p5bmpBN0p6dW1FZEhET0tOaDJwc2V3YzBlVWZpMUZPVndVNkg1TG04LTJaUGdCTThrdHFrYUNtRjk1T0NPSlRCTkViVVVQekZKR3Y0WHRXbjNR?oc=5",
-     "via": "Googleニュース「PS5 発売」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「鉄拳8」，カンガルーの親子「ロジャーJr.」の一般アクセスを開始。NIKEとのコラボアイテムも登場",
-   "summary": "バンダイナムコエンターテインメントは，「鉄拳8」の追加プレイアブルキャラクター「ロジャーJr.」の一般アクセスを開始した。新たな構えや投げ技を習得したカンガルーの親子で，初心者にも扱いやすいキャラクターとなっている。あわせて，NIKEとのコラボアイテムや「範馬勇次郎」の最新情報も…",
-   "link": "https://www.4gamer.net/games/657/G065722/20261117005/",
-   "pubDate": "2026-11-17T02:49:26.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/657/G065722/20261117005/"
     }
    ]
   }
