@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-02T11:48:16.218Z",
+ "generatedAt": "2026-12-02T12:47:57.822Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1369,
+  "exact": 1372,
   "syndicated": 65,
   "similar": 324,
-  "syndicatedTotal": 457,
+  "syndicatedTotal": 458,
   "syndicatedLeft": 32
  },
  "calendar": [
@@ -7288,7 +7288,7 @@
    "title": "ゲームフリークの新作スマホゲーム「雨のちハレ女」，リリース日が12月17日に決定。12月5日の公式生放送でプレイ映像を初公開",
    "link": "https://www.4gamer.net/games/042/G104241/20261202039/",
    "source": "4Gamer.net（スマホ）",
-   "sources": 2,
+   "sources": 3,
    "categories": [
     "new",
     "trailer",
@@ -7312,6 +7312,22 @@
    "categories": [
     "release",
     "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-05",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "リネージュ クラシック",
+   "title": "MMORPG「リネージュ クラシック」，12月5日の正式サービス開始に先駆けてプレオープン。記念キャンペーンも実施",
+   "link": "https://www.4gamer.net/games/579/G057943/20261202055/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -8153,6 +8169,24 @@
   {
    "date": "2026-12-10",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "コメンテーター",
+   "title": "世論操作系報道ノベル『コメンテーター』12月10日配信決定＆予約10%オフセール開始！特別番組「G-MODE NEXT PREVIEW」第2回にて全7作品を発表",
+   "link": "http://www.gamespark.jp/article/2026/12/02/175597.html",
+   "source": "Game*Spark",
+   "sources": 1,
+   "categories": [
+    "release",
+    "review",
+    "sale"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -8701,6 +8735,20 @@
    "platforms": [
     "mobile"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-16",
+   "precision": "day",
+   "verb": "update",
+   "label": "アップデート",
+   "work": "ポケポケ",
+   "title": "『ポケポケ』新パック「銀海の伝説」12月16日実装！主役はルギア、専用サポートカードや「メガスターミーex」など収録",
+   "link": "https://www.inside-games.jp/article/2026/12/02/191979.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -11405,8 +11453,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 910,
-   "accepted": 885
+   "archived": 908,
+   "accepted": 882
   },
   {
    "id": "4gamer-sp",
@@ -11427,8 +11475,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 515,
-   "accepted": 509
+   "archived": 514,
+   "accepted": 508
   },
   {
    "id": "denfaminico",
@@ -11438,7 +11486,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1165,
+   "archived": 1166,
    "accepted": 1025
   },
   {
@@ -11449,8 +11497,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 580,
-   "accepted": 548
+   "archived": 579,
+   "accepted": 547
   },
   {
    "id": "gamespark",
@@ -11460,8 +11508,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1191,
-   "accepted": 1167
+   "archived": 1192,
+   "accepted": 1168
   },
   {
    "id": "inside-games",
@@ -11515,8 +11563,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 607,
-   "accepted": 460
+   "archived": 609,
+   "accepted": 462
   },
   {
    "id": "gnews-dengeki",
@@ -11526,7 +11574,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 554,
+   "archived": 553,
    "accepted": 329
   },
   {
@@ -11537,8 +11585,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 657,
-   "accepted": 613
+   "archived": 658,
+   "accepted": 614
   },
   {
    "id": "gnews-switch2",
@@ -11548,7 +11596,7 @@
    "ok": true,
    "error": null,
    "fetched": 92,
-   "archived": 1373,
+   "archived": 1374,
    "accepted": 1173
   },
   {
@@ -11558,7 +11606,7 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 94,
+   "fetched": 100,
    "archived": 765,
    "accepted": 692
   },
@@ -11581,7 +11629,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26799,
+   "archived": 26809,
    "accepted": 394
   },
   {
@@ -11592,8 +11640,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 312,
-   "accepted": 312
+   "archived": 317,
+   "accepted": 317
   },
   {
    "id": "ign",
@@ -11603,8 +11651,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1342,
-   "accepted": 1342
+   "archived": 1341,
+   "accepted": 1341
   },
   {
    "id": "eurogamer",
@@ -11614,8 +11662,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 331,
-   "accepted": 331
+   "archived": 330,
+   "accepted": 330
   },
   {
    "id": "gamespot",
@@ -11647,11 +11695,464 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 597,
-   "accepted": 597
+   "archived": 598,
+   "accepted": 598
   }
  ],
  "items": [
+  {
+   "title": "「うちのチームは大惨事」Steam Nextフェス中止にインディー開発者から悲鳴―ユーザーからは「粗製乱造を減らせるなら歓迎」との声も",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/02/175598.html",
+   "pubDate": "2026-12-02T12:45:02.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "indie",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/02/175598.html"
+    }
+   ]
+  },
+  {
+   "title": "世論操作系報道ノベル『コメンテーター』12月10日配信決定＆予約10%オフセール開始！特別番組「G-MODE NEXT PREVIEW」第2回にて全7作品を発表",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/02/175597.html",
+   "pubDate": "2026-12-02T12:30:03.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release",
+    "review",
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 10,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "コメンテーター"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/02/175597.html"
+    }
+   ]
+  },
+  {
+   "title": "武装ブルドーザーに乗り込んで街を破壊し尽くせ！ 見下ろし型ローグライトACT「KILLDOZER SIMULATOR」，配信開始",
+   "summary": "wildgooseは本日（2026年12月2日），新作タイトル「KILLDOZERSIMULATOR」をSteamでリリースした。本作は，さまざまなパーツでカスタマイズしたブルドーザーに乗り込み，恨みリストに載った建築物を破壊して回る見下ろし視点型のローグライトアクションゲームだ…",
+   "link": "https://www.4gamer.net/games/063/G106327/20261202058/",
+   "pubDate": "2026-12-02T12:27:59.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/063/G106327/20261202058/"
+    }
+   ]
+  },
+  {
+   "title": "『ポケポケ』新パック「銀海の伝説」12月16日実装！主役はルギア、専用サポートカードや「メガスターミーex」など収録",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/02/191979.html",
+   "pubDate": "2026-12-02T12:25:58.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ポケポケ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/02/191979.html"
+    }
+   ]
+  },
+  {
+   "title": "全世界累計プレイヤー数600万人突破！サバクラRPG『Enshrouded~霧の王国~』2027年ロードマップ公開―無料のクリエイティブモード＆マウント実装やXBOX版発売へ",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/02/175596.html",
+   "pubDate": "2026-12-02T12:15:03.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [
+    "xbox"
+   ],
+   "works": [
+    "Enshrouded~霧の王国~"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/02/175596.html"
+    }
+   ]
+  },
+  {
+   "title": "MMORPG「リネージュ クラシック」，12月5日の正式サービス開始に先駆けてプレオープン。記念キャンペーンも実施",
+   "summary": "NCは本日（2026年12月2日），MMORPG「リネージュクラシック」のプレオープンを開始した。正式サービスは12月5日のメンテナンス後にスタートする。本作は，「リネージュ」のサービスが開始された2000年代初期の体験を再現するというコンセプトのもと開発されたタイトルだ。",
+   "link": "https://www.4gamer.net/games/579/G057943/20261202055/",
+   "pubDate": "2026-12-02T12:13:16.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リネージュ クラシック"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/579/G057943/20261202055/"
+    }
+   ]
+  },
+  {
+   "title": "Apple Studio Display XDR monitor review",
+   "summary": "Apple’s most expensive screen has everything you need... as long as you’re using a Mac.",
+   "link": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/",
+   "pubDate": "2026-12-02T12:08:46.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/UYGiB9sZFmJXR2uDzaNEFJ-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/gaming-monitors/apple-studio-display-xdr-review/"
+    }
+   ]
+  },
+  {
+   "title": "2000年から続く老舗の無料ゲーム投稿サイト「ふりーむ！」が運営を引き継ぐ企業を募集。利用者の急増で，現体制では対応しきれない状態に",
+   "summary": "ふりーむは2026年12月2日，同社が運営する老舗の無料ゲーム投稿サイト「ふりーむ！」について，運営を引き継ぐ企業を募集すると公式Xアカウントで告知した。",
+   "link": "https://www.4gamer.net/games/034/G003460/20261202053/",
+   "pubDate": "2026-12-02T12:02:41.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/034/G003460/20261202053/"
+    }
+   ]
+  },
+  {
+   "title": "「ホロライブ」の白上フブキさんと兎田ぺこらさんが『フォートナイト』とコラボか。両名がXでシルエット画像を投稿",
+   "summary": "12月2日、ホロライブ所属のVTuber白上フブキさんと兎田ぺこらさんが、自身のXにて、『フォートナイト』とのコラボを思わせるような投稿をした。 両名ともに、コラボについてまだ明言はしていないが、ポストにはしっかりと「#Fortnite」「#PR」のハッシュタグが添えられている。…",
+   "link": "https://news.denfaminicogamer.jp/news/2612022o",
+   "pubDate": "2026-12-02T12:01:09.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HYhBxBVbwAAvLk9-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "フォートナイト"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612022o"
+    }
+   ]
+  },
+  {
+   "title": "『ARC Raiders』“PvE常設化”発表にプレイヤー間で議論巻き起こる―「友達と平和に遊びたい」「本作ならではの面白さが失われる」",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/02/175595.html",
+   "pubDate": "2026-12-02T12:00:03.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ARC Raiders"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/02/175595.html"
+    }
+   ]
+  },
+  {
+   "title": "セブン‐イレブン×「ちいかわ」コラボが開催！草むしり検定お祝いラーメン、三ツ星オムライスなど作中イメージのフード・グッズを多数展開",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/02/191978.html",
+   "pubDate": "2026-12-02T12:00:03.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/02/191978.html"
+    }
+   ]
+  },
+  {
+   "title": "発売1週間前「レイトン教授と蒸気の新世界」Switch 2版が14％オフ！ 再起動する英国紳士のナゾ解きアドベンチャー",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtdE9EVDZYZTZNUkVqeWNtbWFBSGZVUkhxQTV1VE9xa1A5WUdhSGxMNDdwMXZvdmc2TThvM0JlczF5WkxUVlI2QzJveVJlanZ3YVlnMg?oc=5",
+   "pubDate": "2026-12-02T12:00:00.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "ASCII.jp",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 14,
+    "free": false
+   },
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ASCII.jp",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtdE9EVDZYZTZNUkVqeWNtbWFBSGZVUkhxQTV1VE9xa1A5WUdhSGxMNDdwMXZvdmc2TThvM0JlczF5WkxUVlI2QzJveVJlanZ3YVlnMg?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "新作ゲーム『Holy_Denpa_Girl.cult』の発表と、なぜコミュニティを描くのか。｜nyalra",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5bkRqWXhCTTJ2MnJESnRVM2N5dUVhcnpHY1dpc3UtZm9VMTJBUVZVaFBidmdFb1BqQ2lB?oc=5",
+   "pubDate": "2026-12-02T11:57:09.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "Howl.Link",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Holy_Denpa_Girl.cult"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5bkRqWXhCTTJ2MnJESnRVM2N5dUVhcnpHY1dpc3UtZm9VMTJBUVZVaFBidmdFb1BqQ2lB?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "Dressmaker is getting a huge update this week—it's so good that it makes me want to finish the game",
+   "summary": "That's my weekend plans sorted.",
+   "link": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/",
+   "pubDate": "2026-12-02T11:54:43.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/mprrQPBVffiHwrRQFfBXie-1920-80.png",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/sim/dressmaker-is-getting-a-huge-update-this-week-its-so-good-that-it-makes-me-want-to-finish-the-game/"
+    }
+   ]
+  },
+  {
+   "title": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
+   "summary": "It's been 84 years... After literal years at this point, Panzer Dragoon Zwei: Remake has finally received a release date, and it'll be takin…",
+   "link": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
+   "pubDate": "2026-12-02T11:45:00.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://images.nintendolife.com/55f94be027629/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2"
+    }
+   ]
+  },
   {
    "title": "チェスAIに時計を見せたら、「残り時間に焦ってミスする傾向」まで学習した。強さよりも“人間くささ”を追究するAI研究",
    "summary": "残り時間の情報を与えられたAIは、人間と同じように、時間に追われるとミスが増えるという。",
@@ -11793,6 +12294,41 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/02/175593.html"
+    }
+   ]
+  },
+  {
+   "title": "最大4人で遊べる協力型ADV『Hela：ちいさなねずみと魔法の森』発売＆ダウンロード版セールで15％オフ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYVW1uTHI0allkMVR6Tk5COXU0Yy1ueGcyZXoxVkZyWldKY0NzUkFnOUY5OHpDR3hhNFZkRTlyTTNRLVhYeDI1NzhJTjNmYUpiZkxqeWFGRERVZw?oc=5",
+   "pubDate": "2026-12-02T11:30:00.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 15,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "Hela:ちいさなねずみと魔法の森"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYVW1uTHI0allkMVR6Tk5COXU0Yy1ueGcyZXoxVkZyWldKY0NzUkFnOUY5OHpDR3hhNFZkRTlyTTNRLVhYeDI1NzhJTjNmYUpiZkxqeWFGRERVZw?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -12023,6 +12559,39 @@
    ]
   },
   {
+   "title": "Panzer Dragoon II Zwei: Remake launches January 21, 2027 for PS5, Xbox Series, Switch 2, and PC",
+   "summary": "Rail shooter remake Panzer Dragoon II Zwei: Remake will launch for PlayStation 5, Xbox Series, …",
+   "link": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc",
+   "pubDate": "2026-12-02T11:05:21.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Panzer-Dragoon-Zwei_12-02-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 27,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5",
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc"
+    }
+   ]
+  },
+  {
    "title": "世論操作系報道ノベルゲーム『コメンテーター』の配信日が12月10日に決定。Nintendo Switch版の予約が開始",
    "summary": "12月2日、株式会社ジー・モードは、第2回「G-MODE NEXT PREVIEW」にて、『コメンテーター』の配信日が12月10日に決定したことを発表した。 同作は、報道番組のコメンテーターとなってニュースにコメントし、その発言内容が世論に影響を与えていく、世論操作系報道ノベルゲ…",
    "link": "https://news.denfaminicogamer.jp/news/2612022j",
@@ -12126,10 +12695,11 @@
    "syndicated": false,
    "kind": "specialist",
    "lang": "en",
-   "score": 0,
+   "score": 2,
    "categories": [
     "review",
-    "media"
+    "media",
+    "new"
    ],
    "deal": null,
    "platforms": [],
@@ -12140,6 +12710,11 @@
      "name": "Eurogamer",
      "sourceId": "eurogamer",
      "link": "https://www.eurogamer.net/rayman-legends-retold-review"
+    },
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/rayman-legends-retold-review"
     }
    ]
   },
@@ -12688,6 +13263,69 @@
    ]
   },
   {
+   "title": "Console Archives Heavy Barrel launches December 3",
+   "summary": "Console Archives Heavy Barrel will launch for PlayStation 5 and Switch 2 on December 3 …",
+   "link": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3",
+   "pubDate": "2026-12-02T10:05:52.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Heavy-Barrel_12-02-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 11,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3"
+    }
+   ]
+  },
+  {
+   "title": "Mirth Island launches January 28, 2027",
+   "summary": "Cozy rhythm adventure game Mirth Island will launch for PlayStation 5, Xbox Series, PlayStation 4, …",
+   "link": "https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027",
+   "pubDate": "2026-12-02T10:00:37.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mirth-Island-Date_12-02-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 9,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "ps4",
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027"
+    }
+   ]
+  },
+  {
    "title": "『ヘビーバレル』が『コンソールアーカイブス』で12月3日に配信。6つの部品を集めて完成する究極の兵器「HEAVY BARREL」の破壊力を、その目で確かめよう",
    "summary": "どこでもセーブ＆ロードやボタン、画面のカスタマイズなどの機能も。Nintendo Switch 2とPS5で、価格は800円",
    "link": "https://news.denfaminicogamer.jp/news/261202x",
@@ -12986,6 +13624,12 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/042/G104241/20261202039/"
+    },
+    {
+     "name": "4Gamer.net",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pMWUzbkY5cHVPRXNOdjdxQjJ6a2xiZU9sc0o0NWtlRExvYmJoeFNXNDVpdUNpeUZaZVdSNXJjcjlFbFljY216ZW5xT1psUHNRV2pWa19xRUVubThpOGhrNXVaQQ?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -14304,6 +14948,34 @@
    ]
   },
   {
+   "title": "My Hero Ultra Rumble Mobile now available",
+   "summary": "My Hero Ultra Rumble Mobile, the mobile version of the free-to-play battle royale, is now …",
+   "link": "https://www.gematsu.com/2026/12/my-hero-ultra-rumble-mobile-now-available",
+   "pubDate": "2026-12-02T08:15:23.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MHA-Mobile_12-02-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/my-hero-ultra-rumble-mobile-now-available"
+    }
+   ]
+  },
+  {
    "title": "約20年前のロボットシューター『JUNKMETAL』風の個人制作MMOTPS『JUNKs』12月5日よりオープンベータが開始。誰でも無料で参加できる",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/12/02/175579.html",
@@ -14451,6 +15123,38 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/2612022g"
+    }
+   ]
+  },
+  {
+   "title": "Arcade Archives Tecmo Cup launches December 3",
+   "summary": "Arcade Archives 2 Tecmo Cup will launch for PlayStation 5, Xbox Series, and Switch 2, and …",
+   "link": "https://www.gematsu.com/2026/12/arcade-archives-tecmo-cup-launches-december-3",
+   "pubDate": "2026-12-02T08:05:52.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arcade-Archives-Tecmo-Cup_12-02-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 11,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5",
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/arcade-archives-tecmo-cup-launches-december-3"
     }
    ]
   },
@@ -14718,7 +15422,7 @@
    "link": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
    "pubDate": "2026-12-02T08:00:00.000Z",
    "firstSeen": "2026-12-02T08:47:39.890Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/glasses-blog-1796213831611.jpg",
    "source": "IGN",
    "sourceId": "ign",
    "syndicated": false,
@@ -15054,6 +15758,38 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/02/191955.html"
+    }
+   ]
+  },
+  {
+   "title": "ハンゲ『チョコットランド』新プロジェクトで復活へ。不正アクセスの影響で予定を前倒してサービス終了も、もう一度冒険ができる場所を作るべく始動",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVVdTUUJxcnJhYlNNUWNmbHJrV3Y0VnJjMEhPVTFTOTZqTzJqb1NYLUNFVlF5NFNrSVVHYlo3dEdBM1k4ZWxuWm5LdjNoa1I0bEg0Yk1Haw?oc=5",
+   "pubDate": "2026-12-02T07:12:00.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "trouble"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "チョコットランド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVVdTUUJxcnJhYlNNUWNmbHJrV3Y0VnJjMEhPVTFTOTZqTzJqb1NYLUNFVlF5NFNrSVVHYlo3dEdBM1k4ZWxuWm5LdjNoa1I0bEg0Yk1Haw?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -15817,6 +16553,13 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xM2lNT0x1UnlDV1lxbnlWT1BYZDVuN3U5WU1SdE1OOVNVWng5YTJqS3hSWTJqb3RrZ0lERUtkcTNodUpudHBpMWNnX0EtTWlZbExLOFJQZ205MVM1b3gzRNIBZkFVX3lxTFBuU3Q0bHNQQlVpN3B4RUhiWlBZNXFFUkdnWnNpUTA5eUkxZmliQ191N0ZkUWZfaVJKRnZ4b1NURnpHUHdvcGZEZlUySzB2ZVhTa3gzd2ZpaEhKWENVUG1OWFhnbGhJdw?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "リアルサウンド（Yahoo!ニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJWi1BNnloTWhQV05nRUZuMU11VkhXeVFjRTA1RVNSWWoweWNFYmNxT3ZLbEItd1BTVTBrb1FIY1cwUjRtdlRSeUU5dXhLRHNmZUNYSWg2d3pMQXZ4Y1NkTE9xOGp3UDBoaVlKdnlhZGg1aXEtR2M2NmY4dkNwaVE?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -23176,7 +23919,7 @@
    "firstSeen": "2026-12-01T14:47:34.792Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -23193,9 +23936,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxQ3dlSnc4QnNWWW51MGVFZmRjWEtCbmdPYkU3V0lhZm5hTzhfU0p0ekZPYWZkb1BxNzNxZ2pMdUlkNlEzSEtYWERjUzF6UXV5Q2ZlQmdJNA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     },
     {
      "name": "Nintendo DREAM WEB",
@@ -31019,6 +31762,37 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/01/175517.html"
+    }
+   ]
+  },
+  {
+   "title": "『夜勤病棟オンライン -New Operation-』レビュー＆序盤攻略。伝説の美少女ゲームがオンラインで登場！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jNDZ2dzRSMzdzbzk0cWEyb1RYdUxVUkZkWVN3cXNPbS05WnFnQVZKZ1A0elpzUkJ0Y2RGbW5OaGtuT0FTcXcyQ2xtelQ2TGEwc00wcW9CWVBzUQ?oc=5",
+   "pubDate": "2026-12-01T08:00:00.000Z",
+   "firstSeen": "2026-12-02T12:47:36.744Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "夜勤病棟オンライン -New Operation-"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jNDZ2dzRSMzdzbzk0cWEyb1RYdUxVUkZkWVN3cXNPbS05WnFnQVZKZ1A0elpzUkJ0Y2RGbW5OaGtuT0FTcXcyQ2xtelQ2TGEwc00wcW9CWVBzUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -188758,639 +189532,6 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/17/174945.html"
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】スポーティーな白水着を着こなす美ボディ！人気レイヤー・えい梨が魅せる『ブラウンダスト2』グランヒルトは太ももが眩しい【写真9枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/17/191072.html",
-   "pubDate": "2026-11-16T22:00:02.000Z",
-   "firstSeen": "2026-11-16T22:34:49.775Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ブラウンダスト2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/17/191072.html"
-    }
-   ]
-  },
-  {
-   "title": "The $1,099 ASUS TUF A16 RTX 5060 Gaming Laptop Is More Powerful Than the Steam Machine",
-   "summary": "Save $700 off for Black Friday.",
-   "link": "https://www.ign.com/articles/asus-tuf-a16-rtx-5060-gaming-laptop-deal-november-2026",
-   "pubDate": "2026-11-16T22:00:00.000Z",
-   "firstSeen": "2026-11-16T22:34:49.775Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/asustufa16-1794863771485.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/asus-tuf-a16-rtx-5060-gaming-laptop-deal-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "Robert Pattinson Was Watching Robert Eggers' New Movie When His James Bond Casting Broke",
-   "summary": "Werwulf director Robert Eggers revealed to IGN that Robert Pattinson was watching his upcoming horror movie when the news of his casting as…",
-   "link": "https://www.ign.com/articles/robert-pattinson-was-watching-werwulf-movie-when-his-james-bond-casting-broke",
-   "pubDate": "2026-11-16T21:59:42.000Z",
-   "firstSeen": "2026-11-16T22:34:49.775Z",
-   "image": "https://assets-prd.ignimgs.com/2026/10/30/the-batman-bruce-wayne-1793381868012.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new",
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/robert-pattinson-was-watching-werwulf-movie-when-his-james-bond-casting-broke"
-    }
-   ]
-  },
-  {
-   "title": "Amazon Is Discounting The Legend of Zelda: Ocarina of Time T-shirts for Black Friday",
-   "summary": "",
-   "link": "https://www.ign.com/articles/amazon-is-discounting-the-legend-of-zelda-ocarina-of-time-t-shirts-for-black-friday-2026",
-   "pubDate": "2026-11-16T21:54:39.000Z",
-   "firstSeen": "2026-11-16T22:34:49.775Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/ocarina-of-time-1-1794865712340.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/amazon-is-discounting-the-legend-of-zelda-ocarina-of-time-t-shirts-for-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "Blizzard Tries 2 World of Warcraft Dungeon Fixes Over the Weekend to Stop Boosting Services",
-   "summary": "World of Warcraft Forever has now been out for a couple of weeks, and it's had a remarkably smooth launch. But now that players are starting…",
-   "link": "https://www.ign.com/articles/blizzard-tries-two-world-of-warcraft-dungeon-fixes-over-the-weekend-to-stop-boosting-services",
-   "pubDate": "2026-11-16T21:43:39.000Z",
-   "firstSeen": "2026-11-16T22:34:49.775Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/04/wow-forever-blogroll-1793833617221.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/blizzard-tries-two-world-of-warcraft-dungeon-fixes-over-the-weekend-to-stop-boosting-services"
-    }
-   ]
-  },
-  {
-   "title": "『Fallout』ファンメイド実写短編「Fallout: Breaking」公開！Twigの新たな旅が描かれる",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/17/174944.html",
-   "pubDate": "2026-11-16T21:30:03.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Fallout"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/17/174944.html"
-    }
-   ]
-  },
-  {
-   "title": "Austin Creed Goes Viral After Pulling Off Explosive Real-Life Shoryuken in AEW Full Gear Match",
-   "summary": "Pro wrestler Austin Creed went viral over the weekend for pulling off an iconic fighting game move in real life, hitting his opponent with a…",
-   "link": "https://www.ign.com/articles/austin-creed-goes-viral-after-pulling-off-explosive-real-life-shoryuken-in-aew-full-gear-match",
-   "pubDate": "2026-11-16T21:16:06.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/austin-creed-aew-shoryuken-1794862045358.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/austin-creed-goes-viral-after-pulling-off-explosive-real-life-shoryuken-in-aew-full-gear-match"
-    }
-   ]
-  },
-  {
-   "title": "Alienware's 39\" 5K Monitor With RGB Stripe Tandem OLED Technology Hits a New Price Low for Black Friday",
-   "summary": "A monitor that excels at both gaming and workstation productivity.",
-   "link": "https://www.ign.com/articles/alienware-aw3926qw-39-5k-oled-gaming-monitor-deal-november-2026",
-   "pubDate": "2026-11-16T21:15:00.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/alienwareaw3926qw-1794862062455.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/alienware-aw3926qw-39-5k-oled-gaming-monitor-deal-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia Reportedly Uninterested in Bringing Jensen Huang Back as CEO",
-   "summary": "Nvidia is reportedly not entertaining the idea of bringing Jensen Huang back as CEO following rumors that his allies had established a \"war…",
-   "link": "https://www.ign.com/articles/nvidia-reportedly-uninterested-in-bringing-jensen-huang-back-as-ceo",
-   "pubDate": "2026-11-16T21:14:30.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/jensen-huang-ceo-1794862696646.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/nvidia-reportedly-uninterested-in-bringing-jensen-huang-back-as-ceo"
-    }
-   ]
-  },
-  {
-   "title": "Trump supports Jensen Huang's return as Nvidia CEO, but it doesn't sound like the board is interested",
-   "summary": "The US president doesn't seem too concerned about the potential risks to US national security: \"I think he learned a big lesson, I guess.\"",
-   "link": "https://www.pcgamer.com/software/ai/trump-supports-jensen-huangs-return-as-nvidia-ceo-but-it-doesnt-sound-like-the-board-is-interested/",
-   "pubDate": "2026-11-16T21:13:07.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/AVosit5WF73S3mLAR7exK3-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/software/ai/trump-supports-jensen-huangs-return-as-nvidia-ceo-but-it-doesnt-sound-like-the-board-is-interested/"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』2022年の映像リーカーが有罪を認める。「女性キャラを操作可能」などの情報含む長尺ゲーム映像の流出事件",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/17/174943.html",
-   "pubDate": "2026-11-16T21:00:03.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/17/174943.html"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/17/191100.html"
-    }
-   ]
-  },
-  {
-   "title": "Kindleで『フルメタ コミックミッション』『猟界のゼーレン』が全巻99円均一で買える！ 『ブラックジャックによろしく』完全版は各11円の大特価【漫画セール情報】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xTWl4aHN4NnlZdlI2R0h4bkRYR3pSNzlackZQdV9QZGxhbkJrOXNtcGtEMFdOSXBSbnVic3ExM25VT0U5YkVHai1iUDdleTY0Q1Z5TWU4Zw?oc=5",
-   "pubDate": "2026-11-16T21:00:00.000Z",
-   "firstSeen": "2026-11-17T03:48:45.486Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "フルメタ コミックミッション",
-    "猟界のゼーレン",
-    "ブラックジャックによろしく"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xTWl4aHN4NnlZdlI2R0h4bkRYR3pSNzlackZQdV9QZGxhbkJrOXNtcGtEMFdOSXBSbnVic3ExM25VT0U5YkVHai1iUDdleTY0Q1Z5TWU4Zw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 online rumors: When might the inevitable multiplayer launch happen?",
-   "summary": "Despite no official word on the subject, we aren't buying that there's no GTA 6 online.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online-multiplayer/",
-   "pubDate": "2026-11-16T20:57:03.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/9SieU3JpSSPX34eMduXqsW-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online-multiplayer/"
-    }
-   ]
-  },
-  {
-   "title": "The Best Black Friday Deals on 4K UHD and Blu-ray Movies Are Already Live",
-   "summary": "Tons of movies are already on sale for Black Friday. If you want to stock up your 4K Blu-ray movie collection, now is the best time of the y…",
-   "link": "https://www.ign.com/articles/black-friday-deals-on-4k-uhd-and-blu-rays-2026",
-   "pubDate": "2026-11-16T20:45:27.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/untitled-design-1-1794860016192.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/black-friday-deals-on-4k-uhd-and-blu-rays-2026"
-    }
-   ]
-  },
-  {
-   "title": "Why Robert Pattinson Likely Can’t Play Batman and James Bond Together",
-   "summary": "Robert Pattinson taking on the James Bond role probably means that The Batman: Part II is his final outing as the Dark Knight. Here's why Pa…",
-   "link": "https://www.ign.com/articles/robert-pattinson-james-bond-batman-same-time",
-   "pubDate": "2026-11-16T20:33:23.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/mixcollage-16-nov-2026-03-25-pm-4288-1794861022577.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/robert-pattinson-james-bond-batman-same-time"
-    }
-   ]
-  },
-  {
-   "title": "We’re Hosting a Two-Night Game with IGN Event at Dave & Buster’s in California",
-   "summary": "",
-   "link": "https://www.ign.com/articles/were-hosting-a-two-night-game-with-ign-event-at-dave-busters-in-california",
-   "pubDate": "2026-11-16T20:28:04.000Z",
-   "firstSeen": "2026-11-16T21:47:34.200Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/db-apple-business-post-1600x900-1794860711604.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/were-hosting-a-two-night-game-with-ign-event-at-dave-busters-in-california"
-    }
-   ]
-  },
-  {
-   "title": "Delete GTA 6 For A Chance To Win Another Game",
-   "summary": "Rockstar's Grand Theft Auto 6 finally releases this week. The game looms so large that other companies are using it to market their own game…",
-   "link": "https://www.gamespot.com/articles/delete-gta-6-for-a-chance-to-win-another-game/",
-   "pubDate": "2026-11-16T20:27:02.000Z",
-   "firstSeen": "2026-11-16T20:48:11.921Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/Jason_and_Lucia_02_4d89cc.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/delete-gta-6-for-a-chance-to-win-another-game/"
-    }
-   ]
-  },
-  {
-   "title": "The 2.6lb Lenovo Yoga 7X 14\" OLED SnapDragon X2 Ultra-Slim Laptop Drops to $650 for Black Friday",
-   "summary": "A performance laptop that's light enough to carry around with you everywhere.",
-   "link": "https://www.ign.com/articles/lenovo-yoga-slim-7x-ultraportable-laptop-deal-november-2026",
-   "pubDate": "2026-11-16T20:15:00.000Z",
-   "firstSeen": "2026-11-16T20:48:11.921Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/lenovoyogaslim7x-1794858688757.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/lenovo-yoga-slim-7x-ultraportable-laptop-deal-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Switch 2に着脱式の2画面目が登場か、DS・3DSタイトルへの対応に期待",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zRG5yTFpVd3F4YkFiREtQTHY3S1luMzdKeTNIZzNiRGRxaThvdGk4TUgxaGozX1pNRDVOLWYyTXpVWm43dkktZQ?oc=5",
-   "pubDate": "2026-11-16T20:14:37.000Z",
-   "firstSeen": "2026-11-17T08:47:38.050Z",
-   "image": null,
-   "source": "スマホダイジェスト",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "スマホダイジェスト",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zRG5yTFpVd3F4YkFiREtQTHY3S1luMzdKeTNIZzNiRGRxaThvdGk4TUgxaGozX1pNRDVOLWYyTXpVWm43dkktZQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "Judge Denies Motion to Dismiss RAM Price Fixing Lawsuit",
-   "summary": "Even if you've been under a rock all year, it's hard to ignore the massive RAM crisis that's been going on since late 2025. And, while price…",
-   "link": "https://www.ign.com/articles/judge-denies-motion-to-dismiss-ram-price-fixing-lawsuit",
-   "pubDate": "2026-11-16T20:08:36.000Z",
-   "firstSeen": "2026-11-16T20:48:11.921Z",
-   "image": "https://assets-prd.ignimgs.com/2022/06/24/corsair-dominator-platinum-rgb-1656107201735.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "trouble"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/judge-denies-motion-to-dismiss-ram-price-fixing-lawsuit"
-    }
-   ]
-  },
-  {
-   "title": "007 Fans React to Robert Pattinson's James Bond Casting",
-   "summary": "Robert Pattinson is the next James Bond, which means there is no shortage of opinions flying around the internet about this news.",
-   "link": "https://www.ign.com/articles/007-fans-react-to-robert-pattinsons-james-bond-casting",
-   "pubDate": "2026-11-16T20:04:54.000Z",
-   "firstSeen": "2026-11-16T20:48:11.921Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/screenshot-2026-11-16-150023-1794841414819.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/007-fans-react-to-robert-pattinsons-james-bond-casting"
-    }
-   ]
-  },
-  {
-   "title": "今月、Robloxでチェックすべき注目の新作ゲーム",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDVNWWN2UE9xN0JjbzhpSHhzSTRHVmFsX2JVNmJPdmc0dmFwUWUwcWRzeUw4R1UzWUJIUFpLTFB1VXRoODRTaUZNbUp6eUFNQkMzYkxqMUctY3NQaXRaYmJBVXAxd2hlLWtpNTVGQXF2QWVTV3c0and5VFdhT0piNU5ldmQyRDZoNTFaOWZKZ0FiUXdPSU9mc1ExR3RTUQ?oc=5",
-   "pubDate": "2026-11-16T19:55:40.000Z",
-   "firstSeen": "2026-11-18T02:47:36.163Z",
-   "image": null,
-   "source": "Roblox",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Roblox",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeDVNWWN2UE9xN0JjbzhpSHhzSTRHVmFsX2JVNmJPdmc0dmFwUWUwcWRzeUw4R1UzWUJIUFpLTFB1VXRoODRTaUZNbUp6eUFNQkMzYkxqMUctY3NQaXRaYmJBVXAxd2hlLWtpNTVGQXF2QWVTV3c0and5VFdhT0piNU5ldmQyRDZoNTFaOWZKZ0FiUXdPSU9mc1ExR3RTUQ?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "13-Year-Old Tekken Player Who Looks Just Like a Young Kazuya Mishima Defeats Fighting Game Pro in Stacked Tournament",
-   "summary": "A 13-year-old Tekken player went viral over the weekend for beating a seasoned pro in a competitive tournament — all while boasting a hairst…",
-   "link": "https://www.ign.com/articles/13-year-old-tekken-player-who-looks-just-like-a-young-kazuya-mishima-defeats-fighting-game-pro-in-stacked-tournament",
-   "pubDate": "2026-11-16T19:49:34.000Z",
-   "firstSeen": "2026-11-16T20:48:11.921Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/16/tekken-player-goes-viral-kazuya-mishima-1794857622423.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/13-year-old-tekken-player-who-looks-just-like-a-young-kazuya-mishima-defeats-fighting-game-pro-in-stacked-tournament"
     }
    ]
   }
