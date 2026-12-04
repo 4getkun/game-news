@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-04T03:47:50.779Z",
+ "generatedAt": "2026-12-04T04:47:49.454Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1418,
+  "exact": 1417,
   "syndicated": 68,
-  "similar": 338,
-  "syndicatedTotal": 478,
+  "similar": 337,
+  "syndicatedTotal": 480,
   "syndicatedLeft": 34
  },
  "calendar": [
@@ -4776,6 +4776,25 @@
   {
    "date": "2026-12-03",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "レトロアーケードドック2",
+   "title": "Switch2、Switchをセットして自宅でアーケードゲーム筐体を再現！ ゲオ限定「レトロアーケードドック2」発売",
+   "link": "https://game.watch.impress.co.jp/docs/news/2161447.html",
+   "source": "GAME Watch",
+   "sources": 4,
+   "categories": [
+    "hardware"
+   ],
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-03",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "インボキア-呪いのダイスゲーム-",
@@ -4789,25 +4808,6 @@
     "business"
    ],
    "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-03",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "レトロアーケードドック2",
-   "title": "Switch2、Switchをセットして自宅でアーケードゲーム筐体を再現！ ゲオ限定「レトロアーケードドック2」発売",
-   "link": "https://game.watch.impress.co.jp/docs/news/2161447.html",
-   "source": "GAME Watch",
-   "sources": 3,
-   "categories": [
-    "hardware"
-   ],
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
    "spoiler": false
   },
   {
@@ -4980,6 +4980,22 @@
    "sources": 2,
    "categories": [],
    "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-03",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "Project ZETA",
+   "title": "『Project ZETA』第3回グローバルコミュニティテスト「GCT #3」が12月3日（木）より5日間限定で開催！対応プラットフォームにPS5が追加！",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcXdSYkJWSHROeC1BY1RqaFM5aFBjc25uZzh4VVktNDFHRG1IQ21MekVWeXRiV0FGQ2MxakFKLWxmRHJ1bjd2YWI0bmtRWm9nN2VvMlRmb3hCRHc?oc=5",
+   "source": "GameWith",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "ps5"
+   ],
    "spoiler": false
   },
   {
@@ -7247,6 +7263,23 @@
   {
    "date": "2026-12-10",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "「Arctic Eggs」PS5 / Nintendo Switch版を12月10日に発売。2091年の南極で違法な目玉焼きを焼くSF料理シム",
+   "link": "https://www.4gamer.net/games/052/G105202/20261204017/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "switch",
+    "ps5"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": null,
@@ -8175,12 +8208,11 @@
    "verb": "launch",
    "label": "配信",
    "work": "Fate/EXTRA Record",
-   "title": "『Fate/EXTRA Record』体験版が12月18日に配信決定！本編冒頭から1回戦の終わりまで遊べ、製品版へのセーブデータ引き継ぎにも対応",
-   "link": "https://news.denfaminicogamer.jp/news/2612042a",
-   "source": "電ファミニコゲーマー",
-   "sources": 3,
+   "title": "『Fate/EXTRA Record』体験版12/18配信。製品版へデータ引継ぎも可能",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53djhBUmh0TjUwTXlBZjl1M3kxNThKN0JuVktlV25VdWJlcjNhTjFVWmRPTnNwQ1B4T1hzMTJmLVNCeTZsN09tWk9sU0dzZzNONGNlT3hjRmktUQ?oc=5",
+   "source": "電撃オンライン",
+   "sources": 4,
    "categories": [
-    "release",
     "demo"
    ],
    "platforms": [],
@@ -10938,8 +10970,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1200,
-   "accepted": 1052
+   "archived": 1199,
+   "accepted": 1051
   },
   {
    "id": "gamewatch",
@@ -10949,7 +10981,7 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 582,
+   "archived": 581,
    "accepted": 548
   },
   {
@@ -10971,8 +11003,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1730,
-   "accepted": 1323
+   "archived": 1733,
+   "accepted": 1322
   },
   {
    "id": "ps-blog",
@@ -10982,8 +11014,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 30,
-   "accepted": 30
+   "archived": 31,
+   "accepted": 31
   },
   {
    "id": "xbox-wire",
@@ -11016,7 +11048,7 @@
    "error": null,
    "fetched": 100,
    "archived": 634,
-   "accepted": 478
+   "accepted": 477
   },
   {
    "id": "gnews-dengeki",
@@ -11026,8 +11058,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 564,
-   "accepted": 333
+   "archived": 563,
+   "accepted": 332
   },
   {
    "id": "gnews-newgame",
@@ -11037,8 +11069,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 684,
-   "accepted": 642
+   "archived": 686,
+   "accepted": 643
   },
   {
    "id": "gnews-switch2",
@@ -11048,8 +11080,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1429,
-   "accepted": 1219
+   "archived": 1428,
+   "accepted": 1218
   },
   {
    "id": "gnews-ps5",
@@ -11059,8 +11091,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 796,
-   "accepted": 721
+   "archived": 795,
+   "accepted": 720
   },
   {
    "id": "gnews-update",
@@ -11069,9 +11101,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 94,
-   "archived": 424,
-   "accepted": 338
+   "fetched": 96,
+   "archived": 423,
+   "accepted": 336
   },
   {
    "id": "prtimes",
@@ -11081,8 +11113,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27616,
-   "accepted": 406
+   "archived": 27642,
+   "accepted": 407
   },
   {
    "id": "gematsu",
@@ -11147,11 +11179,450 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 670,
-   "accepted": 670
+   "archived": 672,
+   "accepted": 672
   }
  ],
  "items": [
+  {
+   "title": "All active Petit Planet codes for December 2026 at launch",
+   "summary": "Here are all the current codes you can redeem right when you land on your new planet.",
+   "link": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
+   "pubDate": "2026-12-04T04:38:58.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/R5WrSknMqiNZTyvzoaqKX7-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/"
+    }
+   ]
+  },
+  {
+   "title": "『RimWorld』大型アプデでロードも生成も爆速化。Unityから“自社製エンジン”へ移行、セーブやModはそのまま動く謎技術",
+   "summary": "Ludeon Studiosは12月4日、『RimWorld』のバージョン1.7を正式リリースした。パフォーマンスが大幅に向上している。",
+   "link": "https://automaton-media.com/articles/newsjp/20261204-482700/",
+   "pubDate": "2026-12-04T04:37:03.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482700-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "RimWorld"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261204-482700/"
+    }
+   ]
+  },
+  {
+   "title": "最大4人協力・人気西部劇シューター『Far Far West』大型アプデで、やけに手の込んだ「釣り要素」ついに実装。魚の売値は相場次第、“暴落”もする",
+   "summary": "Evil Raptorは12月4日、FPS『Far Far West』向けに大型アップデート「Merry Fishmas」を配信した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261204-482690/",
+   "pubDate": "2026-12-04T04:16:22.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482690-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 15,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Far Far West"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261204-482690/"
+    }
+   ]
+  },
+  {
+   "title": "『HELLDIVERS 2』の新たなエッセンシャルウォーボンド「ヘルドライバー」が12月8日（火）登場！",
+   "summary": "『HELLDIVERS 2』の新たなエッセンシャルウォーボンド「ヘルドライバー」が12月8日（火）登場！ 新武器や移動によるズレ軽減に特化したアーマー、3種類のFRVサポートブースターが登場。装備を整え、管理民主主義を銀河の隅々まで届けよう！",
+   "link": "https://blog.ja.playstation.com/2026/12/04/20261204-helldivers2-post-launch-update-o/",
+   "pubDate": "2026-12-04T04:15:21.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://blog.ja.playstation.com/tachyon/sites/7/2026/12/5475603017ef20fa765cb61fc1547cbb7b8243bd.jpg",
+   "source": "PlayStation.Blog",
+   "sourceId": "ps-blog",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "HELLDIVERS 2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PlayStation.Blog",
+     "sourceId": "ps-blog",
+     "link": "https://blog.ja.playstation.com/2026/12/04/20261204-helldivers2-post-launch-update-o/"
+    }
+   ]
+  },
+  {
+   "title": "How to get the Ascot Paragon in GTA 6",
+   "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+   "pubDate": "2026-12-04T04:09:36.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/eN26P3DRLi8uyqm9zcUu5B-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/"
+    }
+   ]
+  },
+  {
+   "title": "『Project ZETA』第3回グローバルコミュニティテスト「GCT #3」が12月3日（木）より5日間限定で開催！対応プラットフォームにPS5が追加！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcXdSYkJWSHROeC1BY1RqaFM5aFBjc25uZzh4VVktNDFHRG1IQ21MekVWeXRiV0FGQ2MxakFKLWxmRHJ1bjd2YWI0bmtRWm9nN2VvMlRmb3hCRHc?oc=5",
+   "pubDate": "2026-12-04T04:07:12.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [
+    "Project ZETA"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcXdSYkJWSHROeC1BY1RqaFM5aFBjc25uZzh4VVktNDFHRG1IQ21MekVWeXRiV0FGQ2MxakFKLWxmRHJ1bjd2YWI0bmtRWm9nN2VvMlRmb3hCRHc?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "「Arctic Eggs」PS5 / Nintendo Switch版を12月10日に発売。2091年の南極で違法な目玉焼きを焼くSF料理シム",
+   "summary": "CRITICALREFLEXは本日（2026年12月4日），TheWaterMuseumが開発した「ArcticEggs」のPS5/NintendoSwitch版を12月10日に発売すると発表した。本作は，2091年の南極を舞台に，フライパンを使って違法な目玉焼きを焼くSF料理シ…",
+   "link": "https://www.4gamer.net/games/052/G105202/20261204017/",
+   "pubDate": "2026-12-04T04:03:10.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch",
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/052/G105202/20261204017/"
+    }
+   ]
+  },
+  {
+   "title": "『Fate/EXTRA Record』体験版12/18配信。製品版へデータ引継ぎも可能",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53djhBUmh0TjUwTXlBZjl1M3kxNThKN0JuVktlV25VdWJlcjNhTjFVWmRPTnNwQ1B4T1hzMTJmLVNCeTZsN09tWk9sU0dzZzNONGNlT3hjRmktUQ?oc=5",
+   "pubDate": "2026-12-04T04:01:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Fate/EXTRA Record"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53djhBUmh0TjUwTXlBZjl1M3kxNThKN0JuVktlV25VdWJlcjNhTjFVWmRPTnNwQ1B4T1hzMTJmLVNCeTZsN09tWk9sU0dzZzNONGNlT3hjRmktUQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『FF7』カスタムバイク「ハーディ＝デイトナ」がプラモ化！「クラウド」とのセットで、ライディングポーズから立ち姿まで幅広く楽しめる",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/04/192073.html",
+   "pubDate": "2026-12-04T04:00:04.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "FF7"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/04/192073.html"
+    }
+   ]
+  },
+  {
+   "title": "『RimWorld』最新の正式アプデで動作2～4倍速、1,500個Mod環境の読み込みは14分→6分に短縮。自社製エンジン移行でめっちゃ高速になる",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/04/175672.html",
+   "pubDate": "2026-12-04T04:00:03.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "RimWorld"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/04/175672.html"
+    }
+   ]
+  },
+  {
+   "title": "【99円】『ライジングサン』や『きんいろモザイク』などの人気マンガがKindleにて「99円」で購入できるセール開催中！『ちるらん』や『てーきゅう』、『小林さんちのメイドラゴン』など多数対象",
+   "summary": "『変な絵』『キルミーベイベー』『ぽてまよ』などの作品から『喰いしん坊！』をはじめとした土山しげる氏のグルメマンガなどが多数対象",
+   "link": "https://news.denfaminicogamer.jp/news/2612042t",
+   "pubDate": "2026-12-04T03:59:31.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/d2b6e0a5df030ec06c29e0d079bcf98d-720x1024.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ライジングサン",
+    "きんいろモザイク",
+    "ちるらん",
+    "てーきゅう",
+    "小林さんちのメイドラゴン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612042t"
+    }
+   ]
+  },
+  {
+   "title": "自動生成されるバイオームを列車で駆け抜けるローグライク・サバイバルゲーム「The Steam Guardian」，正式発表",
+   "summary": "SlugDiscoは2026年12月4日，新作タイトル「TheSteamGuardian」を「PCGamingShow:MostWanted2026」で正式発表した。Steamのストアページも開設されている。本作は，列車と共に世界の崩壊を食い止めるローグライク・サバイバルゲームだ…",
+   "link": "https://www.4gamer.net/games/063/G106385/20261204018/",
+   "pubDate": "2026-12-04T03:53:15.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "The Steam Guardian"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/063/G106385/20261204018/"
+    }
+   ]
+  },
+  {
+   "title": "「Total War: MEDIEVAL III」の人口と連動する徴兵システムや新たな城塞戦を詳しく解説。勢力投票は大ポーランド公国が首位",
+   "summary": "SEGA傘下のCreativeAssemblyは，PC向けに開発中の「TotalWar:MEDIEVALIII」の開発者向けストリーミング配信を行った。住民の文化や身分ごとの人口が徴兵に影響する仕組みや，高低差を生かした新たな城塞戦を披露。追加プレイアブル勢力の投票では大ポーラン…",
+   "link": "https://www.4gamer.net/games/966/G096662/20261204015/",
+   "pubDate": "2026-12-04T03:47:58.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 1,
+   "categories": [
+    "new",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/966/G096662/20261204015/"
+    }
+   ]
+  },
+  {
+   "title": "『ちいかわ』が「紅白歌合戦」に出演決定！ちいかわ、ハチワレ、うさぎたちがNHKホールに集合",
+   "summary": "『映画ちいかわ 人魚の島のひみつ』を彩った楽曲を歌うSPステージを披露。「紅白出場おめでとうございます！」「絶対見ます」と祝福の声が相次ぐ",
+   "link": "https://news.denfaminicogamer.jp/news/2612042y",
+   "pubDate": "2026-12-04T03:47:25.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/2492-513-65902d1073652b5a58d45816bc32365f-638x336-2.webp",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ちいかわ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612042y"
+    }
+   ]
+  },
+  {
+   "title": "「バイオハザード レクイエム」，改良版PSSRを初採用したPS5 Proで見てほしいのはストランドヘア。DLCの開発も順調に進行中",
+   "summary": "ソニー・インタラクティブエンタテインメント（SIE）は2026年12月3日，「PlayStationPartnerAwards2026JapanAsia」を東京都内で開催した。本稿では，GRANDAWARDを受賞した「バイオハザードレクイエム」の受賞会見の模様をお伝えする。",
+   "link": "https://www.4gamer.net/games/917/G091773/20261204016/",
+   "pubDate": "2026-12-04T03:46:42.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/917/G091773/20261204016/"
+    }
+   ]
+  },
   {
    "title": "『シーオブレムナンツ』のローグライクRPG要素どこ？答えは「冒険全部」だった。大冒険丸ごと“周回”するゲーム、1周のスケールがおかしい",
    "summary": "『シーオブレムナンツ』のクローズドβテスト版を先行プレイした感想をお届けする。",
@@ -11179,6 +11650,36 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/reportjp/20261204-482652/"
+    }
+   ]
+  },
+  {
+   "title": "ロフトで『キングダム ハーツ』グッズが12月11日先行販売！付箋メモやトートバッグ、ミニクリアファイルなど日常使いしやすいアイテムがずらり",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/04/192072.html",
+   "pubDate": "2026-12-04T03:45:03.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "キングダム ハーツ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/04/192072.html"
     }
    ]
   },
@@ -11361,7 +11862,7 @@
    ]
   },
   {
-   "title": "「紅の砂漠」，ローンチ後も続く迅速なコンテンツ追加を支えたのは全体システムの構築。今後のアップデートは速度が落ちる可能性に言及",
+   "title": "「紅の砂漠」，ローンチ後も続く迅速なコンテンツ追加を支えたのは全体システムの構築。「ドケビ」などの新作にも言及し，今後のアップデートは速度が落ちる可能性",
    "summary": "ソニー・インタラクティブエンタテインメント（SIE）は2026年12月3日，「PlayStationPartnerAwards2026JapanAsia」を東京都内で開催した。本稿では，GRANDAWARDを受賞した「紅の砂漠」の受賞会見の模様をお伝えする。",
    "link": "https://www.4gamer.net/games/484/G048495/20261204013/",
    "pubDate": "2026-12-04T03:33:23.000Z",
@@ -11374,6 +11875,7 @@
    "lang": "ja",
    "score": 2,
    "categories": [
+    "new",
     "update"
    ],
    "deal": null,
@@ -11389,7 +11891,7 @@
    ]
   },
   {
-   "title": "『ウィッチャー4』12月11日のTGA2026で新情報発表か？公式アカがジェフ・キーリー氏の予告に反応。「『GTA6』級の飛躍」がお披露目されるか",
+   "title": "『ウィッチャー4』12月11日のTGA2026で新情報発表？公式アカがジェフ・キーリー氏の予告に反応。「『GTA6』級の飛躍」がお披露目されるか",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/12/04/175671.html",
    "pubDate": "2026-12-04T03:30:03.000Z",
@@ -11446,6 +11948,35 @@
    ]
   },
   {
+   "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players' Voice",
+   "summary": "Update: Zelda makes it to the next round. The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice…",
+   "link": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice",
+   "pubDate": "2026-12-04T03:30:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://images.nintendolife.com/420c259f28222/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 12,
+   "categories": [
+    "update",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-pokopia-and-fire-emblem-nominated-for-the-game-awards-players-voice"
+    }
+   ]
+  },
+  {
    "title": "ホヨバ新作スローライフ『プチプラネット』で星に“生命と海”をもたらし、カニを捕まえて売ってきた。天地創造からの、ゆるゆる庶民生活",
    "summary": "HoYoverseのスローライフゲーム『プチプラネット』の先行プレイレポートをお届けする。",
    "link": "https://automaton-media.com/articles/reportjp/pp-20261204-482373/",
@@ -11480,7 +12011,7 @@
    "title": "Nintendo Switch 2版「モンスターハンターワイルズ」が発売！本体を持ち寄って仲間と一狩りいこう",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMN2F2dzlWcHpwcWR6ZWUyd0UwTkZ4X1FRMVZ0cFhTNGp2RnBBOG5BYVJDWDlfZDRnZzhMbFVqenprNW4yazdHaGk4YTd5RWRHaTBXYk5IXzRzanFpYTF4MU9jd24zNlVocmZwa9IBckFVX3lxTE1URzhnb09yRnV0dHRzdExkOFhvbGFNaU1RV0d1SGRtYzNtRXg4SGc3c3QwOTRfYTJTQmRmMFBHRl90b20zMHFDbkxvSHNRQ3JMYjN3dm04TkJWSDk4cGpWV3VTZFAyc3N6ZV8zdDExMTh0dw?oc=5",
-   "pubDate": "2026-12-04T03:29:47.000Z",
+   "pubDate": "2026-12-04T03:29:00.000Z",
    "firstSeen": "2026-12-04T03:47:34.831Z",
    "image": null,
    "source": "Saiga NAK",
@@ -11506,6 +12037,13 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMN2F2dzlWcHpwcWR6ZWUyd0UwTkZ4X1FRMVZ0cFhTNGp2RnBBOG5BYVJDWDlfZDRnZzhMbFVqenprNW4yazdHaGk4YTd5RWRHaTBXYk5IXzRzanFpYTF4MU9jd24zNlVocmZwa9IBckFVX3lxTE1URzhnb09yRnV0dHRzdExkOFhvbGFNaU1RV0d1SGRtYzNtRXg4SGc3c3QwOTRfYTJTQmRmMFBHRl90b20zMHFDbkxvSHNRQ3JMYjN3dm04TkJWSDk4cGpWV3VTZFAyc3N6ZV8zdDExMTh0dw?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "Saiga NAK（ｄメニューニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2p5dGpEQzFZLXV4WnRxX2VINWFoLTk1R3prU1BGb1N1SmFtSzhvT1ZTQkxTczF5c0JCbGljX2V0NThIWllzZER1T3pUVERJUHNaaDNxb214Rjg5ZUVnUDd0THdmbFNOVE9lVzBxSVpuZjUtVnZ2c0F4RUhMQlNEeXFiWXM1aUNMdnRIeQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -11822,6 +12360,41 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/04/192066.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/04/175673.html"
+    }
+   ]
+  },
+  {
+   "title": "『グランド・セフト・オートⅥ』連載企画【レオナイダ ダイアリー】Day1 ～陽気なアメリカに潜むドン詰まり生活の始まり～",
+   "summary": "トレーラーハウスの散らかった庭、プールサイドを歩く中年カップル。画質だけじゃなく、アメリカの描き方まで解像度が高い",
+   "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042x",
+   "pubDate": "2026-12-04T03:10:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/12/image4-1-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "グランド・セフト・オートⅥ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042x"
     }
    ]
   },
@@ -12554,6 +13127,103 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZM0JqYnIxZ3ctY1M3eG8zNVZRU1E0dXU2X3NXYnhUS29GdTQ4TTVPV0E4VVh4SzRTNFo4bVNUeDJyOEpiX0Q0bnBVdldDRUpORi02b3NTNllEek1Edk1hUw?oc=5",
      "via": "Googleニュース「新作ゲーム」",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "【The Game Awards 2026】日本語字幕付き生放送がニコ生で実施決定。2026年のGOTY受賞作やゲーム最新情報を見届けよう【TGA2026】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QbERNVEJmQ21JZS1RSndxRjJvaThjT0dobUlHcU5ZNXVhV3p1RVNNZFBMZDVRYjJnejBmcVM0QmVFUEtmTmIxNkNHUURZQ0RlOUJjSFVvcw?oc=5",
+   "pubDate": "2026-12-04T03:00:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QbERNVEJmQ21JZS1RSndxRjJvaThjT0dobUlHcU5ZNXVhV3p1RVNNZFBMZDVRYjJnejBmcVM0QmVFUEtmTmIxNkNHUURZQ0RlOUJjSFVvcw?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "共同印刷、大人気アプリ『にゃんこ大戦争』のオフラインイベント『みんなで出撃！にゃんこ大戦争展』の巡回展を名古屋で開催",
+   "summary": "共同印刷株式会社（本社：東京都文京区、代表取締役社長：大橋 輝臣 以下、当社）は、ポノス株式会社が提供するスマートフォン向けゲームアプリ『にゃんこ大戦争』の展示会『みんなで出撃！にゃんこ大戦争展』の...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000167.000059594.html",
+   "pubDate": "2026-12-04T03:00:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "にゃんこ大戦争",
+    "みんなで出撃!にゃんこ大戦争展"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000167.000059594.html"
+    }
+   ]
+  },
+  {
+   "title": "『三国群英伝：武魂』（旧：『三国群英伝：ARENA』）第三次Steam DEMOテストが本日より正式開始！",
+   "summary": "宇峻奥汀（USERJOY）が手がける名作IPをもとにした意欲作で、Unreal Engine 5を採用して開発されたクロスプラットフォーム（Windows / Steam / PlayStation / App Store / Google Play）の3D対戦格闘ゲーム『三国.…",
+   "link": "https://prtimes.jp/main/html/rd/p/000000001.000195809.html",
+   "pubDate": "2026-12-04T03:00:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc",
+    "mobile"
+   ],
+   "works": [
+    "三国群英伝:武魂",
+    "三国群英伝:ARENA"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000001.000195809.html"
     }
    ]
   },
@@ -13737,7 +14407,7 @@
   },
   {
    "title": "『ドラクエ』堀井雄二氏が語る、AI時代にも変わらない創作の原点「最初の発想は人間にしかできない」【The Beyond Series: The Next Canvas】",
-   "summary": "グーグル・クラウド・ジャパンが2026年12月3日にフェアモント東京で開催したクリエイター向けイベント「The Beyond Series: The Next Canvas」。そのトリを飾ったのが、ファイヤーサイドチャット「技術革新の先にある創作の原点：変わるもの、変わらぬもの」…",
+   "summary": "グーグルが2026年12月3日にフェアモント東京で開催したクリエイター向けイベント「The Beyond Series: The Next Canvas」。そのトリを飾ったのが、ファイヤーサイドチャット「技術革新の先にある創作の原点：変わるもの、変わらぬもの」だ。",
    "link": "https://game.watch.impress.co.jp/docs/kikaku/2161852.html",
    "pubDate": "2026-12-04T01:40:52.000Z",
    "firstSeen": "2026-12-04T02:47:31.017Z",
@@ -13795,7 +14465,7 @@
    "title": "EA発「マーベル・アイアンマン」2027年に発売決定！ アイアンマンらしいホバリングや戦闘も可能なアクションアドベンチャーゲーム",
    "summary": "Electronic Artsは、プレイステーション 5/Xbox Series X|S/PC用アクションアドベンチャー「マーベル・アイアンマン（Marvel’s Iron Man）」を2027年に発売する。価格は未定。",
    "link": "https://game.watch.impress.co.jp/docs/news/2161851.html",
-   "pubDate": "2026-12-04T01:32:56.000Z",
+   "pubDate": "2026-12-04T01:32:00.000Z",
    "firstSeen": "2026-12-04T01:47:56.173Z",
    "image": null,
    "source": "GAME Watch",
@@ -13819,6 +14489,13 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2161851.html"
+    },
+    {
+     "name": "GAME Watch（Yahoo!ニュース）",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42SGNhMVBHdlNQYVFiV1hkc1U4QmlXZXo4YURKdXQ0dU1lMHNySU1wSlJ4TE83ZDY4VmlaTGdfSG5rQ3Y3QWRfcGFlam5feXRvTW9URm83RzRXY2pDZXBMSEhxX0lBa2t5Wlh4emlsZDB1THcyOUNzVDcxdU5lQW8?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
     }
    ]
   },
@@ -14247,6 +14924,37 @@
      "name": "IGN Japan",
      "sourceId": "ign-jp",
      "link": "https://jp.ign.com/petit-planet/84719/"
+    }
+   ]
+  },
+  {
+   "title": "『プチプラネット』配信開始！もふもふなご近所さんたちと一緒に自分だけの星づくり！HoYoverse初のスローライフゲーム",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DLWNUcW1SUmc0TDNRaFl3MGtwMG4wbkhjTnNrTjRUd3FWWndBUTRILWhyV3A3am5XdDB6MzdaOFVEQTctVmxNR1Y0QTl0aG96YnhjdTJqSVQtTlU?oc=5",
+   "pubDate": "2026-12-04T01:00:05.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "プチプラネット"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DLWNUcW1SUmc0TDNRaFl3MGtwMG4wbkhjTnNrTjRUd3FWWndBUTRILWhyV3A3am5XdDB6MzdaOFVEQTctVmxNR1Y0QTl0aG96YnhjdTJqSVQtTlU?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -25775,6 +26483,39 @@
    ]
   },
   {
+   "title": "『三國志 戦棋版』初心者攻略。『FFT』コラボ武将の性能＆おすすめ編制、序盤で知っておくべき6つの重要ポイントやCBTからの改善点をまとめて解説！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbzloT005QXM1MGEyZHh5dWFPdDJzRnpSZWNRUHUxTEp3Qm93cWFLV3V0QmlaNjZORDZRU21Qd3AtUTBmOXpYQzBzV3NlNmtnQXlSSHVWM3h0dw?oc=5",
+   "pubDate": "2026-12-03T08:00:00.000Z",
+   "firstSeen": "2026-12-04T04:47:32.967Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "demo",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "三國志 戦棋版",
+    "FFT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbzloT005QXM1MGEyZHh5dWFPdDJzRnpSZWNRUHUxTEp3Qm93cWFLV3V0QmlaNjZORDZRU21Qd3AtUTBmOXpYQzBzV3NlNmtnQXlSSHVWM3h0dw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "『SILENT HILL f』深水雛子がスタチューに！精緻に造形された霊刀と薙刀なども付属",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2026/12/03/192020.html",
@@ -30404,7 +31145,7 @@
    "title": "Switch2、Switchをセットして自宅でアーケードゲーム筐体を再現！ ゲオ限定「レトロアーケードドック2」発売",
    "summary": "ゲオストアは、ディスプレイ一体型コントローラードック「レトロアーケードドック2」をゲオ公式通販サイト「ゲオオンラインストア」および全国のゲオショップ約780店舗にて12月3日より順次発売する。価格は9,878円。",
    "link": "https://game.watch.impress.co.jp/docs/news/2161447.html",
-   "pubDate": "2026-12-03T01:12:05.000Z",
+   "pubDate": "2026-12-03T01:12:00.000Z",
    "firstSeen": "2026-12-03T01:48:26.798Z",
    "image": null,
    "source": "GAME Watch",
@@ -30436,6 +31177,13 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PSDQyLUs0OWNzdmxESFNDV0g5MDdpaVdLQTJMQmdZei0wQ0ZIdE5lbGNQNzVnb1JOVW1XUHZJdVBIYTlBRjI0NEFCM0V1Z1UtUUlNR1U2WTNiUnNiNzVYMFctMWw2cGRIaWpz?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "GAME Watch（Yahoo!ニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMkxNeXkwb0txUHJLSHRVQWNXRl8xZFhhbDRJTl9LMWM1bGdFZW9WV2VEZGl0UUJROHNiV2FfVlBHNGxhNVAxMnJMdXk2TEd4U0FWVHRRczkzNnZleHNqblFpcGo5UzBOU054eFh2ZmRXRmZtM1U5NWkwM0FfMk0?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -33935,7 +34683,7 @@
    "firstSeen": "2026-12-02T15:47:36.683Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -33952,9 +34700,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX2cyQ0dDVkhCZmdEMFZWVUM3RFdPMDhsZ0hSZE1Cb2RUb2ZMSmhUTFdhbzlnRkZkcHFqTzVpWXUyX1RkdkxpMmRfMjFBYVREUXZxWjFOOA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -34148,7 +34896,7 @@
    "firstSeen": "2026-12-02T21:47:34.978Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -34165,9 +34913,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cc2R0NVF5ZDRVODdYU0NDODA5S0ZSaWhHMllDY1N5WE5kbGR4ZkY2anBsTjZUUVZDNXdNaVFHWVhUVUZ1NGJCNGl1QkI4bjhuTE5pWDVaUWlTUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -92310,7 +93058,7 @@
     "switch2"
    ],
    "works": [
-    "FF7リバース",
+    "FF7 リバース",
     "ペルソナ3 リロード",
     "ユニコーンオーバーロード"
    ],
@@ -94901,7 +95649,7 @@
     "pc"
    ],
    "works": [
-    "FF7リバース",
+    "FF7 リバース",
     "龍が如く"
    ],
    "spoiler": false,
@@ -148649,7 +149397,7 @@
    ],
    "works": [
     "龍が如く8",
-    "FF7リバース",
+    "FF7 リバース",
     "バトルフィールド 1"
    ],
    "spoiler": false,
@@ -182012,7 +182760,7 @@
     "pc"
    ],
    "works": [
-    "FF7リバース"
+    "FF7 リバース"
    ],
    "spoiler": false,
    "sources": [
@@ -188090,679 +188838,6 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/18/175043.html"
-    }
-   ]
-  },
-  {
-   "title": "『MGS マスターコレクション Vol.2』『サイレントヒル：タウンフォール』特別版が20％オフでセール初登場。コナミ作品がお買い得",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByUk9yMDhPd3d2RnFFOVVyM19xZC1fWV9HWGhhSjNCN09MSVM5ZVluYmlJVVBValhwTTFONTFGc0M3YXQ1SHdlNU5lTkNLM1FsdExMUEFIMA?oc=5",
-   "pubDate": "2026-11-18T12:30:00.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 20,
-    "free": false
-   },
-   "platforms": [],
-   "works": [
-    "MGS マスターコレクション Vol.2",
-    "サイレントヒル:タウンフォール"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByUk9yMDhPd3d2RnFFOVVyM19xZC1fWV9HWGhhSjNCN09MSVM5ZVluYmlJVVBValhwTTFONTFGc0M3YXQ1SHdlNU5lTkNLM1FsdExMUEFIMA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Uses FSR 4.1 on Xbox Series S to Upscale From 720p to 1080p",
-   "summary": "GTA 6 is finally here, and it's genuinely a technical marvel on all of the consoles it's running on. It's particularly impressive that the X…",
-   "link": "https://www.ign.com/articles/gta-6-uses-fsr-41-on-xbox-series-s-to-upscale-from-720p-to-1080p",
-   "pubDate": "2026-11-18T12:24:45.000Z",
-   "firstSeen": "2026-11-18T13:29:44.450Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/gtavi-41-1795004610502.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-uses-fsr-41-on-xbox-series-s-to-upscale-from-720p-to-1080p"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6’s GTA+ Subscription Includes A Free Supercar, Discounts, And More",
-   "summary": "Grand Theft Auto 6 is rolling out worldwide, and if you have a GTA+ subscription, you can pick up extra goodies for your trip to Vice City.…",
-   "link": "https://www.gamespot.com/articles/gta-6-gta-subscription-includes-a-free-supercar-discounts-and-more/",
-   "pubDate": "2026-11-18T12:22:55.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-23.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/gta-6-gta-subscription-includes-a-free-supercar-discounts-and-more/"
-    }
-   ]
-  },
-  {
-   "title": "おじさんをかわいく整形するゲーム『おじさん美容外科』が話題に。“かわいい”を通り越した怪物が続々と生まれてしまう",
-   "summary": "メスや骨ヤスリなどで、かわいくなりたいおじさんたちの希望を叶えていく。「とんでもない顔になってしまった」「難しすぎる」といった声が寄せられる",
-   "link": "https://news.denfaminicogamer.jp/news/2611183b",
-   "pubDate": "2026-11-18T12:22:35.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/S__59645958_0-576x1024.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "おじさん美容外科"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611183b"
-    }
-   ]
-  },
-  {
-   "title": "『CONTROL Resonant』Game of the Yearにて「GOTY」含む6部門にノミネート！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93NDBGLW1DamRXSDNRWkUzTzFXb0xBZ04wd1pRNFc2eFhYeGV4Z2IyMEdBSjJiUFBoUnc4VFd2VW4tSTZla2JuVmp5bFdKVnNyRzFSU2VVaFFWMTg?oc=5",
-   "pubDate": "2026-11-18T12:18:50.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "CONTROL Resonant"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93NDBGLW1DamRXSDNRWkUzTzFXb0xBZ04wd1pRNFc2eFhYeGV4Z2IyMEdBSjJiUFBoUnc4VFd2VW4tSTZla2JuVmp5bFdKVnNyRzFSU2VVaFFWMTg?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Clair Obscur's narrative lead has left developer Sandfall Interactive after \"wrapping up some final stuff for Expedition\"",
-   "summary": "Last night, it was revealed that Clair Obscur: Expedition 33's lead narrative designer, Jennifer Svedberg-Yen, won a BAFTA Breakthrough US a…",
-   "link": "https://www.eurogamer.net/clair-obscur-jennifer-svedberg-yen-bafta-fund-new-talent",
-   "pubDate": "2026-11-18T12:18:10.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://assetsio.gnwcdn.com/clair-obscur-svedberg-yen.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/clair-obscur-jennifer-svedberg-yen-bafta-fund-new-talent"
-    }
-   ]
-  },
-  {
-   "title": "Grand Theft Auto 6 review roundup: Rockstar's 'magnum opus', a great love story, and a new bar for open worlds",
-   "summary": "Only 62 bird varieties, though.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-review-roundup-rockstars-magnum-opus-a-great-love-story-and-a-new-bar-for-open-worlds/",
-   "pubDate": "2026-11-18T12:16:29.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/caZdJisTVd6rVYy7STLcxV-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-review-roundup-rockstars-magnum-opus-a-great-love-story-and-a-new-bar-for-open-worlds/"
-    }
-   ]
-  },
-  {
-   "title": "猫耳と肉球がついたSwitch 2用カバーを発見。やっぱり猫が好きな人にオススメ！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jWkh4RzBRR2dIUjVfLXhnWnltMHFwd0FYUzQxOTllaEYzTk5KdjMzZFF4TTEtVUF1LWFNdXhvaUkxeGwyRzZtT1pmLUY0TDE0UlNHdA?oc=5",
-   "pubDate": "2026-11-18T12:15:00.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "ASCII.jp",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ASCII.jp",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jWkh4RzBRR2dIUjVfLXhnWnltMHFwd0FYUzQxOTllaEYzTk5KdjMzZFF4TTEtVUF1LWFNdXhvaUkxeGwyRzZtT1pmLUY0TDE0UlNHdA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "週刊アスキー",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlc0d4YXZlZmJlT2VfSjY2NEg0REN4eU50R2lFN0NRVDd2QmhJaG82MS1oX2lWTG52bWk1U2l2WXVaN3MzUG1ZelJOVThlbVFKU3RocFM2ZVRFakwwS0E?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』がメタスコア「99」を獲得し、歴代最高点タイに。141件のレビューすべてが高評価",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jM1FqZzY3cHdtdHdXNlZaYTctNnctdlFNX09FaTljbnh0WnV0d3FRYTFkdFYxQWIzX1ZpLVVkdXA2dHo2X1E0M0N6OHEwX2xhTWdZelF1VmdZdw?oc=5",
-   "pubDate": "2026-11-18T12:04:58.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jM1FqZzY3cHdtdHdXNlZaYTctNnctdlFNX09FaTljbnh0WnV0d3FRYTFkdFYxQWIzX1ZpLVVkdXA2dHo2X1E0M0N6OHEwX2xhTWdZelF1VmdZdw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『信長の野望･飛翔』Switch版の発売が中止。対応機種はPS5、Switch2、PC（Steam）の3機種へ変更",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBER01IYVhIWEtxSWlvZ2NlUHZjNUVPcFhUVHlKVndEUkh4eURyNEt2ZGM5QmVhckdtUzFGZWVSMU1XUkx4d29vS29qaURab0dLV014dVpuZw?oc=5",
-   "pubDate": "2026-11-18T12:02:00.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch",
-    "ps5",
-    "pc"
-   ],
-   "works": [
-    "信長の野望･飛翔"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBER01IYVhIWEtxSWlvZ2NlUHZjNUVPcFhUVHlKVndEUkh4eURyNEt2ZGM5QmVhckdtUzFGZWVSMU1XUkx4d29vS29qaURab0dLV014dVpuZw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Has A Metacritic Score So High It’s Only Happened Once Before",
-   "summary": "Grand Theft Auto 6 has officially launched, and unsurprisingly, it's earning rave reviews. It's arriving hot on the heels of several critica…",
-   "link": "https://www.gamespot.com/articles/gta-6-has-a-metacritic-score-so-high-its-only-happened-once-before/",
-   "pubDate": "2026-11-18T12:01:53.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-9.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/gta-6-has-a-metacritic-score-so-high-its-only-happened-once-before/"
-    }
-   ]
-  },
-  {
-   "title": "「マクドナルド」グラコロの告知投稿に「あの作品」を連想する人が続出。なんだか“ハジケ”そう",
-   "summary": "「ボ〇〇ー〇 〇〇〇〇」の伏せ字を見て、「コレしか思い浮かばないのだが…」「なんで字数合っちゃうんだよw」とコメント相次ぐ。公式から〇に入る言葉はまだ明かされていない",
-   "link": "https://news.denfaminicogamer.jp/news/2611183a",
-   "pubDate": "2026-11-18T12:01:43.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/PhotoshopExtension_Image-2026-11-18T204139.984.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611183a"
-    }
-   ]
-  },
-  {
-   "title": "『名探偵プリキュア！』キュアアルカナによる「とけないアイス」爆誕？スイパラコラボカフェのメニュー解禁、実際はご飯などで作られているので溶けない",
-   "summary": "「とけないアイスと謎はない」というダジャｒ……かっこいい決めゼリフを再現した「とけないライスコーン」を展開へ。実際はご飯などで作られているので溶けない",
-   "link": "https://news.denfaminicogamer.jp/news/2611182v",
-   "pubDate": "2026-11-18T12:00:23.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/ice-1024x686.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "名探偵プリキュア!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611182v"
-    }
-   ]
-  },
-  {
-   "title": "名作漫画原作のシリーズ最新作『ぎゅわんぶらあ自己中心派 ドランプ帝国をわからせろ！』はキャラの個性を強烈に感じられる！スキル構成で手強い雀士達に勝利せよ【プレイレポ】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/18/175042.html",
-   "pubDate": "2026-11-18T12:00:03.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ぎゅわんぶらあ自己中心派 ドランプ帝国をわからせろ!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/18/175042.html"
-    }
-   ]
-  },
-  {
-   "title": "バックパックに配置した装備で戦うオートバトル型のダンジョンクローラー「Dungeonbound」，Steamで配信開始",
-   "summary": "louidevは2026年11月16日，新作タイトル「Dungeonbound」をSteamでリリースした。本作は，ヒーローを選び，ダンジョンに潜って戦利品を持ち帰る，オートバトル型のダンジョンクローラーだ。",
-   "link": "https://www.4gamer.net/games/059/G105953/20261118046/",
-   "pubDate": "2026-11-18T11:57:18.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/059/G105953/20261118046/"
-    }
-   ]
-  },
-  {
-   "title": "『GTA 6』がPS5とXbox Series X|Sで発売",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5udnVJeXJjbWdsVkNaamw4LTVEQTRzbWxnRUF1Wi1nUWJuWjJNTkxQX3lPMkJSU0psSWJrNUdEdVNKSUpZajlWVkU3bFdGYVhfZS1ONHdLRDc4VV9QYTNj?oc=5",
-   "pubDate": "2026-11-18T11:52:12.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": null,
-   "source": "mobidevices.com",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "mobidevices.com",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5udnVJeXJjbWdsVkNaamw4LTVEQTRzbWxnRUF1Wi1nUWJuWjJNTkxQX3lPMkJSU0psSWJrNUdEdVNKSUpZajlWVkU3bFdGYVhfZS1ONHdLRDc4VV9QYTNj?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Is Now the Joint-Highest Rated Game of All Time",
-   "summary": "GTA 6 has become the joint-highest rated game of all time, following the widespread publication of reviews.",
-   "link": "https://www.ign.com/articles/gta-6-is-now-the-joint-highest-rated-game-of-all-time",
-   "pubDate": "2026-11-18T11:47:41.000Z",
-   "firstSeen": "2026-11-18T12:47:35.358Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/gtavi-37-1795002431431.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-is-now-the-joint-highest-rated-game-of-all-time"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Ties With Zelda: Ocarina Of Time As The Highest-Rated Game Ever",
-   "summary": "\"The greatest open world game\". Well folks, it's official: Grand Theft Auto 6 reviews are out, and it's currently tied with The Legend of Ze…",
-   "link": "https://www.nintendolife.com/news/2026/11/gta-6-ties-with-zelda-ocarina-of-time-as-the-highest-rated-game-ever",
-   "pubDate": "2026-11-18T11:45:00.000Z",
-   "firstSeen": "2026-11-18T11:47:38.352Z",
-   "image": "https://images.nintendolife.com/b293d707d50a8/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/gta-6-ties-with-zelda-ocarina-of-time-as-the-highest-rated-game-ever"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』メタスコア99点！「傑作であり、13年という歳月を費やした甲斐があった」―暫定メタスコアは2026年1位に",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/18/175041.html",
-   "pubDate": "2026-11-18T11:43:51.000Z",
-   "firstSeen": "2026-11-18T11:47:38.352Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/18/175041.html"
-    },
-    {
-     "name": "Yahoo!ニュース",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0d1B6MVVXMmozNUR0RjVUVkFkUjdfWXI1dEprLVd4NjlwOUdSNkVtU2xybUo3ZVJERjBBaGF4LXBsNlBxN2F2MGJfZGhOeU8tOFdlQTRiNFg1OHdtV09iWmVFRDBFamVJd3h0NkUwUmlkZ2JCUWlFT2p0VkxsTWs?oc=5",
-     "via": "Googleニュース「PS5 発売」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「METAL GEAR SOLID: MASTER COLLECTION Vol.2」がPS Storeで初セール。KONAMI，「Black Friday SALE」に対象タイトルを追加",
-   "summary": "コナミデジタルエンタテインメントは本日（2026年11月18日），開催中の「BlackFridaySALE」にてPSStoreおよびニンテンドーeショップのセール対象タイトルを新たに追加した。PSStoreでは，「METALGEARSOLID:MASTERCOLLECTIONVo…",
-   "link": "https://www.4gamer.net/games/983/G098322/20261118045/",
-   "pubDate": "2026-11-18T11:42:21.000Z",
-   "firstSeen": "2026-11-18T11:47:38.352Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/983/G098322/20261118045/"
-    }
-   ]
-  },
-  {
-   "title": "'If you don't bring Jensen back, I would not hire an outsider,' says Amazon boss Jeff Bezos, but Nvidia says it's going to look at internal and external candidates",
-   "summary": "It's not an easy gig, that's for sure.",
-   "link": "https://www.pcgamer.com/hardware/graphics-cards/if-you-dont-bring-jensen-back-i-would-not-hire-an-outsider-says-amazon-boss-jeff-bezos-but-nvidia-says-its-going-to-look-at-internal-and-external-candidates/",
-   "pubDate": "2026-11-18T11:41:01.000Z",
-   "firstSeen": "2026-11-18T11:47:38.352Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/5VVuqWaRm3oT74ZEf5pAgP-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "If you don"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/graphics-cards/if-you-dont-bring-jensen-back-i-would-not-hire-an-outsider-says-amazon-boss-jeff-bezos-but-nvidia-says-its-going-to-look-at-internal-and-external-candidates/"
-    }
-   ]
-  },
-  {
-   "title": "Slay the Spire 2 is one of this year's best selling games despite only being available on PC, and its players are \"obsessed\"",
-   "summary": "One million copies for each month on sale, it seems. Slay the Spire 2, Mega Crit's roguelike deckbuilder, is estimated to have sold 7.9m cop…",
-   "link": "https://www.eurogamer.net/slay-the-spire-2-8-million-sales-steam-estimates",
-   "pubDate": "2026-11-18T11:33:00.000Z",
-   "firstSeen": "2026-11-18T11:47:38.352Z",
-   "image": "https://assetsio.gnwcdn.com/slay-the-spire-2-key-art.webp?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/slay-the-spire-2-8-million-sales-steam-estimates"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 achievement list: Every unlawful challenge standing between you and 100% completion",
-   "summary": "A handy checklist for your criminal ambitions.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-achievements-list/",
-   "pubDate": "2026-11-18T11:30:04.000Z",
-   "firstSeen": "2026-11-18T11:47:38.352Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/yCS72Lc94fAskYJ8fGzmvj-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-achievements-list/"
     }
    ]
   }
