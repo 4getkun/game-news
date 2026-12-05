@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T03:47:56.138Z",
+ "generatedAt": "2026-12-05T04:47:44.000Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1393,
+  "exact": 1388,
   "syndicated": 68,
-  "similar": 329,
-  "syndicatedTotal": 476,
+  "similar": 328,
+  "syndicatedTotal": 477,
   "syndicatedLeft": 31
  },
  "calendar": [
@@ -7342,6 +7342,22 @@
   {
    "date": "2026-12-11",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "世界最大級のゲーム表彰式典「The Game Awards 2026」 12/11、ニコ生で日本語字幕付き生放送が決定",
+   "link": "https://prtimes.jp/main/html/rd/p/000001040.000096446.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-11",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -8587,23 +8603,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-01",
-   "precision": "month",
-   "verb": "event",
-   "label": "開催・放送",
-   "work": null,
-   "title": "「アークナイツ：エンドフィールド」1周年フェスが幕張メッセにて2027年1月開催決定！展示やアトラクション、グッズ販売も実施",
-   "link": "https://game.watch.impress.co.jp/docs/news/2158007.html",
-   "source": "GAME Watch",
-   "sources": 1,
-   "categories": [
-    "event",
-    "collab"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-01-01",
    "precision": "day",
    "verb": "release",
@@ -9641,6 +9640,22 @@
    "categories": [
     "event",
     "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-18",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "ペルソナ4 リバイバル",
+   "title": "2月18日発売の『ペルソナ4 リバイバル』Amazonの予約は18%OFF",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xRl96SmtYWERqVkVHVDZSc1RLczZMY3UteHFMdmZ6Q0E4a1RfSmtqOWgwNGJUN0ZSVFVhc2tmV01JXzVpa25DV1BKVXF5MURmMGpYWE9sVWZraDBGSnNtRjdyRVNzT2FQWTdXcWhpYWtQM0g2cWc?oc=5",
+   "source": "Gizmodo",
+   "sources": 1,
+   "categories": [
+    "sale"
    ],
    "platforms": [],
    "spoiler": false
@@ -10688,6 +10703,22 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": null,
+   "title": "立派な“なめこの集落”を作るADV「なめこびより」がSwitch 2で2027年4月22日に発売！",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10X3o1Q0toa3ZuQ2xkQWlTMEVwU2tzS0lpVWhhbWxEQjl4TFg1QVV5N3lhMmZVVHlNaS1ONUZzNmtlSE5WWm5Qd2htRUgxNzRvdDY5OQ?oc=5",
+   "source": "Gamer",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "switch2"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-04-22",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "メルブラ",
    "title": "『メルブラ』新作『MELTY BLOOD: TWI-LUMINA』に「弓塚さつき」が参戦！クロスプラットフォームに対応し、2027年4月22日に発売予定",
    "link": "https://news.denfaminicogamer.jp/news/2611253a",
@@ -10973,8 +11004,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 970,
-   "accepted": 943
+   "archived": 969,
+   "accepted": 942
   },
   {
    "id": "4gamer-sp",
@@ -10984,8 +11015,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 242,
-   "accepted": 226
+   "archived": 243,
+   "accepted": 227
   },
   {
    "id": "automaton",
@@ -10995,8 +11026,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 522,
-   "accepted": 515
+   "archived": 521,
+   "accepted": 514
   },
   {
    "id": "denfaminico",
@@ -11006,8 +11037,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1197,
-   "accepted": 1046
+   "archived": 1194,
+   "accepted": 1043
   },
   {
    "id": "gamewatch",
@@ -11017,8 +11048,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 573,
-   "accepted": 541
+   "archived": 569,
+   "accepted": 537
   },
   {
    "id": "gamespark",
@@ -11028,8 +11059,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1212,
-   "accepted": 1187
+   "archived": 1209,
+   "accepted": 1184
   },
   {
    "id": "inside-games",
@@ -11039,8 +11070,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1750,
-   "accepted": 1341
+   "archived": 1745,
+   "accepted": 1337
   },
   {
    "id": "ps-blog",
@@ -11072,8 +11103,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 127,
-   "accepted": 88
+   "archived": 125,
+   "accepted": 86
   },
   {
    "id": "gnews-famitsu",
@@ -11083,8 +11114,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 623,
-   "accepted": 467
+   "archived": 622,
+   "accepted": 466
   },
   {
    "id": "gnews-dengeki",
@@ -11094,8 +11125,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 572,
-   "accepted": 335
+   "archived": 571,
+   "accepted": 334
   },
   {
    "id": "gnews-newgame",
@@ -11105,8 +11136,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 687,
-   "accepted": 643
+   "archived": 684,
+   "accepted": 640
   },
   {
    "id": "gnews-switch2",
@@ -11116,8 +11147,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1377,
-   "accepted": 1177
+   "archived": 1374,
+   "accepted": 1174
   },
   {
    "id": "gnews-ps5",
@@ -11127,8 +11158,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 781,
-   "accepted": 711
+   "archived": 779,
+   "accepted": 709
   },
   {
    "id": "gnews-update",
@@ -11149,8 +11180,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27302,
-   "accepted": 403
+   "archived": 27300,
+   "accepted": 404
   },
   {
    "id": "gematsu",
@@ -11160,8 +11191,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 343,
-   "accepted": 343
+   "archived": 342,
+   "accepted": 342
   },
   {
    "id": "ign",
@@ -11220,6 +11251,280 @@
   }
  ],
  "items": [
+  {
+   "title": "11世紀の刺繍に描かれたノルマン征服を追体験。大英博物館が制作に協力した歴史TRPG「Tapestry: Age of Conquest」の英語PDF版が発売",
+   "summary": "Chaosiumは2026年12月4日，歴史TRPG「Tapestry:AgeofConquest」の英語PDF版を発売した。大英博物館とエディンバラ大学が制作に協力した作品で，題材は「バイユーのタペストリー」。プレイヤーは宮廷に人脈を持つ貴族や，王に仕える戦士となり，1066年…",
+   "link": "https://www.4gamer.net/games/991/G999112/20261205008/",
+   "pubDate": "2026-12-05T04:45:53.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Tapestry: Age of Conquest"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999112/20261205008/"
+    }
+   ]
+  },
+  {
+   "title": "「遊んだゲームから年齢を当てる」診断サイトが登場ですぐさま話題。懐かしの名作を選ぶだけ、SNSで「当たった」「外れた」の大盛り上がり",
+   "summary": "GamerBioが、ユーザーのゲーム年齢を判定するサービスを公開した。SNSで広く話題を集めている。",
+   "link": "https://automaton-media.com/articles/newsjp/20261205-482976/",
+   "pubDate": "2026-12-05T04:37:05.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482976-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261205-482976/"
+    }
+   ]
+  },
+  {
+   "title": "PC版「アストラエ・オラティオ」は片手だけでも簡単操作。新プレイアブル6人の戦闘も体験［AGF2026］",
+   "summary": "AGF2026で初公開されたPC版「アストラエ・オラティオ」の試遊レポート。片手でも完結するキーボード操作の手触りやAPまわりの調整，新キャラクター6人と新ボス「デスマスク」戦を紹介する。",
+   "link": "https://www.4gamer.net/games/064/G106422/20261205006/",
+   "pubDate": "2026-12-05T04:34:09.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "demo",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "アストラエ・オラティオ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/064/G106422/20261205006/"
+    }
+   ]
+  },
+  {
+   "title": "立派な“なめこの集落”を作るADV「なめこびより」がSwitch 2で2027年4月22日に発売！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10X3o1Q0toa3ZuQ2xkQWlTMEVwU2tzS0lpVWhhbWxEQjl4TFg1QVV5N3lhMmZVVHlNaS1ONUZzNmtlSE5WWm5Qd2htRUgxNzRvdDY5OQ?oc=5",
+   "pubDate": "2026-12-05T04:27:00.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "Gamer",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gamer",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10X3o1Q0toa3ZuQ2xkQWlTMEVwU2tzS0lpVWhhbWxEQjl4TFg1QVV5N3lhMmZVVHlNaS1ONUZzNmtlSE5WWm5Qd2htRUgxNzRvdDY5OQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "プレスリリース：企画からストア公開まで、アプリとゲームをまるごと。MetAI、アプリ・ゲーム開発サービス「MetAI App Builder」を開始 自社の新作ゲーム『バンドバッシュ』もまもなく公開（PR TIMES）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2UWpnUkpIQXJNZ1ZpTzRmbk5wRmxRaFlGWGRCTVJlWmVKbFBHR21iVm1YOVR5T3FhRFNCSzRyS21DXzFwMkx4VGtzNllQOEREM1o5cXVjN1F3elJ0NzcwTms2Uk8xZWpv?oc=5",
+   "pubDate": "2026-12-05T04:22:52.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "毎日新聞",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "new",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "バンドバッシュ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "毎日新聞",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2UWpnUkpIQXJNZ1ZpTzRmbk5wRmxRaFlGWGRCTVJlWmVKbFBHR21iVm1YOVR5T3FhRFNCSzRyS21DXzFwMkx4VGtzNllQOEREM1o5cXVjN1F3elJ0NzcwTms2Uk8xZWpv?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "世界最大級のゲーム表彰式典「The Game Awards 2026」 12/11、ニコ生で日本語字幕付き生放送が決定",
+   "summary": "株式会社ドワンゴは、ライブ配信サービス「ニコニコ生放送」で、12月11日（金）午前9時30分（日本時間）より、アメリカ・ロサンゼルスで開催される年末恒例のゲーム表彰式典「The Game Awards 2026」の模様を、...",
+   "link": "https://prtimes.jp/main/html/rd/p/000001040.000096446.html",
+   "pubDate": "2026-12-05T04:15:19.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000001040.000096446.html"
+    }
+   ]
+  },
+  {
+   "title": "2月18日発売の『ペルソナ4 リバイバル』Amazonの予約は18%OFF",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xRl96SmtYWERqVkVHVDZSc1RLczZMY3UteHFMdmZ6Q0E4a1RfSmtqOWgwNGJUN0ZSVFVhc2tmV01JXzVpa25DV1BKVXF5MURmMGpYWE9sVWZraDBGSnNtRjdyRVNzT2FQWTdXcWhpYWtQM0g2cWc?oc=5",
+   "pubDate": "2026-12-05T04:15:00.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "Gizmodo",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 18,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "ペルソナ4 リバイバル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gizmodo",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xRl96SmtYWERqVkVHVDZSc1RLczZMY3UteHFMdmZ6Q0E4a1RfSmtqOWgwNGJUN0ZSVFVhc2tmV01JXzVpa25DV1BKVXF5MURmMGpYWE9sVWZraDBGSnNtRjdyRVNzT2FQWTdXcWhpYWtQM0g2cWc?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "韓国のサブカルイベント，今年はゲームがアツい。多数の新作や大勢のコスプレイヤーで盛り上がる，急成長中の総合展示会［AGF2026］",
+   "summary": "12月4日から6日まで，韓国で「AnimexGameFestival2026」が開催されている。今年はNCやネクソンなど，韓国の大手をはじめ，さまざまなゲームメーカーが出展している。4Gamerも初取材を行うことになったので，まずは全体の雰囲気をお伝えしよう。コスプレイヤーが多い…",
+   "link": "https://www.4gamer.net/games/991/G999110/20261205005/",
+   "pubDate": "2026-12-05T04:14:30.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/991/G999110/20261205005/"
+    }
+   ]
+  },
+  {
+   "title": "クトゥルフ神話の怪異に最大4人で挑む。協力ゲーム「アーカムホラー ザ・カードゲーム」，公式デジタル版をSteamで2027年発売決定",
+   "summary": "SecretPlanとTreeFortGamesは本日（2026年12月5日），協力型カードゲーム「アーカムホラーザ・カードゲーム」の公式デジタル版を2027年に発売すると発表した。15人の探索者から1人を選び，1920年代の米国で怪事件を追う。ソロと最大4人のオンライン協力に対…",
+   "link": "https://www.4gamer.net/games/064/G106421/20261205007/",
+   "pubDate": "2026-12-05T03:57:35.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "アーカムホラー ザ・カードゲーム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/064/G106421/20261205007/"
+    }
+   ]
+  },
   {
    "title": "GUの「Honda」コラボがエモい！80～90年代モトクロスレーサーのユニフォームやCRシリーズがモチーフに",
    "summary": "",
@@ -20569,6 +20874,13 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/04/175678.html"
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yVzNMN0wwNVhrdTFaOGhJV2V0aGJZWi1kaC1YdVRIZl9kbjdiVG5Qamxpb3Nia2F5ckpYcURIZldXb3dVTTlya0RYNkdWd0hKSG5GMmVSSEtsSlY5UklZUUpKaw?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
     }
    ]
   },
@@ -29223,6 +29535,38 @@
      "name": "Eurogamer",
      "sourceId": "eurogamer",
      "link": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg"
+    }
+   ]
+  },
+  {
+   "title": "CD-ROM2が発売された日。家庭用ゲーム機として世界初のCD-ROMドライブを搭載したPCエンジン用周辺機器。『天外魔境 ZIRIA』や『イースI・II』などが人気に【今日は何の日？】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tT011b0I4QVJGZks2V3I2c3RfNnl2c01reGhPY2Utc0Q0eWdJaE4xTDF3dEF0Rks2SEZ1YlFDNmh1Zm5wN1hIbERGN3NPaHpDem1FVUh2cw?oc=5",
+   "pubDate": "2026-12-03T22:00:00.000Z",
+   "firstSeen": "2026-12-05T04:47:31.402Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "天外魔境 ZIRIA",
+    "イースI・II"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tT011b0I4QVJGZks2V3I2c3RfNnl2c01reGhPY2Utc0Q0eWdJaE4xTDF3dEF0Rks2SEZ1YlFDNmh1Zm5wN1hIbERGN3NPaHpDem1FVUh2cw?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -188530,289 +188874,6 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/269/G026925/20261119037/"
-    }
-   ]
-  },
-  {
-   "title": "レトロゲーム機風のトイカメラが発売！ 限定のレッドカラーのほか、クリアとブラックなどラインナップ",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/19/191254.html",
-   "pubDate": "2026-11-19T10:20:02.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/19/191254.html"
-    }
-   ]
-  },
-  {
-   "title": "死と自己犠牲，歪んだ愛を描いたループ型・心理ホラーADV「アケノヨスガ - Twilight Loop -」，Steamで配信開始",
-   "summary": "STUDIOCHARONは，PC用ソフト「アケノヨスガ-TwilightLoop-」の配信をSteamで開始した。本作は，少女の死を回避するために同じ1日を繰り返すループ型・心理ホラーアドベンチャーゲームだ。",
-   "link": "https://www.4gamer.net/games/045/G104595/20261119030/",
-   "pubDate": "2026-11-19T10:17:24.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/045/G104595/20261119030/"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』PS5とPS5 Proグラフィック比較。どちらも4K解像度30fpsだがフレームレートや画質は安定",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/19/175086.html",
-   "pubDate": "2026-11-19T10:16:18.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/19/175086.html"
-    }
-   ]
-  },
-  {
-   "title": "【ストーリーネタバレなし】『GTA6』レビュー|プレイしてわかったグラフィックと自由度、購入前に知りたいQ&Aも",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wRUQyU29QbTd5XzJuSTRIM2hfTHVnM1Fpb1ZyeWluZm5keTBDWExqQnUtaWg2WU1HYXZxQmpsWDBSNVdWMV9EczBWWkVuUjdOanJadlhTOUFQUQ?oc=5",
-   "pubDate": "2026-11-19T10:15:53.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": true,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wRUQyU29QbTd5XzJuSTRIM2hfTHVnM1Fpb1ZyeWluZm5keTBDWExqQnUtaWg2WU1HYXZxQmpsWDBSNVdWMV9EczBWWkVuUjdOanJadlhTOUFQUQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Looking for free guns and body armor in GTA 6? Try the trunks of cop cars",
-   "summary": "Loot your local cruiser for longarms and even body armor.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/",
-   "pubDate": "2026-11-19T10:11:46.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/pobgvyagQwfhrjfQSQodFB-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-free-guns-cop-cars/"
-    }
-   ]
-  },
-  {
-   "title": "Refueling cars in GTA 6 is barely necessary, but there's much better reason to visit garages",
-   "summary": "And it isn't just their range of snacks.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/",
-   "pubDate": "2026-11-19T10:11:36.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/ghFNyVTZ7UEMWaFXtLNEAJ-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/"
-    }
-   ]
-  },
-  {
-   "title": "Bank your cash in GTA 6, but always keep a few hundred on you—you never know when you'll need it",
-   "summary": "No money to hand means missed opportunities.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/",
-   "pubDate": "2026-11-19T10:11:17.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/WupBLNoLkWTWcyn8GQ3JbW-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/"
-    }
-   ]
-  },
-  {
-   "title": "プレバンの「HG ジム・スパルタン (BD隊仕様)」予約開始に備えて！陸戦型ガンダムと同型のビーム・ライフルなど、多彩な武装付き",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/19/191253.html",
-   "pubDate": "2026-11-19T10:10:03.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/19/191253.html"
-    }
-   ]
-  },
-  {
-   "title": "「アークナイツ：エンドフィールド」1周年フェスが幕張メッセにて2027年1月開催決定！展示やアトラクション、グッズ販売も実施",
-   "summary": "GRYPHLINEは、イベント「アークナイツ：エンドフィールド 1st Anniversary Festival」を2027年1月10日・11日に開催する。会場は幕張メッセ 国際展示場7＆8ホール。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2158007.html",
-   "pubDate": "2026-11-19T10:05:09.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "event",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2158007.html"
-    }
-   ]
-  },
-  {
-   "title": "ソニー、GTA VIの発売にPS5本体の必須ファームウェア更新を関連付け",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aM2FfSWJBSnY3ZV9nb2JyUkhwTnY1ZXRMOFFZeFJRRW5fZk1NcVpSMlMzS2I1RmhZdUFYUUJQZHBfYXA2RzE3eUlqQVVUVENETm5HWVFwczNjZTd2X1Y3YzdzZDNDb25ocTBzTmtJYk1IemVH?oc=5",
-   "pubDate": "2026-11-19T10:05:00.000Z",
-   "firstSeen": "2026-11-19T10:47:32.698Z",
-   "image": null,
-   "source": "BigGo ファイナンス",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "BigGo ファイナンス",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aM2FfSWJBSnY3ZV9nb2JyUkhwTnY1ZXRMOFFZeFJRRW5fZk1NcVpSMlMzS2I1RmhZdUFYUUJQZHBfYXA2RzE3eUlqQVVUVENETm5HWVFwczNjZTd2X1Y3YzdzZDNDb25ocTBzTmtJYk1IemVH?oc=5",
-     "via": "Googleニュース「PS5 発売」"
     }
    ]
   }
