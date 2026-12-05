@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T08:47:50.306Z",
+ "generatedAt": "2026-12-05T09:47:54.458Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1371,
-  "syndicated": 68,
+  "exact": 1363,
+  "syndicated": 67,
   "similar": 327,
-  "syndicatedTotal": 471,
+  "syndicatedTotal": 468,
   "syndicatedLeft": 31
  },
  "calendar": [
@@ -7372,6 +7372,22 @@
   {
    "date": "2026-12-11",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "世界最大級のゲーム表彰式典「The Game Awards 2026」 12/11、ニコ生で日本語字幕付き生放送が決定",
+   "link": "https://prtimes.jp/main/html/rd/p/000001040.000096446.html",
+   "source": "PR TIMES",
+   "sources": 2,
+   "categories": [
+    "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-11",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "キングダム ハーツ",
@@ -7380,22 +7396,6 @@
    "source": "PR TIMES",
    "sources": 2,
    "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-11",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催・放送",
-   "work": null,
-   "title": "世界最大級のゲーム表彰式典「The Game Awards 2026」 12/11、ニコ生で日本語字幕付き生放送が決定",
-   "link": "https://prtimes.jp/main/html/rd/p/000001040.000096446.html",
-   "source": "PR TIMES",
-   "sources": 1,
-   "categories": [
-    "event"
-   ],
    "platforms": [],
    "spoiler": false
   },
@@ -9614,6 +9614,22 @@
   {
    "date": "2027-02-05",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "Lost Isle",
+   "title": "ナイフ1本から成り上がる中世ファンタジーサバイバル『Lost Isle』2月5日早期アクセス開始。専用サーバーには最大200人が参加可能",
+   "link": "http://www.gamespark.jp/article/2026/12/05/175725.html",
+   "source": "Game*Spark",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-05",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "メトロ2039",
@@ -11018,8 +11034,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 961,
-   "accepted": 934
+   "archived": 958,
+   "accepted": 931
   },
   {
    "id": "4gamer-sp",
@@ -11040,8 +11056,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 514,
-   "accepted": 507
+   "archived": 513,
+   "accepted": 506
   },
   {
    "id": "denfaminico",
@@ -11051,7 +11067,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1184,
+   "archived": 1183,
    "accepted": 1033
   },
   {
@@ -11062,8 +11078,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 568,
-   "accepted": 537
+   "archived": 565,
+   "accepted": 534
   },
   {
    "id": "gamespark",
@@ -11073,8 +11089,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1205,
-   "accepted": 1180
+   "archived": 1201,
+   "accepted": 1176
   },
   {
    "id": "inside-games",
@@ -11084,8 +11100,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1734,
-   "accepted": 1330
+   "archived": 1730,
+   "accepted": 1326
   },
   {
    "id": "ps-blog",
@@ -11128,7 +11144,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 606,
+   "archived": 605,
    "accepted": 456
   },
   {
@@ -11140,7 +11156,7 @@
    "error": null,
    "fetched": 100,
    "archived": 571,
-   "accepted": 334
+   "accepted": 335
   },
   {
    "id": "gnews-newgame",
@@ -11150,8 +11166,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 681,
-   "accepted": 636
+   "archived": 682,
+   "accepted": 637
   },
   {
    "id": "gnews-switch2",
@@ -11161,8 +11177,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1352,
-   "accepted": 1154
+   "archived": 1341,
+   "accepted": 1143
   },
   {
    "id": "gnews-ps5",
@@ -11172,8 +11188,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 764,
-   "accepted": 694
+   "archived": 762,
+   "accepted": 692
   },
   {
    "id": "gnews-update",
@@ -11183,8 +11199,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 429,
-   "accepted": 346
+   "archived": 427,
+   "accepted": 343
   },
   {
    "id": "prtimes",
@@ -11194,8 +11210,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27031,
-   "accepted": 403
+   "archived": 26983,
+   "accepted": 401
   },
   {
    "id": "gematsu",
@@ -11227,8 +11243,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 338,
-   "accepted": 338
+   "archived": 336,
+   "accepted": 336
   },
   {
    "id": "gamespot",
@@ -11249,8 +11265,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 354,
-   "accepted": 354
+   "archived": 352,
+   "accepted": 352
   },
   {
    "id": "pcgamer",
@@ -11265,6 +11281,191 @@
   }
  ],
  "items": [
+  {
+   "title": "ナイフ1本から成り上がる中世ファンタジーサバイバル『Lost Isle』2月5日早期アクセス開始。専用サーバーには最大200人が参加可能",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/05/175725.html",
+   "pubDate": "2026-12-05T09:30:03.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Lost Isle"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/05/175725.html"
+    }
+   ]
+  },
+  {
+   "title": "フリュー新作『アスターコード』城所P、ユーザー質問にとにかく答えまくる企画を実施。想定プレイ時間やイージーモードの有無、“でもフリューだしな”の声にも率直回答",
+   "summary": "フリューは12月2日、現在開発中の『アスターコード／ASTERCORD』について質問を募集し、プロデューサーの城所凱氏が直接答える企画を実施した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261205-483007/",
+   "pubDate": "2026-12-05T09:03:30.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-483007-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "アスターコード"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261205-483007/"
+    }
+   ]
+  },
+  {
+   "title": "【週末無料】16人協力昆虫退治FPS『Starship Troopers: Extermination』が無料プレイ対象に！Steamにて12月8日3時まで",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/05/175724.html",
+   "pubDate": "2026-12-05T09:00:03.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 20,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "Starship Troopers: Extermination"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/05/175724.html"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』発売の今こそ遊びたい！『GTA5』50%オフ、『RDR2』アルティメット版は80%オフ─オープンワールドの大作をお得価格で遊ぶチャンス【PS Storeのお薦めセール】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/05/192148.html",
+   "pubDate": "2026-12-05T09:00:03.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "ps"
+    ],
+    "off": 80,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "GTA6",
+    "GTA5",
+    "RDR2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/05/192148.html"
+    }
+   ]
+  },
+  {
+   "title": "週刊Steam広場 第182号：「Freestyle Football 2」や「Dawn of War IV」が発売に",
+   "summary": "今週発売されたSteamの注目タイトルやセール情報をお届けする「週刊Steam広場」。今週は，5対5のオンラインサッカーゲーム「FreestyleFootball2」や，「Warhammer40,000」の世界を舞台とする，シリーズの原点回帰を掲げたRTS「WH40K:Dawno…",
+   "link": "https://www.4gamer.net/games/038/G003821/20261205011/",
+   "pubDate": "2026-12-05T09:00:00.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/038/G003821/20261205011/"
+    }
+   ]
+  },
+  {
+   "title": "古代エジプトへの愛と「ゼルダの伝説」愛を融合させた海外ファミコン用ゲームのクラウドファンディング実施中。アーケードゲーム的なプレイ感で隠し要素を探し出す",
+   "summary": "古代エジプトへの愛と「ゼルダの伝説」愛を融合させたNES向けの新作「Montu'sNightmare」のクラウドファンディングキャンペーンが行われている。一度は制作を断念した開発者が再び挑戦するという作品で，アーケードゲーム的なプレイ感とさまざまな場所に仕込まれた隠し要素を楽しめ…",
+   "link": "https://www.4gamer.net/games/999/G999901/20261205022/",
+   "pubDate": "2026-12-05T08:47:19.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G999901/20261205022/"
+    }
+   ]
+  },
   {
    "title": "美少女アンドロイドを育成する放置型RPG「AGATHA」，国内リリースは2027年1月予定。世界観を同じくする新作ローグライクアクションも登場［AGF2026］",
    "summary": "韓国で開催中の「AnimexGameFestival2026」で，AIRCAPは2027年にSteamで配信予定のローグライクアクション「AGATHA:PURGATORIUM」をプレイアブルで初出展した。世界観を同じくする放置型RPG「AGATHA」は9月に韓国でリリースされてお…",
@@ -12329,6 +12530,12 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000001040.000096446.html"
+    },
+    {
+     "name": "ASCII.jp",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0a1V1VlZyS0RjTFBoa0Zja0VLT3p5Ml9sM1NrNVNfbW5DLWszQW00TlRURk51dnRlNGFsZWV0WlVvTFNfWVhIdUMwQW1RWlAzV2JLbw?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -13003,7 +13210,7 @@
    "firstSeen": "2026-12-05T02:41:59.997Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-dengeki",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -13018,9 +13225,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ySEExY0syYzhHWjB6djRBLWJMbm1hRUtGX1pzMUhqX3drdUoxSERWeWk1eXkxWURlX2ZRTld1dHo4bU5FRlJXM3R1eHp3NDhGYndZSERfWEE2dw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -17978,6 +18185,38 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/04/192113.html"
+    }
+   ]
+  },
+  {
+   "title": "『シスター・プリンセス』アニメシリーズ全39話が本日（12/4）より無料公開。『Love Destiny』などサントラ＆ボーカルアルバムもサブスク配信開始【シスプリ】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RLTRFeTR6c2hVWDd4a0ZJbmpIUXRES1MxOWo5MWRETkR4aTFFOVE1MVhmaFlFZEhRU1lES01JR0doUXoxTEo4dV9sT3JoZWxVZ0RzdVBWTQ?oc=5",
+   "pubDate": "2026-12-04T11:15:00.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "シスター・プリンセス",
+    "Love Destiny"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RLTRFeTR6c2hVWDd4a0ZJbmpIUXRES1MxOWo5MWRETkR4aTFFOVE1MVhmaFlFZEhRU1lES01JR0doUXoxTEo4dV9sT3JoZWxVZ0RzdVBWTQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -30475,7 +30714,7 @@
    "firstSeen": "2026-12-03T22:47:36.425Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -30493,9 +30732,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aSmZwVUpBZkdNQ1RSenY0UmYxSGhqSHRuQnI5Vk4yQWl4R0VYRnJaUTBtSFA2bk9QR1Q5ZGFnNmdlMXp1R0hCQkZGb3dLV2h6TlBLeGhTNA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -30650,6 +30889,38 @@
      "name": "ファミ通",
      "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tT011b0I4QVJGZks2V3I2c3RfNnl2c01reGhPY2Utc0Q0eWdJaE4xTDF3dEF0Rks2SEZ1YlFDNmh1Zm5wN1hIbERGN3NPaHpDem1FVUh2cw?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
+   "title": "チラズアートの『閉店事件』が映画化決定。不穏な出来事に巻き込まれていくカフェのアルバイト店員を主人公にした心理ホラー【2027年初夏公開予定】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zQl9Ld3VWUWl0S0VuNktwRkhjcHpTT2d4ei05dFlwVTkyMU1oVHZCRFF0RkQyeXhrcnQ4aEhPTTFfYnJxY2ZfY05CemEtODAzdnlBMlcxcw?oc=5",
+   "pubDate": "2026-12-03T22:00:00.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "media",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "閉店事件"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zQl9Ld3VWUWl0S0VuNktwRkhjcHpTT2d4ei05dFlwVTkyMU1oVHZCRFF0RkQyeXhrcnQ4aEhPTTFfYnJxY2ZfY05CemEtODAzdnlBMlcxcw?oc=5",
      "via": "Googleニュース「ファミ通」"
     }
    ]
@@ -32732,6 +33003,37 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/survival-crafting/collect-critters-build-them-a-paradise-then-ride-them-into-battle-with-devastating-bosses-in-this-co-op-survival-game/"
+    }
+   ]
+  },
+  {
+   "title": "ソニー、PS5脱獄防止に向けたセキュリティアップデートを連続実施",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82V1NtYndMdkRnQkc4TTgzNU9SbGIzdjZEaVJPLXNISzFJb3NUME1sdjQ3RUFXRGp4S1VpV1E2aE1NZFVZVEp2MDExenZvZzkzNExBQTVaVVVzanVK?oc=5",
+   "pubDate": "2026-12-03T20:37:47.000Z",
+   "firstSeen": "2026-12-05T09:47:38.102Z",
+   "image": null,
+   "source": "게임메카",
+   "sourceId": "gnews-update",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "게임메카",
+     "sourceId": "gnews-update",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82V1NtYndMdkRnQkc4TTgzNU9SbGIzdjZEaVJPLXNISzFJb3NUME1sdjQ3RUFXRGp4S1VpV1E2aE1NZFVZVEp2MDExenZvZzkzNExBQTVaVVVzanVK?oc=5",
+     "via": "Googleニュース「ゲーム アップデート」"
     }
    ]
   },
@@ -188687,249 +188989,6 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/140/G014093/20261119047/"
-    }
-   ]
-  },
-  {
-   "title": "『トリッカル』スピッキー（メイド）実装記念に「かぼちゃシチュー」を配布。かぼちゃを“友達”として好きなｽﾋﾟｷｦｲｼﾞﾒﾇﾝﾃﾞ……",
-   "summary": "スピッキーはかぼちゃを“食べ物”ではなく“友達”として好きなキャラ。公式の投稿には「ﾎﾊﾞｷﾞ…」「スピッキーはわあわあと泣いた」と反応集まる",
-   "link": "https://news.denfaminicogamer.jp/news/2611192q",
-   "pubDate": "2026-11-19T12:11:34.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HXeLl1YbcAA7Jq4.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "トリッカル"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611192q"
-    }
-   ]
-  },
-  {
-   "title": "Could This Be the Start of GTA 6's Version of the Mount Chiliad Mystery?",
-   "summary": "GTA 6 player spots what they think may be the start of the next Mount Chiliad mystery.",
-   "link": "https://www.ign.com/articles/gta-6-mount-chiliad-mystery",
-   "pubDate": "2026-11-19T12:02:43.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/gtavi-41-1795089755226.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-mount-chiliad-mystery"
-    }
-   ]
-  },
-  {
-   "title": "Get Both Prime Video's Fallout 4K SteelBooks for Only $30 Each During Amazon's Black Friday Sale",
-   "summary": "",
-   "link": "https://www.ign.com/articles/get-both-prime-videos-fallout-4k-steelbooks-for-30-each-for-black-friday-2026",
-   "pubDate": "2026-11-19T12:01:00.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": "https://assets-prd.ignimgs.com/2026/10/06/ff7r-ending-blog-1712849545801-1791311536216.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/get-both-prime-videos-fallout-4k-steelbooks-for-30-each-for-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "ジェイソンのTバック姿はむしろ過激？『GTA6』表現規制された日本版について国内外のユーザーから様々な声",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/19/175089.html",
-   "pubDate": "2026-11-19T12:00:04.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/19/175089.html"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191291.html"
-    }
-   ]
-  },
-  {
-   "title": "「METAL BUILD エールストライク」が“青”基調の特別カラーリングに！魂ネイションズ初のガンダムベース限定商品として発売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/19/191263.html",
-   "pubDate": "2026-11-19T12:00:03.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/19/191263.html"
-    }
-   ]
-  },
-  {
-   "title": "You Have to Become a Complete Psychopath to Get A 6 Star Wanted Level in GTA 6",
-   "summary": "GTA 6 sees the return of the classic six-star wanted system, but gaining the highest level demands much more outrageous criminal behaviour t…",
-   "link": "https://www.ign.com/articles/you-have-to-become-a-complete-psychopath-to-get-a-6-star-wanted-level-in-gta-6",
-   "pubDate": "2026-11-19T12:00:00.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/6-star-blog-2-1795085938084.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/you-have-to-become-a-complete-psychopath-to-get-a-6-star-wanted-level-in-gta-6"
-    }
-   ]
-  },
-  {
-   "title": "DDR6 memory modules to be almost half the size of DDR5 and almost double the max speed",
-   "summary": "Now imagine how many of those bad boys you can shove into a data center.",
-   "link": "https://www.pcgamer.com/hardware/memory/ddr6-memory-modules-to-be-almost-half-the-size-of-ddr5-and-almost-double-the-max-speed/",
-   "pubDate": "2026-11-19T11:52:57.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/uBfmjnPA5yrszBDS5EtWKZ-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/memory/ddr6-memory-modules-to-be-almost-half-the-size-of-ddr5-and-almost-double-the-max-speed/"
-    }
-   ]
-  },
-  {
-   "title": "Former Rockstar president's studio is looking to sue its way out of a £61 million debt, and yes, it's still claiming MindsEye suffered 'a coordinated campaign of negative online reviews'",
-   "summary": "It's a bold strategy, Cotton.",
-   "link": "https://www.pcgamer.com/games/action/former-rockstar-presidents-studio-is-looking-to-sue-its-way-out-of-a-gbp61-million-debt-and-yes-its-still-claiming-mindseye-suffered-a-coordinated-campaign-of-negative-online-reviews/",
-   "pubDate": "2026-11-19T11:48:44.000Z",
-   "firstSeen": "2026-11-19T12:47:35.508Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/h6dnXCdBx6KLVbhp3j8KjD-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/action/former-rockstar-presidents-studio-is-looking-to-sue-its-way-out-of-a-gbp61-million-debt-and-yes-its-still-claiming-mindseye-suffered-a-coordinated-campaign-of-negative-online-reviews/"
-    }
-   ]
-  },
-  {
-   "title": "Round Up: Spare A Thought For These Games Launching On 'GTA 6 Day'",
-   "summary": "Wait, there are OTHER games?? We interrupt your Grand Theft Auto 6 playtime to bring you the following announcement: there are more games la…",
-   "link": "https://www.nintendolife.com/news/2026/11/round-up-spare-a-thought-for-these-games-launching-on-gta-6-day",
-   "pubDate": "2026-11-19T11:45:00.000Z",
-   "firstSeen": "2026-11-19T11:47:38.063Z",
-   "image": "https://images.nintendolife.com/6184a804374d8/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/round-up-spare-a-thought-for-these-games-launching-on-gta-6-day"
     }
    ]
   }
