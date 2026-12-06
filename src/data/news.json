@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06T09:30:15.219Z",
+ "generatedAt": "2026-12-06T09:47:55.694Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1344,
+  "exact": 1343,
   "syndicated": 64,
   "similar": 311,
   "syndicatedTotal": 460,
@@ -11169,8 +11169,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 926,
-   "accepted": 901
+   "archived": 924,
+   "accepted": 899
   },
   {
    "id": "4gamer-sp",
@@ -11213,8 +11213,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 543,
-   "accepted": 512
+   "archived": 542,
+   "accepted": 511
   },
   {
    "id": "gamespark",
@@ -11224,8 +11224,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1166,
-   "accepted": 1142
+   "archived": 1165,
+   "accepted": 1141
   },
   {
    "id": "inside-games",
@@ -11235,8 +11235,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1716,
-   "accepted": 1323
+   "archived": 1714,
+   "accepted": 1322
   },
   {
    "id": "ps-blog",
@@ -11290,7 +11290,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 556,
+   "archived": 558,
    "accepted": 322
   },
   {
@@ -11301,8 +11301,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 677,
-   "accepted": 637
+   "archived": 675,
+   "accepted": 636
   },
   {
    "id": "gnews-switch2",
@@ -11312,7 +11312,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1288,
+   "archived": 1287,
    "accepted": 1085
   },
   {
@@ -11345,7 +11345,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25797,
+   "archived": 25766,
    "accepted": 386
   },
   {
@@ -11356,8 +11356,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 336,
-   "accepted": 336
+   "archived": 335,
+   "accepted": 335
   },
   {
    "id": "ign",
@@ -11378,8 +11378,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 329,
-   "accepted": 329
+   "archived": 328,
+   "accepted": 328
   },
   {
    "id": "gamespot",
@@ -11416,6 +11416,75 @@
   }
  ],
  "items": [
+  {
+   "title": "普通のオッサン&不死身のニワトリ、再び宇宙の旅へ。早期アクセス配信中『Breathedge 2』前作に引き続き堅実なゲーム性とたっぷりのジョークを楽しめる【クラフトサバイバル名鑑】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/06/175745.html",
+   "pubDate": "2026-12-06T09:30:03.000Z",
+   "firstSeen": "2026-12-06T09:47:34.131Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Breathedge 2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/06/175745.html"
+    }
+   ]
+  },
+  {
+   "title": "全て最安値更新！『Starfield PE』50%オフに『RDR』＆『RDR2』バンドルが65%オフ、『アウター・ワールド SCE』75%オフなど、大作がどれも半額以下【PS Storeのお薦めセール】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192184.html",
+   "pubDate": "2026-12-06T09:30:02.000Z",
+   "firstSeen": "2026-12-06T09:47:34.131Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "ps"
+    ],
+    "off": 75,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "Starfield PE",
+    "RDR",
+    "RDR2",
+    "アウター・ワールド SCE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/06/192184.html"
+    }
+   ]
+  },
   {
    "title": "「銃撃戦にナイフを持っていくな」―剣を振るう巨大ロボの「ロマン」が、アメリカで響きにくい理由【オリーさんのロボゲーコラム】",
    "summary": "",
@@ -13567,6 +13636,39 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/06/175732.html"
+    }
+   ]
+  },
+  {
+   "title": "Amazonブラックフライデーで12月6日時点でも買えるiPhone AirやPS5対応SSD、kindle『タフ』など注目25選【明日終了】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSGxvRmRXSDNTZWRwS3VMLVJpenBFdWZMaFhaRlpGNHlkeE05Nk43VmQ1Q0tkYWYwQXZHTllDYlYxbExuNUxtRDUtWGVoZW1xMkVZdzhlV0JjQQ?oc=5",
+   "pubDate": "2026-12-06T00:57:00.000Z",
+   "firstSeen": "2026-12-06T09:47:34.131Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [
+    "タフ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSGxvRmRXSDNTZWRwS3VMLVJpenBFdWZMaFhaRlpGNHlkeE05Nk43VmQ1Q0tkYWYwQXZHTllDYlYxbExuNUxtRDUtWGVoZW1xMkVZdzhlV0JjQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -189351,92 +189453,6 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/261120g"
-    }
-   ]
-  },
-  {
-   "title": "Cyberleek drops what they claim is a near-complete GTA 6 Xbox build online",
-   "summary": "The leaked file is apparently around 200 GB.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/",
-   "pubDate": "2026-11-19T23:17:00.000Z",
-   "firstSeen": "2026-11-19T23:47:35.537Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/V9DvSFFdCfhszuTcqcQQ5a-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-drops-what-they-claim-is-a-near-complete-gta-6-xbox-build-online/"
-    }
-   ]
-  },
-  {
-   "title": "『グランド・セフト・オートVI』が11月19日発売！ PS5とXbox Series X|S向けに全世界で",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JTmlwelAwaEIyVk9yUTRaN3p3YjBoVXpkWUY3V1hwM25sLU1MbzgxQnNVaG84T1BCT0FFSUJFMWg1REN4N3I2RmhraG0tQ3dyMlhpN1JqREM5VGxYcUpVXw?oc=5",
-   "pubDate": "2026-11-19T23:13:57.000Z",
-   "firstSeen": "2026-11-19T23:47:35.537Z",
-   "image": null,
-   "source": "AppBank",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [
-    "グランド・セフト・オートVI"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AppBank",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JTmlwelAwaEIyVk9yUTRaN3p3YjBoVXpkWUY3V1hwM25sLU1MbzgxQnNVaG84T1BCT0FFSUJFMWg1REN4N3I2RmhraG0tQ3dyMlhpN1JqREM5VGxYcUpVXw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "「ゴジラVSメカゴジラ」ではゴジラを倒せ！ メカゴジラを倒せ！ あとビルを壊せ！ 昭和・平成レトロボードゲーム大百科 第21回",
-   "summary": "映画「ゴジラ-0.0」が大ヒットしていますね。歴史の長いゴジラだけに，ボードゲームも多数ありますが，今回の「昭和・平成レトロボードゲーム大百科」では，平成5年（1993年）に発売された「ゴジラVSメカゴジラ」を紹介します。“とにかく敵を倒せ”とばかりに対決を繰り返す，シンプルで豪…",
-   "link": "https://www.4gamer.net/games/893/G089329/20261109045/",
-   "pubDate": "2026-11-19T23:00:00.000Z",
-   "firstSeen": "2026-11-19T23:47:35.537Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 3,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/893/G089329/20261109045/"
     }
    ]
   }
