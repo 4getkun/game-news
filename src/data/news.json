@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-06T02:47:50.882Z",
+ "generatedAt": "2026-12-06T03:52:29.515Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1355,
+  "exact": 1349,
   "syndicated": 65,
-  "similar": 322,
+  "similar": 321,
   "syndicatedTotal": 461,
   "syndicatedLeft": 32
  },
@@ -7882,6 +7882,23 @@
   {
    "date": "2026-12-16",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "大鉄千大会2026冬",
+   "title": "豪華ゲストを含む総勢25名が集結！YouTube生配信イベント『大鉄千大会2026冬』を12月16日(水)に開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000000262.000078713.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "event",
+    "esports"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-16",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "原神",
@@ -11086,8 +11103,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 944,
-   "accepted": 918
+   "archived": 935,
+   "accepted": 910
   },
   {
    "id": "4gamer-sp",
@@ -11098,7 +11115,7 @@
    "error": null,
    "fetched": 50,
    "archived": 242,
-   "accepted": 226
+   "accepted": 227
   },
   {
    "id": "automaton",
@@ -11108,8 +11125,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 507,
-   "accepted": 500
+   "archived": 506,
+   "accepted": 499
   },
   {
    "id": "denfaminico",
@@ -11119,8 +11136,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1172,
-   "accepted": 1021
+   "archived": 1165,
+   "accepted": 1014
   },
   {
    "id": "gamewatch",
@@ -11130,8 +11147,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 558,
-   "accepted": 526
+   "archived": 553,
+   "accepted": 522
   },
   {
    "id": "gamespark",
@@ -11141,8 +11158,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1177,
-   "accepted": 1153
+   "archived": 1175,
+   "accepted": 1151
   },
   {
    "id": "inside-games",
@@ -11152,8 +11169,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1728,
-   "accepted": 1328
+   "archived": 1724,
+   "accepted": 1327
   },
   {
    "id": "ps-blog",
@@ -11163,8 +11180,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 30,
-   "accepted": 30
+   "archived": 29,
+   "accepted": 29
   },
   {
    "id": "xbox-wire",
@@ -11193,20 +11210,20 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 619,
-   "accepted": 469
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 615,
+   "accepted": 464
   },
   {
    "id": "gnews-dengeki",
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 564,
    "accepted": 330
   },
@@ -11215,44 +11232,44 @@
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 682,
-   "accepted": 639
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 680,
+   "accepted": 637
   },
   {
    "id": "gnews-switch2",
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1307,
-   "accepted": 1107
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1298,
+   "accepted": 1098
   },
   {
    "id": "gnews-ps5",
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 755,
-   "accepted": 688
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 753,
+   "accepted": 687
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 423,
-   "accepted": 338
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 422,
+   "accepted": 337
   },
   {
    "id": "prtimes",
@@ -11262,8 +11279,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26283,
-   "accepted": 395
+   "archived": 26177,
+   "accepted": 392
   },
   {
    "id": "gematsu",
@@ -11317,8 +11334,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 344,
-   "accepted": 344
+   "archived": 342,
+   "accepted": 342
   },
   {
    "id": "pcgamer",
@@ -11328,11 +11345,262 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 668,
-   "accepted": 668
+   "archived": 667,
+   "accepted": 667
   }
  ],
  "items": [
+  {
+   "title": "豪華ゲストを含む総勢25名が集結！YouTube生配信イベント『大鉄千大会2026冬』を12月16日(水)に開催",
+   "summary": "ゲーム実況に特化したクリエイター事務所「WONDER DIVE（ワンダーダイブ、所在地：東京都港区、代表：ドズル）」は、ゲーム「マインクラフト」のワールドで実施するYouTube生配信イベント『大鉄千大会2026冬』を...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000262.000078713.html",
+   "pubDate": "2026-12-06T03:40:36.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event",
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "大鉄千大会2026冬"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000262.000078713.html"
+    }
+   ]
+  },
+  {
+   "title": "『ヒカルの碁』『るろ剣』『こち亀』Kindle版が「50％オフ」となる超お得なクーポンセール開催中！あの名作をまとめ買いする大チャンス",
+   "summary": "『Dr.スランプ』や『マッシュル』、『ワンパンマン』や『ライアーゲーム』など多数対象。12月7日までなので忘れずに",
+   "link": "https://news.denfaminicogamer.jp/news/261206f",
+   "pubDate": "2026-12-06T03:38:54.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A-18-772x1024.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ヒカルの碁",
+    "るろ剣",
+    "こち亀"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261206f"
+    }
+   ]
+  },
+  {
+   "title": "『バイオハザード RE:2』は80％オフで798円。人気リズムローグライク『Crypt of the NecroDancer』は90％オフ、わずか170円。今週の高割引率PCゲーム",
+   "summary": "本稿ではSteamにてこの1週間でセールが開始されたタイトルのうち、特に割引率の高いゲームに焦点を当てて紹介する。",
+   "link": "https://automaton-media.com/articles/newsjp/20261206-483034/",
+   "pubDate": "2026-12-06T03:25:18.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483034-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 26,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "steam"
+    ],
+    "off": 90,
+    "free": false
+   },
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "バイオハザード RE:2",
+    "Crypt of the NecroDancer"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261206-483034/"
+    }
+   ]
+  },
+  {
+   "title": "ユニクロで「ムーミン」グッズが発売！ムーミン谷の仲間たちを描いた、愛らしいベビー用ボディスーツ全6種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192172.html",
+   "pubDate": "2026-12-06T03:20:02.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/06/192172.html"
+    }
+   ]
+  },
+  {
+   "title": "『DbD』の“太め”体型な「2B」コラボスキンが修正される/『トルネコの大冒険』リマスターは「想定を上回る販売」に/世界最大級の音楽フェスとも言える『GTA6』の凄さを読み解く【週刊スパラン11/27～】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/06/175734.html",
+   "pubDate": "2026-12-06T03:00:03.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "DbD",
+    "トルネコの大冒険",
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/06/175734.html"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】ここが本当の“幻の大地”！？人里離れた長野の秘境・天龍村で、『ドラクエVI』バーバラが冒険の旅に出たようだった【写真8枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192171.html",
+   "pubDate": "2026-12-06T03:00:03.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドラクエ6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/06/192171.html"
+    }
+   ]
+  },
+  {
+   "title": "男性向けタイトルに強いWemade Connect，新作を日本へ次々に投入。「ロストソード」は事前登録を受付中，「OZ」は日本でサービス終了したあのタイトルが男性向けに生まれ変わる！?［AGF2026］",
+   "summary": "韓国で開催された「AnimexGameFestival2026」にて，WemadeConnectがブースを出展していた。男性向けタイトルに強いパブリッシャであり，3タイトルを会場で展開していた。本稿ではそのうち「ロストソード」と「OZ」を紹介しよう。",
+   "link": "https://www.4gamer.net/games/037/G103729/20261206001/",
+   "pubDate": "2026-12-06T02:52:47.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "release",
+    "mobile",
+    "trouble"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/037/G103729/20261206001/"
+    }
+   ]
+  },
+  {
+   "title": "現実のスマホで悪魔祓いをして，振動で怪物の気配を探る。一人称視点ホラー「The Disappearance of Emily Crowe」［G-EIGHT］",
+   "summary": "チリのNemorisGamesが開発している「TheDisappearanceofEmilyCrowe」は，プレイヤーが持っている現実のスマートフォンをゲームにつないで遊べる，PC向けの一人称視点ホラーだ。台北のインディーゲームイベント「G-EIGHT2026」の会場で，同スタジ…",
+   "link": "https://www.4gamer.net/games/064/G106428/20261206004/",
+   "pubDate": "2026-12-06T02:48:16.000Z",
+   "firstSeen": "2026-12-06T03:52:14.556Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "event",
+    "indie"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/064/G106428/20261206004/"
+    }
+   ]
+  },
   {
    "title": "結婚式写真共有「ブライダルシェア」初の大型アップデート リアルタイムスライドショーが2,480円のプランに 保存期間は100日間に延長",
    "summary": "株式会社2PP（本社：東京都千代田区）は、結婚式の写真共有サービス「ブライダルシェア( Share）」の提供開始後初めてとなる大型アップデートを2026年12月6日に実施しました。 ...",
@@ -178578,7 +178846,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 24,
+   "score": 20,
    "categories": [],
    "deal": null,
    "platforms": [
@@ -188979,218 +189247,6 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/grand-theft-auto/peter-moore-who-famously-announced-gta-4-with-a-tattoo-posts-fake-gta-6-tattoo-pic-and-says-he-hopes-it-will-give-the-industry-a-shot-in-the-arm/"
-    }
-   ]
-  },
-  {
-   "title": "World of Warcraft: Forever has more weekly players than WoW has seen in 15 years, says Blizzard",
-   "summary": "World of Warcraft: Forever now has more people playing each week than World of Warcraft has seen in 15 years, according to Blizzard. Read mo…",
-   "link": "https://www.eurogamer.net/wow-forever-weekly-players-15-years",
-   "pubDate": "2026-11-19T18:52:50.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assetsio.gnwcdn.com/WoW_Forever_Cinematic_Still_12.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/wow-forever-weekly-players-15-years"
-    }
-   ]
-  },
-  {
-   "title": "Best Buy’s Black Friday Sale 2026 Is Live",
-   "summary": "",
-   "link": "https://www.ign.com/articles/best-buy-black-friday-sale-2026",
-   "pubDate": "2026-11-19T18:51:52.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/black-friday-in-july-best-buy-sale-2023-ign-1688976278797-1795113610193.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/best-buy-black-friday-sale-2026"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Is the Most Popular Game Ever Across Twitch and Kick and It’s Only Been Out for a Day",
-   "summary": "GTA 6 has, perhaps unsurprisingly, become the most popular game on Twitch and Kick in the history of both platforms within just the first 26…",
-   "link": "https://www.ign.com/articles/gta-6-is-the-most-popular-game-ever-across-twitch-and-kick-and-its-only-been-out-for-a-day",
-   "pubDate": "2026-11-19T18:51:11.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/gta6-review-blogroll-1794996674466.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-is-the-most-popular-game-ever-across-twitch-and-kick-and-its-only-been-out-for-a-day"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon TCG: 30th Celebration Knock Out Collection Is Back in Stock at Amazon, With a Price Drop",
-   "summary": "Save on this Pokémon TCG bundle and get an Eevee promo card included, too - what's not to love?",
-   "link": "https://www.ign.com/articles/pokmon-tcg-30th-celebration-knock-out-collection-is-back-in-stock-at-amazon-with-a-price-drop",
-   "pubDate": "2026-11-19T18:47:31.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/17/30th-knock-out-1794948657215.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/pokmon-tcg-30th-celebration-knock-out-collection-is-back-in-stock-at-amazon-with-a-price-drop"
-    }
-   ]
-  },
-  {
-   "title": "Top 20 Best-Selling Wii Games Of All Time Revealed (US)",
-   "summary": "Wa wa Wii wa! In case you need another reminder of how old you are, the Wii has just turned 20 years old in North America (those in Europe h…",
-   "link": "https://www.nintendolife.com/news/2026/11/top-20-best-selling-wii-games-of-all-time-revealed-us",
-   "pubDate": "2026-11-19T18:45:00.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://images.nintendolife.com/7588632be07f3/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/top-20-best-selling-wii-games-of-all-time-revealed-us"
-    }
-   ]
-  },
-  {
-   "title": "Jason Showers in His Underwear in the Japanese Version of GTA 6, but Censorship Is Nothing New for Rockstar Games",
-   "summary": "GTA 6 is finally here, but for players in Japan the experience is looking a bit different. Pre-release concerns about censorship have proven…",
-   "link": "https://www.ign.com/articles/jason-showers-in-his-underwear-in-the-japanese-version-of-gta-6-but-censorship-is-nothing-new-for-rockstar-games",
-   "pubDate": "2026-11-19T18:43:45.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/vintage-vice-city-pack-exclusive-looks-01-1795113789423.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/jason-showers-in-his-underwear-in-the-japanese-version-of-gta-6-but-censorship-is-nothing-new-for-rockstar-games"
-    }
-   ]
-  },
-  {
-   "title": "Players Are Surprised at How Well the Xbox Series S Handles GTA 6",
-   "summary": "In the run-up to GTA 6's launch, one of the biggest questions was how well the Xbox Series S would handle the game. And, now that it's out i…",
-   "link": "https://www.ign.com/articles/players-are-surprised-at-how-well-the-xbox-series-s-handles-gta-6",
-   "pubDate": "2026-11-19T18:39:26.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/g-blog-12-1794995262221.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/players-are-surprised-at-how-well-the-xbox-series-s-handles-gta-6"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Features a Few Cheeky Dexter Easter Eggs",
-   "summary": "GTA 6 fans have uncovered a handful of Dexter Easter eggs after years of speculating the TV serial killer would be referenced in the game.",
-   "link": "https://www.ign.com/articles/gta-6-features-a-few-cheeky-dexter-easter-eggs",
-   "pubDate": "2026-11-19T18:35:24.000Z",
-   "firstSeen": "2026-11-19T19:47:33.318Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/gta-6-dexter-1795102962512.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-features-a-few-cheeky-dexter-easter-eggs"
     }
    ]
   }
