@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-06T05:47:56.578Z",
+ "generatedAt": "2026-12-06T06:52:10.694Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1347,
-  "syndicated": 65,
+  "exact": 1345,
+  "syndicated": 64,
   "similar": 316,
   "syndicatedTotal": 460,
   "syndicatedLeft": 32
@@ -4112,23 +4112,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-02",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "TerraTech レギオン",
-   "title": "「非常に好評」車両パーツがデッキ構築要素のヴァンサバライク『TerraTech レギオン』飛行可能な新キャラ追加の有料DLC＆新ステージ追加の無料アプデ12月2日配信決定",
-   "link": "http://www.gamespark.jp/article/2026/11/20/175101.html",
-   "source": "Game*Spark",
-   "sources": 1,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-03",
    "precision": "day",
    "verb": "release",
@@ -8166,11 +8149,12 @@
    "verb": "launch",
    "label": "配信",
    "work": "Fate/EXTRA Record",
-   "title": "『Fate/EXTRA Record』体験版12/18配信。製品版へデータ引継ぎも可能",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53djhBUmh0TjUwTXlBZjl1M3kxNThKN0JuVktlV25VdWJlcjNhTjFVWmRPTnNwQ1B4T1hzMTJmLVNCeTZsN09tWk9sU0dzZzNONGNlT3hjRmktUQ?oc=5",
-   "source": "電撃オンライン",
-   "sources": 4,
+   "title": "『Fate/EXTRA Record』体験版が12月18日配信決定！製品版へセーブデータ引継ぎ可能、1回戦終わりまで遊べる",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192178.html",
+   "source": "インサイド",
+   "sources": 5,
    "categories": [
+    "release",
     "demo"
    ],
    "platforms": [],
@@ -11117,8 +11101,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 936,
-   "accepted": 911
+   "archived": 933,
+   "accepted": 908
   },
   {
    "id": "4gamer-sp",
@@ -11139,8 +11123,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 504,
-   "accepted": 497
+   "archived": 505,
+   "accepted": 498
   },
   {
    "id": "denfaminico",
@@ -11161,8 +11145,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 548,
-   "accepted": 517
+   "archived": 546,
+   "accepted": 515
   },
   {
    "id": "gamespark",
@@ -11172,8 +11156,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1173,
-   "accepted": 1149
+   "archived": 1172,
+   "accepted": 1148
   },
   {
    "id": "inside-games",
@@ -11224,9 +11208,9 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 614,
    "accepted": 464
   },
@@ -11235,9 +11219,9 @@
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 562,
    "accepted": 327
   },
@@ -11246,42 +11230,42 @@
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 679,
-   "accepted": 637
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 677,
+   "accepted": 635
   },
   {
    "id": "gnews-switch2",
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1296,
-   "accepted": 1095
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1292,
+   "accepted": 1091
   },
   {
    "id": "gnews-ps5",
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 750,
-   "accepted": 684
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 749,
+   "accepted": 683
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 422,
    "accepted": 336
   },
@@ -11293,7 +11277,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26033,
+   "archived": 25997,
    "accepted": 390
   },
   {
@@ -11315,8 +11299,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1261,
-   "accepted": 1261
+   "archived": 1262,
+   "accepted": 1262
   },
   {
    "id": "eurogamer",
@@ -11364,6 +11348,274 @@
   }
  ],
  "items": [
+  {
+   "title": "人気コロニー運営シム『RimWorld』に“マルウェア入りMod”が乱造中との報告寄せられる。「Mod再アップロード」に見せかけた偽物悪質Mod、今一度確認を",
+   "summary": "『RimWorld』にて、マルウェアが仕込まれたModがSteamワークショップに投稿されているとの報告が寄せられている。",
+   "link": "https://automaton-media.com/articles/newsjp/20261206-483056/",
+   "pubDate": "2026-12-06T06:42:27.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483056-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "RimWorld"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261206-483056/"
+    }
+   ]
+  },
+  {
+   "title": "『アストラエ・オラティオ』PC版の手応えは上々！初のPC版試遊で感じた確かな進化【AGF2026】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192179.html",
+   "pubDate": "2026-12-06T06:30:03.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "アストラエ・オラティオ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/06/192179.html"
+    }
+   ]
+  },
+  {
+   "title": "『Fate/EXTRA Record』体験版が12月18日配信決定！製品版へセーブデータ引継ぎ可能、1回戦終わりまで遊べる",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192178.html",
+   "pubDate": "2026-12-06T06:15:03.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Fate/EXTRA Record"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/06/192178.html"
+    }
+   ]
+  },
+  {
+   "title": "『オーバーウォッチ』新DPSヒーロー「ハドソン」はスモークで敵の視界を奪う！グラップルで動き回り傘バリアで暴れるゲームプレイトレイラー公開",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/06/175739.html",
+   "pubDate": "2026-12-06T06:08:42.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "オーバーウォッチ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/06/175739.html"
+    }
+   ]
+  },
+  {
+   "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+   "summary": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another re…",
+   "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+   "pubDate": "2026-12-06T06:06:25.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors"
+    }
+   ]
+  },
+  {
+   "title": "「オタク特有の「記録されなかった物語」をゲームという形で残してみたいと思った」オタクライフADV『破滅のオタク』【開発者インタビュー】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/06/175738.html",
+   "pubDate": "2026-12-06T06:00:03.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "破滅のオタク"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/06/175738.html"
+    }
+   ]
+  },
+  {
+   "title": "『ブルーコブナント』『バーン・ノア・ブレイズ』が中国にて初回CBTの参加募集者を開始―日本未上陸の注目ゲーム3選【2026年12月6日】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/06/192177.html",
+   "pubDate": "2026-12-06T06:00:03.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ブルーコブナント",
+    "バーン・ノア・ブレイズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/06/192177.html"
+    }
+   ]
+  },
+  {
+   "title": "Resident Evil Veronica Teased For The Game Awards",
+   "summary": "Take a trip to Rockfort Island. The Game Awards is almost here, and in the leadup to the annual show, there have been multiple teasers about…",
+   "link": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+   "pubDate": "2026-12-06T06:00:00.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": "https://images.nintendolife.com/53d8ea95f5e2f/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 12,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards"
+    }
+   ]
+  },
+  {
+   "title": "バゲットで樽を割り，キャンディケインでリボンを取る。お菓子を作って謎を解くダーク童話RPG「暗い森のお菓子の家」を試遊［G-EIGHT］",
+   "summary": "森に置き去りにされた兄妹が，お菓子の家で作ったお菓子を使って謎を解いていく。そんなRPG「暗い森のお菓子の家」を，台湾のゲームイベント「G-EIGHT2026」で試遊した。焼いたバゲットで樽を叩き割り，長いキャンディケインで高い所の物を引っかける。開発者のCHAyE氏に聞いた話と…",
+   "link": "https://www.4gamer.net/games/954/G095433/20261206013/",
+   "pubDate": "2026-12-06T05:54:55.000Z",
+   "firstSeen": "2026-12-06T06:51:55.407Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "demo",
+    "event",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "暗い森のお菓子の家"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/954/G095433/20261206013/"
+    }
+   ]
+  },
   {
    "title": "エンディングは謎解きの始まり。世界の真相を読み解くための考察が止まらないビジュアルノベル『MYTH-ミス-』を今こそ遊んでみよう",
    "summary": "『MYTH-ミス-』は猟奇的な描写や複雑な物語が特徴となっている。そうして描かれるエピソードから、どのように解釈し、考察していくのかといった部分が楽しく、本作の醍醐味といえる。",
@@ -189061,258 +189313,6 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OamhvRzFOcjZ0NFktY1NMNXk3UWhwZE9oeUFaT0h4X2ZQTkp1X2xFZ3NsaHZ5Q3pma0ZRODgySUtMZUJCdHNHaGdyOGRKRWNuLVBYempCQjI0ZnY3bGlvamZzaldacUg3STU5Y3paZ29ScUktbnY4SFI3VQ?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」",
      "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ヤギ遊園地開園！『Goat Simulator 3』最新大型拡張「Ticket to Dizzyworld」リリース",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/20/175102.html",
-   "pubDate": "2026-11-19T21:30:02.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Goat Simulator 3"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/20/175102.html"
-    }
-   ]
-  },
-  {
-   "title": "「たまごっち」30周年記念「スクラッチカードダス」が発売！”当たり”がでると豪華景品をプレゼント",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191267.html",
-   "pubDate": "2026-11-19T21:30:02.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191267.html"
-    }
-   ]
-  },
-  {
-   "title": "Fact check: Does GTA 6 stop players from shooting inside gay nightclubs and crashing planes into buildings?",
-   "summary": "Here's what's true and what isn't true about these misleading Grand Theft Auto 6 claims.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/fact-check-does-gta-6-stop-players-from-shooting-inside-gay-nightclubs-and-crashing-planes-into-buildings/",
-   "pubDate": "2026-11-19T21:24:15.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/h9MevpH3XRutQPqnK8ALxP-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/fact-check-does-gta-6-stop-players-from-shooting-inside-gay-nightclubs-and-crashing-planes-into-buildings/"
-    }
-   ]
-  },
-  {
-   "title": "T-Mobile Is Offering $1,200 Off Discount on the Apple iPhone Duo Foldable Smartphone for Black Friday",
-   "summary": "Apple's biggest iPhone update in years.",
-   "link": "https://www.ign.com/articles/t-mobiles-apple-iphone-duo-black-friday-deal",
-   "pubDate": "2026-11-19T21:20:00.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/appleiphoneduo2-1795122654179.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "update",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/t-mobiles-apple-iphone-duo-black-friday-deal"
-    }
-   ]
-  },
-  {
-   "title": "Valve may raise Steam Machine prices yet again: 'Memory and storage costs continue to increase at unprecedented levels'",
-   "summary": "The 2TB model will be \"especially constrained\": Valve has closed the waitlist and says it doesn't know how many it will be able to make, or…",
-   "link": "https://www.pcgamer.com/hardware/steam-machines/valve-may-raise-steam-machine-prices-yet-again-memory-and-storage-costs-continue-to-increase-at-unprecedented-levels/",
-   "pubDate": "2026-11-19T21:10:22.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/zqsrHzvvdH8TSRH7TBeRfh-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/steam-machines/valve-may-raise-steam-machine-prices-yet-again-memory-and-storage-costs-continue-to-increase-at-unprecedented-levels/"
-    }
-   ]
-  },
-  {
-   "title": "Ubisoft says Assassin's Creed Jade is still alive as it merges two of its Creative Houses",
-   "summary": "Ubisoft has confirmed that while Assassin's Creed Jade - its mobile entry in the series - is still in development, its focus remains with co…",
-   "link": "https://www.eurogamer.net/ubisoft-assassins-creed-jade-still-in-development-creative-houses-merge",
-   "pubDate": "2026-11-19T21:09:40.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": "https://assetsio.gnwcdn.com/DLteRYHW5NJSTNhEkVHtk3.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/ubisoft-assassins-creed-jade-still-in-development-creative-houses-merge"
-    }
-   ]
-  },
-  {
-   "title": "Infamous GTA 6 leaker CyberLeek is back, and this time the group claims to have leaked a full development build of the game",
-   "summary": "CyberLeek, the persona of a hacker group that was responsible for leaking GTA 6 gameplay before the game launched, has reappeared today, cla…",
-   "link": "https://www.eurogamer.net/cyberleek-gta-6-dev-build",
-   "pubDate": "2026-11-19T21:08:50.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": "https://assetsio.gnwcdn.com/gta-6-jason-against-fence-with-cops.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 7,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/cyberleek-gta-6-dev-build"
-    }
-   ]
-  },
-  {
-   "title": "「非常に好評」車両パーツがデッキ構築要素のヴァンサバライク『TerraTech レギオン』飛行可能な新キャラ追加の有料DLC＆新ステージ追加の無料アプデ12月2日配信決定",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/20/175101.html",
-   "pubDate": "2026-11-19T21:00:03.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "TerraTech レギオン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/20/175101.html"
-    }
-   ]
-  },
-  {
-   "title": "名作ディズニーアニメ「ミッキーのクリスマスキャロル」がぬいぐるみに！衣装や帽子、杖などの小物も再現",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191266.html",
-   "pubDate": "2026-11-19T21:00:03.000Z",
-   "firstSeen": "2026-11-19T21:47:33.691Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191266.html"
     }
    ]
   }
