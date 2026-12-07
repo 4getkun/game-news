@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-07T10:47:52.224Z",
+ "generatedAt": "2026-12-07T11:47:53.576Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1353,
-  "syndicated": 62,
-  "similar": 316,
-  "syndicatedTotal": 469,
-  "syndicatedLeft": 28
+  "exact": 1354,
+  "syndicated": 63,
+  "similar": 317,
+  "syndicatedTotal": 470,
+  "syndicatedLeft": 29
  },
  "calendar": [
   {
@@ -7481,6 +7481,22 @@
   {
    "date": "2026-12-11",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "「崩壊：スターレイル」，Ver.4.8「フィルムから来た旅人」予告番組を12月11日20：30から配信。「ゼンレスゾーンゼロ」コラボのコンテンツを紹介",
+   "link": "https://www.4gamer.net/games/599/G059954/20261207036/",
+   "source": "4Gamer.net（スマホ）",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-11",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": null,
@@ -7709,6 +7725,22 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": "キングダム ハーツ",
+   "title": "しまむら・アベイルで『キングダム ハーツ』グッズが12月12日発売！ブック型クッション、チャームなど一部ラインナップを先行公開",
+   "link": "https://www.inside-games.jp/article/2026/12/07/192254.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-12",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": null,
    "title": "しまむら・アベイルで「サンリオキャラクターズ」グッズが12月12日発売！出先で活躍するショッピングバッグ、巾着など豊富なデザイン",
    "link": "https://www.inside-games.jp/article/2026/12/07/192249.html",
@@ -7879,12 +7911,16 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
-   "work": "白銀の城",
-   "title": "『白銀の城』12月14日に全世界同時リリース！リリース直前特別番組で最新情報を公開",
-   "link": "https://prtimes.jp/main/html/rd/p/000000007.000187774.html",
-   "source": "PR TIMES",
+   "work": "イナズマイレブン 英雄たちのヴィクトリーロード",
+   "title": "「イナズマイレブン 英雄たちのヴィクトリーロード」，体験版を12月14日に配信。「ストーリーモード」を3章まで遊べる",
+   "link": "https://www.4gamer.net/games/819/G081980/20261207041/",
+   "source": "4Gamer.net",
    "sources": 3,
-   "categories": [],
+   "categories": [
+    "release",
+    "demo",
+    "hardware"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -7893,15 +7929,12 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
-   "work": "イナズマイレブン 英雄たちのヴィクトリーロード",
-   "title": "『イナズマイレブン 英雄たちのヴィクトリーロード』無料体験版が12月14日に配信決定。ストーリーモード第3章まで遊べる",
-   "link": "https://news.denfaminicogamer.jp/news/2612072d",
-   "source": "電ファミニコゲーマー",
-   "sources": 2,
-   "categories": [
-    "release",
-    "demo"
-   ],
+   "work": "白銀の城",
+   "title": "『白銀の城』12月14日に全世界同時リリース！リリース直前特別番組で最新情報を公開",
+   "link": "https://prtimes.jp/main/html/rd/p/000000007.000187774.html",
+   "source": "PR TIMES",
+   "sources": 3,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -11541,8 +11574,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 928,
-   "accepted": 903
+   "archived": 930,
+   "accepted": 905
   },
   {
    "id": "4gamer-sp",
@@ -11552,8 +11585,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 244,
-   "accepted": 227
+   "archived": 246,
+   "accepted": 229
   },
   {
    "id": "automaton",
@@ -11596,8 +11629,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1155,
-   "accepted": 1131
+   "archived": 1158,
+   "accepted": 1134
   },
   {
    "id": "inside-games",
@@ -11607,8 +11640,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1732,
-   "accepted": 1330
+   "archived": 1735,
+   "accepted": 1331
   },
   {
    "id": "ps-blog",
@@ -11651,7 +11684,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 619,
+   "archived": 620,
    "accepted": 474
   },
   {
@@ -11662,8 +11695,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 557,
-   "accepted": 320
+   "archived": 559,
+   "accepted": 322
   },
   {
    "id": "gnews-newgame",
@@ -11673,8 +11706,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 695,
-   "accepted": 657
+   "archived": 694,
+   "accepted": 656
   },
   {
    "id": "gnews-switch2",
@@ -11707,7 +11740,7 @@
    "error": null,
    "fetched": 100,
    "archived": 420,
-   "accepted": 333
+   "accepted": 334
   },
   {
    "id": "prtimes",
@@ -11717,7 +11750,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25797,
+   "archived": 25822,
    "accepted": 389
   },
   {
@@ -11739,8 +11772,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1213,
-   "accepted": 1213
+   "archived": 1215,
+   "accepted": 1215
   },
   {
    "id": "eurogamer",
@@ -11750,8 +11783,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 319,
-   "accepted": 319
+   "archived": 323,
+   "accepted": 323
   },
   {
    "id": "gamespot",
@@ -11783,11 +11816,455 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 659,
-   "accepted": 659
+   "archived": 658,
+   "accepted": 658
   }
  ],
  "items": [
+  {
+   "title": "『うみねこのなく頃に』格ゲー『黄金夢想曲』新作アーケードゲームのロケテストが12月9日より実施。東京・大阪の2店舗で15日まで稼働",
+   "summary": "新スタイル「ゴールデン」が登場し、異なるスタイルのキャラクターも自由に選択可能。シリーズ歴代OP映像もフルHD化",
+   "link": "https://news.denfaminicogamer.jp/news/2612072f",
+   "pubDate": "2026-12-07T11:40:47.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f978d6cb5681dff930dc7fb718576b23-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "うみねこのなく頃に",
+    "黄金夢想曲"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612072f"
+    }
+   ]
+  },
+  {
+   "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+   "summary": "In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is. The company's own, o…",
+   "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+   "pubDate": "2026-12-07T11:38:50.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store"
+    }
+   ]
+  },
+  {
+   "title": "またもや開発ディレクターがやらかした！？人気2Dサンドボックス『Core Keeper』に「酸素バー」実装か―UIのMOD対応強化を報告するX投稿で“極秘情報”を堂々お漏らし",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/07/175773.html",
+   "pubDate": "2026-12-07T11:30:04.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Core Keeper"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/07/175773.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむらで「パンどろぼう」アイテムが販売！お家で活躍するダイカットクッションやひざ掛けサイズブランケットなど用意",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/07/192255.html",
+   "pubDate": "2026-12-07T11:30:03.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/07/192255.html"
+    }
+   ]
+  },
+  {
+   "title": "「セガNET麻雀 MJ」， “第2回とある科学の超電磁砲T CUP” を開催",
+   "summary": "",
+   "link": "https://www.4gamer.net/games/226/G022697/20261207040/",
+   "pubDate": "2026-12-07T11:25:54.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/226/G022697/20261207040/"
+    }
+   ]
+  },
+  {
+   "title": "しまむら・アベイルで『キングダム ハーツ』グッズが12月12日発売！ブック型クッション、チャームなど一部ラインナップを先行公開",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/07/192254.html",
+   "pubDate": "2026-12-07T11:25:03.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "キングダム ハーツ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/07/192254.html"
+    }
+   ]
+  },
+  {
+   "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+   "summary": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sen…",
+   "link": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+   "pubDate": "2026-12-07T11:24:50.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel"
+    }
+   ]
+  },
+  {
+   "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+   "summary": "It's been a few years since we've had a new Mortal Kombat game from developer NetherRealm, leading fans of the fighting series to speculate…",
+   "link": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+   "pubDate": "2026-12-07T11:23:30.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot"
+    }
+   ]
+  },
+  {
+   "title": "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
+   "summary": "In a new post over on its dedicated website, Nintendo has announced the release date for Wave 2 of the Fire Emblem: Fortune's Weave Expansio…",
+   "link": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna",
+   "pubDate": "2026-12-07T11:22:20.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://assetsio.gnwcdn.com/FE-FW-Anna.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new",
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna"
+    }
+   ]
+  },
+  {
+   "title": "Amazon Restocks Pokémon TCG: 30th Celebration Mini Tins, But There's a Catch",
+   "summary": "Amazon has restocked Pokémon TCG: 30th Celebration Mini Tins for $22.25, down from $29.99, though beware, buyers will receive one of 10 desi…",
+   "link": "https://www.ign.com/articles/pokemon-tcg-30th-celebration-mini-tins-amazon-restock",
+   "pubDate": "2026-12-07T11:19:57.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/07/pokemon-tcg-30th-tins-ign-1796642383714.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/pokemon-tcg-30th-celebration-mini-tins-amazon-restock"
+    }
+   ]
+  },
+  {
+   "title": "高難度「落下」アクション『崩落の国』アプデで“なかなか止まれない”もどかしさがグッと緩和。「つぼみ」を投げる方向もわかりやすく",
+   "summary": "CygamesEdgeは12月7日、崩落アクションアドベンチャーゲーム『崩落の国』の1.0.2アップデートを配信した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261207-483242/",
+   "pubDate": "2026-12-07T11:18:10.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483242-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "崩落の国"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261207-483242/"
+    }
+   ]
+  },
+  {
+   "title": "「崩壊：スターレイル」，Ver.4.8「フィルムから来た旅人」予告番組を12月11日20：30から配信。「ゼンレスゾーンゼロ」コラボのコンテンツを紹介",
+   "summary": "HoYoverseは本日，スペースファンタジーRPG「崩壊：スターレイル」のVer.4.8「フィルムから来た旅人」予告番組を2026年12月11日20：30から公式YouTubeチャンネルで配信すると発表した。",
+   "link": "https://www.4gamer.net/games/599/G059954/20261207036/",
+   "pubDate": "2026-12-07T11:16:15.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/599/G059954/20261207036/"
+    }
+   ]
+  },
+  {
+   "title": "アメリカ大統領として政権運営に挑むストラテジー『Mr. President』日本語ローカライズのベータテストが開始。同名ボードゲームがベースの作品",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/07/175772.html",
+   "pubDate": "2026-12-07T11:15:03.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Mr. President"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/07/175772.html"
+    }
+   ]
+  },
+  {
+   "title": "わしゃがなTVの最新動画では，「To LOVEる-とらぶる-ダークネス」のウエハースを開封する模様をお届け",
+   "summary": "2026年12月7日，声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新回が公開された。今回は，「ToLOVEる-とらぶる-ダークネスウエハース化計画」を開封する様子をお届け。",
+   "link": "https://www.4gamer.net/games/991/G999103/20261207026/",
+   "pubDate": "2026-12-07T11:02:00.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999103/20261207026/"
+    }
+   ]
+  },
+  {
+   "title": "【漫画じゃんげま】550.「ストリートの申し子」の巻",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/07/175771.html",
+   "pubDate": "2026-12-07T11:00:02.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/07/175771.html"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】清楚な白ワンピと風になびく三つ編みが可憐すぎ！「無職転生」ロキシーの美女レイヤーが魅せるにっこり笑顔にキュン【写真8枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/07/192252.html",
+   "pubDate": "2026-12-07T11:00:02.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/07/192252.html"
+    }
+   ]
+  },
   {
    "title": "“生成AI不使用”掲げるショーケースの運営、一部にAI使用を実質的に認め謝罪。「もう一度チャンスをください」―イベントのアートやアニメはすべてボランティアによる制作",
    "summary": "",
@@ -11814,6 +12291,34 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/07/175770.html"
+    }
+   ]
+  },
+  {
+   "title": "Switch 2 Consoles Down to $459 at Woot, But the Deal Ends Today",
+   "summary": "Nintendo Switch 2 consoles are $40 off in a limited time sale at Woot. This deal will expire at 11:58 CT on December 7.",
+   "link": "https://www.ign.com/articles/switch-2-consoles-down-to-459-at-woot-but-the-deal-ends-today",
+   "pubDate": "2026-12-07T10:42:00.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": "https://assets-prd.ignimgs.com/2026/07/21/best-switch-2-deal-before-september-price-hike-ign-2026-1778239120054-1784625798675.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/switch-2-consoles-down-to-459-at-woot-but-the-deal-ends-today"
     }
    ]
   },
@@ -11901,6 +12406,38 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/064/G106467/20261207037/"
+    }
+   ]
+  },
+  {
+   "title": "新作リズムゲーム『バンドリ！アワーノーツ』で注目の声優・千春「撮影日の夜ごはんは絶対に月見バーガーだと決めて頑張っていました」（週プレNEWS）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MaXZ2T0k5RV90UXdKTW5uQVdHcEtMS1ZuLVF2XzlKRHlpXzJVbzRtS1JpaWhqMVZ5YTRJNTZlYWh0SVV6RkVISVRVdVRXcGF1MlhTZzdZd1pQU3VuVndJaHNsOUdpTEtTTE8ta0Vnb2dGd1VVcHJhMGgxRlEzSG8?oc=5",
+   "pubDate": "2026-12-07T10:35:16.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "週プレNEWS（Yahoo!ニュース）",
+   "sourceId": "gnews-newgame",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "バンドリ!アワーノーツ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "週プレNEWS（Yahoo!ニュース）",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MaXZ2T0k5RV90UXdKTW5uQVdHcEtMS1ZuLVF2XzlKRHlpXzJVbzRtS1JpaWhqMVZ5YTRJNTZlYWh0SVV6RkVISVRVdVRXcGF1MlhTZzdZd1pQU3VuVndJaHNsOUdpTEtTTE8ta0Vnb2dGd1VVcHJhMGgxRlEzSG8?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
     }
    ]
   },
@@ -12103,21 +12640,22 @@
    ]
   },
   {
-   "title": "『イナズマイレブン 英雄たちのヴィクトリーロード』無料体験版が12月14日に配信決定。ストーリーモード第3章まで遊べる",
-   "summary": "クロニクルモードの「帝国学園戦」や、4チームから選んで遊べるCPU対戦も収録。セーブデータは製品版に引き継げる",
-   "link": "https://news.denfaminicogamer.jp/news/2612072d",
+   "title": "「イナズマイレブン 英雄たちのヴィクトリーロード」，体験版を12月14日に配信。「ストーリーモード」を3章まで遊べる",
+   "summary": "レベルファイブは2026年12月7日，「イナズマイレブン英雄たちのヴィクトリーロード」の体験版を12月14日に配信すると発表した。本体験版では「ストーリーモード」を3章まで遊べるほか，「クロニクルモード」の1戦目「帝国学園戦」を丸ごとプレイできるなど，ボリュームたっぷりの内容だ。",
+   "link": "https://www.4gamer.net/games/819/G081980/20261207041/",
    "pubDate": "2026-12-07T10:03:00.000Z",
    "firstSeen": "2026-12-07T10:47:36.550Z",
    "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HY7G8pmbkAEh3HN-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
    "syndicated": false,
    "kind": "specialist",
    "lang": "ja",
    "score": 12,
    "categories": [
     "release",
-    "demo"
+    "demo",
+    "hardware"
    ],
    "deal": null,
    "platforms": [],
@@ -12126,6 +12664,11 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/819/G081980/20261207041/"
+    },
     {
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
@@ -12435,6 +12978,40 @@
    ]
   },
   {
+   "title": "『イニブ』『異世界召喚：傭兵団長の放置育成RPG』『ONI零』、イーグレットツー ミニやドット絵ゲーム映像ラッシュ、スタジオ“Serafini Productions”最新作から年末オススメのノートPCまで情報満載！ 「電撃ゲームライブ」の冬SP放送は12月10日18時50分より",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZRERNMTlzYUtkYkRsd3ZpUW9QR3V6NmUzOUxYTW5rWG9sNG13SFZpUzZqODRqa2hGU2ZCVDdtUC1tYU5KUHVpUFRseF94d1IwdURLZzdpY0FCQQ?oc=5",
+   "pubDate": "2026-12-07T09:30:00.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "イニブ",
+    "異世界召喚:傭兵団長の放置育成RPG",
+    "ONI零"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZRERNMTlzYUtkYkRsd3ZpUW9QR3V6NmUzOUxYTW5rWG9sNG13SFZpUzZqODRqa2hGU2ZCVDdtUC1tYU5KUHVpUFRseF94d1IwdURLZzdpY0FCQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "「進撃の巨人3」完成発表会レポート。錦鯉・長谷川さんそっくりの主人公“マサノリ”が立体機動で戦う！",
    "summary": "コーエーテクモゲームスは本日，「進撃の巨人3」の完成発表会を開催した。発表会では，ゲストの錦鯉の2人と菅井友香さんが登場し，実機デモやトークセッションで会場を沸かせたほか，本作のオープニングムービーが披露された。",
    "link": "https://www.4gamer.net/games/013/G101375/20261207029/",
@@ -12693,6 +13270,48 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/07/192242.html"
+    }
+   ]
+  },
+  {
+   "title": "【楽天スーパーセール】半額以下のPS5・PS4ソフトまとめ。『メタファー』3,753円、『SILENT HILL f』Steam版は2,402円",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zMXVLZGJjbEgtOGtRU3I3Q2M4UGRCaTRDdXdoUDI4ZEVLYlNwa0xLQUhwUEQ5cXhGVERhSmp3VXNLWW9GR21QdEstdGZaOHMtNkNNUDN4Q0lGUQ?oc=5",
+   "pubDate": "2026-12-07T09:00:00.000Z",
+   "firstSeen": "2026-12-07T11:47:32.796Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 26,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "steam"
+    ],
+    "off": null,
+    "free": false
+   },
+   "platforms": [
+    "ps5",
+    "ps4",
+    "pc"
+   ],
+   "works": [
+    "メタファー",
+    "SILENT HILL f"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zMXVLZGJjbEgtOGtRU3I3Q2M4UGRCaTRDdXdoUDI4ZEVLYlNwa0xLQUhwUEQ5cXhGVERhSmp3VXNLWW9GR21QdEstdGZaOHMtNkNNUDN4Q0lGUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -19052,9 +19671,9 @@
     },
     {
      "name": "ファミ通.com（Yahoo!ニュース）",
-     "sourceId": "gnews-newgame",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02eEJpbTh0cm1qV2ViOUFkOFlBUUJhUlgzeXVscHowa3piVzZxUzJTRWk5UVg0TUxmUXRZM1QyNGJXYVpqNVNzcjBuRmdudWtrZGJVbDdLR2xQOWZXUmZ6d0w0ZGd4enJBUTBIbnBIc2tJcjJIWUVwY3l6OU1rbFU?oc=5",
-     "via": "Googleニュース「新作ゲーム」",
+     "via": "Googleニュース「Nintendo Switch 2」",
      "syndicated": true
     }
    ]
@@ -35097,6 +35716,13 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/04/175679.html"
+    },
+    {
+     "name": "Game Spark（Yahoo!ニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBMkY4dTdhSEE4eFJNQ29wejNfWUdBX3VuWlo1NVN2LXczc2QyZGhBc3ozSDhzV29JbTg2U2pGT0JXZ1l0eExBb3dGeUNDbU1Nb0RMd1lLbHFTZEVrXzlTWVRBQmR3LW1odUpudEN5Ni1GNDBsZlBNSGw1N2pvQnM?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -48299,7 +48925,7 @@
    "firstSeen": "2026-12-03T16:48:03.186Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-newgame",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -48316,9 +48942,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-newgame",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaUnhqeDBybXk5Mld5Yi0ycUdHZmFYcnNGUHhuUGZJMUd4d2l6WGFYeV9aQWsxbjFhS0V2eGs3ajFseTIxVndHVlpDd0d6SWY5dXBsTFh6TQ?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -74886,7 +75512,9 @@
    "kind": "specialist",
    "lang": "en",
    "score": 0,
-   "categories": [],
+   "categories": [
+    "update"
+   ],
    "deal": null,
    "platforms": [
     "switch"
@@ -189198,580 +189826,6 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2158376.html"
-    }
-   ]
-  },
-  {
-   "title": "Ubisoft Says Christopher Nolan's The Odyssey Boosted Assassin's Creed Odyssey Sales",
-   "summary": "Christopher Nolan's The Odyssey sparked a fresh surge in back-catalog sales for 2018's Assassin's Creed Odyssey, Ubisoft has said.",
-   "link": "https://www.ign.com/articles/christopher-nolan-the-odyssey-boosts-assassins-creed-odyssey-sales",
-   "pubDate": "2026-11-20T10:57:08.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/20/ac-odyssey-kassandra-featured-1795170910441.avif",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/christopher-nolan-the-odyssey-boosts-assassins-creed-odyssey-sales"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Players Find Red Dead Redemption Lore That Strongly Suggests Both Series Are Set in the Same Universe",
-   "summary": "Players have found lore in GTA 6 that strongly suggest the game takes place in the same universe as Rockstar’s Red Dead Redemption series, i…",
-   "link": "https://www.ign.com/articles/gta-6-red-dead-redemption-2-same-timeline",
-   "pubDate": "2026-11-20T10:53:55.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/20/rdr2-1795172002852.jpeg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-red-dead-redemption-2-same-timeline"
-    }
-   ]
-  },
-  {
-   "title": "「ヴィレヴァン福袋2027」来年も発売決定！「ポピーザぱフォーマー」デザイン福袋のほか“ゴミ袋”を含む全11種ー浅野いにおによる似顔絵執筆が当たる懸賞も",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191327.html",
-   "pubDate": "2026-11-20T10:50:02.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191327.html"
-    }
-   ]
-  },
-  {
-   "title": "「18TRIP」，サービス開始2.5周年を記念したキャンペーンを11月23日にスタート。コンダクター4人のソロ曲の制作も決定",
-   "summary": "リベル・エンタテインメントは，スマホアプリ「18TRIP」で，サービス開始2.5周年を記念したキャンペーンを11月23日から実施する。ログインボーナスや新イベント「班フォーカスイベント」が始まるほか，コンダクター4人のソロ曲制作も決定した。",
-   "link": "https://www.4gamer.net/games/779/G077989/20261120035/",
-   "pubDate": "2026-11-20T10:49:51.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "release",
-    "event",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/779/G077989/20261120035/"
-    }
-   ]
-  },
-  {
-   "title": "『ゼンゼロ』新S級キャラ「サンブリンガー（CV：大原さやか）」の性能が公開！『スタレ』コラボキャラ「ロビン（CV：名塚佳織）」「カフカ（CV：伊藤静）」の詳細も明らかに",
-   "summary": "『ゼンゼロ』新S級キャラ「サンブリンガー（CV：大原さやか）」の性能が公開！ドラキナ、リンドヴェルヌ、エルダの3人で戦う鋭御の「結使」エージェント",
-   "link": "https://news.denfaminicogamer.jp/news/2611202r",
-   "pubDate": "2026-11-20T10:48:20.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/sub14-7-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ゼンゼロ",
-    "スタレ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611202r"
-    }
-   ]
-  },
-  {
-   "title": "720Hz表示対応の24.5インチ有機ELディスプレイや重量約47gのワイヤレスマウスなど，eスポーツ向けデバイスをASUSが発表",
-   "summary": "2026年11月20日，ASUSは，最大720Hz表示に対応する24.5インチ有機ELディスプレイ「ROGSwiftOLEDPG259QWSAce」と，最大540Hz表示対応の「ROGStrixOLEDXG259QWPGAce」，重量約47gのワイヤレスマウス「ROGHarpeI…",
-   "link": "https://www.4gamer.net/games/047/G004755/20261120038/",
-   "pubDate": "2026-11-20T10:46:58.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/047/G004755/20261120038/"
-    }
-   ]
-  },
-  {
-   "title": "Grab a New PS5 DualSense Controller for Under £43 in New Early Black Friday Deals",
-   "summary": "Amazon UK has slashed PS5 DualSense controllers to £42.99 for Black Friday, but PlayStation Plus members can get an even better deal.",
-   "link": "https://www.ign.com/articles/ps5-dualsense-controller-early-black-friday-deals",
-   "pubDate": "2026-11-20T10:45:24.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/ps5-dualsense-black-friday-deal-gta-6-cover-2-1795106047386.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 11,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/ps5-dualsense-controller-early-black-friday-deals"
-    }
-   ]
-  },
-  {
-   "title": "しまむらにて「ディズニー」巾着付き靴下ハッピーバッグが発売！「ナイトメアー・ビフォア・クリスマス」「モンスターズ・インク」など",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191326.html",
-   "pubDate": "2026-11-20T10:45:02.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191326.html"
-    }
-   ]
-  },
-  {
-   "title": "Modders reckon GTA 6 will be playable on PC within a week",
-   "summary": "That's if Rockstar can't take it down first.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/",
-   "pubDate": "2026-11-20T10:33:56.000Z",
-   "firstSeen": "2026-11-20T10:47:33.001Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/uFTYVTAcEQq9dzQ7KuHtnf-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/"
-    }
-   ]
-  },
-  {
-   "title": "生存者を審査し，地下10階層の巨大シェルターを築く「Home Sweet Bunker: Bunker Tycoon」，Steamで発売。モンスターの襲撃から住民を守るSLG",
-   "summary": "SimZoneは，バンカー建設・経営シミュレーション「HomeSweetBunker:BunkerTycoon」をSteamで発売した。本作では，生存者の受け入れ審査や地下施設の建設を行い，モンスターの襲撃から住民を守る。日本語に対応している。2026年11月29日までは発売記念…",
-   "link": "https://www.4gamer.net/games/060/G106025/20261120037/",
-   "pubDate": "2026-11-20T10:32:27.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/060/G106025/20261120037/"
-    }
-   ]
-  },
-  {
-   "title": "『第五人格』開発スタジオの新作『シーオブレムナンツ（Sea of Remnants）』CBTにGame*Spark読者200名をご招待！ローグライク×海洋ADVを先行プレイできるチャンス",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/20/175130.html",
-   "pubDate": "2026-11-20T10:30:07.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "第五人格",
-    "シーオブレムナンツ(Sea of Remnants)"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/20/175130.html"
-    }
-   ]
-  },
-  {
-   "title": "アベイルから「ハイキュー!!」あったかもこもこなアイテムが発売！ユニフォームモチーフのニットバックほか、ブランケットやソックスなど",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191325.html",
-   "pubDate": "2026-11-20T10:30:04.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191325.html"
-    }
-   ]
-  },
-  {
-   "title": "『Roblox』が既存ゲームの無料移植を支援―AI支援ツールで移植コストの削減を目指す、IP所有権は開発者が維持",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/20/175129.html",
-   "pubDate": "2026-11-20T10:30:03.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Roblox"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/20/175129.html"
-    }
-   ]
-  },
-  {
-   "title": "Amazon's UK Black Friday Sale is Now Live, and We've Found Some of the Best Deals for Gamers So Far",
-   "summary": "Save big on gaming hardware and audiobooks with these early Amazon Black Friday deals.",
-   "link": "https://www.ign.com/articles/amazon-uk-black-friday-sale-is-now-live-and-weve-found-some-of-the-best-deals-for-gamers",
-   "pubDate": "2026-11-20T10:25:26.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/amazon-deals-1795074749435.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/amazon-uk-black-friday-sale-is-now-live-and-weve-found-some-of-the-best-deals-for-gamers"
-    }
-   ]
-  },
-  {
-   "title": "Rosario Dawson Shows First Look at Return as Claire Temple in Spider-Man: Brand New Day Extended Cut",
-   "summary": "Rosario Dawson has shared the first look at her return as Claire Temple in Spider-Man: Brand New Day, marking her long-awaited comeback to t…",
-   "link": "https://www.ign.com/articles/rosario-dawson-claire-temple-spider-man-brand-new-day",
-   "pubDate": "2026-11-20T10:24:18.000Z",
-   "firstSeen": "2026-11-20T11:47:34.991Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/20/gettyimages-468493324-1795168263048.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/rosario-dawson-claire-temple-spider-man-brand-new-day"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』水上バイクに乗る“犬”が話題に。海難事故に遭ったプレイヤーのもとへ、「ワン、ワン」と吠えながら颯爽と救助に駆けつける",
-   "summary": "SNSでは「この犬としてプレイさせてほしい」「みんなこの犬を探しに行く」と大注目。フロリダに暮らす実在の犬がモデルとの説も",
-   "link": "https://news.denfaminicogamer.jp/news/2611202o",
-   "pubDate": "2026-11-20T10:24:09.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/Grand_Theft_Auto_VI_20261120144922_-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611202o"
-    }
-   ]
-  },
-  {
-   "title": "『勝利の女神：NIKKE』より話題となった「レーベル」が立体化！ 豪華版にはタペストリー、あみあみ限定特典にクリアポスターが付属",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191324.html",
-   "pubDate": "2026-11-20T10:20:03.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "勝利の女神:NIKKE"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191324.html"
-    }
-   ]
-  },
-  {
-   "title": "『レイトン教授と蒸気の新世界』Switch,Switch2ダウンロード版の予約開始！公式サイトも更新！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwYmlKX3JZUHZReUJkYllfeEg3U0JoNzZNaV81N0RKTUJ2UlAyNGU4OVFaQTNyTFppaVRrZjFZWDREdi10UVEwSFpkakxUa1lmUFZ1bVdXbWJ4QQ?oc=5",
-   "pubDate": "2026-11-20T10:19:27.000Z",
-   "firstSeen": "2026-11-20T15:47:36.468Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [
-    "レイトン教授と蒸気の新世界"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwYmlKX3JZUHZReUJkYllfeEg3U0JoNzZNaV81N0RKTUJ2UlAyNGU4OVFaQTNyTFppaVRrZjFZWDREdi10UVEwSFpkakxUa1lmUFZ1bVdXbWJ4QQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "「Goat Simulator 3」，ヤギの遊園地を追加するDLC“Ticket to Dizzyworld”をリリース。スリル満点の乗り物を“一ヤギ称視点”で楽しめる",
-   "summary": "CoffeeStainPublishingは2026年11月19日，サンドボックスヤギシミュレータ「GoatSimulator3」のDLC「TickettoDizzyworld」の配信を開始した。本DLCでは，没入感バツグンのヤギをテーマにした遊園地「ディジーワールド」が追加され…",
-   "link": "https://www.4gamer.net/games/636/G063659/20261120026/",
-   "pubDate": "2026-11-20T10:11:04.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/636/G063659/20261120026/"
-    }
-   ]
-  },
-  {
-   "title": "Cyberleek Returns for GTA 6 Launch to Reportedly Release a Near-Complete Xbox Build, Threatens to Release the Game's Executable in Days",
-   "summary": "Cyberleek has returned for the launch of GTA 6 to allegedly release a near complete Xbox build of the game — and has threatened to release i…",
-   "link": "https://www.ign.com/articles/cyberleek-returns-for-gta-6-launch-to-reportedly-release-a-near-complete-xbox-build-threatens-to-release-the-games-executable-in-days",
-   "pubDate": "2026-11-20T10:11:04.000Z",
-   "firstSeen": "2026-11-20T10:34:37.028Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/20/ultimate-edition-wyman-car-collection-01-1795168394633.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/cyberleek-returns-for-gta-6-launch-to-reportedly-release-a-near-complete-xbox-build-threatens-to-release-the-games-executable-in-days"
     }
    ]
   }
