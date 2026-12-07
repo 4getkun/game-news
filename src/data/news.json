@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-07T15:48:19.198Z",
+ "generatedAt": "2026-12-07T16:47:50.107Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1356,
+  "exact": 1357,
   "syndicated": 63,
   "similar": 317,
   "syndicatedTotal": 471,
@@ -2022,22 +2022,6 @@
    "platforms": [
     "mobile"
    ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-11-29",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": null,
-   "title": "「ウマ娘」公式番組「ぱかライブTV' #9」が11月29日に配信。ゲーム最新情報のほか，実馬を特集する「ぱか'トーク！」も",
-   "link": "https://www.4gamer.net/games/554/G055489/20261120051/",
-   "source": "4Gamer.net（スマホ）",
-   "sources": 2,
-   "categories": [
-    "event"
-   ],
-   "platforms": [],
    "spoiler": false
   },
   {
@@ -7184,6 +7168,22 @@
   {
    "date": "2026-12-10",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "TOKUGI ARENA",
+   "title": "「タイピング」や「詰将棋」などの“特技”をエネルギーにして戦う対戦ゲーム『TOKUGI ARENA』体験版が12月10日より配信。特技を極めてるほど戦略の幅も広がりそう",
+   "link": "https://news.denfaminicogamer.jp/news/2612072k",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "demo"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -8416,12 +8416,13 @@
    "verb": "launch",
    "label": "配信",
    "work": "龍が如く",
-   "title": "『龍が如く』のRGGスタジオ新作『ストレンジャー ザン ヘヴン』重大情報を発表する番組が12月17日23時に配信へ",
+   "title": "『龍が如く』のRGGスタジオ新作『ストレンジャー ザン ヘヴン』約14分間のストーリートレーラー“完全版”が公開！12月17日23時より同作の重大情報を発表する番組も配信へ",
    "link": "https://news.denfaminicogamer.jp/news/2612072n",
    "source": "電ファミニコゲーマー",
    "sources": 1,
    "categories": [
-    "new"
+    "new",
+    "trailer"
    ],
    "platforms": [],
    "spoiler": false
@@ -11698,8 +11699,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1173,
-   "accepted": 1019
+   "archived": 1175,
+   "accepted": 1021
   },
   {
    "id": "gamewatch",
@@ -11720,8 +11721,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1167,
-   "accepted": 1142
+   "archived": 1168,
+   "accepted": 1143
   },
   {
    "id": "inside-games",
@@ -11786,7 +11787,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 558,
+   "archived": 559,
    "accepted": 323
   },
   {
@@ -11808,8 +11809,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1281,
-   "accepted": 1086
+   "archived": 1282,
+   "accepted": 1087
   },
   {
    "id": "gnews-ps5",
@@ -11841,7 +11842,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25947,
+   "archived": 25948,
    "accepted": 389
   },
   {
@@ -11852,8 +11853,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 338,
-   "accepted": 338
+   "archived": 339,
+   "accepted": 339
   },
   {
    "id": "ign",
@@ -11863,17 +11864,17 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1217,
-   "accepted": 1217
+   "archived": 1220,
+   "accepted": 1220
   },
   {
    "id": "eurogamer",
    "name": "Eurogamer",
    "kind": "specialist",
    "lang": "en",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
    "archived": 322,
    "accepted": 322
   },
@@ -11885,8 +11886,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 246,
-   "accepted": 246
+   "archived": 248,
+   "accepted": 248
   },
   {
    "id": "nintendolife",
@@ -11896,8 +11897,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 343,
-   "accepted": 343
+   "archived": 344,
+   "accepted": 344
   },
   {
    "id": "pcgamer",
@@ -11907,11 +11908,314 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 656,
-   "accepted": 656
+   "archived": 658,
+   "accepted": 658
   }
  ],
  "items": [
+  {
+   "title": "Harry Potter’s New Professor McGonagall Has a Secret Tribute to Maggie Smith Hidden in Her Costume",
+   "summary": "Janet McTeer says her McGonagall costumes in HBO's Harry Potter series include material from a costume Maggie Smith wore in the original fil…",
+   "link": "https://www.ign.com/articles/harry-potters-new-professor-mcgonagall-has-a-secret-tribute-to-maggie-smith-hidden-in-her-costume",
+   "pubDate": "2026-12-07T16:30:00.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/janet-mcteer-0-1796407983224.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/harry-potters-new-professor-mcgonagall-has-a-secret-tribute-to-maggie-smith-hidden-in-her-costume"
+    }
+   ]
+  },
+  {
+   "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
+   "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the ri…",
+   "link": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
+   "pubDate": "2026-12-07T16:18:36.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/"
+    }
+   ]
+  },
+  {
+   "title": "Harry Potter HBO Show Imagines Dolly Parton and Prince as Possible Secret Wizards",
+   "summary": "Harry Potter's HBO series puts Dolly Parton and Prince posters in Diagon Alley, plus a David Bowie bust, Umbro, Lacoste and electric lights…",
+   "link": "https://www.ign.com/articles/harry-potter-hbo-show-imagines-dolly-parton-and-prince-as-secret-wizards",
+   "pubDate": "2026-12-07T16:15:00.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/05/hbo-hp-dolly-and-prince-blogroll-1796431087782.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/harry-potter-hbo-show-imagines-dolly-parton-and-prince-as-secret-wizards"
+    }
+   ]
+  },
+  {
+   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+   "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
+   "link": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+   "pubDate": "2026-12-07T16:08:29.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/"
+    }
+   ]
+  },
+  {
+   "title": "STRANGER THAN HEAVEN ‘Act 4: Atami / Act 5: Shinjuku’ story trailer",
+   "summary": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5: …",
+   "link": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer",
+   "pubDate": "2026-12-07T16:02:15.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-THAN-HEAVEN_12-07-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer"
+    }
+   ]
+  },
+  {
+   "title": "HBO’s Harry Potter: 77 Magical Details and Easter Eggs We Spotted on Set",
+   "summary": "Tour HBO’s Harry Potter TV show set at Leavesden Studios with 77 behind-the-scenes details, Easter eggs, and practical effects from Hogwarts…",
+   "link": "https://www.ign.com/articles/hbo-harry-potter-show-set-visit-details",
+   "pubDate": "2026-12-07T16:00:00.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/hbo-hp-magical-things-on-set-blogroll-1796418765979.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/hbo-harry-potter-show-set-visit-details"
+    }
+   ]
+  },
+  {
+   "title": "Persona 30th Anniversary Performance Brings Hope For P6 News At The Game Awards",
+   "summary": "Do you see it coming? If you're praying for some Persona news at The Game Awards later this week, you might be in luck. A special Persona 30…",
+   "link": "https://www.nintendolife.com/news/2026/12/persona-30th-anniversary-performance-brings-hope-for-p6-news-at-the-game-awards",
+   "pubDate": "2026-12-07T16:00:00.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://images.nintendolife.com/da6545f866de3/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 12,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/persona-30th-anniversary-performance-brings-hope-for-p6-news-at-the-game-awards"
+    }
+   ]
+  },
+  {
+   "title": "『GTA3』も今やレトロ！？怒れるゲームオタク「AVGN」が『GTA6』ブームのなか“あえて3”紹介",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175783.html",
+   "pubDate": "2026-12-07T15:54:09.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA3",
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175783.html"
+    }
+   ]
+  },
+  {
+   "title": "「タイピング」や「詰将棋」などの“特技”をエネルギーにして戦う対戦ゲーム『TOKUGI ARENA』体験版が12月10日より配信。特技を極めてるほど戦略の幅も広がりそう",
+   "summary": "「チェス」や「百人一首」、「音名」クイズなどの得意種目を力に、射撃・刀・障壁のスキルを活かして戦う。特技を極めてるほど戦略の幅も広がりそう",
+   "link": "https://news.denfaminicogamer.jp/news/2612072k",
+   "pubDate": "2026-12-07T15:51:54.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PhotoshopExtension_Image_4-1-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "TOKUGI ARENA"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612072k"
+    }
+   ]
+  },
+  {
+   "title": "『ペルソナ』シリーズの30周年記念ライブが「The Game Awards 2026」にて開催。「TGA」オーケストラと一夜限りの共演を果たす",
+   "summary": "主催者ジェフ・キーリー氏がXにて告知。「TGA2026」は、日本時間12月11日9時30分からYouTubeなどで生中継",
+   "link": "https://news.denfaminicogamer.jp/news/261208a",
+   "pubDate": "2026-12-07T15:48:28.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PhotoshopExtension_Image-2026-12-08T003134.075-819x1024.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ペルソナ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261208a"
+    }
+   ]
+  },
+  {
+   "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
+   "summary": "'We continue to expand our capacity and actually, they continue to be short of delivery.'",
+   "link": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
+   "pubDate": "2026-12-07T15:42:45.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/A9zEhYbLKA7jpXy5pCqUnd-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/"
+    }
+   ]
+  },
   {
    "title": "『アーケイン（Arcane）』のFortiche制作、『VALORANT』の24分の短編アニメーション映画が2027年1月に公開―フェイドがバイクで登場するティザー公開、トレーラーは3日後",
    "summary": "",
@@ -11944,12 +12248,38 @@
    ]
   },
   {
-   "title": "『龍が如く』のRGGスタジオ新作『ストレンジャー ザン ヘヴン』重大情報を発表する番組が12月17日23時に配信へ",
+   "title": "Bethesda Invites Man With Cancer To Play Elder Scrolls 6 After Fearing He Wouldn’t Live Long Enough To Play It",
+   "summary": "Bethesda invited a man with a rare form of cancer to its offices in Maryland to play an early version of The Elder Scrolls 6: Sentinel and m…",
+   "link": "https://www.gamespot.com/articles/bethesda-invites-man-with-cancer-to-play-elder-scrolls-6-after-fearing-he-wouldnt-live-long-enough-to-play-it/",
+   "pubDate": "2026-12-07T15:33:48.000Z",
+   "firstSeen": "2026-12-07T16:47:34.128Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/ES6-Large.jpeg?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/bethesda-invites-man-with-cancer-to-play-elder-scrolls-6-after-fearing-he-wouldnt-live-long-enough-to-play-it/"
+    }
+   ]
+  },
+  {
+   "title": "『龍が如く』のRGGスタジオ新作『ストレンジャー ザン ヘヴン』約14分間のストーリートレーラー“完全版”が公開！12月17日23時より同作の重大情報を発表する番組も配信へ",
    "summary": "『龍が如く』のRGGスタジオ新作『ストレンジャー・ザン・ヘヴン』重大情報を発表する番組が12月17日23時に配信へ",
    "link": "https://news.denfaminicogamer.jp/news/2612072n",
    "pubDate": "2026-12-07T15:28:46.000Z",
    "firstSeen": "2026-12-07T15:48:03.200Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS002003.jpg",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS002803.jpg",
    "source": "電ファミニコゲーマー",
    "sourceId": "denfaminico",
    "syndicated": false,
@@ -11957,7 +12287,8 @@
    "lang": "ja",
    "score": 4,
    "categories": [
-    "new"
+    "new",
+    "trailer"
    ],
    "deal": null,
    "platforms": [],
@@ -13032,7 +13363,7 @@
    ]
   },
   {
-   "title": "What to Expect from The Game Awards 2026",
+   "title": "What to Expect From The Game Awards 2026",
    "summary": "What new game reveals, announcements, and trailers might we see on December 10? Here's what to expect at The Game Awards 2026.",
    "link": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
    "pubDate": "2026-12-07T12:05:04.000Z",
@@ -22078,7 +22409,7 @@
    "firstSeen": "2026-12-06T07:47:33.311Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -22096,9 +22427,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Od1pxbEd5N3JvQkswOEVhVVZqTlFXYlM5RjNYUTBxdV9JdWRtc0JDeDhSY1ViaGNKSGpZTm9CdEpZalluTm8yQUZJV2ljX3BkNE1HYVpfRQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -189584,375 +189915,6 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/20/175137.html"
-    }
-   ]
-  },
-  {
-   "title": "「アズールプロミリア」のガチャやグッズ情報など「リリース直前スペシャル」発表まとめコミケのグッズ販売や秋葉原でのリリース記念イベント開催も予告",
-   "summary": "Yostarは、Android/iOS/PC用RPG「アズールプロミリア」の情報を発信する配信番組「『アズールプロミリア』リリース直前スペシャル！」を放送した。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2158396.html",
-   "pubDate": "2026-11-20T13:36:05.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "event",
-    "mobile",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2158396.html"
-    }
-   ]
-  },
-  {
-   "title": "「アズールプロミリア」，限定キャラクターの「塗山小玉」「源千代」やリリース記念のオフラインイベントなど，ゲーム内外の情報が明らかに",
-   "summary": "Yostarは本日（2026年11月20日），ManjuuGamesと共同パブリッシングする新作タイトル「アズールプロミリア」の公式生放送を実施し，ゲーム内外の最新情報を発表した。今回は，限定ピックアップキャラクター「塗山小玉」「源千代」やゲームのリリース記念イベントなどが明らか…",
-   "link": "https://www.4gamer.net/games/784/G078489/20261120023/",
-   "pubDate": "2026-11-20T13:35:27.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/784/G078489/20261120023/"
-    },
-    {
-     "name": "4Gamer.net",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12YU00ZHRybnk3ek9Da2MzS3NEM2dVM1BuYVdmYVpQbzN1UG54RjM2VW9wdzRDYVp0UV9iM3FNYkpOajN1eVYtUmgtT042UlpzTk5WdF9sQ0EyOFpZb3hoalZWYw?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "『ポケモンレジェンズ Z-A』2,499円、『あつまれ どうぶつの森』2,728円、『マーベルズ ウルヴァリン』『P3R』は2,178円に！ ゲオ店舗＆ストアのブラックフライデーセールは11月21日から",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191336.html",
-   "pubDate": "2026-11-20T13:30:03.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": null,
-    "free": false
-   },
-   "platforms": [],
-   "works": [
-    "ポケモンレジェンズ Z-A",
-    "あつまれ どうぶつの森",
-    "マーベルズ ウルヴァリン",
-    "P3R"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191336.html"
-    },
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/20/175140.html"
-    }
-   ]
-  },
-  {
-   "title": "「アズールプロミリア」なんと美少女の汗を拭ける！ きわどい要素のゲームプレイ公開",
-   "summary": "Yostarは、Android/iOS/PC用RPG「アズールプロミリア」におけるゲーム内の要素を紹介した。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2158407.html",
-   "pubDate": "2026-11-20T13:28:17.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2158407.html"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Players Are Refusing to Make Use of an Infinite Money Glitch They Say Ruins the Experience",
-   "summary": "Some GTA 6 players are refusing to make use of an infinite money glitch they say ruins the experience Rockstar set out to provide.",
-   "link": "https://www.ign.com/articles/gta-6-players-multiple-money-glitches",
-   "pubDate": "2026-11-20T13:27:48.000Z",
-   "firstSeen": "2026-11-20T14:47:31.488Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/gta-benefts-1794997452264.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-players-multiple-money-glitches"
-    }
-   ]
-  },
-  {
-   "title": "I completed GTA 6's indie game darling pastiche, Tenebrae Lux, and all I got was this lousy sense of accomplishment",
-   "summary": "\"We are but Promethean wanderers on the fringes of oblivion, clinging to a semblance of light amidst the vast abyss of our own ignorance. Vo…",
-   "link": "https://www.eurogamer.net/tenebrae-lux-gta-6-now-playing",
-   "pubDate": "2026-11-20T13:21:00.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": "https://assetsio.gnwcdn.com/Tenebrae-lux-gta.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/tenebrae-lux-gta-6-now-playing"
-    }
-   ]
-  },
-  {
-   "title": "Zelda Switch 2 Console Is Back In Stock Soon If You Missed Out (US)",
-   "summary": "Just hold on a little while longer. If you live in the US and happened to miss out on the Zelda 40th Anniversary Switch 2 console, then good…",
-   "link": "https://www.nintendolife.com/news/2026/11/zelda-switch-2-console-is-back-in-stock-soon-if-you-missed-out-us",
-   "pubDate": "2026-11-20T13:15:00.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": "https://images.nintendolife.com/353ac63fcff76/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/zelda-switch-2-console-is-back-in-stock-soon-if-you-missed-out-us"
-    }
-   ]
-  },
-  {
-   "title": "日本語PS5版「Gothic 1 Remake」の発売日が再度延期、PS Storeの予約受付終了と返金対応も",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aM1dza0pvbktPb3pqbXh5OW91NF9kd3VVRXBNYlZJMjc5MXJZdm94RTFDQjB2YVdHaXlkSUplZTM3cmhvR2QteW1NRQ?oc=5",
-   "pubDate": "2026-11-20T13:14:47.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "doope!",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "Gothic 1 Remake"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "doope!",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aM1dza0pvbktPb3pqbXh5OW91NF9kd3VVRXBNYlZJMjc5MXJZdm94RTFDQjB2YVdHaXlkSUplZTM3cmhvR2QteW1NRQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Some GTA 6 Players Think Max Weight Jason and Lucia Aren't Big Enough",
-   "summary": "Some GTA 6 players really want Jason and Lucia to be able to get as fat as CJ from GTA: San Andreas.",
-   "link": "https://www.ign.com/articles/some-gta-6-players-think-max-weight-jason-and-lucia-arent-big-enough",
-   "pubDate": "2026-11-20T13:13:39.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/20/jason-eating-in-gta-6-1795170764925.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/some-gta-6-players-think-max-weight-jason-and-lucia-arent-big-enough"
-    }
-   ]
-  },
-  {
-   "title": "しまむらパークで「サンリオキャラクターズ」グッズが発売！戦隊シリーズデザインのマスコットやフェイスポーチなど",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/20/191335.html",
-   "pubDate": "2026-11-20T13:10:03.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/20/191335.html"
-    }
-   ]
-  },
-  {
-   "title": "UK Prime Minister won't be playing GTA 6, government says, while hailing Rockstar Games a \"British success story\"",
-   "summary": "Grand Theft Auto 6's seismic launch has registered on a governmental level. A spokesperson for UK Prime Minister Andy Burnham has hailed the…",
-   "link": "https://www.eurogamer.net/gta-6-uk-prime-minister-andy-burnham",
-   "pubDate": "2026-11-20T13:08:30.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": "https://assetsio.gnwcdn.com/andy-burnham-prime-minister-gta-6.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/gta-6-uk-prime-minister-andy-burnham"
-    }
-   ]
-  },
-  {
-   "title": "「ウマ娘」公式番組「ぱかライブTV' #9」が11月29日に配信。ゲーム最新情報のほか，実馬を特集する「ぱか'トーク！」も",
-   "summary": "Cygamesは本日，「ウマ娘プリティーダービー」の公式生配信番組「ぱかライブTV'#9」を，2026年11月29日20：00より配信すると発表した。番組ではゲームの最新情報に加えて，ウマ娘のモチーフとなった実馬を特集する「ぱか'トーク！」も実施される。",
-   "link": "https://www.4gamer.net/games/554/G055489/20261120051/",
-   "pubDate": "2026-11-20T13:07:18.000Z",
-   "firstSeen": "2026-11-20T13:47:40.481Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 7,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/554/G055489/20261120051/"
-    },
-    {
-     "name": "4Gamer.net",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XSDZmN2xDM21JX1MwbUVVNThaQnd0V2U2S0tNYVJFOGpOd08wSWZ3ODk5UjBiUHBqREFHaWJYRW16WjRKSUJzN2hsUzhjVFRDRVdZUGZNVWYxdm9JV0xnSHB4bw?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   }
