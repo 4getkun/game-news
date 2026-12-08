@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-08T11:47:55.844Z",
+ "generatedAt": "2026-12-08T12:47:48.757Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1376,
+  "exact": 1378,
   "syndicated": 63,
-  "similar": 316,
-  "syndicatedTotal": 470,
-  "syndicatedLeft": 28
+  "similar": 318,
+  "syndicatedTotal": 472,
+  "syndicatedLeft": 30
  },
  "calendar": [
   {
@@ -7922,6 +7922,20 @@
   {
    "date": "2026-12-12",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "「STRANGER THAN HEAVEN」開発陣に密着。12月12日放送回のテレビ東京系列のビジネスドキュメンタリー「メルクリウスの扉」にて",
+   "link": "https://www.4gamer.net/games/865/G086590/20261208056/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-12",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -9820,11 +9834,14 @@
    "verb": "event",
    "label": "開催・放送",
    "work": "STRANGER THAN HEAVEN",
-   "title": "『STRANGER THAN HEAVEN』発売記念レッドカーペットに城田優・ディーン・フジオカら6名が登壇！2027年1月14日(木)開催",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ONldPOGs1VXIyeDRrOV9xaFNCUGlDZUJwUjdDdlo4ZFlqUWNzVnRDRWg4UUEyQmNKSzNoYTJOQkRlNC1jZWw2b0lfYXFUbE5TaEpMdXJyUUJGdnc?oc=5",
-   "source": "GameWith",
-   "sources": 1,
-   "categories": [],
+   "title": "「STRANGER THAN HEAVEN」，レッドカーペットイベントを2027年1月14日に開催。一般観覧者を募集中",
+   "link": "https://www.4gamer.net/games/865/G086590/20261208055/",
+   "source": "4Gamer.net",
+   "sources": 3,
+   "categories": [
+    "release",
+    "event"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -11522,6 +11539,25 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": "ウイニングポスト",
+   "title": "『ウイニングポスト』最新作『Winning Post DREAMS』が2027年3月25日に発売決定！新たな秘書のほか、馬主モード、ドリーム配合モード、ジョッキーモードなどを収録",
+   "link": "https://news.denfaminicogamer.jp/news/2612083e",
+   "source": "電ファミニコゲーマー",
+   "sources": 3,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "platforms": [
+    "switch"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-03-25",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "コヨリニウム",
    "title": "ホロライブ「博衣こより」主演・監修ADV『コヨリニウム』2027年3月25日発売決定！限定版にはドラマCDやタペストリーなど収録",
    "link": "https://www.inside-games.jp/article/2026/11/26/191600.html",
@@ -11558,13 +11594,33 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": "ウイニングポスト ドリームス",
+   "title": "競馬シム『ウイニングポスト ドリームス』発表、来年3月25日発売へ。馬主モードに加え「ジョッキーモード」新登場、自ら名馬の手綱を握れる",
+   "link": "https://automaton-media.com/articles/newsjp/20261208-483503/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "switch2",
+    "switch",
+    "ps5",
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-03-25",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "Winning Post DREAMS",
-   "title": "ウイポ最新作『Winning Post DREAMS』が2027年3月25日発売！馬主やドリーム配合、そしてジョッキーモードを収録",
-   "link": "https://www.inside-games.jp/article/2026/12/08/192317.html",
-   "source": "インサイド",
+   "title": "『Winning Post DREAMS』3月25日（木）に発売決定！ 予約受付開始！",
+   "link": "https://blog.ja.playstation.com/2026/12/08/20261208-winning-post-dreams-release-date-reveal-o/",
+   "source": "PlayStation.Blog",
    "sources": 1,
    "categories": [
-    "new"
+    "release",
+    "trailer"
    ],
    "platforms": [],
    "spoiler": false
@@ -12173,8 +12229,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 968,
-   "accepted": 941
+   "archived": 975,
+   "accepted": 948
   },
   {
    "id": "4gamer-sp",
@@ -12184,8 +12240,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 256,
-   "accepted": 238
+   "archived": 257,
+   "accepted": 239
   },
   {
    "id": "automaton",
@@ -12195,8 +12251,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 517,
-   "accepted": 510
+   "archived": 519,
+   "accepted": 512
   },
   {
    "id": "denfaminico",
@@ -12206,8 +12262,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1217,
-   "accepted": 1059
+   "archived": 1218,
+   "accepted": 1060
   },
   {
    "id": "gamewatch",
@@ -12228,8 +12284,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1184,
-   "accepted": 1159
+   "archived": 1189,
+   "accepted": 1164
   },
   {
    "id": "inside-games",
@@ -12239,8 +12295,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1755,
-   "accepted": 1347
+   "archived": 1754,
+   "accepted": 1346
   },
   {
    "id": "ps-blog",
@@ -12250,8 +12306,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 33,
-   "accepted": 33
+   "archived": 34,
+   "accepted": 34
   },
   {
    "id": "xbox-wire",
@@ -12294,8 +12350,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 564,
-   "accepted": 325
+   "archived": 563,
+   "accepted": 323
   },
   {
    "id": "gnews-newgame",
@@ -12305,7 +12361,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 693,
+   "archived": 694,
    "accepted": 655
   },
   {
@@ -12317,7 +12373,7 @@
    "error": null,
    "fetched": 100,
    "archived": 1281,
-   "accepted": 1086
+   "accepted": 1087
   },
   {
    "id": "gnews-ps5",
@@ -12327,8 +12383,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 753,
-   "accepted": 691
+   "archived": 756,
+   "accepted": 693
   },
   {
    "id": "gnews-update",
@@ -12349,7 +12405,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26749,
+   "archived": 26752,
    "accepted": 396
   },
   {
@@ -12382,8 +12438,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 325,
-   "accepted": 325
+   "archived": 327,
+   "accepted": 327
   },
   {
    "id": "gamespot",
@@ -12393,8 +12449,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 256,
-   "accepted": 256
+   "archived": 257,
+   "accepted": 257
   },
   {
    "id": "nintendolife",
@@ -12420,6 +12476,559 @@
   }
  ],
  "items": [
+  {
+   "title": "ヤンデレ悪魔と魂を吐くまで飲み比べ！ロシアンルーレット飲みサバイバル『PUKEY GODDESS SHOT TRICK』Steamにて配信開始―ウィッシュリスト100万件突破の話題作",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175824.html",
+   "pubDate": "2026-12-08T12:40:02.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "PUKEY GODDESS SHOT TRICK"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175824.html"
+    }
+   ]
+  },
+  {
+   "title": "投票企画「SEGA UNIVERSE 2027年SELECTEDタイトル投票」，本日開始",
+   "summary": "",
+   "link": "https://www.4gamer.net/games/991/G999111/20261208054/",
+   "pubDate": "2026-12-08T12:36:31.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999111/20261208054/"
+    }
+   ]
+  },
+  {
+   "title": "Switch2版『ゼルダの伝説 時のオカリナ』レビュー：美しくなったハイラルを、もう一度歩く理由（一部ネタバレあり）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JTDh6RFhDY0xDY0FGMnBwZlNkN2ZfdmRmanJuTkZOeGRqemJJRzRMN2dRbm5oMWVRZ0wtZ3lKYnJaM2FBbGFoSFU2M1QxRkJFMXM2cDlISDJKSFZWOEdnNGNLZ0F1LS0xZXlZUVRILWhNZ0F3U3IyeFNGSQ?oc=5",
+   "pubDate": "2026-12-08T12:36:19.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "一部ネタバレあり（ニコニコニュース）",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "ゼルダの伝説 時のオカリナ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "一部ネタバレあり（ニコニコニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JTDh6RFhDY0xDY0FGMnBwZlNkN2ZfdmRmanJuTkZOeGRqemJJRzRMN2dRbm5oMWVRZ0wtZ3lKYnJaM2FBbGFoSFU2M1QxRkJFMXM2cDlISDJKSFZWOEdnNGNLZ0F1LS0xZXlZUVRILWhNZ0F3U3IyeFNGSQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "悪魔のヒロイン，ファム・スールとの魂を賭けた飲酒サバイバル。「PUKEY GODDESS SHOT TRICK」，Steamで配信開始",
+   "summary": "アライアンス・アーツは本日（2026年12月8日），「PUKEYGODDESSSHOTTRICK」をリリースした。本作は，プレイヤーのことを殺したいほど愛している悪魔のヒロイン「ファム・スール」を相手に，魂を吐くか吐かせるかの極限の駆け引きを展開するロシアンルーレット飲みサバイバ…",
+   "link": "https://www.4gamer.net/games/002/G100266/20261208029/",
+   "pubDate": "2026-12-08T12:36:00.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/002/G100266/20261208029/"
+    }
+   ]
+  },
+  {
+   "title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
+   "summary": "Turns out you can save a lot of money by just not getting certificates.",
+   "link": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
+   "pubDate": "2026-12-08T12:34:05.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/e5UYNjSjZERQvb6ASPqkcB-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/"
+    }
+   ]
+  },
+  {
+   "title": "今日からキミがダンジョンマスター！冒険者のニーズに応えて繁盛を目指す“非常に好評”なダンジョン運営シムが正式リリース―採れたて！本日のSteam注目ゲーム5選【2026年12月8日】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175823.html",
+   "pubDate": "2026-12-08T12:30:03.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175823.html"
+    }
+   ]
+  },
+  {
+   "title": "「STRANGER THAN HEAVEN」開発陣に密着。12月12日放送回のテレビ東京系列のビジネスドキュメンタリー「メルクリウスの扉」にて",
+   "summary": "",
+   "link": "https://www.4gamer.net/games/865/G086590/20261208056/",
+   "pubDate": "2026-12-08T12:29:30.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/865/G086590/20261208056/"
+    }
+   ]
+  },
+  {
+   "title": "「チェンクロ」，時の楔や特別なアビリティを所持した「エフィメラ」が登場",
+   "summary": "",
+   "link": "https://www.4gamer.net/games/223/G022384/20261208057/",
+   "pubDate": "2026-12-08T12:28:43.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/223/G022384/20261208057/"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
+   "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers i…",
+   "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+   "pubDate": "2026-12-08T12:21:30.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://assetsio.gnwcdn.com/GTA-6-Crosstown-Traffic---Header.png?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
+    }
+   ]
+  },
+  {
+   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+   "summary": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at…",
+   "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+   "pubDate": "2026-12-08T12:19:50.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr"
+    }
+   ]
+  },
+  {
+   "title": "「Gunfire Reborn」，第5幕を追加する無料アップデートを配信。新ヒーロー2名や新武器を含むDLCも登場",
+   "summary": "DuoyiGamesは本日（2026年12月8日），ローグライトFPS「GunfireReborn」のシーズン9「玄符造化」のアップデートを配信するとともに，新たなDLC「月海弦音」をリリースした。アップデートでは第5幕エリアが追加され，新たな敵，ギミック，最終幕のボス「燭龍」が…",
+   "link": "https://www.4gamer.net/games/524/G052466/20261208052/",
+   "pubDate": "2026-12-08T12:17:49.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 17,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/524/G052466/20261208052/"
+    }
+   ]
+  },
+  {
+   "title": "PS5版『ARK: Survival Ascended』の国内パブリッシャーがSolutions 2 GO Asiaへ移管",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aZE16NndOOWNOQzlSc2g0cUh3dUMyaE9xNWJocUdERkRSUXN4MFN0Y0ppaVNxSGJWLTBlNGczRHBjamJzcTd2Q19KN2NvWklzM2J5VFVfRmxXdw?oc=5",
+   "pubDate": "2026-12-08T12:16:29.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [
+    "ARK: Survival Ascended"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aZE16NndOOWNOQzlSc2g0cUh3dUMyaE9xNWJocUdERkRSUXN4MFN0Y0ppaVNxSGJWLTBlNGczRHBjamJzcTd2Q19KN2NvWklzM2J5VFVfRmxXdw?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "CTW，G123プラットフォームを世界のゲーム開発会社に開放し，AIツールを社外の企業に提供開始",
+   "summary": "",
+   "link": "https://www.4gamer.net/games/991/G999101/20261208053/",
+   "pubDate": "2026-12-08T12:15:52.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999101/20261208053/"
+    }
+   ]
+  },
+  {
+   "title": "美少女アンドロイドの身体を開いて癒すADV『D1AL+ogue : Hardwire』Steamストア公開から1週間でウィッシュリスト5万件突破",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175822.html",
+   "pubDate": "2026-12-08T12:15:03.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "D1AL+ogue : Hardwire"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175822.html"
+    }
+   ]
+  },
+  {
+   "title": "Ananta’s New Trailer Is Full Of Kung Fu, Bunny Girls, And Questionable Career Choices",
+   "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired w…",
+   "link": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
+   "pubDate": "2026-12-08T12:05:54.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Ananta.jpg?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "trailer",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/"
+    }
+   ]
+  },
+  {
+   "title": "発売5年目の『グランツーリスモ７』、山内一典氏による自己評価は「85点」。大型アプデ試遊＆世界大会で見えた、残る課題と新たな挑戦",
+   "summary": "弊誌は、GTワールドシリーズの会場にて、Spec IV第2弾にて追加されるサーキット「オータムリンク」をひと足先に体験。",
+   "link": "https://automaton-media.com/articles/reportjp/gt7-20261208-483471/",
+   "pubDate": "2026-12-08T12:04:10.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/gt-world-series-2026-tokyo-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "demo",
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "グランツーリスモ7"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/reportjp/gt7-20261208-483471/"
+    }
+   ]
+  },
+  {
+   "title": "競馬シム『ウイニングポスト ドリームス』発表、来年3月25日発売へ。馬主モードに加え「ジョッキーモード」新登場、自ら名馬の手綱を握れる",
+   "summary": "競馬シミュレーションゲーム『ウイニングポスト ドリームス』が発表された。対応プラットフォームはPC（Steam）/Nintendo Switch 2/Nintendo Switch/PS5。",
+   "link": "https://automaton-media.com/articles/newsjp/20261208-483503/",
+   "pubDate": "2026-12-08T12:01:21.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483503-header2.jpeg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 17,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch",
+    "ps5",
+    "pc"
+   ],
+   "works": [
+    "ウイニングポスト ドリームス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261208-483503/"
+    }
+   ]
+  },
+  {
+   "title": "『Winning Post DREAMS』3月25日（木）に発売決定！ 予約受付開始！",
+   "summary": "『Winning Post DREAMS』3月25日（木）に発売決定！ 本日12月8日（火）から予約受付を開始。本作の魅力を紹介するアナウンストレーラーと公式サイトもオープン！",
+   "link": "https://blog.ja.playstation.com/2026/12/08/20261208-winning-post-dreams-release-date-reveal-o/",
+   "pubDate": "2026-12-08T12:00:00.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": "https://i.ytimg.com/vi/FOIY1G_arUg/hqdefault.jpg",
+   "source": "PlayStation.Blog",
+   "sourceId": "ps-blog",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Winning Post DREAMS"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PlayStation.Blog",
+     "sourceId": "ps-blog",
+     "link": "https://blog.ja.playstation.com/2026/12/08/20261208-winning-post-dreams-release-date-reveal-o/"
+    }
+   ]
+  },
+  {
+   "title": "種をまき，土地を浄化し，動物たちとハグをする。癒しの自然再生シム「The Regreening」，Steamで配信中",
+   "summary": "GamirrorGamesは2026年12月6日，PositiveImpactGamesが開発する日本語対応のPCゲーム「TheRegreening」をSteamで発売した。本作は，自然再生をテーマにした癒しのシミュレーションゲームだ。植物を育て，動物たちのために生息地を整えなが…",
+   "link": "https://www.4gamer.net/games/999/G099914/20261208048/",
+   "pubDate": "2026-12-08T11:47:38.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 15,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G099914/20261208048/"
+    }
+   ]
+  },
   {
    "title": "「消費者が買わなければサーバーにメモリを回せる」？AMD CTOの発言が海外で物議―CEOの「データセンター・ファースト」発言に続き",
    "summary": "",
@@ -12559,32 +13168,46 @@
    ]
   },
   {
-   "title": "ウイポ最新作『Winning Post DREAMS』が2027年3月25日発売！馬主やドリーム配合、そしてジョッキーモードを収録",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/08/192317.html",
+   "title": "『ウイニングポスト』最新作『Winning Post DREAMS』が2027年3月25日に発売決定！新たな秘書のほか、馬主モード、ドリーム配合モード、ジョッキーモードなどを収録",
+   "summary": "新たな秘書のほか、馬主モード、ドリーム配合モード、ジョッキーモードなどを収録。価格は1万1880円で、Switch版のみ1万780円",
+   "link": "https://news.denfaminicogamer.jp/news/2612083e",
    "pubDate": "2026-12-08T11:24:30.000Z",
    "firstSeen": "2026-12-08T11:47:34.907Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/e20a9d45a9085450fbb91339a25c938f-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
    "syndicated": false,
    "kind": "specialist",
    "lang": "ja",
    "score": 4,
    "categories": [
-    "new"
+    "new",
+    "release"
    ],
    "deal": null,
-   "platforms": [],
+   "platforms": [
+    "switch"
+   ],
    "works": [
+    "ウイニングポスト",
     "Winning Post DREAMS"
    ],
    "spoiler": false,
    "sources": [
     {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612083e"
+    },
+    {
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/08/192317.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175820.html"
     }
    ]
   },
@@ -12613,6 +13236,11 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/08/192316.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175821.html"
     }
    ]
   },
@@ -13688,16 +14316,16 @@
    ]
   },
   {
-   "title": "『STRANGER THAN HEAVEN』発売日前日の1月14日（木）にレッドカーペットイベントを開催！抽選で一般観覧者を募集",
+   "title": "「STRANGER THAN HEAVEN」，レッドカーペットイベントを2027年1月14日に開催。一般観覧者を募集中",
    "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000007886.000005397.html",
+   "link": "https://www.4gamer.net/games/865/G086590/20261208055/",
    "pubDate": "2026-12-08T09:15:19.000Z",
    "firstSeen": "2026-12-08T09:47:35.038Z",
    "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
    "syndicated": false,
-   "kind": "press",
+   "kind": "specialist",
    "lang": "ja",
    "score": 8,
    "categories": [
@@ -13711,6 +14339,11 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/865/G086590/20261208055/"
+    },
     {
      "name": "PR TIMES",
      "sourceId": "prtimes",
@@ -14887,6 +15520,36 @@
      "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sRkVicms5OGFCcE1fOV9kMUdscHhjTnZJS3dEZ1I4V2VId3pNMGU5eHQ0U1ZBSG0wNHl4ZGRLUDltcDNoY0lfc19HV2R2UHhabmRkZkMwYmo3bGY2NE9QakZkRDFCUHI4?oc=5",
      "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "GTA6発売でPS5が品薄に PS5 Proは中古で定価の1.8倍 (2026年12月8日掲載)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DS2laVnJiS1VqRG5hT01VS2E0aVZUNlphWkhQNjBOUWJZRXBYOFhlakcxbkJYajItWWZSQldCR2c2UWxwM0pZQTljWDVITC1uWVdJQmlXcHZKaGRtemc?oc=5",
+   "pubDate": "2026-12-08T07:54:00.000Z",
+   "firstSeen": "2026-12-08T12:47:32.528Z",
+   "image": null,
+   "source": "2026年12月8日掲載（ライブドアニュース）",
+   "sourceId": "gnews-ps5",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "2026年12月8日掲載（ライブドアニュース）",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DS2laVnJiS1VqRG5hT01VS2E0aVZUNlphWkhQNjBOUWJZRXBYOFhlakcxbkJYajItWWZSQldCR2c2UWxwM0pZQTljWDVITC1uWVdJQmlXcHZKaGRtemc?oc=5",
+     "via": "Googleニュース「PS5 発売」",
+     "syndicated": true
     }
    ]
   },
@@ -27514,7 +28177,7 @@
    "firstSeen": "2026-12-08T03:47:37.940Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-ps5",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -27529,9 +28192,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjcHZKQncyM2p0RlVyd0hybXZwOFVjQm5PNXNaa08xVGRISkpNMjlqSE5haWtOQ0hwSy10SUdaQXFWSmx3S0Fqd2ItSlFoS2NXcHY5RXVaNA?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -30793,7 +31456,7 @@
    "firstSeen": "2026-12-06T22:47:42.608Z",
    "image": null,
    "source": "GAZLOG",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -30809,9 +31472,9 @@
    "sources": [
     {
      "name": "GAZLOG",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNlNYNXR3QjAxdE5meHlrRXFXbzZiTlV6aDZSZ3Z3b2JhZm5QZGpkblk2bWd1YVZVTXdmaFJLejRQaVJtSThiRVRZS25VcjdKbS1WRWhoRklrZGd6WUhVVkNFTEpDY1ZESDhOX3llOGlUYnRsXzZqckdJR2haRll6WlR0cGNJVVRwRlVvLQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -32991,7 +33654,7 @@
    "firstSeen": "2026-12-06T07:47:33.311Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -33009,9 +33672,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Od1pxbEd5N3JvQkswOEVhVVZqTlFXYlM5RjNYUTBxdV9JdWRtc0JDeDhSY1ViaGNKSGpZTm9CdEpZalluTm8yQUZJV2ljX3BkNE1HYVpfRQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -190083,612 +190746,6 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/11/22/175179.html"
-    }
-   ]
-  },
-  {
-   "title": "大人気「METAL BUILD ガンダムデュナメス」が抽選販売！本体の造形やカラーリングはそのままに、映像中での活躍をイメージ",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/22/191406.html",
-   "pubDate": "2026-11-22T07:00:03.000Z",
-   "firstSeen": "2026-11-22T07:47:35.321Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "trailer",
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/22/191406.html"
-    }
-   ]
-  },
-  {
-   "title": "Katsuhiro Harada Reveals The Pokémon He Wanted To Add To Pokken Tournament",
-   "summary": "The producer's pick 'Pangoro' missed out. Famous Japanese game director and producer Katsuhiro Harada, known for the Bandai Namco series Tek…",
-   "link": "https://www.nintendolife.com/news/2026/11/katsuhiro-harada-reveals-the-pokemon-he-wanted-to-add-to-pokken-tournament",
-   "pubDate": "2026-11-22T07:00:00.000Z",
-   "firstSeen": "2026-11-22T07:47:35.321Z",
-   "image": "https://images.nintendolife.com/8eedb914f197b/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/katsuhiro-harada-reveals-the-pokemon-he-wanted-to-add-to-pokken-tournament"
-    }
-   ]
-  },
-  {
-   "title": "『Gothic 1 Remake』PS5版の発売日が延期に。発売予定日は未定",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aYVNad3NQbl85SnF0X01sbGRYY3lSMDVuaVVCVXJJQzBOUnZ1RDQ3X3ZNS2c5dEhsc2YzV2tEcDRXNnkwU1YxaDFhRjg1V0FBX3NBYVU3NXpWZXM?oc=5",
-   "pubDate": "2026-11-22T06:34:24.000Z",
-   "firstSeen": "2026-11-23T09:47:34.413Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "Gothic 1 Remake"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aYVNad3NQbl85SnF0X01sbGRYY3lSMDVuaVVCVXJJQzBOUnZ1RDQ3X3ZNS2c5dEhsc2YzV2tEcDRXNnkwU1YxaDFhRjg1V0FBX3NBYVU3NXpWZXM?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『牧場物語』那須高原りんどう湖ファミリー牧場コラボ第2弾が開催中。山下大輝・夏川椎菜の園内放送、コラボアトラクションなど実施",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1lRdk9PSmJUYlloTDdVcnFGLU55R1BRS1hrLUh4bW9MMncwaVBzak5HLXB0U0QycjdoZ2l5ZkpPcEFHdl9jV0phcEUxYy1Za3YycVFvdw?oc=5",
-   "pubDate": "2026-11-22T06:08:00.000Z",
-   "firstSeen": "2026-11-23T12:47:33.460Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "牧場物語"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KT1lRdk9PSmJUYlloTDdVcnFGLU55R1BRS1hrLUh4bW9MMncwaVBzak5HLXB0U0QycjdoZ2l5ZkpPcEFHdl9jV0phcEUxYy1Za3YycVFvdw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "スライムになって美少女を“捕食”するローグライトRPG『スキルイーター』が面白そう。ひたすら食べて強くなるスキル強奪系ゲーム【今週のインディー3選】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175178.html",
-   "pubDate": "2026-11-22T06:00:03.000Z",
-   "firstSeen": "2026-11-22T06:47:36.812Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スキルイーター"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175178.html"
-    }
-   ]
-  },
-  {
-   "title": "アニメ調ソウルライク『星溯』は戦闘の歯ごたえと育成のしやすさを両立？中国現地メディアのインタビューが公開中―日本未上陸の注目ゲーム3選【2026年11月22日】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/22/191405.html",
-   "pubDate": "2026-11-22T06:00:03.000Z",
-   "firstSeen": "2026-11-22T06:47:36.812Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "星溯"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/22/191405.html"
-    }
-   ]
-  },
-  {
-   "title": "『Gothic 1 Remake』PS5版が発売日未定に。「日本国内向けの表現調整に引き続き時間を要しているため」。予約していたユーザーには返金",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42bXRReDFIMl9iR29SZEFHVjRsR1VfbkZ4NzRqaXdsNFNobDdPR0xNakNGUlprSUZKODNMY1ZucU80Si10czFtd1ZRSm95Xy16SU5RcmFfVQ?oc=5",
-   "pubDate": "2026-11-22T06:00:00.000Z",
-   "firstSeen": "2026-11-22T06:47:36.812Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "Gothic 1 Remake"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42bXRReDFIMl9iR29SZEFHVjRsR1VfbkZ4NzRqaXdsNFNobDdPR0xNakNGUlprSUZKODNMY1ZucU80Si10czFtd1ZRSm95Xy16SU5RcmFfVQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "28年前発売の初代『メタルギアソリッド』、“ボスの戦車”を2Pで操作できると発見される。たびたび見つかる“2P小技“、まだあるかも",
-   "summary": "発売から約28年が経過した『メタルギアソリッド（MGS1）』で、新たな“小技”が発見された。なんと、本作に登場する「M1戦車」をプレイヤーが自ら操作できるという。",
-   "link": "https://automaton-media.com/articles/newsjp/20261122-480357/",
-   "pubDate": "2026-11-22T05:28:21.000Z",
-   "firstSeen": "2026-11-22T05:47:35.240Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261122-480357-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 7,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "メタルギアソリッド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261122-480357/"
-    }
-   ]
-  },
-  {
-   "title": "These Piranha Plant Slippers Double as Mario-themed Decor When You Put Them Away",
-   "summary": "",
-   "link": "https://www.ign.com/articles/piranha-plant-slippers-amazon-black-friday-deal-2026",
-   "pubDate": "2026-11-22T05:08:36.000Z",
-   "firstSeen": "2026-11-22T05:47:35.240Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/22/ign-headline-template-2026-9-2-1795323508266.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/piranha-plant-slippers-amazon-black-friday-deal-2026"
-    }
-   ]
-  },
-  {
-   "title": "『鳴潮』Ver4.0の新要素「ストライダーメカスーツ」、『Anthem』の幻影のようだと話題。空を飛べるし海を潜れるし一緒に戦える",
-   "summary": "ストライダーメカスーツはVer4.0での探索のお供になるようで、映像を見るとそもそもの飛行スピードが速い上に、長時間のブースト使用も可能になっているようだ。",
-   "link": "https://automaton-media.com/articles/newsjp/wuwa-20261222-480355/",
-   "pubDate": "2026-11-22T04:56:02.000Z",
-   "firstSeen": "2026-11-22T05:47:35.240Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/wuwa-20261222-480355-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "鳴潮",
-    "Anthem"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/wuwa-20261222-480355/"
-    }
-   ]
-  },
-  {
-   "title": "クリエイターへの第一歩は議論（カードバトル）？ 「ゲームデザイナーシミュレーター」プレイレポ［WePlay2026］",
-   "summary": "中国の上海で開催中のイベント「WePlayExpo2026」に，BreakingEagleStudioが開発する「ゲームデザイナーシミュレーター」がプレイアブル出展されている。学校を卒業した若者が，ゲーム会社の入社試験合格を目指すところから始まる，長編ドラマのような構成の本作を紹…",
-   "link": "https://www.4gamer.net/games/060/G106042/20261122014/",
-   "pubDate": "2026-11-22T04:39:34.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/060/G106042/20261122014/"
-    }
-   ]
-  },
-  {
-   "title": "トカゲ型宇宙人を大統領に！ 政治風刺シム「レプティリアンを大統領に」を試遊。陰謀論を笑いに変え，民主主義の痛いところを突く［WePlay2026］",
-   "summary": "中国・上海で開催された「WePlayExpo2026」で，政治風刺シム「レプティリアンを大統領に」を試遊した。人間に化けた宇宙人の補佐官として，正体を隠しながら大統領選での当選を目指す。昼は資金をやりくりして選挙活動，夜は情報収集に奔走する。そんな選挙戦の模様をお届けしよう。",
-   "link": "https://www.4gamer.net/games/991/G999110/20261122015/",
-   "pubDate": "2026-11-22T04:36:56.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/991/G999110/20261122015/"
-    }
-   ]
-  },
-  {
-   "title": "【G-STAR 2026】死にゲーの敵は“やられるために”いる。『仁王3』『Wo Long 2』Team NINJAに聞く理不尽にしない作り方",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175177.html",
-   "pubDate": "2026-11-22T04:30:03.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "仁王3",
-    "Wo Long 2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175177.html"
-    }
-   ]
-  },
-  {
-   "title": "【最大80％オフ】今週のお得ゲーム10選：『Slay the Spire』『Stellar Blade』『イースX』などPS5・PS4ソフトまとめ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvZDYwNlNrYVhnV0M1ZTFFZndIUGtRYzJXQWhvLWx4RXZxV19kTWdodkdXN29LZEwxVjBZVkc1ZHN3Z08tMXgxcERPM00wSzBZcVRjbzl4SUMtUQ?oc=5",
-   "pubDate": "2026-11-22T04:30:00.000Z",
-   "firstSeen": "2026-11-22T06:47:36.812Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 22,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 80,
-    "free": false
-   },
-   "platforms": [
-    "ps5",
-    "ps4"
-   ],
-   "works": [
-    "Slay the Spire",
-    "Stellar Blade",
-    "イースX"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvZDYwNlNrYVhnV0M1ZTFFZndIUGtRYzJXQWhvLWx4RXZxV19kTWdodkdXN29LZEwxVjBZVkc1ZHN3Z08tMXgxcERPM00wSzBZcVRjbzl4SUMtUQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『龍が如く８』は80％オフで1936円。『ファイナルファンタジーVII リバース』は85％オフで986円。『バトルフィールド 1 』は95％オフでたったの215円。今週の高割引率PCゲーム",
-   "summary": "本稿ではSteamにてこの1週間でセールが開始されたタイトルのうち、特に割引率の高いゲームに焦点を当てて紹介する。",
-   "link": "https://automaton-media.com/articles/newsjp/20261121-480338/",
-   "pubDate": "2026-11-22T04:14:19.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261121-480338-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 20,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "steam"
-    ],
-    "off": 95,
-    "free": false
-   },
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "龍が如く8",
-    "FF7 リバース",
-    "バトルフィールド 1"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261121-480338/"
-    }
-   ]
-  },
-  {
-   "title": "解き方は1つではない。ニュージーランド発，自由な発想が試される物理パズル「Shape Sender Deluxe」［WePlay2026］",
-   "summary": "中国・上海で2026年11月21日に開幕したWePlayExpo2026に，ニュージーランドのインディースタジオDeadTeapotが開発する物理パズル「ShapeSenderDeluxe」が試遊出展されていた。本作は，道具を配置して図形をパイプへ送り込むパズルゲームだが，解き方…",
-   "link": "https://www.4gamer.net/games/060/G106040/20261122012/",
-   "pubDate": "2026-11-22T04:07:02.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "demo",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/060/G106040/20261122012/"
-    }
-   ]
-  },
-  {
-   "title": "「板野サーカス」を意識した激しい空中戦が展開する宇宙空間2DメカACT『Dark Side Void』弾幕かいくぐり敵機に斬り込む高速戦闘が爽快【26年11月前半にHOTな「ロボゲー」はこれだ！】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175176.html",
-   "pubDate": "2026-11-22T04:00:03.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Dark Side Void"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175176.html"
-    }
-   ]
-  },
-  {
-   "title": "Fatal Fury: City Of The Wolves Adds Laocorn From The Motion Picture",
-   "summary": "Reminder: The Fatal Fury movie antagonist is now available. : SNK's expansion of the Fatal Fury: City of the Wolves roster will continue wit…",
-   "link": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-adds-laocorn-from-the-motion-picture",
-   "pubDate": "2026-11-22T04:00:00.000Z",
-   "firstSeen": "2026-11-23T00:47:36.862Z",
-   "image": "https://images.nintendolife.com/283e980586455/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "update",
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-adds-laocorn-from-the-motion-picture"
-    }
-   ]
-  },
-  {
-   "title": "Entergram teases Farland Saga 30th anniversary project",
-   "summary": "Entergram has teased a new Farland Saga project in celebration of the series’ 30th anniversary. …",
-   "link": "https://www.gematsu.com/2026/11/entergram-teases-farland-saga-30th-anniversary-project",
-   "pubDate": "2026-11-22T03:55:15.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Farland-Saga-30th_11-21-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/entergram-teases-farland-saga-30th-anniversary-project"
-    }
-   ]
-  },
-  {
-   "title": "ロゴにデカデカと書かれた「救援」が目立ちすぎる，ヴァンサバ系SFシューティングアクション「XOCIETY: Salvation」［G-STAR 2026］",
-   "summary": "G-STAR2026に，韓国のNDUSInteractiveが手掛ける「XOCIETY:Salvation」が出展されていた。仲間キャラクターによってビルドが変化するヴァンサバ系のSFシューティングアクションであり，ロゴに大きく掲げられた「救援」が重要な要素となっている。",
-   "link": "https://www.4gamer.net/games/060/G106038/20261122010/",
-   "pubDate": "2026-11-22T03:52:17.000Z",
-   "firstSeen": "2026-11-22T04:47:40.497Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "XOCIETY: Salvation"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/060/G106038/20261122010/"
     }
    ]
   }
