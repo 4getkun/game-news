@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:47:55.907Z",
+ "generatedAt": "2026-12-08T14:52:35.513Z",
  "count": 6000,
  "dedupe": {
   "exact": 1381,
@@ -6263,6 +6263,25 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": "海の魚、ぜんぶ釣る",
+   "title": "1億匹の魚を釣る、インフレを楽しむ釣りゲーム『海の魚、ぜんぶ釣る』、Steamで本日発売 ── 12月18日まで発売記念の20%オフ",
+   "link": "https://prtimes.jp/main/html/rd/p/000000008.000030011.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "release",
+    "sale"
+   ],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-08",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "Too Many Roaches",
    "title": "指一本で始めるゴキブリ駆除が，ミニガンや爆撃ドローンを投入するほど大規模な戦いに。インクリメンタルゲーム「Too Many Roaches」，本日発売",
    "link": "https://www.4gamer.net/games/055/G105586/20261208037/",
@@ -12330,8 +12349,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1220,
-   "accepted": 1062
+   "archived": 1221,
+   "accepted": 1063
   },
   {
    "id": "gamewatch",
@@ -12352,8 +12371,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1192,
-   "accepted": 1167
+   "archived": 1194,
+   "accepted": 1169
   },
   {
    "id": "inside-games",
@@ -12404,9 +12423,9 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 624,
    "accepted": 478
   },
@@ -12415,20 +12434,20 @@
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 563,
-   "accepted": 324
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 562,
+   "accepted": 323
   },
   {
    "id": "gnews-newgame",
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 696,
    "accepted": 657
   },
@@ -12437,9 +12456,9 @@
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1289,
    "accepted": 1094
   },
@@ -12448,9 +12467,9 @@
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 761,
    "accepted": 698
   },
@@ -12459,9 +12478,9 @@
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 427,
    "accepted": 340
   },
@@ -12473,8 +12492,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26811,
-   "accepted": 396
+   "archived": 26888,
+   "accepted": 397
   },
   {
    "id": "gematsu",
@@ -12484,8 +12503,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 351,
-   "accepted": 351
+   "archived": 355,
+   "accepted": 355
   },
   {
    "id": "ign",
@@ -12506,8 +12525,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 326,
-   "accepted": 326
+   "archived": 325,
+   "accepted": 325
   },
   {
    "id": "gamespot",
@@ -12517,8 +12536,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 258,
-   "accepted": 258
+   "archived": 260,
+   "accepted": 260
   },
   {
    "id": "nintendolife",
@@ -12528,8 +12547,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 352,
-   "accepted": 352
+   "archived": 354,
+   "accepted": 354
   },
   {
    "id": "pcgamer",
@@ -12539,11 +12558,454 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 662,
-   "accepted": 662
+   "archived": 665,
+   "accepted": 665
   }
  ],
  "items": [
+  {
+   "title": "Sonic The Hedgehog 4’s New Teaser Checks In On A Character You Might Have Forgotten About",
+   "summary": "The first trailer for Sonic the Hedgehog 4 arrives on December 9, but before then, you can see a teaser below for what Dr. Robotnik's favori…",
+   "link": "https://www.gamespot.com/articles/sonic-the-hedgehog-4-trailer/",
+   "pubDate": "2026-12-08T14:35:53.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Sonic-4.jpg?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 1,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/sonic-the-hedgehog-4-trailer/"
+    }
+   ]
+  },
+  {
+   "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+   "summary": "\"The Arkheron servers will shut down on December 31.\"",
+   "link": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+   "pubDate": "2026-12-08T14:35:39.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/oLrVTyJmcbJF6e84fPKViX-1920-80.png",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/"
+    }
+   ]
+  },
+  {
+   "title": "『エースコンバット8』Steam版一部環境でクラッシュ発生する不具合が確認―Windows更新で改善する場合も",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175829.html",
+   "pubDate": "2026-12-08T14:30:03.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "エースコンバット8"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175829.html"
+    }
+   ]
+  },
+  {
+   "title": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+   "summary": "Get your first glimpse now. Paramount Pictures has released the first clip from Sonic the Hedgehog 4, the latest entry in the Sonic movie fr…",
+   "link": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow",
+   "pubDate": "2026-12-08T14:30:00.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://images.nintendolife.com/54aa558a49f26/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "trailer",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow"
+    }
+   ]
+  },
+  {
+   "title": "Imperium Romanum II announced for PS5, Xbox Series, and PC",
+   "summary": "Publisher Kalypso Media and developer Glinda Games have announced Imperium Romanum II, a sequel to …",
+   "link": "https://www.gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc",
+   "pubDate": "2026-12-08T14:25:13.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Imperium-Romanum-2-Ann_12-08-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 16,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc"
+    }
+   ]
+  },
+  {
+   "title": "【人気】ヤンデレ悪魔との酒飲みサバイバルゲーム『PUKEY GODDESS SHOT TRICK』発売初日にSteam同接「10万人」を突破。地獄のバーが大盛況",
+   "summary": "ウィッシュリスト登録数100万件を突破した話題作。酔っ払いならではの“酩酊トリック”を駆使して、相手を先に酔いつぶす",
+   "link": "https://news.denfaminicogamer.jp/news/2612083h",
+   "pubDate": "2026-12-08T14:23:13.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_8c741ae2170f97b2cc361ebc52fc0007d73f8548.1920x1080-2-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "PUKEY GODDESS SHOT TRICK"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612083h"
+    }
+   ]
+  },
+  {
+   "title": "『にじさんじQUADRA BATTLE』で『VALORANT』部門を戦うメンバーとコーチが発表。Clutch_Fiさん、Pepperさん、柊ツルギさん、麻倉シノさんが各チームのコーチに",
+   "summary": "Clutch_Fiさん、Pepperさん、柊ツルギさん、麻倉シノさんが各チームのコーチに。計4チームによるBO1の総当たり戦で頂点を決める",
+   "link": "https://news.denfaminicogamer.jp/news/2612083g",
+   "pubDate": "2026-12-08T14:20:54.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PhotoshopExtension_Image-2026-12-08T230011.884-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "にじさんじQUADRA BATTLE",
+    "VALORANT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612083g"
+    }
+   ]
+  },
+  {
+   "title": "1億匹の魚を釣る、インフレを楽しむ釣りゲーム『海の魚、ぜんぶ釣る』、Steamで本日発売 ── 12月18日まで発売記念の20%オフ",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000008.000030011.html",
+   "pubDate": "2026-12-08T14:10:02.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "release",
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "steam"
+    ],
+    "off": 20,
+    "free": false
+   },
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "海の魚、ぜんぶ釣る"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000008.000030011.html"
+    }
+   ]
+  },
+  {
+   "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
+   "summary": "HK-47: check. Bastila: check.",
+   "link": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
+   "pubDate": "2026-12-08T14:08:42.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/Gxgg8w8bAA4nr4auhWsbzU-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/"
+    }
+   ]
+  },
+  {
+   "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
+   "summary": "This is going to get messy.",
+   "link": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
+   "pubDate": "2026-12-08T14:08:35.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/SMbbSoU33GnipdqpNPGmNH-1920-80.png",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/"
+    }
+   ]
+  },
+  {
+   "title": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days",
+   "summary": "Arkheron, the isometric hero action PvP game from former Blizzard executive Rob Pardo and his team at Bonfire Studios, is shutting down afte…",
+   "link": "https://www.gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days/",
+   "pubDate": "2026-12-08T14:03:24.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkheron.png?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days/"
+    }
+   ]
+  },
+  {
+   "title": "Demeo x Dungeons & Dragons: Battlemarked ‘Campaign Editor’ beta now available on PC",
+   "summary": "Resolution Games has released a free Campaign Editor in beta for Demeo x Dungeons & …",
+   "link": "https://www.gematsu.com/2026/12/demeo-x-dungeons-dragons-battlemarked-campaign-editor-beta-now-available-on-pc",
+   "pubDate": "2026-12-08T14:00:27.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Battlemarked-Campaign-Editor_12-08-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/demeo-x-dungeons-dragons-battlemarked-campaign-editor-beta-now-available-on-pc"
+    }
+   ]
+  },
+  {
+   "title": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Switch 2",
+   "summary": "Story-driven band management RPG Rockbeasts will launch for PlayStation 5 and PC via Steam on …",
+   "link": "https://www.gematsu.com/2026/12/rockbeasts-launches-january-27-2027-for-ps5-and-pc-later-in-2027-for-xbox-series-and-switch-2",
+   "pubDate": "2026-12-08T14:00:16.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rockbeasts-Date_12-07-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 33,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5",
+    "xbox",
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/rockbeasts-launches-january-27-2027-for-ps5-and-pc-later-in-2027-for-xbox-series-and-switch-2"
+    }
+   ]
+  },
+  {
+   "title": "サバイバルクラフト『RuneScape: Dragonwilds』無料大型アプデ「ルミナンス」配信！新スキル「祈り」やエルフ建築、25周年記念DLCも登場",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175828.html",
+   "pubDate": "2026-12-08T14:00:03.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "RuneScape: Dragonwilds"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175828.html"
+    }
+   ]
+  },
+  {
+   "title": "Critical Role Teams Up With Iggy Pop (Yes, Really) In This Rocking Narrative RPG",
+   "summary": "Launching on Switch 2 next year. Rockbeasts piqued our interest when we first locked eyes on it at last year's TGA Day of the Devs. A \"rock-…",
+   "link": "https://www.nintendolife.com/news/2026/12/critical-role-teams-up-with-iggy-pop-yes-really-in-this-rocking-narrative-rpg",
+   "pubDate": "2026-12-08T14:00:00.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://images.nintendolife.com/ee1723f55b633/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/critical-role-teams-up-with-iggy-pop-yes-really-in-this-rocking-narrative-rpg"
+    }
+   ]
+  },
   {
    "title": "Nintendo Switch 2、米国のホリデー同梱版が本体単品と同じ価格に",
    "summary": "",
@@ -12972,7 +13434,7 @@
    "link": "https://www.gematsu.com/2026/12/cozy-camping-simulation-game-nickelodeon-cozy-adventures-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
    "pubDate": "2026-12-08T13:00:31.000Z",
    "firstSeen": "2026-12-08T13:47:34.933Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nick-Cozy-Ann_12-08-26.jpg",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nick-Cozy-Adv-Ann_12-08-26.jpg",
    "source": "Gematsu",
    "sourceId": "gematsu",
    "syndicated": false,
@@ -13601,6 +14063,38 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/991/G999101/20261208053/"
+    }
+   ]
+  },
+  {
+   "title": "Winning Post DREAMS announced for PS5, Switch 2, Switch, and PC",
+   "summary": "Koei Tecmo has announced horse racing simulation game Winning Post DREAMS for PlayStation 5, Switch …",
+   "link": "https://www.gematsu.com/2026/12/winning-post-dreams-announced-for-ps5-switch-2-switch-and-pc",
+   "pubDate": "2026-12-08T12:15:51.000Z",
+   "firstSeen": "2026-12-08T14:52:19.610Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Winning-Post-DREAMS-Ann_12-08-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 21,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch",
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/winning-post-dreams-announced-for-ps5-switch-2-switch-and-pc"
     }
    ]
   },
@@ -190392,452 +190886,6 @@
      "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Od0xHc2xKcFp6MGFTVGlYSWxZenZaQ0VYU3k5bElkM0Q0RlIwYlU1N3B2c1Fkd2JxdnNwd0xFNDUyNFkxSjlfTTV2Mm5MbTZ0VWFqU3c4Qk95Zw?oc=5",
      "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "Binding of Isaac dev pulls AI-generated music from Repentance+ after players expose it",
-   "summary": "Nicalis has removed AI-generated music from The Binding of Isaac: Repentance+ after players discovered it in the game's latest update, promp…",
-   "link": "https://www.eurogamer.net/binding-of-isaac-repentance-plus-ai-music-removed",
-   "pubDate": "2026-11-22T13:19:20.000Z",
-   "firstSeen": "2026-11-22T13:47:33.709Z",
-   "image": "https://assetsio.gnwcdn.com/sc8p6p.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/binding-of-isaac-repentance-plus-ai-music-removed"
-    }
-   ]
-  },
-  {
-   "title": "The designer of Atari's notorious E.T. likens the deluge of AI games to events that preceded the '80s industry crash: 'There was a glut of crap on the market'",
-   "summary": "Despite this, Howard Scott Warshaw thinks AI will be a \"super positive thing\" for the industry.",
-   "link": "https://www.pcgamer.com/gaming-industry/game-development/the-designer-of-ataris-notorious-e-t-likens-the-deluge-of-ai-games-to-events-that-preceded-the-80s-industry-crash-there-was-a-glut-of-crap-on-the-market/",
-   "pubDate": "2026-11-22T12:44:48.000Z",
-   "firstSeen": "2026-11-22T13:47:33.709Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/wWpvRCE5GXHwEVaYibPhMU-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/gaming-industry/game-development/the-designer-of-ataris-notorious-e-t-likens-the-deluge-of-ai-games-to-events-that-preceded-the-80s-industry-crash-there-was-a-glut-of-crap-on-the-market/"
-    }
-   ]
-  },
-  {
-   "title": "Kausmedia、4G対応アダプターのNintendo Switch 2向け先行予約を開始",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnpZWVdlS0tBMmcwWjc1eFhDTmtlam14X3NKVHJNYTZpaDVyMGRLd3VtMVhLQ00zLVJGT3R3QllRdzcyUXJaM2hlcjVGNWJFN3hKa0lpdE9JQjlDSnA3X3EtbkhNYk1GNFNOcjhyMHRPdVJKR29DMG5jNWNJeTlfOFpCTDBJbVcyVE1BbnQ5OGp5THpDel9oSHZkU0dMSDA?oc=5",
-   "pubDate": "2026-11-22T12:32:00.000Z",
-   "firstSeen": "2026-11-22T19:47:33.588Z",
-   "image": null,
-   "source": "Mezha.net",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Mezha.net",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnpZWVdlS0tBMmcwWjc1eFhDTmtlam14X3NKVHJNYTZpaDVyMGRLd3VtMVhLQ00zLVJGT3R3QllRdzcyUXJaM2hlcjVGNWJFN3hKa0lpdE9JQjlDSnA3X3EtbkhNYk1GNFNOcjhyMHRPdVJKR29DMG5jNWNJeTlfOFpCTDBJbVcyVE1BbnQ5OGp5THpDel9oSHZkU0dMSDA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "『ドラクエ』「スライムダーク」グッズが受注販売を受付中。ぬいぐるみやトートバッグ、キーリングなど6種のグッズがラインナップ",
-   "summary": "かわいらしいフォルムとカッコいい黒のカラーリングが魅力的。受注販売の受付は12月7日まで、グッズのお届けは2027年4月下旬ごろを予定",
-   "link": "https://news.denfaminicogamer.jp/news/261122f",
-   "pubDate": "2026-11-22T12:12:32.000Z",
-   "firstSeen": "2026-11-22T12:47:32.473Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HXkFocDasAE2Pd_-1024x1024.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラクエ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261122f"
-    }
-   ]
-  },
-  {
-   "title": "Over half of all console players active on GTA 6's launch day played it, says Circana",
-   "summary": "On Grand Theft Auto 6's launch day, more than half of everyone playing on PS5 and Xbox was playing GTA 6. Read more",
-   "link": "https://www.eurogamer.net/gta-6-launch-day-engagement-circana",
-   "pubDate": "2026-11-22T12:02:30.000Z",
-   "firstSeen": "2026-11-22T12:47:32.473Z",
-   "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(12).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/gta-6-launch-day-engagement-circana"
-    }
-   ]
-  },
-  {
-   "title": "10 Best Early Black Friday Gaming Deals You Can Already Shop",
-   "summary": "These are IGN's top 10 early Black Friday gaming deal recommendations you should actually consider buying before the big day on November 27.",
-   "link": "https://www.ign.com/articles/best-early-black-friday-gaming-deals-2026",
-   "pubDate": "2026-11-22T11:27:14.000Z",
-   "firstSeen": "2026-11-22T12:47:32.473Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/22/best-gaming-deals-early-black-friday-ign-blogroll-1795346806883.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/best-early-black-friday-gaming-deals-2026"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 player gets 30-day PSN ban for sharing in-game nudist photo with a friend",
-   "summary": "A Grand Theft Auto 6 player says they've been hit with a 30-day PlayStation Network social features ban after sending a friend a photo they…",
-   "link": "https://www.eurogamer.net/gta-6-psn-ban-nude-photos-nudist-resort",
-   "pubDate": "2026-11-22T11:22:10.000Z",
-   "firstSeen": "2026-11-22T11:47:37.497Z",
-   "image": "https://assetsio.gnwcdn.com/gta-6-rockstar-art-jason-and-lucia-sitting-together.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 7,
-   "categories": [
-    "trouble"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/gta-6-psn-ban-nude-photos-nudist-resort"
-    }
-   ]
-  },
-  {
-   "title": "【G-STAR 2026】『ウィッチャー3』『サイバーパンク2077』のサイドクエストは“世界を描く点”だった。CD PROJEKT REDの2人に聞くノンリニアな物語づくり",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175185.html",
-   "pubDate": "2026-11-22T11:00:03.000Z",
-   "firstSeen": "2026-11-22T11:47:37.497Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ウィッチャー3",
-    "サイバーパンク2077"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175185.html"
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】小顔×高身長に豊満な美ボディがまるで等身大フィギュア！『原神』アリスがミニ丈ドレスで魅せる圧巻のプロポーション【写真7枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/22/191411.html",
-   "pubDate": "2026-11-22T11:00:03.000Z",
-   "firstSeen": "2026-11-22T11:47:37.497Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "原神"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/22/191411.html"
-    }
-   ]
-  },
-  {
-   "title": "Jason's stoic character in Grand Theft Auto 6 was inspired by Steve McQueen and research into Army veterans: 'These guys typically aren't running their mouths'",
-   "summary": "Rockstar made a point of creating \"authentic characters that didn't stray too far from reality.\"",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/jasons-stoic-character-in-grand-theft-auto-6-was-inspired-by-steve-mcqueen-and-research-into-army-veterans-these-guys-typically-arent-running-their-mouths/",
-   "pubDate": "2026-11-22T10:54:09.000Z",
-   "firstSeen": "2026-11-22T11:47:37.497Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/jasons-stoic-character-in-grand-theft-auto-6-was-inspired-by-steve-mcqueen-and-research-into-army-veterans-these-guys-typically-arent-running-their-mouths/"
-    }
-   ]
-  },
-  {
-   "title": "「コミック百合姫」多数のマンガを“9円”から購入できるKindleセールが実施中。『ささやくように恋を唄う』や『私の百合はお仕事です！』などが対象、お手軽に「百合」の沼へ沈もう",
-   "summary": "『ささやくように恋を唄う』や『私の百合はお仕事です！』は最初の数巻が破格の9円に。『ゆるゆり』のスピンオフ作や『わたてん』なども、半額以下の巻が多く必見",
-   "link": "https://news.denfaminicogamer.jp/news/261122c",
-   "pubDate": "2026-11-22T10:39:03.000Z",
-   "firstSeen": "2026-11-22T10:47:33.217Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/yuri-1024x728.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ささやくように恋を唄う",
-    "私の百合はお仕事です!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261122c"
-    }
-   ]
-  },
-  {
-   "title": "隔離区画からの脱出目指す2Dゾンビサバイバル『ZED ZONE』クラフトとカスタマイズが充実した、遊びやすく奥深い一本【クラフトサバイバル名鑑】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175184.html",
-   "pubDate": "2026-11-22T10:30:03.000Z",
-   "firstSeen": "2026-11-22T10:47:33.217Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ZED ZONE"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175184.html"
-    }
-   ]
-  },
-  {
-   "title": "\"It stayed alive for so long\" - Behind the wheel with the Last Riders saying goodbye to GTA Online, amidst GTA 6's world-changing launch",
-   "summary": "In the decade or so since Grand Theft Auto Online's arrival, its roads have become a kind of home; well-loved by its racers, its gear heads,…",
-   "link": "https://www.eurogamer.net/gta-6-grand-theft-auto-online-last-ride",
-   "pubDate": "2026-11-22T10:00:10.000Z",
-   "firstSeen": "2026-11-22T10:47:33.217Z",
-   "image": "https://assetsio.gnwcdn.com/gta-week-last-drive-header-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/gta-6-grand-theft-auto-online-last-ride"
-    }
-   ]
-  },
-  {
-   "title": "“メスガキ”はラスボスに適正あり！癖つよタイトル『ワロタ、俺の家のとなり魔王城www』は育成、探索、クラフトに自動化と村づくりRPGとしても高い完成度【プレイレポ】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175183.html",
-   "pubDate": "2026-11-22T10:00:03.000Z",
-   "firstSeen": "2026-11-22T10:47:33.217Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ワロタ、俺の家のとなり魔王城www"
-   ],
-   "spoiler": true,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175183.html"
-    }
-   ]
-  },
-  {
-   "title": "『ゼルダの伝説 時のオカリナ』“操作の近代化”でさらに広がるハイラルーそれでも「Z注目システム」は大活躍！",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/22/191410.html",
-   "pubDate": "2026-11-22T10:00:03.000Z",
-   "firstSeen": "2026-11-22T10:47:33.217Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ゼルダの伝説 時のオカリナ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/22/191410.html"
-    }
-   ]
-  },
-  {
-   "title": "Poll: Which Mario & Luigi: Superstar Saga Box Art Is The Best?",
-   "summary": "One good, one Fawful? Ahoy folks, and welcome to another edition of Box Art Brawl! Looking back on last week, we checked out Dr. Mario & Puz…",
-   "link": "https://www.nintendolife.com/features/poll-which-mario-and-luigi-superstar-saga-box-art-is-the-best",
-   "pubDate": "2026-11-22T10:00:00.000Z",
-   "firstSeen": "2026-11-22T10:47:33.217Z",
-   "image": "https://images.nintendolife.com/4446d81a931d1/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/features/poll-which-mario-and-luigi-superstar-saga-box-art-is-the-best"
     }
    ]
   }
