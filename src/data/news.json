@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-08T08:47:50.062Z",
+ "generatedAt": "2026-12-08T09:47:56.420Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1372,
+  "exact": 1368,
   "syndicated": 63,
-  "similar": 317,
-  "syndicatedTotal": 471,
+  "similar": 316,
+  "syndicatedTotal": 470,
   "syndicatedLeft": 29
  },
  "calendar": [
@@ -2343,6 +2343,22 @@
   {
    "date": "2026-12",
    "precision": "month",
+   "verb": "update",
+   "label": "アップデート",
+   "work": "Marvel’s Wolverine",
+   "title": "『Marvel’s Wolverine』12月アップデートが配信中！ 戦闘の選択肢が広がり、“パーマデスモード”などの新要素も多数追加",
+   "link": "https://blog.ja.playstation.com/2026/12/08/20261208-marvels-wolverine-post-launch-update-o/",
+   "source": "PlayStation.Blog",
+   "sources": 1,
+   "categories": [
+    "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12",
+   "precision": "month",
    "verb": "event",
    "label": "開催・放送",
    "work": "三國志 覇道",
@@ -4157,7 +4173,7 @@
    "precision": "day",
    "verb": "event",
    "label": "開催・放送",
-   "work": "Project ZETA",
+   "work": "ProjectZETA",
    "title": "『Project ZETA』第3回グローバルコミュニティテスト「GCT #3」が12月3日（木）より5日間限定で開催！対応プラットフォームにPS5が追加！",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcXdSYkJWSHROeC1BY1RqaFM5aFBjc25uZzh4VVktNDFHRG1IQ21MekVWeXRiV0FGQ2MxakFKLWxmRHJ1bjd2YWI0bmtRWm9nN2VvMlRmb3hCRHc?oc=5",
    "source": "GameWith",
@@ -7187,6 +7203,26 @@
    "sources": 2,
    "categories": [],
    "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "アルタ",
+   "title": "Switch版が出る『アルタ』は”ケモミミ愛”を呼び覚ます魔のゲーム。もふもふ怪力羊に凛々しい天然カンガルー騎士、未知のフェチに目覚めるパン屋アクション",
+   "link": "https://automaton-media.com/articles/newsjp/20261208-483315/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [
+    "switch",
+    "ps5",
+    "ps4"
+   ],
    "spoiler": false
   },
   {
@@ -11999,8 +12035,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 958,
-   "accepted": 931
+   "archived": 960,
+   "accepted": 933
   },
   {
    "id": "4gamer-sp",
@@ -12043,8 +12079,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 573,
-   "accepted": 542
+   "archived": 574,
+   "accepted": 543
   },
   {
    "id": "gamespark",
@@ -12065,7 +12101,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1750,
+   "archived": 1753,
    "accepted": 1345
   },
   {
@@ -12076,8 +12112,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 32,
-   "accepted": 32
+   "archived": 33,
+   "accepted": 33
   },
   {
    "id": "xbox-wire",
@@ -12109,7 +12145,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 630,
+   "archived": 629,
    "accepted": 482
   },
   {
@@ -12120,7 +12156,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 563,
+   "archived": 564,
    "accepted": 325
   },
   {
@@ -12131,8 +12167,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 694,
-   "accepted": 656
+   "archived": 691,
+   "accepted": 653
   },
   {
    "id": "gnews-switch2",
@@ -12142,8 +12178,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1281,
-   "accepted": 1086
+   "archived": 1279,
+   "accepted": 1084
   },
   {
    "id": "gnews-ps5",
@@ -12175,8 +12211,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26590,
-   "accepted": 391
+   "archived": 26674,
+   "accepted": 393
   },
   {
    "id": "gematsu",
@@ -12186,8 +12222,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 348,
-   "accepted": 348
+   "archived": 349,
+   "accepted": 349
   },
   {
    "id": "ign",
@@ -12208,8 +12244,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 322,
-   "accepted": 322
+   "archived": 323,
+   "accepted": 323
   },
   {
    "id": "gamespot",
@@ -12230,8 +12266,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 352,
-   "accepted": 352
+   "archived": 350,
+   "accepted": 350
   },
   {
    "id": "pcgamer",
@@ -12246,6 +12282,447 @@
   }
  ],
  "items": [
+  {
+   "title": "大東真の行き着く先とは...。『STRANGER THAN HEAVEN』衝撃の展開を予感させる完全版トレイラー！12月17日に重大発表との予告も",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175811.html",
+   "pubDate": "2026-12-08T09:45:03.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "STRANGER THAN HEAVEN"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175811.html"
+    }
+   ]
+  },
+  {
+   "title": "プロeスポーツチーム「FENNEL」、Delta Force部門が世界大会「2026 Delta Force Invitational」で準優勝",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000210.000069446.html",
+   "pubDate": "2026-12-08T09:41:07.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000210.000069446.html"
+    }
+   ]
+  },
+  {
+   "title": "「アーケロン」開発元が“資金が底をつき”閉鎖。11月27日にアーリーアクセス開始も収益出せず購入者には全額返金へ",
+   "summary": "Bonfire Studiosは12月8日、PC用次世代チームベースPvPゲーム「アーケロン（Arkheron）」のサービス終了とスタジオ閉鎖を発表した。日時は12月31日。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162861.html",
+   "pubDate": "2026-12-08T09:38:50.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2162861.html"
+    }
+   ]
+  },
+  {
+   "title": "オンラインPvPアクション『ProjectZETA』は色んなジャンルいいとこ取り、なのに独自の遊び心地。バトロワやMOBAっぽいけどちょっと違う、ほんのり格ゲー味対戦",
+   "summary": "KRAFTONは12月3日から12月8日にかけて、NIRVANANA Studioが手がける『Project ZETA』の第3回グローバルコミュニティテストを実施した。対応プラットフォームはPC（Steam）/PS5。 […]",
+   "link": "https://automaton-media.com/articles/reportjp/projectzeta-20261208-483391/",
+   "pubDate": "2026-12-08T09:33:42.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/projectzeta-20261208-483391-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "pc"
+   ],
+   "works": [
+    "ProjectZETA"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/reportjp/projectzeta-20261208-483391/"
+    }
+   ]
+  },
+  {
+   "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く“AI時代の創作論”【インタビュー】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175810.html",
+   "pubDate": "2026-12-08T09:30:03.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "セガガガ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175810.html"
+    }
+   ]
+  },
+  {
+   "title": "『Marvel’s Wolverine』12月アップデートが配信中！ 戦闘の選択肢が広がり、“パーマデスモード”などの新要素も多数追加",
+   "summary": "『Marvel’s Wolverine』12月アップデートが配信中！ 戦闘の選択肢が広がるほか、死んだら終わりの“パーマデスモード”も追加。さらに、“血戦地獄”を含む新たな“悪夢の試練”や新スーツが登場し、プレイの快適性も向上！",
+   "link": "https://blog.ja.playstation.com/2026/12/08/20261208-marvels-wolverine-post-launch-update-o/",
+   "pubDate": "2026-12-08T09:29:53.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": "https://i.ytimg.com/vi/ripjjKOxss8/hqdefault.jpg",
+   "source": "PlayStation.Blog",
+   "sourceId": "ps-blog",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Marvel’s Wolverine"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PlayStation.Blog",
+     "sourceId": "ps-blog",
+     "link": "https://blog.ja.playstation.com/2026/12/08/20261208-marvels-wolverine-post-launch-update-o/"
+    }
+   ]
+  },
+  {
+   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+   "summary": "Valve has disabled Portal 2's Find a Partner Online, the game's online co-op feature. Co-op was disabled in a small patch released Monday, t…",
+   "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+   "pubDate": "2026-12-08T09:20:40.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit"
+    }
+   ]
+  },
+  {
+   "title": "声優・前田誠二、にじさんじ・周央サンゴなど「カードファイト!! ヴァンガード ベールリフト」アニメキャスト陣が登場！新情報も発表された制作発表会の様子をお届け【現地レポ】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/08/192310.html",
+   "pubDate": "2026-12-08T09:20:02.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/08/192310.html"
+    }
+   ]
+  },
+  {
+   "title": "『STRANGER THAN HEAVEN』発売日前日の1月14日（木）にレッドカーペットイベントを開催！抽選で一般観覧者を募集",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000007886.000005397.html",
+   "pubDate": "2026-12-08T09:15:19.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "release",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "STRANGER THAN HEAVEN"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000007886.000005397.html"
+    }
+   ]
+  },
+  {
+   "title": "協力ゾンビFPS『Back 4 Blood』続編登場か。SteamDBに未発表のクローズドテストアプリが登録され話題に―「We'll be Back!」の約束が果たされる？",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175809.html",
+   "pubDate": "2026-12-08T09:15:03.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "Back 4 Blood"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175809.html"
+    }
+   ]
+  },
+  {
+   "title": "懐かしいアーケードレースを再現する「TurboNutter 80s Challenge」がクラウドファンディング中。ZX Spectrum Next向けの新作",
+   "summary": "懐かしいパソコン「ZXSpectrum」の互換機である「ZXSpectrumNext」向けの新作レースゲーム「TurboNutter80sChallenge」のクラウドファンディングが行われている。疑似3Dのコースを駆け抜け，獲得した賞金で車を強化するという作品だ。",
+   "link": "https://www.4gamer.net/games/999/G999901/20261208036/",
+   "pubDate": "2026-12-08T09:07:16.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G999901/20261208036/"
+    }
+   ]
+  },
+  {
+   "title": "Lenin Street Geek Shop launches January 22, 2027",
+   "summary": "Geek store shopkeeper simulation game Lenin Street Geek Shop, formerly known as Snow Town Geek …",
+   "link": "https://www.gematsu.com/2026/12/lenin-street-geek-shop-launches-january-22-2027",
+   "pubDate": "2026-12-08T09:00:31.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lenin-Street-Geek-Shop_12-08-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/lenin-street-geek-shop-launches-january-22-2027"
+    }
+   ]
+  },
+  {
+   "title": "「EpicはAIにオールインしている」―CEOのティム・スウィーニー氏が『フォートナイト』新シーズンのキャラクターAI生成疑惑に答える",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/08/175808.html",
+   "pubDate": "2026-12-08T09:00:03.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "フォートナイト"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/08/175808.html"
+    }
+   ]
+  },
+  {
+   "title": "Switch版が出る『アルタ』は”ケモミミ愛”を呼び覚ます魔のゲーム。もふもふ怪力羊に凛々しい天然カンガルー騎士、未知のフェチに目覚めるパン屋アクション",
+   "summary": "『Aeruta（アルタ）』のNintendo Switch/PS5/PS4用ダウンロード版が12月10日に配信開始予定だ。",
+   "link": "https://automaton-media.com/articles/newsjp/20261208-483315/",
+   "pubDate": "2026-12-08T09:00:00.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483315-aeruta-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch",
+    "ps5",
+    "ps4"
+   ],
+   "works": [
+    "アルタ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261208-483315/"
+    }
+   ]
+  },
+  {
+   "title": "「AIR」「CLANNAD」などを手掛けた麻枝 准氏が逝去",
+   "summary": "ビジュアルアーツは本日（2026年12月8日），同社のクリエイターである麻枝准氏が2026年11月28日に享年52（満51歳）で逝去したことを発表した。麻枝氏は「AIR」「CLANNAD」など，同社のゲームブランド「Key」のビジュアルノベルを手掛けてきたクリエイターだ。",
+   "link": "https://www.4gamer.net/games/999/G999905/20261208035/",
+   "pubDate": "2026-12-08T08:48:24.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G999905/20261208035/"
+    }
+   ]
+  },
   {
    "title": "FPS×ソウルライクの異色作！一発撃つにも覚悟が必要、パリィと回避を駆使しながら敵の体に銃弾をぶち込め『ガンズ・オブ・エスカトン』プレイレポ",
    "summary": "",
@@ -16897,7 +17374,7 @@
    "firstSeen": "2026-12-08T05:47:33.555Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-newgame",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -16917,9 +17394,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aeFAwajFrc2F2Y2hHOWhTMks3djBzSTJmXy1hMG9hQldyNUMtNlFFODh1VjJJQ2lFekktNUp5REdTaGxRV2xkQW9NaS02NS1Jdy05blJ3Yw?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -17298,6 +17775,35 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2162688.html"
+    }
+   ]
+  },
+  {
+   "title": "「Nintendo Music 2026 〜今年の振り返り〜」を公開中。『Nintendo Music』で2026年に配信したゲームソフトをまとめてご紹介。",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXgza0FPeFJ6WE80c0hPakpyQVhjZllHMHR6bWt0N2E3WENGbE9PalNrM3B1M2JjWHJDR29rTUpmdWZySDRoakZFSHI3X0xxaDBIeWRUamNUR01udG9IdktfUm9fZ2ZoM0pIVUNScVpiM3B3MHhPSGtQM3JkTXIxMVNkRGEwQQ?oc=5",
+   "pubDate": "2026-12-08T01:23:51.000Z",
+   "firstSeen": "2026-12-08T09:47:35.038Z",
+   "image": null,
+   "source": "Nintendo",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Nintendo Music"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWXgza0FPeFJ6WE80c0hPakpyQVhjZllHMHR6bWt0N2E3WENGbE9PalNrM3B1M2JjWHJDR29rTUpmdWZySDRoakZFSHI3X0xxaDBIeWRUamNUR01udG9IdktfUm9fZ2ZoM0pIVUNScVpiM3B3MHhPSGtQM3JkTXIxMVNkRGEwQQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -31158,7 +31664,7 @@
    "firstSeen": "2026-12-06T07:47:33.311Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -31176,9 +31682,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Od1pxbEd5N3JvQkswOEVhVVZqTlFXYlM5RjNYUTBxdV9JdWRtc0JDeDhSY1ViaGNKSGpZTm9CdEpZalluTm8yQUZJV2ljX3BkNE1HYVpfRQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -49446,14 +49952,14 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 8,
+   "score": 12,
    "categories": [],
    "deal": null,
    "platforms": [
     "ps5"
    ],
    "works": [
-    "Project ZETA"
+    "ProjectZETA"
    ],
    "spoiler": false,
    "sources": [
@@ -190037,456 +190543,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/11/22/191384.html"
-    }
-   ]
-  },
-  {
-   "title": "The Ecovacs Deebot T90 Pro Omni Robot Vacuum Delivers Incredible 30,000Pa Suction and More High-End Features for $549 During Black Friday",
-   "summary": "Give the gift of clean floors with this innovative robot vacuum.",
-   "link": "https://www.ign.com/articles/the-ecovacs-deebot-t90-pro-omni-robot-vacuum-delivers-incredible-30000pa-suction-and-more-high-end-features-for-549-during-black-friday",
-   "pubDate": "2026-11-21T22:05:00.000Z",
-   "firstSeen": "2026-11-21T22:47:34.402Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/13/untitled-design-23-1794613345772.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/the-ecovacs-deebot-t90-pro-omni-robot-vacuum-delivers-incredible-30000pa-suction-and-more-high-end-features-for-549-during-black-friday"
-    }
-   ]
-  },
-  {
-   "title": "クレーンゲームの歴史を感じる貴重な実機から、子ども向けなのに妙に攻めたドライブゲームまで！TAITOブースをレポート【アミューズメント エキスポ2026】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/22/175171.html",
-   "pubDate": "2026-11-21T22:00:03.000Z",
-   "firstSeen": "2026-11-21T22:47:34.402Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/22/175171.html"
-    }
-   ]
-  },
-  {
-   "title": "全て最安値を更新！『風来のシレン6』がDLCセットで3,765円、『レインコード プラス DX』は1,925円、『Wiz外伝 五つの試練』は1,791円に【eショップ・PS Storeのお薦めセール】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/22/191383.html",
-   "pubDate": "2026-11-21T22:00:03.000Z",
-   "firstSeen": "2026-11-21T22:47:34.402Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "update",
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "ps",
-     "nintendo"
-    ],
-    "off": null,
-    "free": false
-   },
-   "platforms": [],
-   "works": [
-    "風来のシレン6",
-    "レインコード プラス DX",
-    "Wiz外伝 五つの試練"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/22/191383.html"
-    }
-   ]
-  },
-  {
-   "title": "セガサターンが発売された日。2D描画に秀でたセガ国内最大のヒットゲーム機。『バーチャファイター』『サクラ大戦』など魅力ある作品が数多く発売された【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TNTNiZFNUWjVJaDl1V3NGUk9DTjQwODBUYmQxZmJSc3RpeFFzTk1NXzhKczVYOWNTRVpxaEpNQUk4anpGckNscnhjTmhxOHZiLU5Xc0Z2UQ?oc=5",
-   "pubDate": "2026-11-21T22:00:00.000Z",
-   "firstSeen": "2026-11-22T19:47:33.588Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バーチャファイター",
-    "サクラ大戦"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TNTNiZFNUWjVJaDl1V3NGUk9DTjQwODBUYmQxZmJSc3RpeFFzTk1NXzhKczVYOWNTRVpxaEpNQUk4anpGckNscnhjTmhxOHZiLU5Xc0Z2UQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Comcast: 'At peak, GTA 6 accounted for nearly a quarter of all internet traffic'",
-   "summary": "November 19 marked the highest-traffic day in the ISP's history.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/comcast-at-peak-gta6-accounted-for-nearly-a-quarter-of-all-internet-traffic/",
-   "pubDate": "2026-11-21T21:42:29.000Z",
-   "firstSeen": "2026-11-21T21:47:34.345Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/comcast-at-peak-gta6-accounted-for-nearly-a-quarter-of-all-internet-traffic/"
-    }
-   ]
-  },
-  {
-   "title": "The Best Deals Today: Silent Hill Townfall, Ocarina of Time Remake, Control Resonant, and More",
-   "summary": "",
-   "link": "https://www.ign.com/articles/best-deals-for-november-21-2026",
-   "pubDate": "2026-11-21T21:38:09.000Z",
-   "firstSeen": "2026-11-21T22:47:34.402Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/21/daily-deals-ign-11-21-1795297067073.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/best-deals-for-november-21-2026"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Players Report Crashes on PS5 With Error CE-108255-1",
-   "summary": "GTA 6 players on PlayStation 5 have reported frequent crashes tied to error code CE-108255-1, and it looks like it's blocking them from prog…",
-   "link": "https://www.ign.com/articles/gta-6-players-report-crashes-on-ps5-with-error-ce-108255-1",
-   "pubDate": "2026-11-21T21:36:26.000Z",
-   "firstSeen": "2026-11-21T22:47:34.402Z",
-   "image": "https://assets-prd.ignimgs.com/2026/08/27/exclusivelookbr-gtfm-1787873244868.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 11,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-players-report-crashes-on-ps5-with-error-ce-108255-1"
-    }
-   ]
-  },
-  {
-   "title": "ガシャポン『ドラクエ』カプセリウムが再販！“モンスターとのエンカウント”をそのまま立体化した全3種",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/22/191382.html",
-   "pubDate": "2026-11-21T21:30:02.000Z",
-   "firstSeen": "2026-11-21T21:47:34.345Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラクエ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/22/191382.html"
-    }
-   ]
-  },
-  {
-   "title": "The team behind Ubisoft's 'first playable AI-based R&D project' has been established as its own subsidiary called Motherbrain",
-   "summary": "In the name of \"more immersive and engaging player experiences,\" of course.",
-   "link": "https://www.pcgamer.com/gaming-industry/the-team-behind-ubisofts-first-playable-ai-based-r-and-d-project-has-been-established-as-its-own-subsidiary-called-motherbrain/",
-   "pubDate": "2026-11-21T21:16:16.000Z",
-   "firstSeen": "2026-11-21T21:47:34.345Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/V6aMPiSGDvVuMNgnYf3iAa-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/gaming-industry/the-team-behind-ubisofts-first-playable-ai-based-r-and-d-project-has-been-established-as-its-own-subsidiary-called-motherbrain/"
-    }
-   ]
-  },
-  {
-   "title": "Kindleで『バトゥーキ』が全巻100円均一で買える！ 『藤子・F・不二雄大全集』『ポケスペ』などが50%ポイント還元で実質半額に【漫画セール情報】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mRmxNY3JQWFFNVnJYZVBzR1J4eXVnN254YXVLamM1MUhuRWE5cFdPVVVwSDBMdGVvbFVfSDdwUXZqQzNfRHRFcWtzdE5GM1pTX2k1am1rNA?oc=5",
-   "pubDate": "2026-11-21T21:00:00.000Z",
-   "firstSeen": "2026-11-26T02:47:33.428Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バトゥーキ",
-    "藤子・F・不二雄大全集",
-    "ポケスペ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mRmxNY3JQWFFNVnJYZVBzR1J4eXVnN254YXVLamM1MUhuRWE5cFdPVVVwSDBMdGVvbFVfSDdwUXZqQzNfRHRFcWtzdE5GM1pTX2k1am1rNA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Protective Custody: Should you choose proceed or postpone when you go to meet Abe?",
-   "summary": "Meet with your lawyer or wait and do it later?",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
-   "pubDate": "2026-11-21T20:32:43.000Z",
-   "firstSeen": "2026-11-21T20:47:37.916Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/7KiM9WgPTcRophKnNZkU8k-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/"
-    }
-   ]
-  },
-  {
-   "title": "Avengers: Doomsday Star Hayley Atwell Teases New Trailer for Monday",
-   "summary": "Avengers: Doomsday star and Captain Carter actor Hayley Atwell appears to have let it slip that a new Avengers: Doomsday trailer is set to p…",
-   "link": "https://www.ign.com/articles/avengers-doomsday-star-hayley-atwell-teases-new-trailer-for-monday",
-   "pubDate": "2026-11-21T20:29:10.000Z",
-   "firstSeen": "2026-11-21T21:47:34.345Z",
-   "image": "https://assets-prd.ignimgs.com/2026/08/14/marvel-doomsday-poster-revealed-countdown-stream-change-1786726801531.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/avengers-doomsday-star-hayley-atwell-teases-new-trailer-for-monday"
-    }
-   ]
-  },
-  {
-   "title": "Digital Nintendo Switch and Switch 2 Games Are on Sale for Black Friday",
-   "summary": "",
-   "link": "https://www.ign.com/articles/digital-nintendo-switch-and-switch-2-games-are-on-sale-for-black-friday",
-   "pubDate": "2026-11-21T18:59:00.000Z",
-   "firstSeen": "2026-11-21T19:47:38.346Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/21/digital-switch-1-2-games-black-friday-1795287308867.jpeg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/digital-nintendo-switch-and-switch-2-games-are-on-sale-for-black-friday"
-    }
-   ]
-  },
-  {
-   "title": "Neuralink Participant Showcases What It's Like to Play GTA 6 With His Mind",
-   "summary": "A Neuralink participant has shared a video showcasing how the technology has allowed him to drive boats, fly planes, and get in shootouts in…",
-   "link": "https://www.ign.com/articles/neuralink-participant-showcases-what-its-like-to-play-gta-6-with-his-mind",
-   "pubDate": "2026-11-21T18:43:23.000Z",
-   "firstSeen": "2026-11-21T19:47:38.346Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/neuralink-participant-showcases-what-its-like-to-play-gta-6-with-his-mind"
-    }
-   ]
-  },
-  {
-   "title": "Skyrim lead chats about the Fallout diehards who hated that Bethesda got the series: 'We had to prove them wrong, and fortunately we did'",
-   "summary": "\"You can't help but take it a little bit personally\".",
-   "link": "https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/",
-   "pubDate": "2026-11-21T18:00:00.000Z",
-   "firstSeen": "2026-11-21T18:47:46.067Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/Sz4SXMccvrs3ehk26Yrm5-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/fallout/skyrim-lead-chats-about-the-fallout-diehards-who-hated-that-bethesda-got-the-series-we-had-to-prove-them-wrong-and-fortunately-we-did/"
-    }
-   ]
-  },
-  {
-   "title": "How to steal the BF Bandito in GTA 6",
-   "summary": "Track down this white off-roader for Moses.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bf-bandito-location/",
-   "pubDate": "2026-11-21T17:34:25.000Z",
-   "firstSeen": "2026-11-21T17:47:35.294Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/j3r6wPqXaPSUDLSeUfq6w9-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bf-bandito-location/"
     }
    ]
   }
