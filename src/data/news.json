@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T14:52:35.513Z",
+ "generatedAt": "2026-12-08T15:52:21.738Z",
  "count": 6000,
  "dedupe": {
   "exact": 1381,
@@ -6755,6 +6755,41 @@
   {
    "date": "2026-12-09",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "「Midnight Toybox」本日12月9日発売。ターン制のホラーボードゲーム取るか、取らせるか。命を懸けた心理戦が始まる",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162318.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-09",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "「ぽこポケ」有料追加コンテンツ第2弾「どきどきデコレーション」が本日12月9日配信開始おしゃれが楽しめる新要素「アクセサリー」などが追加",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162219.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "platforms": [
+    "switch2"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-09",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "LoL",
@@ -12338,8 +12373,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 520,
-   "accepted": 513
+   "archived": 522,
+   "accepted": 515
   },
   {
    "id": "denfaminico",
@@ -12349,8 +12384,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1221,
-   "accepted": 1063
+   "archived": 1220,
+   "accepted": 1062
   },
   {
    "id": "gamewatch",
@@ -12360,8 +12395,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 574,
-   "accepted": 543
+   "archived": 579,
+   "accepted": 548
   },
   {
    "id": "gamespark",
@@ -12371,8 +12406,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1194,
-   "accepted": 1169
+   "archived": 1196,
+   "accepted": 1171
   },
   {
    "id": "inside-games",
@@ -12382,8 +12417,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1753,
-   "accepted": 1345
+   "archived": 1752,
+   "accepted": 1344
   },
   {
    "id": "ps-blog",
@@ -12481,7 +12516,7 @@
    "ok": false,
    "error": "Status code 503",
    "fetched": 0,
-   "archived": 427,
+   "archived": 426,
    "accepted": 340
   },
   {
@@ -12492,8 +12527,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26888,
-   "accepted": 397
+   "archived": 26955,
+   "accepted": 399
   },
   {
    "id": "gematsu",
@@ -12503,8 +12538,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 355,
-   "accepted": 355
+   "archived": 353,
+   "accepted": 353
   },
   {
    "id": "ign",
@@ -12547,8 +12582,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 354,
-   "accepted": 354
+   "archived": 355,
+   "accepted": 355
   },
   {
    "id": "pcgamer",
@@ -12558,11 +12593,422 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 665,
-   "accepted": 665
+   "archived": 664,
+   "accepted": 664
   }
  ],
  "items": [
+  {
+   "title": "タイムループ・オープンワールドRPG『リワインディング・カデンス』、実機トレーラー世界初公開！本日12月8日よりテスト・「ループI」の参加者募集開始！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000012.000149491.html",
+   "pubDate": "2026-12-08T15:40:02.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リワインディング・カデンス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000012.000149491.html"
+    }
+   ]
+  },
+  {
+   "title": "ハエになって人間を華麗に悩ませろ！『蚊』×スケボーゲー風シム『Annoying Fly Simulator』が注目",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/09/175831.html",
+   "pubDate": "2026-12-08T15:30:03.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Annoying Fly Simulator"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/09/175831.html"
+    }
+   ]
+  },
+  {
+   "title": "発売から約3週間で販売本数20,000本突破！ポーランドの2人組が手掛ける街づくり×クリッカー『クリッキーアイランド』",
+   "summary": "株式会社ポケットペア（本社：東京都品川区、代表取締役社長：溝部拓郎）のパブリッシングレーベル「Pocketpair Publishing」は、ポーランドの開発者2名が手掛ける街づくり×クリッカー×資源管理ゲーム『Clicky Is...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000176.000071410.html",
+   "pubDate": "2026-12-08T15:10:02.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "review",
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "クリッキーアイランド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000176.000071410.html"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】壁にも天井にも投影可能な家庭用プロジェクターがお買い得！NetflixやPrime Videoなどアプリ内蔵で手軽に映像作品が楽しめる",
+   "summary": "Amazonにて家庭用プロジェクターが特別価格で販売されている。期間は12月22日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162892.html",
+   "pubDate": "2026-12-08T15:05:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "trailer",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2162892.html"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】MSIのゲーミングノートPCがお買い得！ Ryzen 7 8840HX/NVIDIA GeForce RTX 5070 Ti Laptop GPU搭載モデルなど",
+   "summary": "AmazonにてMSIのゲーミングノートPCが特別価格で販売されている。期間は12月22日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162884.html",
+   "pubDate": "2026-12-08T15:05:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2162884.html"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】UGREENのM.2 SSD外付けケースがお買い得！ 40Gbpsの超高速転送に対応",
+   "summary": "AmazonにてUGREENのM.2 SSD外付けケースが特別価格で販売されている。期間は12月22日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162878.html",
+   "pubDate": "2026-12-08T15:05:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2162878.html"
+    }
+   ]
+  },
+  {
+   "title": "ついに別の星系に飛び立つ『Warframe』。大型アプデ「Warframe：Tau」が“ハードボイルド小説”風になったワケや、新フレーム「Brysko」がしゃべる理由を開発者に訊く",
+   "summary": "デベロッパーのDigital Extremesは12月10日、基本プレイ無料アクションゲーム『Warframe』の大型アップデート「Warframe：Tau」を配信する。開発元Digital Extremesのクリエイティブディレクター、Rebecca Ford氏に対してメールイ…",
+   "link": "https://automaton-media.com/articles/interviewsjp/warframe-tau-20261209-483508/",
+   "pubDate": "2026-12-08T15:00:09.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/warframe-tau-20261209-483508header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "update",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Warframe"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/interviewsjp/warframe-tau-20261209-483508/"
+    }
+   ]
+  },
+  {
+   "title": "『Warframe』大型アプデ「Tau」先行プレイ感想。待望のTau星系はカジノなディストピア、“一人語り”探偵Warframe「Brysko」と新実装カードゲーム「ポルタウ」に熱中し、路地裏を探訪",
+   "summary": "デベロッパーのDigital Extremesは12月10日、基本プレイ無料アクションゲーム『Warframe』の大型アップデート「Warframe：Tau」を配信する。「Warframe：Tau」で追加されたTau星系と新シネマティッククエスト「TAU」、そして新たなWarfr…",
+   "link": "https://automaton-media.com/articles/reportjp/warframe-tau-20261209-483506/",
+   "pubDate": "2026-12-08T15:00:06.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/warframe-tau-20261209-483506-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 21,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Warframe",
+    "ポルタウ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/reportjp/warframe-tau-20261209-483506/"
+    }
+   ]
+  },
+  {
+   "title": "『Half-Life 2』『Dishonored』の伝説的アートディレクターが最後に構想した終末のアメリカ―ソウルライクFPS『ガンズ・オブ・エスカトン』リリース",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/09/175830.html",
+   "pubDate": "2026-12-08T15:00:04.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Half-Life 2",
+    "Dishonored",
+    "ガンズ・オブ・エスカトン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/09/175830.html"
+    }
+   ]
+  },
+  {
+   "title": "「Warframe」最大のアップデートはハードボイルド探偵+サイバーパンク。愛犬とともに汚濁の都市を行き，鉄拳とカードで悪を粉砕せよ",
+   "summary": "アクションRPG「Warframe」で，2026年12月10日の午前1時に史上最大規模のアップデート「Warframe:Tau」が実装される。黒い雨が降る新星系Tauの都市を，探偵WARFRAME「Brysko」と相棒のハウンド「Laika」が駆け抜ける。メディア向けハンズオンの…",
+   "link": "https://www.4gamer.net/games/172/G017216/20261207020/",
+   "pubDate": "2026-12-08T15:00:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/172/G017216/20261207020/"
+    }
+   ]
+  },
+  {
+   "title": "「Midnight Toybox」本日12月9日発売。ターン制のホラーボードゲーム取るか、取らせるか。命を懸けた心理戦が始まる",
+   "summary": "taskeyは、Steam用ターン制ホラーボードゲーム「Midnight Toybox（ミッドナイト・トイボックス）」を12月9日に発売する。価格は420円。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162318.html",
+   "pubDate": "2026-12-08T15:00:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2162318.html"
+    }
+   ]
+  },
+  {
+   "title": "「ぽこポケ」有料追加コンテンツ第2弾「どきどきデコレーション」が本日12月9日配信開始おしゃれが楽しめる新要素「アクセサリー」などが追加",
+   "summary": "ポケモンは、Nintendo Switch 2用スローライフ・サンドボックスゲーム「ぽこ あ ポケモン（ぽこポケ）」の有料追加コンテンツ第2弾「どきどきデコレーション」を12月9日に配信する。本DLCは、発売中の有料追加コンテンツ「ぽこ あ ポケモン エキスパンションパス」に含ま…",
+   "link": "https://game.watch.impress.co.jp/docs/news/2162219.html",
+   "pubDate": "2026-12-08T15:00:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 17,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2162219.html"
+    }
+   ]
+  },
+  {
+   "title": "Review: Hela: Of Mice & Magic (Switch 2) - An Admirable Open World, But Fiddly & Tedious",
+   "summary": "Not a hella lot to get excited about. Scale is something that video games have long been obsessed with, in terms of the size of their open w…",
+   "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic",
+   "pubDate": "2026-12-08T15:00:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": "https://images.nintendolife.com/8af067928b649/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/hela-of-mice-and-magic"
+    }
+   ]
+  },
+  {
+   "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
+   "summary": "As Warframe kicks off its new era, it's staying unapologetically weird.",
+   "link": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
+   "pubDate": "2026-12-08T15:00:00.000Z",
+   "firstSeen": "2026-12-08T15:52:06.375Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/qbTrR7fMHdaxL7xfRUsk83-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/"
+    }
+   ]
+  },
   {
    "title": "Sonic The Hedgehog 4’s New Teaser Checks In On A Character You Might Have Forgotten About",
    "summary": "The first trailer for Sonic the Hedgehog 4 arrives on December 9, but before then, you can see a teaser below for what Dr. Robotnik's favori…",
@@ -190491,401 +190937,6 @@
      "name": "Eurogamer",
      "sourceId": "eurogamer",
      "link": "https://www.eurogamer.net/gta-6-jason-steve-mcqueen-army-rangers"
-    }
-   ]
-  },
-  {
-   "title": "Feature: A Lost Box Restored My Faith In Zelda's Staying Power",
-   "summary": "Passing the torch. Let's see what's in the box The Treasure Chest A few weeks ago, my brother sent me a photo with zero context. He was at o…",
-   "link": "https://www.nintendolife.com/features/a-lost-box-restored-my-faith-in-zeldas-staying-power",
-   "pubDate": "2026-11-22T16:00:00.000Z",
-   "firstSeen": "2026-11-22T16:47:33.541Z",
-   "image": "https://images.nintendolife.com/c24d67b6ff55e/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/features/a-lost-box-restored-my-faith-in-zeldas-staying-power"
-    }
-   ]
-  },
-  {
-   "title": "This '90s-inspired horror game has one of the coolest post-apocalyptic worlds I've ever seen",
-   "summary": "Plus you can experience it all from the comfort of your campervan.",
-   "link": "https://www.pcgamer.com/games/horror/this-90s-inspired-horror-game-has-one-of-the-coolest-post-apocalyptic-worlds-ive-ever-seen/",
-   "pubDate": "2026-11-22T16:00:00.000Z",
-   "firstSeen": "2026-11-22T16:47:33.541Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/9NRHokYQAAJfSkWEZafGdc-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/horror/this-90s-inspired-horror-game-has-one-of-the-coolest-post-apocalyptic-worlds-ive-ever-seen/"
-    }
-   ]
-  },
-  {
-   "title": "Switch 2版『BrokenLore: MIKI-CHAN』が海外向けとして2027年に発売決定！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PNG14cE5qWThzdk9ZSTEybFMzNXVBNTJSeGdPbTloRS1SaHNvZFEwdngyVjNBU2xxWkZvY0ZFNTZCQUR6a3dnN21DQXoxV2JacTRBYUdqR0prcGxEUmpwckNRVVd3ZFROT3gxaDJYcU8xMDNRRkxqTw?oc=5",
-   "pubDate": "2026-11-22T15:56:23.000Z",
-   "firstSeen": "2026-11-22T16:47:33.541Z",
-   "image": null,
-   "source": "Nintendo Switch 情報ブログ",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "BrokenLore: MIKI-CHAN",
-    "BrokenLore: DON’T PLAY"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Switch 情報ブログ",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PNG14cE5qWThzdk9ZSTEybFMzNXVBNTJSeGdPbTloRS1SaHNvZFEwdngyVjNBU2xxWkZvY0ZFNTZCQUR6a3dnN21DQXoxV2JacTRBYUdqR0prcGxEUmpwckNRVVd3ZFROT3gxaDJYcU8xMDNRRkxqTw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "『ドラクエ』の魔王が、日清ラ王とコラボ！11月23日から全国で発売開始",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/23/191412.html",
-   "pubDate": "2026-11-22T15:10:03.000Z",
-   "firstSeen": "2026-11-22T15:47:33.385Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラクエ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/23/191412.html"
-    }
-   ]
-  },
-  {
-   "title": "Animal Crossing Crocs Are Finally Back in Stock — and Discounted for Black Friday",
-   "summary": "Amazon has finally restocked the adult Animal Crossing clog with a new Black Friday discount.",
-   "link": "https://www.ign.com/articles/animal-crossing-crocs-amazon-restock-black-friday-deal-2026",
-   "pubDate": "2026-11-22T15:04:36.000Z",
-   "firstSeen": "2026-11-22T15:47:33.385Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/22/animalcrossingcrocs-1795359717176.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/animal-crossing-crocs-amazon-restock-black-friday-deal-2026"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Switch/Nintendo Switch 2 『レイトン教授と蒸気の新世界』 ダウンロードソフト",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPY242a2tZNzl6RlVsSzFIUWViMFU5RHVGT0tQeDZSUnlRVXlWRFl1bjFvMERpQnItcmNia2pORVJUeDlxMEV3Rjl6enFtTmc5a3F4dUI1NVVwcExaTy1EU19iNlZfTXY3b3UxSXk2bVVOZElLRXJXQ3JEYmljajRqVkdnLVBqMXJfc1N4WTV6Z3RLNWQzUldkZWxmUUplRE9fOEhkbVZzNWNMY2ttT1ZyeU92WVJBWHpLQndUenRPcEVISHlFVF81ams5b3I1VExSZkxLTFRaS2hhNlMwdWZCclhibXB6dUVZUEpObWNPXzlGaC1kLW4zdTdWMmo4Rk43NGJvMTdrRDN0U3BibU9nWDBPNS1KcnFzVGtHODYxQ0NkZ1c5RWdPRXNiQ2h0Nllu?oc=5",
-   "pubDate": "2026-11-22T15:00:00.000Z",
-   "firstSeen": "2026-11-22T15:47:33.385Z",
-   "image": null,
-   "source": "Prepaid mania",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [
-    "レイトン教授と蒸気の新世界"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Prepaid mania",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPY242a2tZNzl6RlVsSzFIUWViMFU5RHVGT0tQeDZSUnlRVXlWRFl1bjFvMERpQnItcmNia2pORVJUeDlxMEV3Rjl6enFtTmc5a3F4dUI1NVVwcExaTy1EU19iNlZfTXY3b3UxSXk2bVVOZElLRXJXQ3JEYmljajRqVkdnLVBqMXJfc1N4WTV6Z3RLNWQzUldkZWxmUUplRE9fOEhkbVZzNWNMY2ttT1ZyeU92WVJBWHpLQndUenRPcEVISHlFVF81ams5b3I1VExSZkxLTFRaS2hhNlMwdWZCclhibXB6dUVZUEpObWNPXzlGaC1kLW4zdTdWMmo4Rk43NGJvMTdrRDN0U3BibU9nWDBPNS1KcnFzVGtHODYxQ0NkZ1c5RWdPRXNiQ2h0Nllu?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "The GTAs that are still worth playing while you wait for GTA 6 on PC",
-   "summary": "I bet GTA 6 doesn't even have a jetpack.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/the-gtas-that-are-still-worth-playing-while-you-wait-for-gta-6-on-pc/",
-   "pubDate": "2026-11-22T15:00:00.000Z",
-   "firstSeen": "2026-11-22T15:47:33.385Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/efAnj32m7jksy98SeLMVmY-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/the-gtas-that-are-still-worth-playing-while-you-wait-for-gta-6-on-pc/"
-    }
-   ]
-  },
-  {
-   "title": "“たまごっち”発売30周年。一時は入手困難となるほど大きなムーブメントを巻き起こした、キーチェーン型育成ゲーム【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Vc01mYk15ekZKWHhDU3R4RmVMX1l0LURKUFpUd1RadXNyVUVHSHRQWGhoZDhyVnVnajFZQTRNSlhfYVY2cHNtVFZIQjNlYVhIcHdtRjJZNA?oc=5",
-   "pubDate": "2026-11-22T15:00:00.000Z",
-   "firstSeen": "2026-11-23T07:47:35.736Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Vc01mYk15ekZKWHhDU3R4RmVMX1l0LURKUFpUd1RadXNyVUVHSHRQWGhoZDhyVnVnajFZQTRNSlhfYVY2cHNtVFZIQjNlYVhIcHdtRjJZNA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "『ゼルダの伝説 スカイウォードソード』15周年。ハイラル史上最古の物語。剣を振るう直感的な操作のバトルも激アツだった【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SQVBsNU54RTV2NzRGYXRoeHF0b2c2NkJJVTRzZUNzcTQ0bXRiOW9nMWU3dGNOVFlCeXlmdk13OWpwS0VzZ3hTTDJWcWNKNC05MDl2ZnFZZw?oc=5",
-   "pubDate": "2026-11-22T15:00:00.000Z",
-   "firstSeen": "2026-11-26T00:47:34.195Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ゼルダの伝説 スカイウォードソード"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SQVBsNU54RTV2NzRGYXRoeHF0b2c2NkJJVTRzZUNzcTQ0bXRiOW9nMWU3dGNOVFlCeXlmdk13OWpwS0VzZ3hTTDJWcWNKNC05MDl2ZnFZZw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Mailbox: Ocarina Intruders, Pikmin Day, Too Many Humans - Nintendo Life Letters",
-   "summary": "Issue #42 - November 2026. Hello, you. Yes, you. It's just us here today - everyone else is busy in Hyrule or Leonida right now. In fact, it…",
-   "link": "https://www.nintendolife.com/news/2026/11/mailbox-ocarina-intruders-pikmin-day-too-many-humans-nintendo-life-letters",
-   "pubDate": "2026-11-22T14:00:00.000Z",
-   "firstSeen": "2026-11-22T14:47:32.464Z",
-   "image": "https://images.nintendolife.com/5890246f89f6b/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/mailbox-ocarina-intruders-pikmin-day-too-many-humans-nintendo-life-letters"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Riata locations: How to restore the second car for Wyman",
-   "summary": "Fix the '70 Riata by tracking down some wrecked cars.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations/",
-   "pubDate": "2026-11-22T13:48:06.000Z",
-   "firstSeen": "2026-11-22T14:47:32.464Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/UDuySb62PjV6diMhaDehpm-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-riata-locations/"
-    }
-   ]
-  },
-  {
-   "title": "In GTA 6, Cars Are Way, Way More Than Just Getaway Wheels",
-   "summary": "GTA has always been obsessed with cars, but in GTA 6 your wheels are for more than just getaways - they're your mobile base.",
-   "link": "https://www.ign.com/articles/in-gta-6-cars-are-way-way-more-than-just-getaway-wheels",
-   "pubDate": "2026-11-22T13:30:00.000Z",
-   "firstSeen": "2026-11-22T14:47:32.464Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/21/gta-6-car-op-ed-blogroll-1795266423380.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/in-gta-6-cars-are-way-way-more-than-just-getaway-wheels"
-    }
-   ]
-  },
-  {
-   "title": "Grand Theft Auto 6 has a 'complex drug network' that tracks everything from where drugs come from to 'how they eventually reach the street-level buyer'",
-   "summary": "\"Having that structure in the background as something we consistently refer to helps everything feel more real.\"",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-has-a-complex-drug-network-that-tracks-everything-from-where-drugs-come-from-to-how-they-eventually-reach-the-street-level-buyer/",
-   "pubDate": "2026-11-22T13:25:42.000Z",
-   "firstSeen": "2026-11-22T13:47:33.709Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/s8f7vCvwQwKdVpYM98hjNQ-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-has-a-complex-drug-network-that-tracks-everything-from-where-drugs-come-from-to-how-they-eventually-reach-the-street-level-buyer/"
-    }
-   ]
-  },
-  {
-   "title": "『学マス』咲季＆手毬＆ことねの3人がぎゅっと一緒で可愛いデフォルメフィギュア登場！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Od0xHc2xKcFp6MGFTVGlYSWxZenZaQ0VYU3k5bElkM0Q0RlIwYlU1N3B2c1Fkd2JxdnNwd0xFNDUyNFkxSjlfTTV2Mm5MbTZ0VWFqU3c4Qk95Zw?oc=5",
-   "pubDate": "2026-11-22T13:20:00.000Z",
-   "firstSeen": "2026-11-22T23:47:33.903Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "学マス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Od0xHc2xKcFp6MGFTVGlYSWxZenZaQ0VYU3k5bElkM0Q0RlIwYlU1N3B2c1Fkd2JxdnNwd0xFNDUyNFkxSjlfTTV2Mm5MbTZ0VWFqU3c4Qk95Zw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   }
