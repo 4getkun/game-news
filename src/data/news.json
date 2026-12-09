@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-09T19:48:04.925Z",
+ "generatedAt": "2026-12-09T20:47:59.449Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1371,
+  "exact": 1372,
   "syndicated": 64,
-  "similar": 319,
-  "syndicatedTotal": 466,
+  "similar": 318,
+  "syndicatedTotal": 467,
   "syndicatedLeft": 27
  },
  "calendar": [
@@ -7052,6 +7052,25 @@
   {
    "date": "2026-12-10",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "「Fallout」のような世界で迷子の猫たちを探す「A Wasteland Full of Cats」がSteamで本日発売。売り上げの一部は保護団体に寄付される",
+   "link": "https://www.4gamer.net/games/065/G106566/20261210003/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "release",
+    "collab"
+   ],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "進撃の巨人3",
@@ -9333,6 +9352,22 @@
    "platforms": [
     "pc"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "テイルズ オブ",
+   "title": "『テイルズ オブ』×ラウンドワンコラボ、12/23より開催",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5SWRmR1Z3VTZQWnI3STdiSVNoWWszaDBIVWVVQzdOVVkwdjZtU1lhRnc1cmMxNjFfbVQ1bG1JQzFVb29YbmV4THpyMU5Eb0poRVZ6VjIzUFluZw?oc=5",
+   "source": "電撃オンライン",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -11632,25 +11667,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-03-18",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "負けるな!魔剣道1&2",
-   "title": "Nintendo Switch(TM)用、PlayStation(R)5用、Steam(R)用ソフト 『負けるな!魔剣道1&2』 3月18日（木）発売決定！予約受付中！",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMTR3THI3WFR4R3VQeXE2ZGdrTEs0bHFSaDFKVzNkN3J5bTBMZnVoQkdrT3JsMkpsWDQwdGNHLXZ3QVNFd1g2VjU0djBFWFJwandlR2dZVjhWMEpCZHhoSUowdE10UWljNFE?oc=5",
-   "source": "アニメ！アニメ！",
-   "sources": 1,
-   "categories": [
-    "release"
-   ],
-   "platforms": [
-    "switch",
-    "pc"
-   ],
-   "spoiler": false
-  },
-  {
    "date": "2027-03-25",
    "precision": "day",
    "verb": "release",
@@ -12490,8 +12506,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 989,
-   "accepted": 961
+   "archived": 991,
+   "accepted": 963
   },
   {
    "id": "4gamer-sp",
@@ -12600,8 +12616,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 629,
-   "accepted": 474
+   "archived": 631,
+   "accepted": 475
   },
   {
    "id": "gnews-dengeki",
@@ -12611,8 +12627,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 559,
-   "accepted": 315
+   "archived": 560,
+   "accepted": 316
   },
   {
    "id": "gnews-newgame",
@@ -12623,7 +12639,7 @@
    "error": null,
    "fetched": 100,
    "archived": 682,
-   "accepted": 643
+   "accepted": 644
   },
   {
    "id": "gnews-switch2",
@@ -12655,8 +12671,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 446,
-   "accepted": 351
+   "archived": 448,
+   "accepted": 352
   },
   {
    "id": "prtimes",
@@ -12666,8 +12682,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27192,
-   "accepted": 403
+   "archived": 27201,
+   "accepted": 404
   },
   {
    "id": "gematsu",
@@ -12688,8 +12704,8 @@
    "ok": false,
    "error": "Attribute without value\nLine: 13\nColumn: 5\nChar: /",
    "fetched": 0,
-   "archived": 1213,
-   "accepted": 1213
+   "archived": 1209,
+   "accepted": 1209
   },
   {
    "id": "eurogamer",
@@ -12710,8 +12726,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 273,
-   "accepted": 273
+   "archived": 274,
+   "accepted": 274
   },
   {
    "id": "nintendolife",
@@ -12721,8 +12737,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 358,
-   "accepted": 358
+   "archived": 359,
+   "accepted": 359
   },
   {
    "id": "pcgamer",
@@ -12732,11 +12748,203 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 666,
-   "accepted": 666
+   "archived": 667,
+   "accepted": 667
   }
  ],
  "items": [
+  {
+   "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+   "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
+   "link": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
+   "pubDate": "2026-12-09T20:25:38.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/L2EckrVHghdntyaV6QtXsh-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/"
+    }
+   ]
+  },
+  {
+   "title": "「Fallout」のような世界で迷子の猫たちを探す「A Wasteland Full of Cats」がSteamで本日発売。売り上げの一部は保護団体に寄付される",
+   "summary": "Devcatsは本日（2026年12月10日），PC向けの探し物アドベンチャー「AWastelandFullofCats」をSteamで発売した。ベセスダとのコラボレーション作品で，「Fallout」シリーズを思わせる荒野を巡り，Vaultの外で散り散りになった仲間たちを探す物語…",
+   "link": "https://www.4gamer.net/games/065/G106566/20261210003/",
+   "pubDate": "2026-12-09T20:21:34.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "release",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/065/G106566/20261210003/"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
+   "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more",
+   "link": "https://www.eurogamer.net/gta-6-online-summer-2027",
+   "pubDate": "2026-12-09T20:19:10.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/gta-6-online-summer-2027"
+    }
+   ]
+  },
+  {
+   "title": "何者でもない人が、何者にでもなれる新世界へ。AI社員が働く会社OS「新世界（XIN SEKAI）」2027年1月1日開始に向け事前登録と12月限定クラウドファンディングを開始",
+   "summary": "株式会社My Standard（本社：神奈川県相模原市、代表取締役社長：上田眞寛、ブランド：AIDX）は、AI社員が働く自分だけの会社をデジタル上に立ち上げられる会社OS「新世界（XIN SEKAI）」について、2027年1月1日...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000006.000132539.html",
+   "pubDate": "2026-12-09T20:10:02.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000006.000132539.html"
+    }
+   ]
+  },
+  {
+   "title": "EA Co-Founder Thinks Shigeru Miyamoto Was Initially \"Underappreciated\"",
+   "summary": "\"he was the Michael Jordan of the game business\". Shigeru Miyamoto is surely one of the most influential figures in the gaming industry; EA…",
+   "link": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated",
+   "pubDate": "2026-12-09T20:00:00.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": "https://images.nintendolife.com/76a788250859b/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated"
+    }
+   ]
+  },
+  {
+   "title": "場で2番目に大きい数字で勝利！ ただし40点を超えると……？ 国産人気トリテ「シャーデンフロイデ」がボードゲームアリーナに正式実装",
+   "summary": "AsmodeeDigitalは2026年12月9日，オンラインボードゲームサイト「ボードゲームアリーナ」で，カードゲーム「シャーデンフロイデ」の正式実装を告知した。3〜5人用のトリックテイキングで，原則として2番目に大きい札を出した人が場の勝者になる。得点を40点以下に抑える必要…",
+   "link": "https://www.4gamer.net/games/639/G063965/20261210002/",
+   "pubDate": "2026-12-09T19:57:27.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/639/G063965/20261210002/"
+    }
+   ]
+  },
+  {
+   "title": "Cyberpunk 2077 Won’t Get Another Expansion, Dev Says, But The Studio Also Said That About Witcher 3",
+   "summary": "CD Projekt Red has doubled down on its position that it will not release any more expansions for Cyberpunk 2077. However, some people are st…",
+   "link": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/",
+   "pubDate": "2026-12-09T19:55:21.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/songsofthepast-Large.jpeg?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3/"
+    }
+   ]
+  },
   {
    "title": "How to get the Pegassi Toros in GTA 6",
    "summary": "Randy wants you to steal it, so here's a couple great spots to find one.",
@@ -16158,6 +16366,37 @@
    ]
   },
   {
+   "title": "『テイルズ オブ』×ラウンドワンコラボ、12/23より開催",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5SWRmR1Z3VTZQWnI3STdiSVNoWWszaDBIVWVVQzdOVVkwdjZtU1lhRnc1cmMxNjFfbVQ1bG1JQzFVb29YbmV4THpyMU5Eb0poRVZ6VjIzUFluZw?oc=5",
+   "pubDate": "2026-12-09T11:03:00.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "テイルズ オブ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5SWRmR1Z3VTZQWnI3STdiSVNoWWszaDBIVWVVQzdOVVkwdjZtU1lhRnc1cmMxNjFfbVQ1bG1JQzFVb29YbmV4THpyMU5Eb0poRVZ6VjIzUFluZw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "酒飲み美少女悪魔ゲー『PUKEY GODDESS SHOT TRICK』早速やってみた。ダウナー系ヤンデレ悪魔にメロメロ！飲み比べの駆け引きも侮れない",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/12/09/175867.html",
@@ -16437,6 +16676,35 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/402/G040221/20261209047/"
+    }
+   ]
+  },
+  {
+   "title": "『エヴァ』クリスマスセーターがハウステンボスで限定発売。ゲンドウと初号機がサンタ帽をかぶる非常に個性的なデザイン。背中にはATフィールドが",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJYlI3QzVvdHBrWmxhUjRKTDFjNC1HVVNWRHIwRHJISTVmSDByd01nNWdtSlpKbjhDZHhBal8tb3FPc1BhTW9nUTVWM2lYQXA4R1ZlVWphOA?oc=5",
+   "pubDate": "2026-12-09T10:40:00.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "エヴァ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJYlI3QzVvdHBrWmxhUjRKTDFjNC1HVVNWRHIwRHJISTVmSDByd01nNWdtSlpKbjhDZHhBal8tb3FPc1BhTW9nUTVWM2lYQXA4R1ZlVWphOA?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -21202,6 +21470,35 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/989/G098945/20261209010/"
+    }
+   ]
+  },
+  {
+   "title": "Nintendo Switch 2版 HYPERyuki: Snowboard Syndicate まとめページ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SSFhTQVZJdWU1dXVkVGhwMTdtOTl1Qlk2SV8tU1NiLW9tOG92bFhHRmFYRjA3ZlJWYVY2Q1I3ZThuR05ObEhEY2JYVlFndkhhR00w?oc=5",
+   "pubDate": "2026-12-09T03:46:39.000Z",
+   "firstSeen": "2026-12-09T20:47:38.189Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SSFhTQVZJdWU1dXVkVGhwMTdtOTl1Qlk2SV8tU1NiLW9tOG92bFhHRmFYRjA3ZlJWYVY2Q1I3ZThuR05ObEhEY2JYVlFndkhhR00w?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -190823,314 +191120,6 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000012.000092647.html"
-    }
-   ]
-  },
-  {
-   "title": "プロeスポーツチーム『Saishunkan Sol 熊本』と格闘ゲーマーのためのアパレルブランド『＋1F』が令和8年熊本地震への被災地支援チャリティを実施",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000009.000160792.html",
-   "pubDate": "2026-11-24T05:42:20.000Z",
-   "firstSeen": "2026-11-24T05:52:06.018Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Saishunkan Sol 熊本",
-    "+1F"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000009.000160792.html"
-    }
-   ]
-  },
-  {
-   "title": "バンダイナムコのキャラクターグッズを気軽に買えるコーナーが福島県の書店内に初登場！！ 「バンダイナムコ Cross Spot」TSUTAYA桑野店 2026年11月27日(金)オープン！",
-   "summary": "株式会社バンダイナムコエクスペリエンスと株式会社バンダイナムコアミューズメントは、バンダイナムコグループのキャラクターグッズを販売する「バンダイナムコ Cross Spot」を、2026年11月27日(金)、「TSUTAYA...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000551.000159118.html",
-   "pubDate": "2026-11-24T05:42:20.000Z",
-   "firstSeen": "2026-11-24T05:52:06.018Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000551.000159118.html"
-    }
-   ]
-  },
-  {
-   "title": "「ディフェンスゲームの暴君になった：LAST STAGE」は，とにかく原作の世界観を大事にする。開発チームにインタビュー［G-STAR 2026］",
-   "summary": "2026年11月19日から22日まで韓国で開催されたG-STAR2026にて，WEBZENは新作タイトル「ディフェンスゲームの暴君になった：LASTSTAGE」を出展した。原作愛が溢れる本作について，開発チームが詳しく語ってくれた。",
-   "link": "https://www.4gamer.net/games/032/G103244/20261122013/",
-   "pubDate": "2026-11-24T05:40:59.000Z",
-   "firstSeen": "2026-11-24T05:52:06.018Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/032/G103244/20261122013/"
-    }
-   ]
-  },
-  {
-   "title": "『サイバーパンク2』開発者が『GTA6』を「史上最も偉大な芸術的達成」と称賛。「『サイバーパンク2』は開発中止だ」と冗談めかして投稿",
-   "summary": "「優れた芸術作品がそうであるように可能性の幅を広げ、魅力的なビジョンを完璧なまでに具現化している」点が印象的と語る",
-   "link": "https://news.denfaminicogamer.jp/news/2611242j",
-   "pubDate": "2026-11-24T05:36:36.000Z",
-   "firstSeen": "2026-11-24T05:52:06.018Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/Jason_and_Lucia_15-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "サイバーパンク2",
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611242j"
-    }
-   ]
-  },
-  {
-   "title": "Here's Another Look At The Zelda: Ocarina Of Time amiibo For Switch 2",
-   "summary": "Releasing in 2027. In September, Nintendo revealed it would be releasing two new amiibo in 2027 based on characters from the Zelda: Ocarina…",
-   "link": "https://www.nintendolife.com/news/2026/11/heres-another-look-at-the-zelda-ocarina-of-time-amiibo-for-switch-2",
-   "pubDate": "2026-11-24T05:35:00.000Z",
-   "firstSeen": "2026-11-24T05:52:06.018Z",
-   "image": "https://images.nintendolife.com/c669eb5359e85/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/heres-another-look-at-the-zelda-ocarina-of-time-amiibo-for-switch-2"
-    }
-   ]
-  },
-  {
-   "title": "「ロマンシング サガ3 デスティニーユナイテッド」発売日変更に伴い一時停止となっていたSwitch 2/Switchダウンロード版の予約受付が再開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ENlpPZ3Z5bE91OWhOLVRtY25KcjV0TUxXM1Z4TEFXLWpLZDM1YUt3alVGT1cxZEljYk5haExXSEE0YTZOam9EOXZxLUttQ1hPT0p6Sw?oc=5",
-   "pubDate": "2026-11-24T05:34:00.000Z",
-   "firstSeen": "2026-11-24T06:47:37.206Z",
-   "image": null,
-   "source": "Gamer",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gamer",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ENlpPZ3Z5bE91OWhOLVRtY25KcjV0TUxXM1Z4TEFXLWpLZDM1YUt3alVGT1cxZEljYk5haExXSEE0YTZOam9EOXZxLUttQ1hPT0p6Sw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "新作ノベルゲーム『ラビットフット学園 ときめきの音』と『ラビットフット学園 やすらぎの声』を同時発表！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHl5ZV9VVkduVkNFcHNQaDF3MU5yVzdtSUs1dWt0ZDlVdjIzRFk5blRSb0xRQW1jcUFLaFZyTGtTSE1McEhfMw?oc=5",
-   "pubDate": "2026-11-24T05:33:23.000Z",
-   "firstSeen": "2026-11-24T08:47:37.177Z",
-   "image": null,
-   "source": "AppMedia",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ラビットフット学園 ときめきの音",
-    "ラビットフット学園 やすらぎの声"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AppMedia",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHl5ZV9VVkduVkNFcHNQaDF3MU5yVzdtSUs1dWt0ZDlVdjIzRFk5blRSb0xRQW1jcUFLaFZyTGtTSE1McEhfMw?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "セカンドスクリーン向けの新作アクションRPG「Blastheim」の制作をアナウンス。「Path of Exile」の著名ストリーマーらが開発に参加",
-   "summary": "ドイツのインディースタジオReijaは，人気ストリーマーZizaran氏らと共同開発する新作アクションRPG「Blastheim」を発表した。別の作業をしながらサブモニターで遊べる作品で，放置系RPGの手軽さと本格的なハック＆スラッシュの奥深さを融合させるという。",
-   "link": "https://www.4gamer.net/games/060/G106072/20261124016/",
-   "pubDate": "2026-11-24T05:22:09.000Z",
-   "firstSeen": "2026-11-24T05:52:06.018Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Blastheim"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/060/G106072/20261124016/"
-    }
-   ]
-  },
-  {
-   "title": "【12月9日更新】PS5ブラックエディションの先着販売ストア・抽選情報まとめ｜新モデルはいくら？",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEpGWnJaS18zZDhHZmQwTkFZa3Y4QlV5c21IQ1FuOHdObFlQay04NkZVcGpHZEpFdU92ZE5MWnZqU0V6Vkd0QzVPSXZNQzFkS2wtQzlUYVBiczVMd1hRN3ltZHQ0UVAxMGJYb3NLcjZfNzRfRmNuM0tial9nZEZlUHhDOUpvU2JIbWFfWERvSkstWVNJX3U2WTVyNmtrTDczNHJUQTh0R3Y2NWw3ZHJ2Tw?oc=5",
-   "pubDate": "2026-11-24T05:20:51.000Z",
-   "firstSeen": "2026-11-24T06:47:37.206Z",
-   "image": null,
-   "source": "Goal.com",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Goal.com",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcEpGWnJaS18zZDhHZmQwTkFZa3Y4QlV5c21IQ1FuOHdObFlQay04NkZVcGpHZEpFdU92ZE5MWnZqU0V6Vkd0QzVPSXZNQzFkS2wtQzlUYVBiczVMd1hRN3ltZHQ0UVAxMGJYb3NLcjZfNzRfRmNuM0tial9nZEZlUHhDOUpvU2JIbWFfWERvSkstWVNJX3U2WTVyNmtrTDczNHJUQTh0R3Y2NWw3ZHJ2Tw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Switch(TM)用、PlayStation(R)5用、Steam(R)用ソフト 『負けるな!魔剣道1&2』 3月18日（木）発売決定！予約受付中！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMTR3THI3WFR4R3VQeXE2ZGdrTEs0bHFSaDFKVzNkN3J5bTBMZnVoQkdrT3JsMkpsWDQwdGNHLXZ3QVNFd1g2VjU0djBFWFJwandlR2dZVjhWMEpCZHhoSUowdE10UWljNFE?oc=5",
-   "pubDate": "2026-11-24T05:16:50.000Z",
-   "firstSeen": "2026-11-24T06:47:37.206Z",
-   "image": null,
-   "source": "アニメ！アニメ！",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 26,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch",
-    "pc"
-   ],
-   "works": [
-    "負けるな!魔剣道1&2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アニメ！アニメ！",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMTR3THI3WFR4R3VQeXE2ZGdrTEs0bHFSaDFKVzNkN3J5bTBMZnVoQkdrT3JsMkpsWDQwdGNHLXZ3QVNFd1g2VjU0djBFWFJwandlR2dZVjhWMEpCZHhoSUowdE10UWljNFE?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   }
