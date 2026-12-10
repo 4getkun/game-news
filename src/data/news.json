@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-10T05:47:57.229Z",
+ "generatedAt": "2026-12-10T06:47:48.912Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1371,
+  "exact": 1374,
   "syndicated": 63,
   "similar": 311,
-  "syndicatedTotal": 465,
+  "syndicatedTotal": 466,
   "syndicatedLeft": 27
  },
  "calendar": [
@@ -4987,24 +4987,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-05",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "Tiny Bookshop",
-   "title": "100万本突破！「圧倒的に好評」多数の実在書籍登場の移動型古書店経営シム『Tiny Bookshop』新エリア・カスタマイズ・クエスト追加のDLC「Arts and Crafts」12月5日発売決定",
-   "link": "http://www.gamespark.jp/article/2026/11/25/175267.html",
-   "source": "Game*Spark",
-   "sources": 1,
-   "categories": [
-    "release",
-    "update",
-    "business"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-06",
    "precision": "day",
    "verb": "event",
@@ -6633,6 +6615,23 @@
   {
    "date": "2026-12-10",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "「進撃の巨人3」本日発売。オリジナルキャラクターを作成し，「進撃の巨人」のストーリーを最初から最後まで追体験できる",
+   "link": "https://www.4gamer.net/games/013/G101375/20261210027/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "レイトン教授と蒸気の新世界",
@@ -7718,6 +7717,22 @@
    "sources": 2,
    "categories": [
     "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-12",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "しまむら・バースデイで「ミッフィー」新作アイテムが12月12日発売！お顔デザインのマナーポーチやキッズアパレルなど盛りだくさん",
+   "link": "https://www.inside-games.jp/article/2026/12/10/192424.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "new"
    ],
    "platforms": [],
    "spoiler": false
@@ -10789,6 +10804,24 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": null,
+   "title": "壊れかけのロボットを充電し，その余生を見届けるSFアドベンチャー「BatteryNote」，Switch版を2027年2月4日に発売。予約受付を開始",
+   "link": "https://www.4gamer.net/games/065/G106585/20261210023/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [
+    "switch"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-04",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "メトロ2039",
    "title": "『メトロ2039』開発完了のゴールドラッシュ、2月4日発売確定",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rVVUwWHlLdDNUc0FfRGllUDhqTWdISzdHLTQ3d0o2NUZxTFR5ejJsMmVfZHhzVXY4dnBuR2FyR3dIMXIwUnptWkFHRHU3NWw5LUdqaGxEZ0VSZGY0?oc=5",
@@ -12386,8 +12419,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1000,
-   "accepted": 972
+   "archived": 1001,
+   "accepted": 973
   },
   {
    "id": "4gamer-sp",
@@ -12397,8 +12430,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 247,
-   "accepted": 229
+   "archived": 246,
+   "accepted": 228
   },
   {
    "id": "automaton",
@@ -12419,8 +12452,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1234,
-   "accepted": 1069
+   "archived": 1233,
+   "accepted": 1068
   },
   {
    "id": "gamewatch",
@@ -12430,8 +12463,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 584,
-   "accepted": 550
+   "archived": 586,
+   "accepted": 552
   },
   {
    "id": "gamespark",
@@ -12441,8 +12474,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1202,
-   "accepted": 1176
+   "archived": 1204,
+   "accepted": 1178
   },
   {
    "id": "inside-games",
@@ -12452,8 +12485,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1758,
-   "accepted": 1348
+   "archived": 1757,
+   "accepted": 1347
   },
   {
    "id": "ps-blog",
@@ -12496,8 +12529,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 636,
-   "accepted": 480
+   "archived": 634,
+   "accepted": 479
   },
   {
    "id": "gnews-dengeki",
@@ -12507,8 +12540,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 567,
-   "accepted": 322
+   "archived": 565,
+   "accepted": 321
   },
   {
    "id": "gnews-newgame",
@@ -12518,8 +12551,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 682,
-   "accepted": 643
+   "archived": 685,
+   "accepted": 646
   },
   {
    "id": "gnews-switch2",
@@ -12529,8 +12562,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1284,
-   "accepted": 1085
+   "archived": 1287,
+   "accepted": 1087
   },
   {
    "id": "gnews-ps5",
@@ -12540,8 +12573,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 766,
-   "accepted": 709
+   "archived": 768,
+   "accepted": 710
   },
   {
    "id": "gnews-update",
@@ -12562,7 +12595,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27188,
+   "archived": 27167,
    "accepted": 405
   },
   {
@@ -12573,8 +12606,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 391,
-   "accepted": 391
+   "archived": 392,
+   "accepted": 392
   },
   {
    "id": "ign",
@@ -12633,6 +12666,515 @@
   }
  ],
  "items": [
+  {
+   "title": "「ウマ娘」サービス再開は12月23日に。新たに「AWS」への移行を決定「グラブル」や「プリコネ」も対象",
+   "summary": "Cygamesは、Android/iOS/PC用育成シミュレーション「ウマ娘 プリティーダービー」について、12月23日にサービス再開予定であることを発表した。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2163664.html",
+   "pubDate": "2026-12-10T06:38:08.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2163664.html"
+    }
+   ]
+  },
+  {
+   "title": "Cygames、『ウマ娘』『グラブル』『デレステ』など5タイトルの運用環境をAWSへ移行。不正アクセスを受けて一部タイトルでゲームの利用に関するデータの漏えいを確認",
+   "summary": "氏名や住所などの個人情報に影響はないと説明。サービスの再開時期などは各タイトルの公式サイトやXで案内",
+   "link": "https://news.denfaminicogamer.jp/news/2612102o",
+   "pubDate": "2026-12-10T06:32:28.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ux57IQx5-1024x538.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘",
+    "グラブル",
+    "デレステ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612102o"
+    }
+   ]
+  },
+  {
+   "title": "デヴィッド・リンチのカルト的人気ドラマ「ツイン・ピークス」がゲームに。クーパー捜査官となって怪事件に挑む「Twin Peaks: The Game」の開発を発表",
+   "summary": "PMStudiosは，テレビドラマ「ツイン・ピークス」を題材にしたホラーアドベンチャー「TwinPeaks:TheGame」の開発をアナウンスした。FBI捜査官のデイル・クーパーとなり，断片的な記憶をたどりながらローラ・パーマー殺害事件を追体験する作品だ。",
+   "link": "https://www.4gamer.net/games/065/G106589/20261210028/",
+   "pubDate": "2026-12-10T06:32:13.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/065/G106589/20261210028/"
+    }
+   ]
+  },
+  {
+   "title": "『ブルアカ』新作一番くじの全ラインナップ公開！アルやサオリ、ヒナたち5人が“ドレス衣装”でフィギュア化",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/10/192425.html",
+   "pubDate": "2026-12-10T06:30:03.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ブルアカ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/10/192425.html"
+    }
+   ]
+  },
+  {
+   "title": "『ウマ娘』緊急メンテ、12月23日の再開へサーバーをAWSに移行―『グラブル』『プリコネR』も同様の対応。サイゲは一部でゲームの利用に関するデータ漏えいを確認",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/10/175903.html",
+   "pubDate": "2026-12-10T06:28:30.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘",
+    "グラブル",
+    "プリコネR"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/10/175903.html"
+    }
+   ]
+  },
+  {
+   "title": "「進撃の巨人3」本日発売。オリジナルキャラクターを作成し，「進撃の巨人」のストーリーを最初から最後まで追体験できる",
+   "summary": "コーエーテクモゲームスは，タクティカルハンティングアクションゲーム「進撃の巨人3」を本日（2026年12月10日）発売した。本作は，アニメ版「進撃の巨人」をベースにしたゲームシリーズの最新作だ。今回は，オリジナルキャラクターを作成し，「進撃の巨人」のストーリーを最初から最後まで追…",
+   "link": "https://www.4gamer.net/games/013/G101375/20261210027/",
+   "pubDate": "2026-12-10T06:24:54.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/013/G101375/20261210027/"
+    }
+   ]
+  },
+  {
+   "title": "『地球防衛軍６ for Nintendo Switch 2』ダウンロード版の予約が開始、予約期間中は10％オフ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RDRIcU1JdHpvdkJFbEVqbFlrcnFITTJoOHNaWURUTlJkZDlETFE0ZjNsaUNWbF8xT1RkRzNuRUhlc3RPWERHSzIxYUVaQQ?oc=5",
+   "pubDate": "2026-12-10T06:19:12.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "LevelUp Logy",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 10,
+    "free": false
+   },
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "地球防衛軍6 for Nintendo Switch 2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "LevelUp Logy",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82RDRIcU1JdHpvdkJFbEVqbFlrcnFITTJoOHNaWURUTlJkZDlETFE0ZjNsaUNWbF8xT1RkRzNuRUhlc3RPWERHSzIxYUVaQQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "傑作ガールズバンドアドベンチャー「UNBEATABLE」の1周年記念アップデートが配信、最新のメッセージ映像も",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vQnhNamNqYmw2OU5taUVmQlBibURBczZ4dy1BTnpYd3pfV0s1d2tuTXlPX0d2OFp0OWFLYi1HVm93RFE4bXUxNHlUSQ?oc=5",
+   "pubDate": "2026-12-10T06:15:45.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "doope!",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "update",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "doope!",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vQnhNamNqYmw2OU5taUVmQlBibURBczZ4dy1BTnpYd3pfV0s1d2tuTXlPX0d2OFp0OWFLYi1HVm93RFE4bXUxNHlUSQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『バイオハザード RE:ベロニカ』登場に、『ウィッチャー』もなにかあるかも！The Game Awards 2026の発表予告をひとまとめ",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/10/175902.html",
+   "pubDate": "2026-12-10T06:15:02.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "バイオハザード RE:ベロニカ",
+    "ウィッチャー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/10/175902.html"
+    }
+   ]
+  },
+  {
+   "title": "Nintendo Switch 2/Switch向けセールに約680本どっさり追加。『アナザーエデン ビギンズ』『東方紅魔郷』リメイクが初セール、『NEEDY GIRL OVERDOSE』、チャリ爆走タヌキなどいろいろお安い",
+   "summary": "ニンテンドーeショップにて12月10日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。",
+   "link": "https://automaton-media.com/articles/newsjp/20261210-483901/",
+   "pubDate": "2026-12-10T06:12:53.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483901-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 24,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [
+    "アナザーエデン ビギンズ",
+    "東方紅魔郷",
+    "NEEDY GIRL OVERDOSE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261210-483901/"
+    }
+   ]
+  },
+  {
+   "title": "2009年発売の名作ADVの続編「Machinarium 2」（マシナリウム2）は2027年に発売予定。言葉を使わずに描かれる物語で，登場人物の意思や感情を読み取りながらパズルに挑む",
+   "summary": "AmanitaDesignは本日，2009年に発売されたADV「Machinarium」の続編「Machinarium2」を2027年に発売する予定であると発表した。本作では，言葉を用いずに物語が描かれる。ジョセフとベルタの2体を切り替えて操作し，それぞれの能力を生かしてパズルに…",
+   "link": "https://www.4gamer.net/games/065/G106586/20261210024/",
+   "pubDate": "2026-12-10T06:12:52.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/065/G106586/20261210024/"
+    }
+   ]
+  },
+  {
+   "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots",
+   "summary": "A Microsoft Store page for the long-dormant Star Wars: Knights of the Old Republic Remake …",
+   "link": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots",
+   "pubDate": "2026-12-10T06:08:16.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/KOTOR-Remake-Leak_12-10-26_002.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots"
+    }
+   ]
+  },
+  {
+   "title": "『東方紅魔郷：New Classic』Steam版がアプデ＆初セール―STG初心者も安心の「遊び方」や詳細なマニュアル追加。スイッチ版も安い",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/10/175901.html",
+   "pubDate": "2026-12-10T06:00:03.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "東方紅魔郷:New Classic"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/10/175901.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむら・バースデイで「ミッフィー」新作アイテムが12月12日発売！お顔デザインのマナーポーチやキッズアパレルなど盛りだくさん",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/10/192424.html",
+   "pubDate": "2026-12-10T06:00:03.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/10/192424.html"
+    }
+   ]
+  },
+  {
+   "title": "壊れかけのロボットを充電し，その余生を見届けるSFアドベンチャー「BatteryNote」，Switch版を2027年2月4日に発売。予約受付を開始",
+   "summary": "room6は本日，SFアドベンチャーゲーム「BatteryNote」のSwitch版を2027年2月4日に発売すると発表し，予約受付を開始した。壊れかけの3体のロボットを充電して対話を重ね，残された時間の過ごし方をプレイヤーが選択する作品だ。",
+   "link": "https://www.4gamer.net/games/065/G106585/20261210023/",
+   "pubDate": "2026-12-10T05:57:05.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 3,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/065/G106585/20261210023/"
+    }
+   ]
+  },
+  {
+   "title": "マクドナルド、「とろ～りオニオングラタン風グラコロ」を一足早く食べてきたグラコロシリーズを食べ比べ。マックリワードで当たる「ぬいグラコロ」もお披露目",
+   "summary": "日本マクドナルドは、グラコロ第2弾として「とろ～りオニオングラタン風グラコロ」を12月16日から全国のマクドナルド店舗にて期間限定で販売する。価格はバリューセットが810円〜、単品が510円～（店舗の地域や条件によって価格が異なる）。",
+   "link": "https://game.watch.impress.co.jp/docs/kikaku/2163618.html",
+   "pubDate": "2026-12-10T05:47:51.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/kikaku/2163618.html"
+    }
+   ]
+  },
+  {
+   "title": "PS5なしで楽しめる携帯機器、韓国内専用「PS ポータル」発売",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90SUlybk9VS2w1RnZwcmI3Tm1rZ3RlRlVQU3VyR2JTdVU1WWxZOF91ZUNLLVk3SW9SZnE5VXNJUFNGUGdYSTVDVFBzWlNzOFAxMVlRQm9lV1lmU2NF?oc=5",
+   "pubDate": "2026-12-10T05:41:53.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "게임메카",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "게임메카",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90SUlybk9VS2w1RnZwcmI3Tm1rZ3RlRlVQU3VyR2JTdVU1WWxZOF91ZUNLLVk3SW9SZnE5VXNJUFNGUGdYSTVDVFBzWlNzOFAxMVlRQm9lV1lmU2NF?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
   {
    "title": "『モンハン』のモンスターをイメージした指輪にシルバーモデルが登場。リオレウスやジンオウガ、アルシュベルドなど、17種類から選べるモンスターをイメージした刻印デザイン",
    "summary": "12月10日、株式会社ユートレジャーは、『ハンターの指輪』の新作「ハンターの指輪 シルバー」の予約販売を開始した。 同商品は、カプコンが展開するハンティングアクションゲーム『モンスターハンター』シリーズとコラボレーションした指輪だ。2027年1月25日23:59まで、ユートレジャ…",
@@ -17518,6 +18060,35 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/newsjp/20261210-483743/"
+    }
+   ]
+  },
+  {
+   "title": "『モンスタートレイル』のゲーム情報",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wRnZuM2diajdFZGxlYW45a1NFZU1FdmZjQ2pGbnVUWlhfMS1JNENfdllaTS1aZm5Ebk8xd3RfNklNc3dDSzA4?oc=5",
+   "pubDate": "2026-12-09T23:32:45.000Z",
+   "firstSeen": "2026-12-10T06:47:32.501Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "モンスタートレイル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wRnZuM2diajdFZGxlYW45a1NFZU1FdmZjQ2pGbnVUWlhfMS1JNENfdllaTS1aZm5Ebk8xd3RfNklNc3dDSzA4?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -22903,7 +23474,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 6,
+   "score": 2,
    "categories": [],
    "deal": null,
    "platforms": [],
@@ -25962,6 +26533,12 @@
      "name": "ZDNET Japan",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0T2pGZ2VBeU1IWGI3QmZUbmoxSTdBSnRoM2FBUDl1SzJDV0ExbkptYUpxM3VwRzdfYXlyUk9UblEyc1dyNWN6UEpLWjlLUmtLbmFF?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "ドリームニュース",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qQWU2bXFvdDF5YU82VEhSdXA4dGhpQ1ViR3hmNjAyRnRYTUJJbk5La1d0SndDbTJ4cEN1Z3JHeVE4Y2J6VjVYUkhEeWhTLXZlX1kw?oc=5",
      "via": "Googleニュース「新作ゲーム」"
     }
    ]
@@ -37377,7 +37954,7 @@
    "title": "新作ゲーム『クイズアクションRPG ウィズジェネレーション』全国のファミリーマート「ファミマTV」にてCM放映開始！",
    "summary": "",
    "link": "https://prtimes.jp/main/html/rd/p/000002108.000004473.html",
-   "pubDate": "2026-12-08T07:00:02.000Z",
+   "pubDate": "2026-12-08T07:00:00.000Z",
    "firstSeen": "2026-12-08T07:47:36.121Z",
    "image": null,
    "source": "PR TIMES",
@@ -37406,6 +37983,13 @@
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wb3lfMGcybzF2RTM5R0RqbHB1SW9vaWJSZkhpT2FWVE5NTHFjSlVfVUllVjdEd0o5S0lDUGd4aG1MY1VMMlkyb1ZGcDgxSGFZeVdwc2ZkMlI3cEZLdEhOUFFQUQ?oc=5",
      "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "ライブドアニュース",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zYjhCdF83QlR6OHpUUnhOQllYVGZIaEFvT1VjLUdoYTE4MnNVeGR5R3NPZjZnSkFRYS0xbE1fR3V3ZjA4dEtKRS0wRVJfcFBnZFFlOFo1T0lIQjRPemV1VFM2RQ?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
     }
    ]
   },
@@ -138761,6 +139345,38 @@
    ]
   },
   {
+   "title": "新たなシンデレラガールは佐久間まゆ。『デレステ』に5曲の楽曲追加や2027年に大阪と東京でのライブも開催決定【『アイマス シンデレラガールズ』15thイベント新情報まとめ】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUU19TM253cUhCVjFmX3V3ODVrWVNVYTN3N0FfVWRYcnRySmpPbi1iSzNlSEYwQWJwQkljazd3amxSY2g0NUg4RWpLeWtXVUcyVmRiTzZncw?oc=5",
+   "pubDate": "2026-11-29T21:30:00.000Z",
+   "firstSeen": "2026-11-30T04:47:32.440Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "デレステ",
+    "アイマス シンデレラガールズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUU19TM253cUhCVjFmX3V3ODVrWVNVYTN3N0FfVWRYcnRySmpPbi1iSzNlSEYwQWJwQkljazd3amxSY2g0NUg4RWpLeWtXVUcyVmRiTzZncw?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
    "title": "The Backbone Pro Mobile Controller Is $50 Off for Cyber Monday",
    "summary": "",
    "link": "https://www.ign.com/articles/backbone-pro-mobile-controller-deal-cyber-monday-2026",
@@ -190616,536 +191232,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/real-life-strip-club-says-its-had-hundreds-of-inquiries-from-gta-6-fans-as-pornhub-traffic-plummets"
-    }
-   ]
-  },
-  {
-   "title": "『天地創造』の再リリースを記念してClear River Gamesが寄付を行うことを発表！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kRW1WSU8yZ2xaT3djdkdqS2dJUDlEYjVvb2I2bVNmajg3dm5UUDYtUFljZmJ1aFozU280dVRnMUhwc09USXU1UTM5NVlqTnpLR2VvbWdLVHBoVXJaYzZCaEFiSEVaOGVSRXNHWWJyMjB1ejA?oc=5",
-   "pubDate": "2026-11-24T17:46:08.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": null,
-   "source": "Nintendo Switch 情報ブログ",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "天地創造"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Switch 情報ブログ",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kRW1WSU8yZ2xaT3djdkdqS2dJUDlEYjVvb2I2bVNmajg3dm5UUDYtUFljZmJ1aFozU280dVRnMUhwc09USXU1UTM5NVlqTnpLR2VvbWdLVHBoVXJaYzZCaEFiSEVaOGVSRXNHWWJyMjB1ejA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 recomp leaders bail out as Take-Two cracks down on illicit efforts to get the game running on PC",
-   "summary": "The leads of Leonida, the biggest and best-known effort to recreate GTA 6 on PC, have quit the project, although others are still trying to…",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/",
-   "pubDate": "2026-11-24T17:42:34.000Z",
-   "firstSeen": "2026-11-24T18:47:34.116Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/QSYeXFDYmqVX3aynee9h2T-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-recomp-leaders-bail-out-as-take-two-cracks-down-on-illicit-efforts-to-get-the-game-running-on-pc/"
-    }
-   ]
-  },
-  {
-   "title": "The HyperX Omen RTX 5080 Gaming PC Drops to $2,700 at Walmart for Black Friday",
-   "summary": "The least expensive RTX 5080 prebuilt desktop computer deal so far for Black Friday.",
-   "link": "https://www.ign.com/articles/hyperx-omen-rtx-5080-gaming-pc-deal-black-friday-2026",
-   "pubDate": "2026-11-24T17:30:00.000Z",
-   "firstSeen": "2026-11-24T18:47:34.116Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/hyperxomen35l-1795539712820.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/hyperx-omen-rtx-5080-gaming-pc-deal-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "PS5が品切れに、GTA 6効果で店頭から姿を消す",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEZ6cHMyaGhzNUZ2cGdPYW5YUDg5M2diZ3VTcjh2UUVHcTh1RUt1cDM0eENRUXZtZURNT3FBQVJBd0EtM1A4SFI2QVU3bHl3c0gxWURaNWlQNnlpd2ZGalBGSDNrVVVNX3I1T1B5R3gyWVJvaFVWazVaM0hNUElrbW9hOERHZ0ZLUWtvRUNCSmVHOUk1Q01OQnBUdERDVzljdmNtc1FoRG1SaEpRWGlSQmdOM0M1NmdDbWgzMDltOVYwUl9idFlkZVBRbUg?oc=5",
-   "pubDate": "2026-11-24T17:25:29.000Z",
-   "firstSeen": "2026-11-24T18:47:34.116Z",
-   "image": null,
-   "source": "Sortir à Paris",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Sortir à Paris",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNEZ6cHMyaGhzNUZ2cGdPYW5YUDg5M2diZ3VTcjh2UUVHcTh1RUt1cDM0eENRUXZtZURNT3FBQVJBd0EtM1A4SFI2QVU3bHl3c0gxWURaNWlQNnlpd2ZGalBGSDNrVVVNX3I1T1B5R3gyWVJvaFVWazVaM0hNUElrbW9hOERHZ0ZLUWtvRUNCSmVHOUk1Q01OQnBUdERDVzljdmNtc1FoRG1SaEpRWGlSQmdOM0M1NmdDbWgzMDltOVYwUl9idFlkZVBRbUg?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Demon Tides coming to PS5, Switch 2, and Switch on January 21, 2027",
-   "summary": "Publisher PM Studios and developer Fabraz will release open-world 3D platformer Demon Tides for PlayStation …",
-   "link": "https://www.gematsu.com/2026/11/demon-tides-coming-to-ps5-switch-2-and-switch-on-january-21-2027",
-   "pubDate": "2026-11-24T17:04:42.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Demon-Tides-Consoles_11-24-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 19,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch",
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/demon-tides-coming-to-ps5-switch-2-and-switch-on-january-21-2027"
-    }
-   ]
-  },
-  {
-   "title": "Witcher 4 Has Fewer People Working On It Than It Did 3 Months Ago, But Just Barely",
-   "summary": "As part of CD Projekt's latest earnings report, the Polish developer revealed new information about its projects and headcount. For the quar…",
-   "link": "https://www.gamespot.com/articles/witcher-4-has-fewer-people-working-on-it-than-it-did-3-months-ago-but-just-barely/",
-   "pubDate": "2026-11-24T17:01:21.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/W4.png?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/witcher-4-has-fewer-people-working-on-it-than-it-did-3-months-ago-but-just-barely/"
-    }
-   ]
-  },
-  {
-   "title": "Hexed Review",
-   "summary": "Review: Disney’s latest original animated feature Hexed is borrowing from a lot of better films.",
-   "link": "https://www.ign.com/articles/hexed-review-disney-movie",
-   "pubDate": "2026-11-24T17:00:00.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/disney-hexed-thumb-1795478812017.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/hexed-review-disney-movie"
-    }
-   ]
-  },
-  {
-   "title": "We're giving away Warhammer 40,000: Dawn of War 4 Commander Edition Steam codes",
-   "summary": "Join the war effort.",
-   "link": "https://www.pcgamer.com/games/rts/were-giving-away-warhammer-40-000-dawn-of-war-4-commander-edition-steam-codes/",
-   "pubDate": "2026-11-24T17:00:00.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/aWdLYJ652C5kKxteCAKd4V-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/rts/were-giving-away-warhammer-40-000-dawn-of-war-4-commander-edition-steam-codes/"
-    }
-   ]
-  },
-  {
-   "title": "Attention strategy RPG sickos: The Fire-Emblem-style game that captured our hearts 4 years ago is back with a sequel",
-   "summary": "Symphonic.",
-   "link": "https://www.pcgamer.com/games/rpg/attention-strategy-rpg-sickos-the-fire-emblem-style-game-that-captured-our-hearts-4-years-ago-is-back-with-a-sequel/",
-   "pubDate": "2026-11-24T16:51:41.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/zoeJmAV4EArouNhHE5DtrD-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/rpg/attention-strategy-rpg-sickos-the-fire-emblem-style-game-that-captured-our-hearts-4-years-ago-is-back-with-a-sequel/"
-    }
-   ]
-  },
-  {
-   "title": "Should You Trust Halifax in GTA 6?",
-   "summary": "Should you trust Halifax in GTA 6's chapter three mission, Dubious Provenance? We have the answer.",
-   "link": "https://www.ign.com/articles/should-you-trust-halifax-in-gta-6",
-   "pubDate": "2026-11-24T16:45:00.000Z",
-   "firstSeen": "2026-11-24T17:47:44.774Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/halifax-1795537599565.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/should-you-trust-halifax-in-gta-6"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 is great because of all its murderous NPCs, not in spite of them",
-   "summary": "Nobody wants to work for their crimes anymore, smh.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-great-because-of-all-its-murderous-npcs-not-in-spite-of-them/",
-   "pubDate": "2026-11-24T16:40:04.000Z",
-   "firstSeen": "2026-11-24T16:47:36.185Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-great-because-of-all-its-murderous-npcs-not-in-spite-of-them/"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 players are discovering, who needs a gun when it's easier to rob a store with a crate of beer?",
-   "summary": "Guns might be the weapon of choice for most Grand Theft Auto 6 players, but it turns out some enterprising digital criminals are taking a mo…",
-   "link": "https://www.eurogamer.net/grand-theft-auto-6-beer-robberies",
-   "pubDate": "2026-11-24T16:33:50.000Z",
-   "firstSeen": "2026-11-24T16:47:36.185Z",
-   "image": "https://assetsio.gnwcdn.com/GTA-6-review-25.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/grand-theft-auto-6-beer-robberies"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Is Giving Pornhub A Hard Time",
-   "summary": "Not even porn is immune to the GTA 6 effect, as it's just one of several forms of entertainment that has seen a decline in viewership since…",
-   "link": "https://www.gamespot.com/articles/gta-6-is-giving-pornhub-a-hard-time/",
-   "pubDate": "2026-11-24T16:31:17.000Z",
-   "firstSeen": "2026-11-24T16:47:36.185Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/11/GTA-6-launch-screens-27.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/gta-6-is-giving-pornhub-a-hard-time/"
-    }
-   ]
-  },
-  {
-   "title": "All GTA 6 Kitty Litter lab locations",
-   "summary": "Take Out Kitty Litter for Tyrone across the Vice City.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/",
-   "pubDate": "2026-11-24T16:29:48.000Z",
-   "firstSeen": "2026-11-24T16:47:36.185Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/hmvKSjMPp6dzdaAJCZePnC-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/"
-    }
-   ]
-  },
-  {
-   "title": "Paper Shredder launches January 12, 2027",
-   "summary": "Incremental game Paper Shredder will launch for Xbox Series and PC via Steam and Microsoft …",
-   "link": "https://www.gematsu.com/2026/11/paper-shredder-launches-january-12-2027",
-   "pubDate": "2026-11-24T16:28:22.000Z",
-   "firstSeen": "2026-11-24T16:29:39.111Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Paper-Shredder-Date_11-24-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox",
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/paper-shredder-launches-january-12-2027"
-    }
-   ]
-  },
-  {
-   "title": "Atomic Heart: The CUBE teaser trailer ‘Archive File #1’",
-   "summary": "Mundfish has released a new teaser trailer for June 2025-announced multiplayer RPG Atomic Heart: The …",
-   "link": "https://www.gematsu.com/2026/11/atomic-heart-the-cube-teaser-trailer-archive-file-1",
-   "pubDate": "2026-11-24T16:19:34.000Z",
-   "firstSeen": "2026-11-24T16:29:39.111Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Atomic-Heart-Teaser_11-24-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/11/atomic-heart-the-cube-teaser-trailer-archive-file-1"
-    }
-   ]
-  },
-  {
-   "title": "The Last of Us Part 2 Leaks Made Backlash Worse, Laura Bailey Says",
-   "summary": "Abby actor Laura Bailey reflects on how pre-release leaks and online misinformation made The Last of Us Part 2's backlash so much worse.",
-   "link": "https://www.ign.com/articles/laura-bailey-the-last-of-us-part-2-leaks-backlash",
-   "pubDate": "2026-11-24T16:02:42.000Z",
-   "firstSeen": "2026-11-24T16:29:39.111Z",
-   "image": "https://assets-prd.ignimgs.com/2026/06/22/the-last-of-us-part-2-multiplayer-1782160463542.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/laura-bailey-the-last-of-us-part-2-leaks-backlash"
-    }
-   ]
-  },
-  {
-   "title": "100万本突破！「圧倒的に好評」多数の実在書籍登場の移動型古書店経営シム『Tiny Bookshop』新エリア・カスタマイズ・クエスト追加のDLC「Arts and Crafts」12月5日発売決定",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/25/175267.html",
-   "pubDate": "2026-11-24T16:00:03.000Z",
-   "firstSeen": "2026-11-24T16:29:39.111Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "release",
-    "update",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Tiny Bookshop"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/25/175267.html"
-    }
-   ]
-  },
-  {
-   "title": "Why Director Robert Eggers Calls His Brutal New Horror Movie Werwulf the Darkest Film He Has Ever Made",
-   "summary": "Werwulf just might be drector Robert Eggers’ darkest film yet. So bleak and dark, in fact, that Eggers recalled “when Jarin Blaschke, my cin…",
-   "link": "https://www.ign.com/articles/werwulf-director-robert-eggers-discusses-making-his-darkest-film-yet",
-   "pubDate": "2026-11-24T16:00:00.000Z",
-   "firstSeen": "2026-11-24T16:29:39.111Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/23/4251-d053-00167-r-1280-1795468960626.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/werwulf-director-robert-eggers-discusses-making-his-darkest-film-yet"
     }
    ]
   }
