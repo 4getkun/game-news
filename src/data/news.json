@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11T21:29:48.052Z",
+ "generatedAt": "2026-12-11T21:48:16.880Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1433,
-  "syndicated": 68,
+  "exact": 1436,
+  "syndicated": 67,
   "similar": 353,
   "syndicatedTotal": 470,
   "syndicatedLeft": 25
@@ -12099,11 +12099,11 @@
    "name": "Game*Spark",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 50,
-   "archived": 1280,
-   "accepted": 1254
+   "ok": false,
+   "error": "Status code 502",
+   "fetched": 0,
+   "archived": 1279,
+   "accepted": 1253
   },
   {
    "id": "inside-games",
@@ -12146,7 +12146,7 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 138,
+   "archived": 137,
    "accepted": 97
   },
   {
@@ -12179,8 +12179,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 732,
-   "accepted": 693
+   "archived": 735,
+   "accepted": 696
   },
   {
    "id": "gnews-switch2",
@@ -12190,7 +12190,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1307,
+   "archived": 1303,
    "accepted": 1100
   },
   {
@@ -12201,8 +12201,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 781,
-   "accepted": 728
+   "archived": 780,
+   "accepted": 727
   },
   {
    "id": "gnews-update",
@@ -12212,8 +12212,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 447,
-   "accepted": 353
+   "archived": 448,
+   "accepted": 354
   },
   {
    "id": "prtimes",
@@ -12223,7 +12223,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27229,
+   "archived": 27230,
    "accepted": 428
   },
   {
@@ -12245,8 +12245,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1250,
-   "accepted": 1250
+   "archived": 1252,
+   "accepted": 1252
   },
   {
    "id": "eurogamer",
@@ -12289,11 +12289,97 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 679,
-   "accepted": 679
+   "archived": 678,
+   "accepted": 678
   }
  ],
  "items": [
+  {
+   "title": "アベイルで「装甲騎兵ボトムズ」グッズが発売！スコープドッグのキャップやトレーナーなど",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/12/192553.html",
+   "pubDate": "2026-12-11T21:30:03.000Z",
+   "firstSeen": "2026-12-11T21:47:54.357Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/12/192553.html"
+    }
+   ]
+  },
+  {
+   "title": "McDonald’s U.S. Is Getting the Uno x Anime Happy Meal — But Some Fans Aren’t Pleased With the Featured Characters",
+   "summary": "McDonald’s has revealed its next Happy Meal promotion coming to U.S. restaurants. Starting December 15, every McDonald’s Happy Meal will com…",
+   "link": "https://www.ign.com/articles/mcdonalds-us-is-getting-the-uno-x-anime-happy-meal-but-some-fans-arent-pleased-with-the-featured-characters",
+   "pubDate": "2026-12-11T21:29:49.000Z",
+   "firstSeen": "2026-12-11T21:47:54.357Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/mcdonaldsanime-1797021989469.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/mcdonalds-us-is-getting-the-uno-x-anime-happy-meal-but-some-fans-arent-pleased-with-the-featured-characters"
+    }
+   ]
+  },
+  {
+   "title": "James Cameron Offers Update on Avatar 4 After Signing Movie and TV Deal With Skydance",
+   "summary": "James Cameron has offered an update on Avatar 4 after he signed a movie and TV deal with Skydance earlier this week.",
+   "link": "https://www.ign.com/articles/james-cameron-offers-update-on-avatar-4-after-signing-movie-and-tv-deal-with-skydance",
+   "pubDate": "2026-12-11T21:27:28.000Z",
+   "firstSeen": "2026-12-11T21:47:54.357Z",
+   "image": "https://assets-prd.ignimgs.com/2022/09/26/avatar-1661329947223-1664161740043.jpeg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "update",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/james-cameron-offers-update-on-avatar-4-after-signing-movie-and-tv-deal-with-skydance"
+    }
+   ]
+  },
   {
    "title": "ドンキで「進撃の巨人」「ブルーロック」バースデー記念グッズが発売！リヴァイとミヒャエル・カイザーの誕生日をお祝い",
    "summary": "",
@@ -12377,6 +12463,34 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/12/192550.html"
+    }
+   ]
+  },
+  {
+   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
+   "summary": "",
+   "link": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+   "pubDate": "2026-12-11T20:57:41.000Z",
+   "firstSeen": "2026-12-11T21:47:54.357Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder"
     }
    ]
   },
@@ -17077,7 +17191,7 @@
    "firstSeen": "2026-12-11T11:47:39.237Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -17100,9 +17214,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRc0pRZllHQ1JjNkwyZ2pTdkdIRVNtWF9udlZvTGtfV2JaTnVmSGthUnV0YUpGWi1BaXAySC1nOEZ5cVJRZi0xckF2d2dSaFZkTFFLakNZMA?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -18183,6 +18297,35 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/11/192529.html"
+    }
+   ]
+  },
+  {
+   "title": "『麻雀ファイトガール』新キャラのカネマル・ゲートブリッジ・トラコ発表。ボイスは大谷育江",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwcEg3SzBfUUhPQ1lxNDdNekp3d3FhZlg2RHpnTUZBdG5kVzFteVRtaDk2cG04VUtjQ1lhV1pjUXpyZmVHQnZWZG0xV0N5QlhxTUdhaGxBOA?oc=5",
+   "pubDate": "2026-12-11T09:09:00.000Z",
+   "firstSeen": "2026-12-11T21:47:54.357Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "麻雀ファイトガール"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwcEg3SzBfUUhPQ1lxNDdNekp3d3FhZlg2RHpnTUZBdG5kVzFteVRtaDk2cG04VUtjQ1lhV1pjUXpyZmVHQnZWZG0xV0N5QlhxTUdhaGxBOA?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -40140,6 +40283,12 @@
      "name": "ビジネスジャーナル",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nLVdIU1hOb293amo1TlFubnlvdmhmSVh2aUVjWDlKRnExLVVkSnI4WUo2OFhMVVNDZVRGR2ZFRHpOSnFudEdJd0pRdmhLRkpSUklubGg2RDZJLWs?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "千葉テレビ放送株式会社",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJME1SalRacDZFcEJDRVZDRklzd2dHT1oyb1lZcjNRaUpqRWpYYVdwOHRDUzdpaGhLNUhZUENiWlJ2QWI0ZHNaSElIX1VKdHhkTmx3Mm90azQwejRfa2lN?oc=5",
      "via": "Googleニュース「新作ゲーム」"
     }
    ]
@@ -191243,151 +191392,6 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/476/G047609/20261127035/"
-    }
-   ]
-  },
-  {
-   "title": "15周年の「なめこ」グッズが当たるオンラインくじが11月30日より販売。パステルカラーのなめこをモチーフにしたクッションや刺繍キーホルダーなど全7賞がハズレなしであたる",
-   "summary": "パステルカラーのなめこをモチーフにしたクッションや刺繍キーホルダーなど全7賞が当たる。コンプリートBOXも販売",
-   "link": "https://news.denfaminicogamer.jp/news/2611272p",
-   "pubDate": "2026-11-27T08:50:39.000Z",
-   "firstSeen": "2026-11-27T09:47:45.883Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/sub2-40-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2611272p"
-    }
-   ]
-  },
-  {
-   "title": "百鬼あやめが瞬獄殺に挑戦、一条莉々華は「社長特製 限界ちゃんこ」を披露！『スト6』×「ホロライブ」の修行風景を観虐先生が描く",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/27/191674.html",
-   "pubDate": "2026-11-27T08:50:02.000Z",
-   "firstSeen": "2026-11-27T09:47:45.883Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スト6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/27/191674.html"
-    }
-   ]
-  },
-  {
-   "title": "HAILESI、Switch 2に直結できる2.5K・90Hzモバイルモニター発売 特価1万4999円",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RU3Bhc1FNNmJLQmVkVGpjQXp6SWZndnN0OFY1WFJTZUxaemtGMVpHYWdPQk03Y19neXlMUmhuMjBMOTYwYlhqa0E5TEw0Zw?oc=5",
-   "pubDate": "2026-11-27T08:49:00.000Z",
-   "firstSeen": "2026-11-27T10:47:37.052Z",
-   "image": null,
-   "source": "アットプレス",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "アットプレス",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RU3Bhc1FNNmJLQmVkVGpjQXp6SWZndnN0OFY1WFJTZUxaemtGMVpHYWdPQk03Y19neXlMUmhuMjBMOTYwYlhqa0E5TEw0Zw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "anemo（アネモ）",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEdjdNZHlkR0QtRFVZVVhfcmdQcmhVY3N1NGN4bVFEYU5NdHkwdXFTR2JETTF3a0p5SndrVWFRZXVla1FDTnJLOTBYM2Y0LWlJRE5vQ1dCLVp1UWQ3bzZiUEs3RDFVNlhmblRtMHFxRVFvNzA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "ほぼ日MOTHERプロジェクトよりムーンサイドのセーターとサターンバレーのカーディガンが登場！SUPER BEAVER 渋谷龍太さんのフォトセッションが特設サイトで公開",
-   "summary": "ほぼ日は、糸井重里氏が手がけたRPG「MOTHER」シリーズの魅力を届ける「ほぼ日MOTHERプロジェクト」から、この冬の新作アイテムを本日11月27日より順次公開する。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2160037.html",
-   "pubDate": "2026-11-27T08:47:06.000Z",
-   "firstSeen": "2026-11-27T09:47:45.883Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2160037.html"
-    }
-   ]
-  },
-  {
-   "title": "「できなかったこと」は創作の武器になる。「わからない」は、実は一番自由な状態かもしれない。何もないところから始める自由【僕内・第1回】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/27/175372.html",
-   "pubDate": "2026-11-27T08:45:02.000Z",
-   "firstSeen": "2026-11-27T08:47:33.435Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/27/175372.html"
     }
    ]
   }
