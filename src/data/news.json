@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-11T12:48:29.687Z",
+ "generatedAt": "2026-12-11T13:47:59.324Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1423,
-  "syndicated": 67,
-  "similar": 350,
-  "syndicatedTotal": 467,
+  "exact": 1422,
+  "syndicated": 68,
+  "similar": 352,
+  "syndicatedTotal": 465,
   "syndicatedLeft": 25
  },
  "calendar": [
@@ -3771,20 +3771,6 @@
   {
    "date": "2026-12-08",
    "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "MOTHER2",
-   "title": "『MOTHER2』の“クラーケンのスープ”が商品化決定。どんな味かわからないものが、現実に缶詰商品として爆誕。「どんな味なのかしら？」と試作を重ね、クラムチャウダー風のスープとして12月8日に発売",
-   "link": "https://news.denfaminicogamer.jp/news/2612042w",
-   "source": "電ファミニコゲーマー",
-   "sources": 2,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-08",
-   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": "鬼滅の刃",
@@ -4177,6 +4163,20 @@
     "new",
     "release"
    ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-08",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "MOTHER2",
+   "title": "『MOTHER2』の“クラーケンのスープ”が商品化決定。どんな味かわからないものが、現実に缶詰商品として爆誕。「どんな味なのかしら？」と試作を重ね、クラムチャウダー風のスープとして12月8日に発売",
+   "link": "https://news.denfaminicogamer.jp/news/2612042w",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -8154,6 +8154,22 @@
    "platforms": [
     "pc"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
+   "link": "https://www.4gamer.net/games/599/G059954/20261211104/",
+   "source": "4Gamer.net（スマホ）",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -12263,8 +12279,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 259,
-   "accepted": 240
+   "archived": 261,
+   "accepted": 242
   },
   {
    "id": "automaton",
@@ -12296,8 +12312,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 623,
-   "accepted": 586
+   "archived": 624,
+   "accepted": 587
   },
   {
    "id": "gamespark",
@@ -12318,8 +12334,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1759,
-   "accepted": 1342
+   "archived": 1760,
+   "accepted": 1343
   },
   {
    "id": "ps-blog",
@@ -12362,8 +12378,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 635,
-   "accepted": 484
+   "archived": 634,
+   "accepted": 483
   },
   {
    "id": "gnews-dengeki",
@@ -12373,7 +12389,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 564,
+   "archived": 565,
    "accepted": 328
   },
   {
@@ -12384,8 +12400,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 726,
-   "accepted": 686
+   "archived": 727,
+   "accepted": 687
   },
   {
    "id": "gnews-switch2",
@@ -12394,9 +12410,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 99,
-   "archived": 1312,
-   "accepted": 1106
+   "fetched": 100,
+   "archived": 1311,
+   "accepted": 1105
   },
   {
    "id": "gnews-ps5",
@@ -12406,8 +12422,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 770,
-   "accepted": 717
+   "archived": 772,
+   "accepted": 719
   },
   {
    "id": "gnews-update",
@@ -12417,7 +12433,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 445,
+   "archived": 444,
    "accepted": 351
   },
   {
@@ -12428,7 +12444,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27225,
+   "archived": 27239,
    "accepted": 429
   },
   {
@@ -12461,8 +12477,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 332,
-   "accepted": 332
+   "archived": 331,
+   "accepted": 331
   },
   {
    "id": "gamespot",
@@ -12483,8 +12499,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 378,
-   "accepted": 378
+   "archived": 381,
+   "accepted": 381
   },
   {
    "id": "pcgamer",
@@ -12499,6 +12515,410 @@
   }
  ],
  "items": [
+  {
+   "title": "むっちむちの着こなし！『アズレン』年末年始で「バニーガール衣装」ラッシュ―人気キャラ「セントルイス」の改造実装や新規UR艦船も【生放送まとめ】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/11/192541.html",
+   "pubDate": "2026-12-11T13:40:03.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "アズレン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/11/192541.html"
+    }
+   ]
+  },
+  {
+   "title": "「アズールレーン」に新規UR「ル・ファンタスク」「ノルマンディー」が参戦。10周年プロジェクトの始動も発表",
+   "summary": "Yostarは本日（2026年12月11日），スマホアプリ「アズールレーン」の公式生放送を実施し，新イベント「私の主人公」を2026年12月16日から2027年1月7日まで開催すると発表した。今回は，新規UR「ル・ファンタスク」「ノルマンディー」が参戦する。また，本作の10周年プ…",
+   "link": "https://www.4gamer.net/games/390/G039084/20261211081/",
+   "pubDate": "2026-12-11T13:37:34.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 9,
+   "categories": [
+    "new",
+    "event",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/390/G039084/20261211081/"
+    }
+   ]
+  },
+  {
+   "title": "Where Is The Witcher 4 Set? Everything We Know About the Map and World",
+   "summary": "Everything you need to know about Cintra and Kovir, the two hub worlds we'll be exploring in The Witcher 4.",
+   "link": "https://www.ign.com/articles/where-is-the-witcher-4-set-everything-we-know-about-the-map-and-world",
+   "pubDate": "2026-12-11T13:30:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/where-is-the-witcher-4-set-everything-we-know-about-the-map-and-world"
+    }
+   ]
+  },
+  {
+   "title": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
+   "summary": "A Lara new content. We were already suitably excited to hear that Tomb Raider: Legacy of Atlantis would also be coming to Switch 2 on 12th F…",
+   "link": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
+   "pubDate": "2026-12-11T13:30:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://images.nintendolife.com/852ef68ca6eb2/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake"
+    }
+   ]
+  },
+  {
+   "title": "Fans React to Persona 6 Character Tease and Debate Whether We Saw the Velvet Room",
+   "summary": "Persona 6 got a character tease at The Game Awards. It wasn’t much, but we got a PNG tease of the protagonist, who fans lovingly call “John…",
+   "link": "https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room",
+   "pubDate": "2026-12-11T13:24:36.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/persona-6-character-tease-2-1796995369738.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 6,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room"
+    }
+   ]
+  },
+  {
+   "title": "「崩壊：スターレイル」，Ver.4.8を12月23日配信。「ゼンレスゾーンゼロ」とのコラボで，エレンとアストラ・ヤオが参戦",
+   "summary": "HoYoverseは本日（2026年12月11日），「崩壊：スターレイル」のVer.4.8「フィルムから来た旅人」を12月23日に配信すると発表した。「ゼンレスゾーンゼロ」とのコラボではエレンとアストラ・ヤオが参戦する。アストラ・ヤオとその育成素材はログインするだけで受け取れる。",
+   "link": "https://www.4gamer.net/games/599/G059954/20261211104/",
+   "pubDate": "2026-12-11T13:18:27.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/599/G059954/20261211104/"
+    }
+   ]
+  },
+  {
+   "title": "アベイルにて「ディズニー」作品のアパレルが発売！「ナイトメアー・ビフォア・クリスマス」「チップとデール」など",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/11/192540.html",
+   "pubDate": "2026-12-11T13:15:03.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/11/192540.html"
+    }
+   ]
+  },
+  {
+   "title": "Poll: So, How Would You Rate The Game Awards 2026?",
+   "summary": "Game The Awards. This year's TGAs have come and gone and, as expected, Rockstar cleaned up at GeoffFest 2026. In a bumper year for game rele…",
+   "link": "https://www.nintendolife.com/features/poll-so-how-would-you-rate-the-game-awards-2026",
+   "pubDate": "2026-12-11T13:15:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://images.nintendolife.com/852c6aa9b9bb6/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 12,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/features/poll-so-how-would-you-rate-the-game-awards-2026"
+    }
+   ]
+  },
+  {
+   "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+   "summary": "All in on the experimental AI.",
+   "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+   "pubDate": "2026-12-11T13:12:52.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/"
+    }
+   ]
+  },
+  {
+   "title": "スマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」プレイ映像が公開【#アルカナディア】",
+   "summary": "コトブキヤは、配信番組「アルカナディア5周年記念トークライブ」にてスマートフォン向けゲーム「アルカナディア - Gleam Gatherers -」のプレイ映像を公開した。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2164256.html",
+   "pubDate": "2026-12-11T13:01:21.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 11,
+   "categories": [
+    "trailer",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "アルカナディア - Gleam Gatherers -"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2164256.html"
+    }
+   ]
+  },
+  {
+   "title": "持ち込まれる原石を宝石に加工するラブクラフト系工房シムが配信。“普通じゃない石”を加工し隠された秘密を解き明かせ―採れたて！本日のSteam注目ゲーム12選【2026年12月11日】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/11/176042.html",
+   "pubDate": "2026-12-11T13:00:03.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/11/176042.html"
+    }
+   ]
+  },
+  {
+   "title": "CD Projekt Red on Making The Witcher 4’s Ciri Distinct From Geralt: ‘She Has the Capacity to Sometimes Be a Little Bit Cruel’",
+   "summary": "We've learned a lot about how The Witcher 4 is handling choice and consequence, building Ciri as a true lead, and why Lady Gaga's role is so…",
+   "link": "https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
+   "pubDate": "2026-12-11T13:00:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga"
+    }
+   ]
+  },
+  {
+   "title": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist",
+   "summary": "\"We got Leon at home\". Though we were all expecting to see Resident Evil Veronica at The Game Awards, Capcom surprised us with a trailer and…",
+   "link": "https://www.nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist",
+   "pubDate": "2026-12-11T13:00:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": "https://images.nintendolife.com/af944ccf1d87a/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 7,
+   "categories": [
+    "trailer",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist"
+    }
+   ]
+  },
+  {
+   "title": "『テイルズ オブ ジ アビス リプライズ』が2027年発売決定！ Switch 2・PS5・Xbox・Steamで展開",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aeWdfMF9pUXVXaTc5OVYxaGFOV3NtT0VmdU53VEVPdmloMXktX0lPUjhzMG5VU2VVWUl6T1I1NHNLM2UxMEp1WHFMVXIxRWNxaHo1THo4OEprN0NpY1Q5cg?oc=5",
+   "pubDate": "2026-12-11T12:52:52.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "AppBank",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 36,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5",
+    "xbox",
+    "pc"
+   ],
+   "works": [
+    "テイルズ オブ ジ アビス リプライズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AppBank",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aeWdfMF9pUXVXaTc5OVYxaGFOV3NtT0VmdU53VEVPdmloMXktX0lPUjhzMG5VU2VVWUl6T1I1NHNLM2UxMEp1WHFMVXIxRWNxaHo1THo4OEprN0NpY1Q5cg?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
   {
    "title": "『ワイルドアームズ』の精神的続編『アームドファンタジア』パブリッシャーの撤退を報告。開発元は「決して諦めません」と表明",
    "summary": "新たなパブリッシャーや開発パートナーとの提携を模索中。今後の道筋が見え次第、あらためて報告するという",
@@ -13026,6 +13446,13 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CclJOSlcxTkN6a0RsUkFlTWRjSFp5WEpHM0lRb2ZCYVpqeXZEeXFyMUI4R0xqdk9OR25vMFhOVUZub3pvbXVUNHItRkJ3ZkRVdktZTg?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13MUZsRzRBcVNtbFgwaExyX3Z2X05haDRWYlJ3NzE2Ykh4ZEhfajE0NG50RnJoZ1dkSWtTY1ZlM0NfbEpjNVBIUGp3SzFuZExLUnlOd2UzaVRlcWpXb2xPUk5R?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -13084,12 +13511,12 @@
    ]
   },
   {
-   "title": "『崩壊：スターレイル』×『ゼンゼロ』コラボキャラ「エレン（CV：若山詩音）」「アストラ・ヤオ（CV：遠藤綾）」のプレイ映像が公開！",
+   "title": "『崩壊：スターレイル』×『ゼンゼロ』コラボキャラ「エレン（CV：若山詩音）」「アストラ・ヤオ（CV：遠藤綾）」のプレイ映像が公開！「ナクシビト」「ベルタ3世」ら今後登場の新キャラも多数お披露目",
    "summary": "『崩壊：スターレイル』×『ゼンゼロ』コラボキャラ「エレン（CV：若山詩音）」「アストラ・ヤオ（CV：遠藤綾）」のプレイ映像が公開！",
    "link": "https://news.denfaminicogamer.jp/news/2612115o",
    "pubDate": "2026-12-11T11:48:25.000Z",
    "firstSeen": "2026-12-11T12:48:07.690Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000339.jpg",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-42-1024x576.jpg",
    "source": "電ファミニコゲーマー",
    "sourceId": "denfaminico",
    "syndicated": false,
@@ -13409,6 +13836,37 @@
      "name": "Nintendo Life",
      "sourceId": "nintendolife",
      "link": "https://www.nintendolife.com/news/2026/12/sea-of-stars-devs-next-game-is-a-nostalgic-throwback-to-n64-3d-adventures"
+    }
+   ]
+  },
+  {
+   "title": "ワイルドアームズ精神的続編『アームドファンタジア』新体制で開発継続を模索",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCTFNSNUhrQmtVT2l2ZkotY0RxMHU0YUsyQWNwS2RTd3hITzh4SG41Y19EUWgwaHpQNmtaWmlWSUhqZnlLOHNrdzZSOElXX2Q3VjFJXzdReElGZw?oc=5",
+   "pubDate": "2026-12-11T11:30:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "アームドファンタジア"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCTFNSNUhrQmtVT2l2ZkotY0RxMHU0YUsyQWNwS2RTd3hITzh4SG41Y19EUWgwaHpQNmtaWmlWSUhqZnlLOHNrdzZSOElXX2Q3VjFJXzdReElGZw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -19596,38 +20054,6 @@
    ]
   },
   {
-   "title": "『バイオハザード レクイエム』ストーリーDLC“エコーズ・オブ・スペンサー”発表【The Game Awards 2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lLUozZnV4UzJDN05sZldyejc5dl9ISXNnYmYtclRYNGttaFZILXdyMXJPRUhhd0F3OFpqTThZblhfaXBEaXY3RVAtU0dtbUZIeVVIYVhmTTJhUQ?oc=5",
-   "pubDate": "2026-12-11T04:13:27.000Z",
-   "firstSeen": "2026-12-11T05:47:34.020Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 26,
-   "categories": [
-    "update",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バイオハザード レクイエム"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lLUozZnV4UzJDN05sZldyejc5dl9ISXNnYmYtclRYNGttaFZILXdyMXJPRUhhd0F3OFpqTThZblhfaXBEaXY3RVAtU0dtbUZIeVVIYVhmTTJhUQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
    "title": "「Forza Horizon 6」第1弾拡張パック「Racers PARADISE」は沖縄が舞台！ 最新映像が公開【TGA2026】",
    "summary": "12月11日に開催された「The Game Awards 2026」にて、「Forza Horizon 6」第1弾拡張パック「Racers PARADISE」の最新映像が公開された。",
    "link": "https://game.watch.impress.co.jp/docs/news/2164027.html",
@@ -20190,7 +20616,7 @@
    "firstSeen": "2026-12-11T04:47:36.741Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -20214,9 +20640,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lcnVIN0VsektJSGNNaExqWnlEVkhLQ2Fkd0ZQdGM3NDBrMWU2elh6RWcteElmMnhBcDlWTDFxaWNYYjdoTEhjR1J3N1hNV3hsVUxqZXB6MA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -25002,7 +25428,7 @@
    "deal": null,
    "platforms": [],
    "works": [
-    "バイオショック:メメントモリ"
+    "バイオショック メメント・モリ"
    ],
    "spoiler": false,
    "sources": [
@@ -27323,6 +27749,46 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/god-of-war-laufey-trailer-features-more-kratos-new-characters-and-colorful-combat"
+    }
+   ]
+  },
+  {
+   "title": "『バイオハザード レクイエム』ストーリーDLC“エコーズ・オブ・スペンサー”発表【The Game Awards 2026】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lLUozZnV4UzJDN05sZldyejc5dl9ISXNnYmYtclRYNGttaFZILXdyMXJPRUhhd0F3OFpqTThZblhfaXBEaXY3RVAtU0dtbUZIeVVIYVhmTTJhUQ?oc=5",
+   "pubDate": "2026-12-11T02:31:00.000Z",
+   "firstSeen": "2026-12-11T05:47:34.020Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 26,
+   "categories": [
+    "update",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "バイオハザード レクイエム",
+    "エコーズ・オブ・スペンサー",
+    "アニバーサリーエディション"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lLUozZnV4UzJDN05sZldyejc5dl9ISXNnYmYtclRYNGttaFZILXdyMXJPRUhhd0F3OFpqTThZblhfaXBEaXY3RVAtU0dtbUZIeVVIYVhmTTJhUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    },
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WbkttUVFRMU9aYWFaYkxSU1RVa0NjU2plRDZVTy05UW54XzE2bnF6UFhGRXczaEYwSnZOQXR6TlNlRURvUk9qUmZheVBqTTY2cnNRSk9MNA?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -31976,7 +32442,7 @@
    "deal": null,
    "platforms": [],
    "works": [
-    "バイオショック:メメントモリ"
+    "バイオショック メメント・モリ"
    ],
    "spoiler": false,
    "sources": [
@@ -32577,6 +33043,40 @@
      "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PaFhjQUNPakRKcUdoQmk4QzB3ZUhNdVRTVzFxYzF5NFptaVdHTGQ1Y2pGYWU1UGRYT1dISnJwdkNBM1Z6UEVmM0xpZU9MVUdjNWF4LUZHdw?oc=5",
      "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "『バイオショック』最新作『バイオショック メメント・モリ』が発表。『バイオショック インフィニット』以来、13年ぶりの完全新作【The Game Awards 2026】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DU1JwZG1USHNzMEplTi1LSlA3dklSWFVjbGRianV4NEFIbnFHWDlhQUIxOWxqZ2w4cnV5LUwzQ2tkWk5Xem5KWXhMajFOc25MUmdOME1BYw?oc=5",
+   "pubDate": "2026-12-11T01:22:00.000Z",
+   "firstSeen": "2026-12-11T13:47:37.419Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "new",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "バイオショック",
+    "バイオショック メメント・モリ",
+    "バイオショック インフィニット"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DU1JwZG1USHNzMEplTi1LSlA3dklSWFVjbGRianV4NEFIbnFHWDlhQUIxOWxqZ2w4cnV5LUwzQ2tkWk5Xem5KWXhMajFOc25MUmdOME1BYw?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -33508,7 +34008,7 @@
    "firstSeen": "2026-12-11T01:47:33.844Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-ps5",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -33526,9 +34026,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03YWFlbFlHbXgxQkhVRkk5ek43cmxhWld3cTBWZl9RSGZ0ZHRxZU93S0FJLW15T0ZzOF9NSHNrajZCS0o1c2tCdng0dWFsM2Z1MVhOeHJTNA?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -191170,497 +191670,6 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2159904.html"
-    }
-   ]
-  },
-  {
-   "title": "『Reshine』2026年11月26日（木）発売！自分の手で古い品々を蘇らせる修復シミュレーションゲーム",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZ0p5VU8tbU1hWlhTTUU1X3ZGNHdGWUsyNm1IUElQWGp0cUVnLThHUXZ2NTI4Qk9IMTRfOVAzMFNvOXRvZnNzYUxyMzE2bkFKX3poN2R6aFJLakU?oc=5",
-   "pubDate": "2026-11-27T03:46:10.000Z",
-   "firstSeen": "2026-11-27T04:35:16.872Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Reshine"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MZ0p5VU8tbU1hWlhTTUU1X3ZGNHdGWUsyNm1IUElQWGp0cUVnLThHUXZ2NTI4Qk9IMTRfOVAzMFNvOXRvZnNzYUxyMzE2bkFKX3poN2R6aFJLakU?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『遊戯王』ミレニアム・アイが1/1スケールで立体化デース！「トムの勝ちデース」などのボイスや、光って鳴る「マインド・スキャンモード」を搭載",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/27/191645.html",
-   "pubDate": "2026-11-27T03:45:02.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "遊戯王"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/27/191645.html"
-    }
-   ]
-  },
-  {
-   "title": "ロープでつながれた2羽のペンギンとなり，協力しながら雪山の頂上を目指す高難度プラットフォーマー「Bread & Fred」，Epic Games Storeで無料配布中",
-   "summary": "EpicGamesは，PCゲーム配信プラットフォームEpicGamesStoreにて，「Bread&Fred」の無料配布を実施している。期間は2026年12月4日1：00まで。加えて，「ファイアストン-放置クリッカーオンラインRPG」では，100ドル相当のアイテムを収録したバンド…",
-   "link": "https://www.4gamer.net/games/062/G106206/20261127010/",
-   "pubDate": "2026-11-27T03:44:54.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "epic"
-    ],
-    "off": null,
-    "free": true
-   },
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/062/G106206/20261127010/"
-    }
-   ]
-  },
-  {
-   "title": "沖縄みらいAI＆IT専門学校、生徒会専門連携部の2年生5人が「IT未来フェスタ」でゲーム2作品を11月19日に展示～複数教科の学習アプリと火星探査シミュレーションを紹介～",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000170.000032495.html",
-   "pubDate": "2026-11-27T03:40:35.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000170.000032495.html"
-    }
-   ]
-  },
-  {
-   "title": "Insta360、映画『ハリー・ポッター』25周年を記念した「X6 ハリー・ポッター限定版」を発表",
-   "summary": "2026年12月3日 - Insta360は本日、映画『ハリー・ポッター』第1作の公開25周年を記念した特別仕様のカメラとギフトセット「X6 ハリー・ポッター限定版」を発表しました。ホグワーツ入学許可証や杖型自撮り棒、呪...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000194.000052813.html",
-   "pubDate": "2026-11-27T03:40:35.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ハリー・ポッター"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000194.000052813.html"
-    }
-   ]
-  },
-  {
-   "title": "「サンリオキャラクターズ ドリームトラベル ～ゆめたび～」リリース後初の大型アップデートを配信",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000007.000188319.html",
-   "pubDate": "2026-11-27T03:40:35.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000007.000188319.html"
-    }
-   ]
-  },
-  {
-   "title": "ゲーム実況者『ウォーターチャレンジ』の限定プライズ！ 描き起こしイラストを使用した「マルチポーチ」や「ぬいぐるみ」など６アイテムを12月４日（金）よりモーリーファンタジー・PALOにて展開開始",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000001407.000060567.html",
-   "pubDate": "2026-11-27T03:40:35.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ウォーターチャレンジ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000001407.000060567.html"
-    }
-   ]
-  },
-  {
-   "title": "「HITMAN World of Assassination」と「007 ファースト・ライト」がコラボ。レニー・クラヴィッツさん演じる海賊王が登場。新シーズン開幕",
-   "summary": "IOInteractiveは，「HITMANWorldofAssassination」の新シーズンを開始した。「007ファースト・ライト」の海賊王バウマが登場する暗殺ミッションを期間限定で無料配信。北海道の雪祭りのほか，ミラ・ジョヴォヴィッチさん，ブルース・リーさんとのコラボミッ…",
-   "link": "https://www.4gamer.net/games/917/G091780/20261127011/",
-   "pubDate": "2026-11-27T03:36:33.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "update",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/917/G091780/20261127011/"
-    }
-   ]
-  },
-  {
-   "title": "『キングダム ハーツ』キーブレードが手持ちサイズのライトに！「約束のお守り」「過ぎ去りし思い出」の全2種、ボタンを押すと本体が光る",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/27/191644.html",
-   "pubDate": "2026-11-27T03:35:02.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "キングダム ハーツ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/27/191644.html"
-    }
-   ]
-  },
-  {
-   "title": "『遊戯王』“ミレニアム・アイ”を約1/1スケールで再現したグッズが登場。ペガサスのセリフに合わせて光って鳴るマインド・スキャンモードを搭載",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsSllBNFlDYUVCUlFodzU3RHA3YVlMQkFCNDZTWmdjd2o3TVVMTm8yc05OQjVzaTZKT21pVjB2UkE4U0lqS3RZVDhqTGJtS05OdDJxUlo5RQ?oc=5",
-   "pubDate": "2026-11-27T03:32:00.000Z",
-   "firstSeen": "2026-11-27T04:35:16.872Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "遊戯王"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsSllBNFlDYUVCUlFodzU3RHA3YVlMQkFCNDZTWmdjd2o3TVVMTm8yc05OQjVzaTZKT21pVjB2UkE4U0lqS3RZVDhqTGJtS05OdDJxUlo5RQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "「ｽﾋﾟｷ」のデカすぎるアクリルスタンドやTシャツが予約スタート！Tシャツは従来のサイズに加えて「XXL/XXXL」を新たに追加、“そんなにガビガビしてない画質”で教主様に届ける",
-   "summary": "Tシャツは従来のサイズに加えて「XXL/XXXL」を新たに追加。XXXLは『トリッカル』ハン代表も着用しているサイズとのこと。ｽﾋﾟｷが回転するアクスタも再販。「オーロラｽﾋﾟｷ」はゲーミングな輝きを放つ平日農場のｽﾋﾟｷを再現。2種類の表情が楽しめる「表情チェンジｽﾋﾟｷ」と併…",
-   "link": "https://news.denfaminicogamer.jp/news/261127u",
-   "pubDate": "2026-11-27T03:30:44.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/main-75-1024x582.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261127u"
-    }
-   ]
-  },
-  {
-   "title": "「エルデンリング ナイトレイン」のキャラクターがデフォルメフィギュアシリーズ「Figuarts mini」で立体化!? 予告ポストが投稿",
-   "summary": "魂ネイションズの公式Xアカウントにて、「ELDEN RING NIGHTREIGN（エルデンリング ナイトレイン）」の商品化に関するポストが投稿された。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2159884.html",
-   "pubDate": "2026-11-27T03:30:30.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Figuarts mini"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2159884.html"
-    }
-   ]
-  },
-  {
-   "title": "『MOTHER2』「サターンバレー」のカーディガンと「ムーンサイド」セーターが登場。ゲーム内のグラフィックをもとにした冬にぴったりな新作アイテム",
-   "summary": "初代『MOTHER』のラスボス「ギーグ」デザインのシルバーリングも受注販売開始。新作アパレルは12月8日に発売予定",
-   "link": "https://news.denfaminicogamer.jp/news/261127r",
-   "pubDate": "2026-11-27T03:30:06.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/8_Img3914_1794539534676.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "MOTHER2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261127r"
-    }
-   ]
-  },
-  {
-   "title": "ブラックフライデーで買っておきたいスイッチ2の名作5選！『時のオカリナ』リメイクから『ピクミン4』まで、クリスマスプレゼントにピッタリ【特集】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/27/191643.html",
-   "pubDate": "2026-11-27T03:30:03.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "時のオカリナ",
-    "ピクミン4"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/27/191643.html"
-    },
-    {
-     "name": "インサイド（Yahoo!ニュース）",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FQ1ItS3MzYkNxWkVqT25iaXNhVURBeWxMS0dBMlg1Q0pabEFUdTdOdEcyTTVtYzVPOUVmV0kzcWFCaVRsQjVBNmV5c2VHYW53SWY1c1ZjeVFJd3hpNTNPbkJzbTNnb0haT3I2VTNJdjl0cldPNHJoWjU5bHFfa0E?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "最新作「シノビNEXUS - 閃乱カグラ -」を先行体験。戦闘や着せ替え，ジオラマなどを通して堪能できる，シノビ少女たちの魅力を余さず紹介［プレイレポ］",
-   "summary": "HONEY∞PARADEGAMESが2026年11月29日にサービスを開始する「シノビNEXUS-閃乱カグラ-」の先行体験レポートをお届けする。強化されたグラフィックスで描かれたシノビ少女の魅力を，基本のゲームシステムと共に紹介していこう。",
-   "link": "https://www.4gamer.net/games/954/G095477/20261125053/",
-   "pubDate": "2026-11-27T03:30:00.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "シノビNEXUS - 閃乱カグラ -"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/954/G095477/20261125053/"
-    },
-    {
-     "name": "4Gamer.net",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBncmYxYXNpaGJyelpkTFRHeEtlM3ljaFB1YkNKWHdTbDZjaXhqckpZd2lOSWNrQWxkWFVJSVFmYWNwRHp1Z1RPcWlQSktRbzh5b0NYNWc3Unh5TEZWamtRUDBmVQ?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "ゲーミング着る毛布「ダメ着4SG」が“約2000円”引き。Bauhutteの“約180製品”が特別価格となる「Amazon ブラックフライデー」セールが開催「ダメ着4SG」に昇降式デスク、トレカ専用家具などがラインナップ",
-   "summary": "ビーズ株式会社は、11月27日から12月7日まで開催される「Amazon ブラックフライデー」に、Bauhutteの約180製品を特別価格で出品中だ。 今回の目玉は、全身をぬくもりで包むゲーミング着る毛布「ダメ着4SG」に、体格に合わせて天板高を調節できる昇降式デスク。さらにチェ…",
-   "link": "https://news.denfaminicogamer.jp/news/261127s",
-   "pubDate": "2026-11-27T03:23:55.000Z",
-   "firstSeen": "2026-11-27T03:47:33.101Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/main-76-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": null,
-    "free": false
-   },
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261127s"
     }
    ]
   }
