@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-12T05:47:56.811Z",
+ "generatedAt": "2026-12-12T06:47:59.212Z",
  "count": 6000,
  "dedupe": {
   "exact": 1422,
   "syndicated": 64,
   "similar": 338,
-  "syndicatedTotal": 468,
-  "syndicatedLeft": 28
+  "syndicatedTotal": 469,
+  "syndicatedLeft": 29
  },
  "calendar": [
   {
@@ -7196,7 +7196,7 @@
    "title": "しかけ絵本のような宇宙でハートを探す『ハートレジャー ステラージャーニー』12月17日(木)に配信決定！本日よりNintendo Switch / Nintendo Switch 2版の予約受付開始！",
    "link": "https://prtimes.jp/main/html/rd/p/000000948.000001474.html",
    "source": "PR TIMES",
-   "sources": 5,
+   "sources": 6,
    "categories": [
     "release"
    ],
@@ -10820,6 +10820,22 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
+   "work": "HUMANKIND 2",
+   "title": "注目の歴史4Xストラテジー『HUMANKIND 2』来年3月16日早期アクセス開始へ。気候変動で「バイオームも変化」、時代に適応しつつ文明を発展",
+   "link": "https://automaton-media.com/articles/newsjp/20261212-484669/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-03-16",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
    "work": "ヒューマンカインド2",
    "title": "人類発展シミュレーションゲーム『ヒューマンカインド2』2027年3月16日に早期アクセス版を配信！新規PVを公開",
    "link": "https://news.denfaminicogamer.jp/news/2612112h",
@@ -11745,6 +11761,24 @@
    "precision": "month",
    "verb": "release",
    "label": "発売",
+   "work": null,
+   "title": "Sword & Fairy: The Twin Blades、PS5とPC向けに2027年5月発売決定",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZzF1bmRZZ2R4XzhyVGNaOFYzb1pTQUF2WkkxOG5zV2Z2ZU5jUDA4X2txTXVfa1VkYUtILXRwT24wWFMyZEY3bnlMX1dleENFRzFfV0FrRGswMEw1RVcxVVZMVV9ISFh0R3p4dWhZd0Yxenptc0kyXzZSMTdBWjM0V2REU3h0bGxOcDZNVlktM25RV3JjMzFzTDhYTFpEU2tpSzNuTklrRWFpcThFTktTUjFNMUFGZGxOU2lBNlVubUUzQUhmYlJxTGNXT19sdzA1VWlHZnpsbkZJaE5k?oc=5",
+   "source": "games.gg",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [
+    "ps5"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-05",
+   "precision": "month",
+   "verb": "release",
+   "label": "発売",
    "work": "ガンダムRG アレックスゼロ",
    "title": "シリーズ最新作「ガンダムRG アレックスゼロ」がMETAL ROBOT魂に出撃！主人公機「ガンダムZERO」が早くも商品化、2027年5月発売",
    "link": "https://www.inside-games.jp/article/2026/11/30/191776.html",
@@ -12060,8 +12094,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1045,
-   "accepted": 1014
+   "archived": 1042,
+   "accepted": 1011
   },
   {
    "id": "4gamer-sp",
@@ -12082,8 +12116,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 562,
-   "accepted": 555
+   "archived": 561,
+   "accepted": 554
   },
   {
    "id": "denfaminico",
@@ -12093,8 +12127,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1249,
-   "accepted": 1074
+   "archived": 1244,
+   "accepted": 1069
   },
   {
    "id": "gamewatch",
@@ -12115,8 +12149,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1269,
-   "accepted": 1243
+   "archived": 1268,
+   "accepted": 1242
   },
   {
    "id": "inside-games",
@@ -12126,8 +12160,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1746,
-   "accepted": 1334
+   "archived": 1741,
+   "accepted": 1330
   },
   {
    "id": "ps-blog",
@@ -12159,7 +12193,7 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 136,
+   "archived": 135,
    "accepted": 96
   },
   {
@@ -12170,8 +12204,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 649,
-   "accepted": 497
+   "archived": 646,
+   "accepted": 494
   },
   {
    "id": "gnews-dengeki",
@@ -12181,8 +12215,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 572,
-   "accepted": 336
+   "archived": 569,
+   "accepted": 333
   },
   {
    "id": "gnews-newgame",
@@ -12192,8 +12226,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 729,
-   "accepted": 691
+   "archived": 730,
+   "accepted": 692
   },
   {
    "id": "gnews-switch2",
@@ -12203,8 +12237,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1262,
-   "accepted": 1062
+   "archived": 1260,
+   "accepted": 1060
   },
   {
    "id": "gnews-ps5",
@@ -12214,8 +12248,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 775,
-   "accepted": 722
+   "archived": 776,
+   "accepted": 723
   },
   {
    "id": "gnews-update",
@@ -12225,8 +12259,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 447,
-   "accepted": 355
+   "archived": 448,
+   "accepted": 356
   },
   {
    "id": "prtimes",
@@ -12236,8 +12270,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26855,
-   "accepted": 423
+   "archived": 26822,
+   "accepted": 422
   },
   {
    "id": "gematsu",
@@ -12247,8 +12281,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 427,
-   "accepted": 427
+   "archived": 426,
+   "accepted": 426
   },
   {
    "id": "ign",
@@ -12308,6 +12342,98 @@
  ],
  "items": [
   {
+   "title": "イケメン悪魔調教ゲーム『Obey Me! Sinner’s Choice: Mammon』発表、2027年夏リリースへ。『Obey Me!』新シリーズ第二弾は、“強欲の悪魔”マモンとの欲望の物語",
+   "summary": "NTTソルマーレとグッドスマイルカンパニーは12月12日、『Obey Me! Sinner's Choice: Mammon』を2027年夏頃にリリースすると発表した。本作は『Obey Me! Sinner's Choice』シリーズ第二弾となる、ビジュアルノベルゲームだ。",
+   "link": "https://automaton-media.com/articles/newsjp/20261212-484676/",
+   "pubDate": "2026-12-12T06:28:34.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484676-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Obey Me! Sinner’s Choice: Mammon",
+    "Obey Me!"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261212-484676/"
+    }
+   ]
+  },
+  {
+   "title": "Switch 2やスマホが大画面に！着脱式「VITURE モバイルドック Mini」レビュー（ゴーゴーシンゴ） - エキスパート",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1pUSUxMVEg0aVNPeFVGZ2pVczBqNVZ3WlY3d243amdYMEVTanNYbEJGNVZsNVdCTUxDLVVnWmRMdkVKZWJOQ2FjVXd1MmNLVDNKMzNEQ3gydDhqbFdzbENwZXVlTlE0eENNRzNpeTVHX3dSS2I3dmNVWEFPN09OS25Kc0xoNXZn?oc=5",
+   "pubDate": "2026-12-12T06:08:34.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": null,
+   "source": "Yahoo!ニュース",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1pUSUxMVEg0aVNPeFVGZ2pVczBqNVZ3WlY3d243amdYMEVTanNYbEJGNVZsNVdCTUxDLVVnWmRMdkVKZWJOQ2FjVXd1MmNLVDNKMzNEQ3gydDhqbFdzbENwZXVlTlE0eENNRzNpeTVHX3dSS2I3dmNVWEFPN09OS25Kc0xoNXZn?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "注目の歴史4Xストラテジー『HUMANKIND 2』来年3月16日早期アクセス開始へ。気候変動で「バイオームも変化」、時代に適応しつつ文明を発展",
+   "summary": "Amplitude Studiosは12月11日、『HUMANKIND 2』の早期アクセス配信を来年3月16日に開始すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261212-484669/",
+   "pubDate": "2026-12-12T06:01:39.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261212-484669-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "HUMANKIND 2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261212-484669/"
+    }
+   ]
+  },
+  {
    "title": "素行不良プレイヤーはプレゼントを貰えない！Valve開発MOBAシューター『Deadlock』いい子のもとにだけサンタがやってくるクリスマスイベント実施",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/12/12/176058.html",
@@ -12334,6 +12460,34 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/12/176058.html"
+    }
+   ]
+  },
+  {
+   "title": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
+   "summary": "But the approach is to make it a \"believable myth\" in canon. In case you missed yesterday's big news, BioWare's classic RPG STAR WARS: Knigh…",
+   "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+   "pubDate": "2026-12-12T05:30:00.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": "https://images.nintendolife.com/c264a6171da95/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story"
     }
    ]
   },
@@ -13125,6 +13279,13 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1abUFZNFhUbW02UVlIRkM4OXUwdmJWQnRCcGpVTmp6V0lvVWNlVHMzSHdoS2V3X3hYTE54TUlCYlpZaXE5d25LUHdMODBfRTlOSnBHZ2dIMDlFTjNPaDdpWm5kVHJrTVRONGZwclRLLWh6b0E?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "Infoseek",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hd3JnVlNNbkU3bzVqS3pndU5Bai1IMy02LTluTE9vU0lSZ01yLUU1Q1dTS3c2ekozWm5zWXpENmRQcU15aXU1SDgxMnRXZjZxc1lPNU5MT0UwdURFYkhQLXdNWGJnYV9iQjJTX2U4SFpBQQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -14811,6 +14972,37 @@
    ]
   },
   {
+   "title": "Sword & Fairy: The Twin Blades、PS5とPC向けに2027年5月発売決定",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZzF1bmRZZ2R4XzhyVGNaOFYzb1pTQUF2WkkxOG5zV2Z2ZU5jUDA4X2txTXVfa1VkYUtILXRwT24wWFMyZEY3bnlMX1dleENFRzFfV0FrRGswMEw1RVcxVVZMVV9ISFh0R3p4dWhZd0Yxenptc0kyXzZSMTdBWjM0V2REU3h0bGxOcDZNVlktM25RV3JjMzFzTDhYTFpEU2tpSzNuTklrRWFpcThFTktTUjFNMUFGZGxOU2lBNlVubUUzQUhmYlJxTGNXT19sdzA1VWlHZnpsbkZJaE5k?oc=5",
+   "pubDate": "2026-12-11T19:04:08.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": null,
+   "source": "games.gg",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "games.gg",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZzF1bmRZZ2R4XzhyVGNaOFYzb1pTQUF2WkkxOG5zV2Z2ZU5jUDA4X2txTXVfa1VkYUtILXRwT24wWFMyZEY3bnlMX1dleENFRzFfV0FrRGswMEw1RVcxVVZMVV9ISFh0R3p4dWhZd0Yxenptc0kyXzZSMTdBWjM0V2REU3h0bGxOcDZNVlktM25RV3JjMzFzTDhYTFpEU2tpSzNuTklrRWFpcThFTktTUjFNMUFGZGxOU2lBNlVubUUzQUhmYlJxTGNXT19sdzA1VWlHZnpsbkZJaE5k?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
    "title": "Spaceballs: The New One Reveals First Look at Josh Gad as Barf's Son Spew",
    "summary": "Josh Gad plays Spew, the son of the late John Candy’s character, Barf, in Spaceballs: The New One. Gad not only acted in the film; he also c…",
    "link": "https://www.ign.com/articles/spaceballs-the-new-one-reveals-first-look-at-josh-gad-as-barfs-son-spew",
@@ -15355,6 +15547,39 @@
      "name": "GameSpot",
      "sourceId": "gamespot",
      "link": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/"
+    }
+   ]
+  },
+  {
+   "title": "『BioShock』三部作が無料のLegacyアップデート配信でSteam Deck Verifiedに対応完了",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMk44cEtoampBV1o4T3dlbUdtWlZvNS11X1JOVjdtbWZSYnFzUGFqNFQ2M21oMHFtaEhWZVJMU0NXUTd3bEViZnR0MnVwMnQteDhGUUsyLUUwbnFHT3h4elVSQUg0b2VUOGdMU08tYkViM1R4Q0Q1bXhYYm9pLUM0MEpiT3FQZ0ZXVEpJM3FMMVdqeWVEbWloUWZIdXdoRWM0aE1Ddm1xY3BIYjlvbUFhX1BPbHF2VzN2cjJ0ZmQ3bnZ3MWpyZFYyVlpqakV2Q2RuQldBN0xlZXU4WFFXY18yTTBDbjB4R1FQU3hZU3RBdzdrTE9SY1oxY0oxZGRSeHpaeDlVbjJ2TUFIX04tcUZKVmt0Sm12LWwyOWVsVVVoZnhpQjZad3F3b1lyOA?oc=5",
+   "pubDate": "2026-12-11T16:40:09.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": null,
+   "source": "games.gg",
+   "sourceId": "gnews-update",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "BioShock"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "games.gg",
+     "sourceId": "gnews-update",
+     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMk44cEtoampBV1o4T3dlbUdtWlZvNS11X1JOVjdtbWZSYnFzUGFqNFQ2M21oMHFtaEhWZVJMU0NXUTd3bEViZnR0MnVwMnQteDhGUUsyLUUwbnFHT3h4elVSQUg0b2VUOGdMU08tYkViM1R4Q0Q1bXhYYm9pLUM0MEpiT3FQZ0ZXVEpJM3FMMVdqeWVEbWloUWZIdXdoRWM0aE1Ddm1xY3BIYjlvbUFhX1BPbHF2VzN2cjJ0ZmQ3bnZ3MWpyZFYyVlpqakV2Q2RuQldBN0xlZXU4WFFXY18yTTBDbjB4R1FQU3hZU3RBdzdrTE9SY1oxY0oxZGRSeHpaeDlVbjJ2TUFIX04tcUZKVmt0Sm12LWwyOWVsVVVoZnhpQjZad3F3b1lyOA?oc=5",
+     "via": "Googleニュース「ゲーム アップデート」"
     }
    ]
   },
@@ -16634,6 +16859,36 @@
      "name": "ファミ通",
      "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43bDl6cTU2R1BsSnhPc1VDN25zTWdYNHB6Q3M5SkJkSllROVYySnlBTnlGVUl3LURqNE51eHFHUzU3dlJneUFveWYtd3hJT1ZxOWlWdExTdw?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
+   "title": "メガCD発売35周年。『LUNAR』や『シルフィード』が彩った憧れのCD-ROMユニット。一体型マシン“ワンダーメガ”やカラオケ機能も懐かしすぎる【今日は何の日？】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EZlA5YXFaNGxDRFJURnFPR2dNdnlxLWppdzV6am0zMmFyQkV6UXNMUDAtUnpNc2lzZXhsbFZXWTgwLVhRNnlmUDlraE13cTFqcTljTm9MWQ?oc=5",
+   "pubDate": "2026-12-11T15:00:00.000Z",
+   "firstSeen": "2026-12-12T06:47:43.315Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "LUNAR",
+    "シルフィード"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EZlA5YXFaNGxDRFJURnFPR2dNdnlxLWppdzV6am0zMmFyQkV6UXNMUDAtUnpNc2lzZXhsbFZXWTgwLVhRNnlmUDlraE13cTFqcTljTm9MWQ?oc=5",
      "via": "Googleニュース「ファミ通」"
     }
    ]
@@ -34301,7 +34556,7 @@
    "firstSeen": "2026-12-12T03:47:34.014Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-ps5",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -34320,9 +34575,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jWE9YZy1uTVRhMkMtZG1kNHRBM1hjU0llQjQ4bkt0MVppekRpSTlkRFc3c1A0Vmx2YS1NTEh6MHdYZFNkY1RINmttbFpTWGRFM1pZaVd4SQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -34483,6 +34738,12 @@
      "name": "PR EDGE",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xMlE3aDhQQ2cxVTZxVnFzYi1VZTZjRVQ2cU53STdTeE5FWVd3eGtzQU1BenJ6Y2E1a1RTeEZjOWdfZw?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "AppMedia",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VRkpKdVBRSHkza0tNS2lwblRJQWEyOGdYd29rS3dZUWZia01EdGFFNFpKZmdkc0ZwZG1YVGNwWG5QZ3Nqc3dSVA?oc=5",
      "via": "Googleニュース「新作ゲーム」"
     }
    ]
@@ -100920,7 +101181,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 12,
+   "score": 8,
    "categories": [
     "indie"
    ],
@@ -191267,198 +191528,6 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/810/G081026/20261127051/"
-    }
-   ]
-  },
-  {
-   "title": "Despite Take-Two Takedown, Vibecoding Teen Behind Nuked GTA 6 PC Port Project 'Leonida' Vows to Continue",
-   "summary": "The 15-year-old vibecoder behind a GTA 6 PC port project Take-Two recently shut down has vowed to continue their work despite the potential…",
-   "link": "https://www.ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue",
-   "pubDate": "2026-11-27T11:51:13.000Z",
-   "firstSeen": "2026-11-27T12:47:55.197Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/gtavi-35-1795780213314.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue"
-    }
-   ]
-  },
-  {
-   "title": "新機体「ライジングフリーダムガンダム ラディアンスグランジャー」の追加画像が一挙公開！METAL ROBOT魂として「GUNDAM-Con2027」で先行販売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/27/191691.html",
-   "pubDate": "2026-11-27T11:45:03.000Z",
-   "firstSeen": "2026-11-27T12:47:55.197Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/27/191691.html"
-    }
-   ]
-  },
-  {
-   "title": "Doug Bowser 'Apologises' To The \"Haters\" Of His Icky AI-Generated Thanksgiving Post",
-   "summary": "Bowser's Fury. Happy belated Thanksgiving to all of our friends across the pond! As you all wake up to tummies full of turkey, you'll be ple…",
-   "link": "https://www.nintendolife.com/news/2026/11/doug-bowser-apologises-to-the-haters-of-his-icky-ai-generated-thanksgiving-post",
-   "pubDate": "2026-11-27T11:45:00.000Z",
-   "firstSeen": "2026-11-27T11:47:31.098Z",
-   "image": "https://images.nintendolife.com/729a6c4580a45/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/doug-bowser-apologises-to-the-haters-of-his-icky-ai-generated-thanksgiving-post"
-    }
-   ]
-  },
-  {
-   "title": "何かを思い出すには，ほかの記憶を手放さなければならない。停電した昭和の家が舞台のホラーゲーム「Welcome Home, Toru」発表",
-   "summary": "sj@坂は本日，現在開発中のPC向けタイトル「WelcomeHome,Toru」を発表した。本作は，記憶力が衰えた元時計職人となり，停電した昭和の家を探索する一人称視点のホラーゲームだ。保持できる記憶は6つまでで，何かを思い出すには，ほかの記憶を手放さなければならない。",
-   "link": "https://www.4gamer.net/games/062/G106225/20261127044/",
-   "pubDate": "2026-11-27T11:36:30.000Z",
-   "firstSeen": "2026-11-27T11:47:31.098Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Welcome Home, Toru"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/062/G106225/20261127044/"
-    }
-   ]
-  },
-  {
-   "title": "ホロメンと遊園地クリスマスデート!?「ホロじゃん」初のシーズナルイベント「ウェルカムトゥ牌源郷」まもなく開催！",
-   "summary": "カバーとAimingは、Android/iOS/Windows用推しと楽しむ麻雀ゲーム「ホロライブ麻雀 -ホロじゃん-（以下、ホロじゃん）」において、初のシーズナルイベント「ウェルカムトゥ牌源郷」を12月1日より29日にかけて開催する。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2160147.html",
-   "pubDate": "2026-11-27T11:31:42.000Z",
-   "firstSeen": "2026-11-27T11:47:31.098Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "event",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc",
-    "mobile"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2160147.html"
-    }
-   ]
-  },
-  {
-   "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
-   "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6, you'll know there's a hugely significant plot revelation there - one Rock…",
-   "link": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-   "pubDate": "2026-11-27T11:31:00.000Z",
-   "firstSeen": "2026-11-27T11:47:31.098Z",
-   "image": "https://assetsio.gnwcdn.com/GTA-6-review-21.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret"
-    }
-   ]
-  },
-  {
-   "title": "まだ間に合う！早期完売の「METAL BUILD ガンダムデュナメス」、2次発送分が抽選販売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/27/191690.html",
-   "pubDate": "2026-11-27T11:30:03.000Z",
-   "firstSeen": "2026-11-27T11:47:31.098Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/27/191690.html"
     }
    ]
   }
