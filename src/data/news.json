@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T19:47:44.908Z",
+ "generatedAt": "2026-12-13T20:47:44.163Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1374,
-  "syndicated": 63,
+  "exact": 1373,
+  "syndicated": 62,
   "similar": 317,
-  "syndicatedTotal": 462,
+  "syndicatedTotal": 461,
   "syndicatedLeft": 28
  },
  "calendar": [
@@ -11963,8 +11963,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 638,
-   "accepted": 488
+   "archived": 639,
+   "accepted": 489
   },
   {
    "id": "gnews-dengeki",
@@ -11985,8 +11985,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 726,
-   "accepted": 689
+   "archived": 727,
+   "accepted": 690
   },
   {
    "id": "gnews-switch2",
@@ -12007,8 +12007,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 725,
-   "accepted": 677
+   "archived": 721,
+   "accepted": 673
   },
   {
    "id": "gnews-update",
@@ -12029,7 +12029,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25404,
+   "archived": 25393,
    "accepted": 400
   },
   {
@@ -12051,8 +12051,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1171,
-   "accepted": 1171
+   "archived": 1164,
+   "accepted": 1164
   },
   {
    "id": "eurogamer",
@@ -12062,8 +12062,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 318,
-   "accepted": 318
+   "archived": 317,
+   "accepted": 317
   },
   {
    "id": "gamespot",
@@ -12095,11 +12095,37 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 655,
-   "accepted": 655
+   "archived": 653,
+   "accepted": 653
   }
  ],
  "items": [
+  {
+   "title": "Kai Cenat Tells Entire Avengers: Doomsday Cast to 'Shut the F**k Up' During Chaotic Livestream",
+   "summary": "The cast of Avengers: Doomsday joined Kai Cenat for a chaotic livestream that included highlights like the actors being told to \"shut the f*…",
+   "link": "https://www.ign.com/articles/kai-cenat-tells-entire-avengers-doomsday-cast-to-shut-the-fk-up-during-chaotic-livestream",
+   "pubDate": "2026-12-13T19:39:57.000Z",
+   "firstSeen": "2026-12-13T20:47:31.429Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/13/kai-cenat-avengers-1797189815843.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/kai-cenat-tells-entire-avengers-doomsday-cast-to-shut-the-fk-up-during-chaotic-livestream"
+    }
+   ]
+  },
   {
    "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
    "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the…",
@@ -12162,6 +12188,12 @@
      "name": "UQライフ",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOG05RXQzQWg3UHVBcHk3UFRfMGJFR3F6SElUa0RSS3B1dWlHREJNZ0xsQnNrV2hoWDNLTlpULS15SHpnZXpkajgwNHFFMDJqYzlMT3BEUHFWMjhHRW9jSVVqeHUwLWU0MHVtVW1YWW43ZWVJb2tRMU93VE9pRzBTbQ?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "千葉テレビ放送株式会社",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iZnpBVF85VUJkRDJPRk45S0RWWi16TGNZTWx4RXBURVM1aTlWTUJTalNFZHNON041R0l6cGRfQ2luSllibkRIYlRfUHhQSmNMcDlzdm1zYThaYlN4bzVv?oc=5",
      "via": "Googleニュース「新作ゲーム」"
     }
    ]
@@ -44470,7 +44502,7 @@
    "firstSeen": "2026-12-11T02:48:05.254Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -44485,9 +44517,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mZE1ITC1UR2pJVHJ6X05HdDUyTEJTSFY1emJVOW16LWEzSFFEOFBTV1BjbHBTOGRhcmJWcS1wNGJJSkRVbUJDSzExVHNsVFFnbDVzcnFjcw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -191307,34 +191339,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/pokemon-tcg-delta-reign-booster-display-box-black-friday-deal"
-    }
-   ]
-  },
-  {
-   "title": "かわいいだけじゃ生きていけない！野良猫として街を生き抜くちょっぴり世知辛サバイバル系にゃんこRPG『The Little Cat Things』【WePlay Expo 2026】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175422.html",
-   "pubDate": "2026-11-28T10:30:03.000Z",
-   "firstSeen": "2026-11-28T10:47:35.361Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Little Cat Things"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175422.html"
     }
    ]
   }
