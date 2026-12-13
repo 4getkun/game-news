@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T05:47:59.438Z",
+ "generatedAt": "2026-12-13T06:47:48.964Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1399,
+  "exact": 1396,
   "syndicated": 64,
   "similar": 322,
-  "syndicatedTotal": 471,
+  "syndicatedTotal": 469,
   "syndicatedLeft": 30
  },
  "calendar": [
@@ -2227,22 +2227,6 @@
    "sources": 1,
    "categories": [
     "event"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-03",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "ARMS OF GOD(武装告解)",
-   "title": "「非常に好評」5種の同時武器使用と奥深いビルド構築が特徴のヴァンサバライク『ARMS OF GOD（武装告解）』クラス・武器・遠征等追加の次期大型アプデ12月3日配信決定―セールも同時開催",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175407.html",
-   "source": "Game*Spark",
-   "sources": 1,
-   "categories": [
-    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -6484,13 +6468,16 @@
    "verb": "launch",
    "label": "配信",
    "work": "パルワールド",
-   "title": "【週末限定で無料】Steam版『パルワールド』本編がプレイ可能！塔のボスが仲間になる新アプデ「Side by Side」12月15日配信へ",
-   "link": "http://www.gamespark.jp/article/2026/12/11/175932.html",
+   "title": "『パルワールド』塔ボスを仲間にできる大型アプデ「Side by Side」が12月15日配信/世界最後に残された2人の少女の一夜を描くコズミックホラーADV『Sleepover』/スイッチ2版『モンハンワイルズ』とPS5版の動作比較映像が登場【週刊スパラン12/4～】",
+   "link": "http://www.gamespark.jp/article/2026/12/13/176076.html",
    "source": "Game*Spark",
-   "sources": 5,
-   "categories": [],
+   "sources": 6,
+   "categories": [
+    "trailer"
+   ],
    "platforms": [
-    "pc"
+    "switch2",
+    "ps5"
    ],
    "spoiler": false
   },
@@ -11917,8 +11904,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 998,
-   "accepted": 970
+   "archived": 992,
+   "accepted": 964
   },
   {
    "id": "4gamer-sp",
@@ -11939,8 +11926,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 540,
-   "accepted": 534
+   "archived": 541,
+   "accepted": 535
   },
   {
    "id": "denfaminico",
@@ -11950,8 +11937,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1193,
-   "accepted": 1028
+   "archived": 1191,
+   "accepted": 1026
   },
   {
    "id": "gamewatch",
@@ -11961,8 +11948,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 593,
-   "accepted": 555
+   "archived": 591,
+   "accepted": 553
   },
   {
    "id": "gamespark",
@@ -11983,8 +11970,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1709,
-   "accepted": 1298
+   "archived": 1708,
+   "accepted": 1297
   },
   {
    "id": "ps-blog",
@@ -12016,8 +12003,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 130,
-   "accepted": 95
+   "archived": 128,
+   "accepted": 93
   },
   {
    "id": "gnews-famitsu",
@@ -12027,8 +12014,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 631,
-   "accepted": 480
+   "archived": 634,
+   "accepted": 483
   },
   {
    "id": "gnews-dengeki",
@@ -12049,7 +12036,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 729,
+   "archived": 728,
    "accepted": 691
   },
   {
@@ -12060,8 +12047,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1221,
-   "accepted": 1030
+   "archived": 1215,
+   "accepted": 1024
   },
   {
    "id": "gnews-ps5",
@@ -12071,8 +12058,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 746,
-   "accepted": 696
+   "archived": 744,
+   "accepted": 695
   },
   {
    "id": "gnews-update",
@@ -12082,8 +12069,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 447,
-   "accepted": 354
+   "archived": 445,
+   "accepted": 353
   },
   {
    "id": "prtimes",
@@ -12093,8 +12080,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25943,
-   "accepted": 405
+   "archived": 25898,
+   "accepted": 404
   },
   {
    "id": "gematsu",
@@ -12164,6 +12151,129 @@
   }
  ],
  "items": [
+  {
+   "title": "はたらくネズミの都市建設＆工場自動化シム『Whiskerwood』、アプデで日本語に“ふりがな”をつけられるように。ルビを振る漢字の「学年」も選べて、やけに細かい",
+   "summary": "Hooded Horseは12月12日、Minakata Dynamicsが手がける『Whiskerwood』に向けたアップデートを配信した。アップデートでは「日本語にふりがなを振る」ことができるという、珍しい内容が含まれている。",
+   "link": "https://automaton-media.com/articles/newsjp/whiskerwood-20261213-484742/",
+   "pubDate": "2026-12-13T06:29:46.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/whiskerwood-20261213-484742-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Whiskerwood"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/whiskerwood-20261213-484742/"
+    }
+   ]
+  },
+  {
+   "title": "『パルワールド』塔ボスを仲間にできる大型アプデ「Side by Side」が12月15日配信/世界最後に残された2人の少女の一夜を描くコズミックホラーADV『Sleepover』/スイッチ2版『モンハンワイルズ』とPS5版の動作比較映像が登場【週刊スパラン12/4～】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/13/176076.html",
+   "pubDate": "2026-12-13T06:00:03.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5"
+   ],
+   "works": [
+    "パルワールド",
+    "Sleepover",
+    "モンスターハンターワイルズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/13/176076.html"
+    }
+   ]
+  },
+  {
+   "title": "Netflixアニメ「シザー・セブン」初の公式ゲームが登場。中国アニメIPの人気作が続々ゲーム化！―日本未上陸の注目ゲーム3選【2026年12月13日】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/13/192605.html",
+   "pubDate": "2026-12-13T06:00:03.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/13/192605.html"
+    }
+   ]
+  },
+  {
+   "title": "RAIDENWORKS、『煉獄』の影響を受けたダーク3DアクションRPG『EGO DESCENT』をSteam向けにリリース | gamebiz",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9USmF1SjJPZHZsOUhVaEF0ejl5bnZBM3lvRDRYMm1HUTNNNzFseVZGcUJXenNZWkhTZWtB?oc=5",
+   "pubDate": "2026-12-13T05:49:00.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "Howl.Link",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "煉獄",
+    "EGO DESCENT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9USmF1SjJPZHZsOUhVaEF0ejl5bnZBM3lvRDRYMm1HUTNNNzFseVZGcUJXenNZWkhTZWtB?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
   {
    "title": "コントローラと光線銃で一風変わった協力プレイを楽しめる，NES向け新作のクラウドファンディングが実施中。ジェットパックを背負ったサンタになり，オモチャをラッピング",
    "summary": "コントローラと光線銃で一風変わった協力プレイを楽しめるNES（海外ファミコン）向けの新作ソフト「SantaSoars」のクラウドファンディングが行われている。プレイヤーはジェットパックを背負ったサンタクロースとなり，洗脳されたオモチャたちを再びラッピングしていく。",
@@ -12245,6 +12355,46 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/guide/at-20261213-484725/"
+    }
+   ]
+  },
+  {
+   "title": "【最大90％オフ】今週のお得ゲーム10選：『モンハンワイルズ』『閃乱忍忍忍者大戦ネプテューヌ』『GRAVITY DAZE』などPS5・PS4ソフトまとめ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yNEI3UnVkSmN5NXJsZjJDYXV2dGV2dTFqU1VpZ2o0WFJkbGVfaHVGVUJGTm95eTlxeGIwTzFoS3ByaUN3a0N2VjdjWlVFTWctYWJaY05ldDJUUQ?oc=5",
+   "pubDate": "2026-12-13T04:30:00.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 28,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 90,
+    "free": false
+   },
+   "platforms": [
+    "ps5",
+    "ps4"
+   ],
+   "works": [
+    "モンスターハンターワイルズ",
+    "閃乱忍忍忍者大戦ネプテューヌ",
+    "GRAVITY DAZE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yNEI3UnVkSmN5NXJsZjJDYXV2dGV2dTFqU1VpZ2o0WFJkbGVfaHVGVUJGTm95eTlxeGIwTzFoS3ByaUN3a0N2VjdjWlVFTWctYWJaY05ldDJUUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -12648,6 +12798,43 @@
    ]
   },
   {
+   "title": "『タヴァントーク』ファンタジー世界にある酒場のマスターになろう。『D＆D』インスパイアのアドベンチャーゲームが990円（50％オフ）セール中【とっておきインディー】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdzJRd3p3ZTRZQXBrQ09NbXdlRzdUcjJXdUYwdVV6X2NJM3R0Zjlwc212S0JnSmtONFNab2tSYjVCNnV1bXl2MEdjMUpicjhhSlM4RWlHQQ?oc=5",
+   "pubDate": "2026-12-13T02:30:00.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "indie",
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 50,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "タヴァントーク",
+    "D&D"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pdzJRd3p3ZTRZQXBrQ09NbXdlRzdUcjJXdUYwdVV6X2NJM3R0Zjlwc212S0JnSmtONFNab2tSYjVCNnV1bXl2MEdjMUpicjhhSlM4RWlHQQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
    "title": "ぺたんと座るゴンやキルアたちが可愛い！「HUNTER×HUNTER」グリードアイランド編から全6種",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2026/12/13/192595.html",
@@ -12852,7 +13039,7 @@
   },
   {
    "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
-   "summary": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2, but it seems this is n…",
+   "summary": "Official support page confirms. There was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2 following the initial r…",
    "link": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
    "pubDate": "2026-12-13T01:05:00.000Z",
    "firstSeen": "2026-12-13T01:47:34.222Z",
@@ -14090,6 +14277,35 @@
    ]
   },
   {
+   "title": "『トゥルー・ラブストーリー』発売30周年。転校までの1ヵ月を描く甘酸っぱい恋愛シミュレーション。主題歌を歌ったのは当時17歳の仲間由紀恵さん【今日は何の日】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxbHBYUklxVDZDOXZ2YmNUOW03Yld0TUExOG1XTGMzRTg3OWZpZmFMeXBvaWw4QkJoWVRPdDFvZkE4LU9NeGl4dFRRQnQ4RzhKc25iTmFkMA?oc=5",
+   "pubDate": "2026-12-12T15:00:00.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "トゥルー・ラブストーリー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxbHBYUklxVDZDOXZ2YmNUOW03Yld0TUExOG1XTGMzRTg3OWZpZmFMeXBvaWw4QkJoWVRPdDFvZkE4LU9NeGl4dFRRQnQ4RzhKc25iTmFkMA?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
    "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
    "summary": "GTA 6 feels nothing like GTA 5, and that's just one of the reasons why we love it.",
    "link": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
@@ -14714,6 +14930,35 @@
      "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmam1SSW1YQlktb0hLRU52QTg5cm9faXlQTDZPcFNDYXVqaTNaWnp3ZndoRnBXOGM2bkxMSi1KWmpwLVBBSGsyZ1JydTZ6Y2F6WjJqekdmOA?oc=5",
      "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
+   "title": "『モンスターハンターワイルズ』Ascendanceは無料？発売時期やオープンベータの最新情報まとめ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPVU1VLWNpeEpCemdOLTJTNjBjVFpEUi04bXoyR04teU5qZURRRTRuLUI1UFhlRERmX3BDWk1IRnAtN19BMjZHQ01RQ2pUbjd5TTFua0xIZVp6M0FKWGk4TU9pb3pLOXNFbS1HbkpBZVpDV3FaVmZOQzV4N0lUYnk1OTVNa040eWJFZHpNSEVSSWtRanNSQXJtQUpEcW0xQmdqQlpGdUZpWnZyWDZvSkx2Z2Q5SXU4dU8zS0hqZFNacmF1d0RhdGVqR2RsaUxhSTJVLTVzQmt2Q3JnY0hzanJLWTljODBUOEx0V0IzSjU3UDAxbC1xQzB6ZVd0YU5mY1F5dkRaRHlYWGtNT2dFRTQwS3pjTnVCTDVpUng3RE5nU2hNeXZkU3hvZGVyXzIwYjJUaGcyTlpWWld5WmFyMjlTS2w1SUZLR0R3SFAxT2tLWDcyTWlzR0gtemNKdDFJRVpJUG1mZzR5bnkwc3l1YkF4SjRMNkliOFVqaXRLZXN1MmdGUlVLWE5LUkJnLTcwTzdWekZSSWxQYkZWWGFkYzBEMnFmVVFfZ1NzUG0xZ0lpNGZmQnBaaml0VEFIYkVmb3lreW0waFRVTlhJNE5BZlU3dlhSZw?oc=5",
+   "pubDate": "2026-12-12T10:42:43.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "games.gg",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "モンスターハンターワイルズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "games.gg",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPVU1VLWNpeEpCemdOLTJTNjBjVFpEUi04bXoyR04teU5qZURRRTRuLUI1UFhlRERmX3BDWk1IRnAtN19BMjZHQ01RQ2pUbjd5TTFua0xIZVp6M0FKWGk4TU9pb3pLOXNFbS1HbkpBZVpDV3FaVmZOQzV4N0lUYnk1OTVNa040eWJFZHpNSEVSSWtRanNSQXJtQUpEcW0xQmdqQlpGdUZpWnZyWDZvSkx2Z2Q5SXU4dU8zS0hqZFNacmF1d0RhdGVqR2RsaUxhSTJVLTVzQmt2Q3JnY0hzanJLWTljODBUOEx0V0IzSjU3UDAxbC1xQzB6ZVd0YU5mY1F5dkRaRHlYWGtNT2dFRTQwS3pjTnVCTDVpUng3RE5nU2hNeXZkU3hvZGVyXzIwYjJUaGcyTlpWWld5WmFyMjlTS2w1SUZLR0R3SFAxT2tLWDcyTWlzR0gtemNKdDFJRVpJUG1mZzR5bnkwc3l1YkF4SjRMNkliOFVqaXRLZXN1MmdGUlVLWE5LUkJnLTcwTzdWekZSSWxQYkZWWGFkYzBEMnFmVVFfZ1NzUG0xZ0lpNGZmQnBaaml0VEFIYkVmb3lreW0waFRVTlhJNE5BZlU3dlhSZw?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -40288,7 +40533,7 @@
    "firstSeen": "2026-12-11T04:47:36.741Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-ps5",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -40309,9 +40554,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMWUJFOThjVER2SmdTTHAyZWtlUVZZdXBFX0xyeWlLWUJ0cjdsQnVDQ09GRjhuXzFOQ19KUFRkdEF4MzVZaExtVzVybnhFWWNSbDBKLWl1WQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -44292,7 +44537,7 @@
    "firstSeen": "2026-12-11T01:47:33.844Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -44310,9 +44555,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03YWFlbFlHbXgxQkhVRkk5ek43cmxhWld3cTBWZl9RSGZ0ZHRxZU93S0FJLW15T0ZzOF9NSHNrajZCS0o1c2tCdng0dWFsM2Z1MVhOeHJTNA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -70409,7 +70654,7 @@
    "firstSeen": "2026-12-09T06:48:07.213Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -70426,9 +70671,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DcnpFMTVTenc1MDY4aEZTd2Zxd0ViVHBCeVFVS3pwU2p2azkzdTVuQXppc1hPTXdyNzRWNDhyU0ZocGtqNXRBTVZuTjBBbjhGNTU5eXk2NA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -191139,233 +191384,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/11/28/191710.html"
-    }
-   ]
-  },
-  {
-   "title": "The better version of the wireless headset I love is $40 off right now",
-   "summary": "I don't see much talk about Sony's new-ish gaming cans, but they're quite good.",
-   "link": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
-   "pubDate": "2026-11-28T00:01:20.000Z",
-   "firstSeen": "2026-11-28T00:47:38.297Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/Sgr68m5qxQMQJ9B7MEpmff-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/"
-    }
-   ]
-  },
-  {
-   "title": "「非常に好評」5種の同時武器使用と奥深いビルド構築が特徴のヴァンサバライク『ARMS OF GOD（武装告解）』クラス・武器・遠征等追加の次期大型アプデ12月3日配信決定―セールも同時開催",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175407.html",
-   "pubDate": "2026-11-28T00:00:03.000Z",
-   "firstSeen": "2026-11-28T00:47:38.297Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ARMS OF GOD(武装告解)"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175407.html"
-    }
-   ]
-  },
-  {
-   "title": "まだ間に合う！「ピカピカボックス2027」がポケモンセンターオンラインで追加抽選販売、ピチュー・ピカチュウ・ライチュウのぬいぐるみのうち1点をセット",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/28/191709.html",
-   "pubDate": "2026-11-28T00:00:03.000Z",
-   "firstSeen": "2026-11-28T00:47:38.297Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/28/191709.html"
-    }
-   ]
-  },
-  {
-   "title": "デッキ構築型ローグライクRPG「カオスゼロナイトメア」にマルチプレイが実装!? 新コンテンツ“連合作戦 - コアブレイク”を遊んできた［プレイレポ］",
-   "summary": "デッキ構築型ローグライクRPG「カオスゼロナイトメア」に，2026年12月2日，新コンテンツの「連合作戦-コアブレイクBETA」が実装されるという。カオゼロ初のマルチプレイコンテンツであり，ほかのプレイヤーと協力して攻略する楽しさが味わえる連合作戦を，一足先にプレイしてきたので，…",
-   "link": "https://www.4gamer.net/games/793/G079350/20261127005/",
-   "pubDate": "2026-11-28T00:00:00.000Z",
-   "firstSeen": "2026-11-28T00:47:38.297Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 22,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "カオスゼロナイトメア"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/793/G079350/20261127005/"
-    }
-   ]
-  },
-  {
-   "title": "ダンジョン探索×数独パズル！『Dungoku』2026年リリース予定―知力と腕力で突破するダークファンタジー",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175406.html",
-   "pubDate": "2026-11-27T23:30:03.000Z",
-   "firstSeen": "2026-11-27T23:47:31.942Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Dungoku"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175406.html"
-    }
-   ]
-  },
-  {
-   "title": "ハローキティたちときらきらパーツが可愛い！「サンリオキャラクターズ」ラインストーンチャームBOOK（全18種）",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/28/191708.html",
-   "pubDate": "2026-11-27T23:30:03.000Z",
-   "firstSeen": "2026-11-27T23:47:31.942Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/28/191708.html"
-    }
-   ]
-  },
-  {
-   "title": "5発の弾丸で5人の魔法使いに復讐―サイバーパンク・ビジュアルノベル『Trauma Record』PS5版が制作決定、新PV公開",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175405.html",
-   "pubDate": "2026-11-27T23:00:03.000Z",
-   "firstSeen": "2026-11-27T23:47:31.942Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "Trauma Record"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175405.html"
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】11月28日は「いいニーハイ」の日！『FF7』ティファやマリン船長など、絶対領域がまぶしい美脚際立つコスプレまとめ【写真73枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/28/191707.html",
-   "pubDate": "2026-11-27T23:00:03.000Z",
-   "firstSeen": "2026-11-27T23:47:31.942Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FF7"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/28/191707.html"
     }
    ]
   }
