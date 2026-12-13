@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T11:47:54.672Z",
+ "generatedAt": "2026-12-13T12:47:57.557Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1382,
-  "syndicated": 63,
-  "similar": 321,
-  "syndicatedTotal": 465,
+  "exact": 1381,
+  "syndicated": 62,
+  "similar": 320,
+  "syndicatedTotal": 464,
   "syndicatedLeft": 29
  },
  "calendar": [
@@ -6986,6 +6986,22 @@
   {
    "date": "2026-12-17",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "Fate/Grand Order(FGO)",
+   "title": "『Fate/Grand Order（FGO）』今年のクリスマスイベント発表、12月17日開催へ。“天草四郎サンタ”配布、ジャンヌ･ダルク･オルタ･サンタが星5で登場",
+   "link": "https://automaton-media.com/articles/newsjp/20261213-484795/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [
+    "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-17",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -7846,6 +7862,25 @@
    "sources": 2,
    "categories": [],
    "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-24",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "Vivid World / ビビッドワールド",
+   "title": "Switch＆Switch 2版『Vivid World / ビビッドワールド』が2026年12月24日に発売決定！",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rV0lqWWZkZmdBZnY2dE1fODRDVWM5MkpzQmVCVWpXNW9ZUE50UmZVT0lnWXcydHJLemhLcm9aYzU5Nk02ZlBpNXhPN29wRTRzQWwtM195SWtrM1dSZTZjZkJxTDRrWm0y?oc=5",
+   "source": "Nintendo Switch 情報ブログ",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
    "spoiler": false
   },
   {
@@ -10222,23 +10257,6 @@
   {
    "date": "2027-03-04",
    "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "ハードボイルド・トップダウンシューター「Kusan: オオカミの街」PS5/Switchパッケージ版が2027年3月4日に発売！",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KVTU3dkxzRWpCbjFiMy1QQjNOUkV2V2lMLW1IQ1JiR1FmNXkweHU3MzE3ck44RWpaZlAwVDA1a1hhbzI3UjFWVW0xVG0xYS1OamFZWg?oc=5",
-   "source": "Gamer",
-   "sources": 2,
-   "categories": [],
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2027-03-04",
-   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -11868,8 +11886,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 976,
-   "accepted": 950
+   "archived": 974,
+   "accepted": 948
   },
   {
    "id": "4gamer-sp",
@@ -11901,8 +11919,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1181,
-   "accepted": 1020
+   "archived": 1180,
+   "accepted": 1019
   },
   {
    "id": "gamewatch",
@@ -11923,8 +11941,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1239,
-   "accepted": 1214
+   "archived": 1237,
+   "accepted": 1212
   },
   {
    "id": "inside-games",
@@ -11934,8 +11952,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1692,
-   "accepted": 1286
+   "archived": 1695,
+   "accepted": 1289
   },
   {
    "id": "ps-blog",
@@ -11978,8 +11996,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 636,
-   "accepted": 486
+   "archived": 637,
+   "accepted": 487
   },
   {
    "id": "gnews-dengeki",
@@ -11989,8 +12007,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 558,
-   "accepted": 332
+   "archived": 559,
+   "accepted": 333
   },
   {
    "id": "gnews-newgame",
@@ -12000,8 +12018,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 725,
-   "accepted": 688
+   "archived": 724,
+   "accepted": 687
   },
   {
    "id": "gnews-switch2",
@@ -12011,8 +12029,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1197,
-   "accepted": 1013
+   "archived": 1199,
+   "accepted": 1015
   },
   {
    "id": "gnews-ps5",
@@ -12022,8 +12040,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 730,
-   "accepted": 682
+   "archived": 729,
+   "accepted": 681
   },
   {
    "id": "gnews-update",
@@ -12033,8 +12051,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 442,
-   "accepted": 350
+   "archived": 440,
+   "accepted": 349
   },
   {
    "id": "prtimes",
@@ -12044,7 +12062,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25653,
+   "archived": 25618,
    "accepted": 402
   },
   {
@@ -12066,8 +12084,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1198,
-   "accepted": 1198
+   "archived": 1197,
+   "accepted": 1197
   },
   {
    "id": "eurogamer",
@@ -12088,8 +12106,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 299,
-   "accepted": 299
+   "archived": 297,
+   "accepted": 297
   },
   {
    "id": "nintendolife",
@@ -12115,6 +12133,361 @@
   }
  ],
  "items": [
+  {
+   "title": "「モンスター・コレクションLCG」，クラファン支援総額が5000万円を突破。オンライン対戦に使える全655枚のカード画像を支援者全員に配布へ",
+   "summary": "グループSNEは本日（2026年12月13日），「モンスター・コレクションLCG」のクラウドファンディング支援総額が5000万円を突破したと発表した。市販用セット全655枚のカード画像が支援者全員に配布される。オンラインセッションツールに画像を読み込めば，実物のカードがなくても対…",
+   "link": "https://www.4gamer.net/games/133/G013304/20261213008/",
+   "pubDate": "2026-12-13T12:39:20.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/133/G013304/20261213008/"
+    }
+   ]
+  },
+  {
+   "title": "『ぽこ あ ポケモン』がThe Game Awards 2026で2部門受賞！ Best Family GameとBest Sim/Strategy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMWJzaTVZbVNUdUVSUF9GSm40azdCaGxOeFFYQ1FBajRLMHFQeVhPR19ET0hkUTZZeHBKNHhLWHZqZFlFNGJMZjJKZkdVQkRpQ3gwZm9tX1VxOFpnVjZhZg?oc=5",
+   "pubDate": "2026-12-13T12:33:33.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "AppBank",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ぽこ あ ポケモン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AppBank",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQMWJzaTVZbVNUdUVSUF9GSm40azdCaGxOeFFYQ1FBajRLMHFQeVhPR19ET0hkUTZZeHBKNHhLWHZqZFlFNGJMZjJKZkdVQkRpQ3gwZm9tX1VxOFpnVjZhZg?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+   "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
+   "link": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+   "pubDate": "2026-12-13T12:30:00.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat"
+    }
+   ]
+  },
+  {
+   "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+   "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
+   "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+   "pubDate": "2026-12-13T12:24:13.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+    }
+   ]
+  },
+  {
+   "title": "『Fate/Grand Order（FGO）』今年のクリスマスイベント発表、12月17日開催へ。“天草四郎サンタ”配布、ジャンヌ･ダルク･オルタ･サンタが星5で登場",
+   "summary": "『Fate/Grand Order（FGO）』2026年のクリスマスイベント「清麗の夜は仄かな淡雪のようで」が12月17日18時より開催予定。",
+   "link": "https://automaton-media.com/articles/newsjp/20261213-484795/",
+   "pubDate": "2026-12-13T12:21:59.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484795-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Fate/Grand Order(FGO)"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261213-484795/"
+    }
+   ]
+  },
+  {
+   "title": "『FGO』クリスマスだから「ボックスガチャ」！ちょっと成長した“オルタなサンタ”が★5に、配布サンタは「天草四郎」【生放送まとめ】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/13/192616.html",
+   "pubDate": "2026-12-13T12:10:03.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "FGO"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/13/192616.html"
+    }
+   ]
+  },
+  {
+   "title": "『Fate/EXTRA Record』ラジオ番組「帰ってきた！Fate/EXTRA 月海原学園放送部 Record編」が配信決定。2027年1月23日19時より",
+   "summary": "主人公役の阿部敦さん、セイバー役の丹下桜さんをパーソナリティに迎える。本日2026年12月13日よりお便りの募集もスタート",
+   "link": "https://news.denfaminicogamer.jp/news/261213e",
+   "pubDate": "2026-12-13T12:05:10.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f2779f3460dd3c24328af3001968c3b2.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Fate/EXTRA Record"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261213e"
+    }
+   ]
+  },
+  {
+   "title": "Switch＆Switch 2版『Vivid World / ビビッドワールド』が2026年12月24日に発売決定！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rV0lqWWZkZmdBZnY2dE1fODRDVWM5MkpzQmVCVWpXNW9ZUE50UmZVT0lnWXcydHJLemhLcm9aYzU5Nk02ZlBpNXhPN29wRTRzQWwtM195SWtrM1dSZTZjZkJxTDRrWm0y?oc=5",
+   "pubDate": "2026-12-13T12:04:39.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "Nintendo Switch 情報ブログ",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [
+    "Vivid World / ビビッドワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Switch 情報ブログ",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rV0lqWWZkZmdBZnY2dE1fODRDVWM5MkpzQmVCVWpXNW9ZUE50UmZVT0lnWXcydHJLemhLcm9aYzU5Nk02ZlBpNXhPN29wRTRzQWwtM195SWtrM1dSZTZjZkJxTDRrWm0y?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+   "summary": "Phasmophobia's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Kr…",
+   "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+   "pubDate": "2026-12-13T12:00:40.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026"
+    }
+   ]
+  },
+  {
+   "title": "ゲーマーが夢中になった理由がある。レオン再登場の『バイオ』や自由度がすごい『紅の砂漠』など、PS5ユーザー投票で選ばれた2026年の5作品【特集】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/13/192615.html",
+   "pubDate": "2026-12-13T12:00:03.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [
+    "バイオ",
+    "紅の砂漠"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/13/192615.html"
+    }
+   ]
+  },
+  {
+   "title": "来週のサービス終了情報まとめ（スマホゲーム・ソシャゲ）【2026年12月14日～12月20日】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jLTFFZ3FjSzJLWEh0NXFmNUpBNVdReVJ3aG1ta21GY04tODVJNDBZaG41R2twZ2ZwVEZ5dGVrX0VWM1hOVkFFSmZMQzlvSTZsZlljbDdaR2Qzdw?oc=5",
+   "pubDate": "2026-12-13T11:47:11.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "mobile",
+    "trouble"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jLTFFZ3FjSzJLWEh0NXFmNUpBNVdReVJ3aG1ta21GY04tODVJNDBZaG41R2twZ2ZwVEZ5dGVrX0VWM1hOVkFFSmZMQzlvSTZsZlljbDdaR2Qzdw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
+   "title": "『FGO』「大晦日TVスペシャル2026」は年末特番シリーズ初の生放送に！『Fate/EXTRA Record』『メルブラ』など6作品の情報やトークをお届け",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/13/192614.html",
+   "pubDate": "2026-12-13T11:45:03.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "FGO",
+    "Fate/EXTRA Record",
+    "メルブラ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/13/192614.html"
+    }
+   ]
+  },
   {
    "title": "カルト教団、奇妙な住人、異形の怪物…東京の地下にはもうひとつの社会があった―アトラスが放った世紀末の異端ホラー『ダークメサイア』の異界「東京メッシュ」を訪ねる【特集】",
    "summary": "",
@@ -12257,6 +12630,37 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/13/192612.html"
+    }
+   ]
+  },
+  {
+   "title": "『ウィッチャー4』レディー・ガガ演じる新キャラは吸血鬼ではない。ゲラルトの役割やシリの恋愛要素、他流派との関わりを開発陣に聞いた【国内独占インタビュー】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZVd0eE5OZHZfdGgtVmtCbUlTQkhRVEZ0V1A0TUc2WTgwYkJpakNxcTZJdk1JdTZHMXdHQkZGcVItUmlZODdWTW1pWWpxb3RtRGhWcks5RQ?oc=5",
+   "pubDate": "2026-12-13T11:00:00.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウィッチャー4"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42ZVd0eE5OZHZfdGgtVmtCbUlTQkhRVEZ0V1A0TUc2WTgwYkJpakNxcTZJdk1JdTZHMXdHQkZGcVItUmlZODdWTW1pWWpxb3RtRGhWcks5RQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -12411,7 +12815,7 @@
    ]
   },
   {
-   "title": "年末特番“TYPE-MOON Project 大晦日TVスペシャル2026”は初の生放送に、ただし新作タイトルの発表はなし。番組終了後に『FGO』年越し番組をYouTubeで生配信",
+   "title": "年末特番“TYPE-MOON Project 大晦日TVスペシャル2026”はシリーズ初の生放送に。新作タイトルの発表は予定なし。終了後は『FGO』年越し番組をYouTubeで生配信",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmS2JEdkFZNFR4Nnh2ekhPR1ZsNjNtNjVyUkZ3bVBwLTluYjJETTZ0UTVCSEYzcEY2UFpGNk5TazdmTUl6WWcyeU5yUWExbzhudUxDRmo1SQ?oc=5",
    "pubDate": "2026-12-13T10:27:00.000Z",
@@ -13178,6 +13582,37 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/13/176078.html"
+    }
+   ]
+  },
+  {
+   "title": "PRIDEのリングで桜庭和志らと戦える格闘ゲーム『EA SPORTS UFC 6』拡張パック発売！単品2,860円",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZFFTOTd3ZmlRb3lsMDlVSERzZTVPakk4c2tYcEFyRnFaNDdRYWRKZG1QbmJNVnE4UXBrTjVTZldmZTNfSFlGQzBHRWNfOFNZc2g2dWR0bTUwcTg?oc=5",
+   "pubDate": "2026-12-13T07:18:53.000Z",
+   "firstSeen": "2026-12-13T12:47:36.409Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "EA SPORTS UFC 6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZFFTOTd3ZmlRb3lsMDlVSERzZTVPakk4c2tYcEFyRnFaNDdRYWRKZG1QbmJNVnE4UXBrTjVTZldmZTNfSFlGQzBHRWNfOFNZc2g2dWR0bTUwcTg?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -59010,7 +59445,7 @@
    "firstSeen": "2026-12-10T03:47:33.409Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -59029,9 +59464,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90cUZmaE5wY1RxVTB1cUxMU3RSTFo4OXZRSlJYVlhHdHlCU3QwLTVQSFJURGZqR3dUTWt4WU1wVVBDTjVuTnhTTXBTQzkwcUw2aE4taC1zUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -190971,437 +191406,6 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000006.000187986.html"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』推計5,300万本で早くも歴代ランキング上位争いに！初代『ポケモン』や『サイバーパンク2077』超え。市場調査会社が報告",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175412.html",
-   "pubDate": "2026-11-28T07:13:29.000Z",
-   "firstSeen": "2026-11-28T07:47:35.607Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "business",
-    "ranking"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6",
-    "ポケモン",
-    "サイバーパンク2077"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175412.html"
-    },
-    {
-     "name": "Infoseek",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ra1VzU1IxYV9WMFI5LWFieTV1QlA4TnU1UEJSNUJLSnpaMXRZQ3QtNm5yMzdyZWdMZVNHTkhkR0kxeVVmRXpjd2syMnhVcEg1SWZLX2ZJQ0t6eDV3WjVYSWhudw?oc=5",
-     "via": "Googleニュース「PS5 発売」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "ASUSのゲーミングノートPCが21％お得！ RTX5070、Ryzen7 260搭載でさまざまなゲームを快適に遊べる【Amazonブラックフライデー2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95b21uQ1drSnpuRG44NTBNaUtvand1M3lQNEtJUVltc0NmR0lRSGhFaGU5YkhRQzZkYWxjN1VSdnk4OHpobXktbEExWWhUc0FHYlZpNWU2RFFNdw?oc=5",
-   "pubDate": "2026-11-28T07:05:00.000Z",
-   "firstSeen": "2026-11-29T01:47:38.491Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95b21uQ1drSnpuRG44NTBNaUtvand1M3lQNEtJUVltc0NmR0lRSGhFaGU5YkhRQzZkYWxjN1VSdnk4OHpobXktbEExWWhUc0FHYlZpNWU2RFFNdw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "中国のインディーゲームシーンを席巻するWePlay 2026、次なる舞台は日本か？",
-   "summary": "野心あふれるインディーゲームたち China indie Game Alliance（CiGA）が主催するWePlayは、中国最大のインディーゲームイベントであり、2026年はさらに規模を拡大した。 10周年を迎えた今年は、会場を大幅に規模の大きい上海国家会展センター（国家会展中…",
-   "link": "https://jp.ign.com/weplay/84681/weplay-2026",
-   "pubDate": "2026-11-28T06:44:43.000Z",
-   "firstSeen": "2026-11-28T07:47:35.607Z",
-   "image": "https://sm.ign.com/ign_jp/screenshot/default/blob_pw37.jpg",
-   "source": "IGN Japan",
-   "sourceId": "ign-jp",
-   "syndicated": false,
-   "kind": "general",
-   "lang": "ja",
-   "score": 15,
-   "categories": [
-    "event",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN Japan",
-     "sourceId": "ign-jp",
-     "link": "https://jp.ign.com/weplay/84681/weplay-2026"
-    }
-   ]
-  },
-  {
-   "title": "【約2,870円→0円】『FF10』×『Darkest Dungeon』な戦闘システムのゾンビサバイバルRPG『Dead Age 2』が無料配布中！GOGにて11月30日23時まで",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175411.html",
-   "pubDate": "2026-11-28T06:38:43.000Z",
-   "firstSeen": "2026-11-28T06:47:34.894Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": null,
-    "free": true
-   },
-   "platforms": [],
-   "works": [
-    "FF10",
-    "Darkest Dungeon",
-    "Dead Age 2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175411.html"
-    }
-   ]
-  },
-  {
-   "title": "『グランド・セフト・オートVI（GTA6）』開発元、チェーンソーが登場しないのは「やりすぎ」だったからと明かす。二人は刃を振り回すような人じゃない",
-   "summary": "『GTA6』では過去作に見られたチェーンソーや刀が武器としては登場しない。その理由について、本作開発元の幹部が海外メディアインタビューにて明かしている。",
-   "link": "https://automaton-media.com/articles/newsjp/20261128-481468/",
-   "pubDate": "2026-11-28T06:35:41.000Z",
-   "firstSeen": "2026-11-28T06:47:34.894Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261128-481468-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "グランド・セフト・オートVI(GTA6)"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261128-481468/"
-    }
-   ]
-  },
-  {
-   "title": "ドミニカには『GTA6』DLに1週間かかったユーザーも？超重量級のデータ量が改めて話題に",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/28/175410.html",
-   "pubDate": "2026-11-28T05:59:49.000Z",
-   "firstSeen": "2026-11-28T06:47:34.894Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/28/175410.html"
-    }
-   ]
-  },
-  {
-   "title": "5 Unnecessary Nintendo Switch 2 Accessories to Buy Yourself Before Black Friday Ends",
-   "summary": "Warning: You may not need these items, but you'll probably end up wanting them.",
-   "link": "https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026",
-   "pubDate": "2026-11-28T05:58:53.000Z",
-   "firstSeen": "2026-11-28T06:47:34.894Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/28/switch-2-accessories-1795845312542.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "ハードボイルド・トップダウンシューター「Kusan: オオカミの街」PS5/Switchパッケージ版が2027年3月4日に発売！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KVTU3dkxzRWpCbjFiMy1QQjNOUkV2V2lMLW1IQ1JiR1FmNXkweHU3MzE3ck44RWpaZlAwVDA1a1hhbzI3UjFWVW0xVG0xYS1OamFZWg?oc=5",
-   "pubDate": "2026-11-28T05:53:00.000Z",
-   "firstSeen": "2026-11-28T06:47:34.894Z",
-   "image": null,
-   "source": "Gamer",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 14,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gamer",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KVTU3dkxzRWpCbjFiMy1QQjNOUkV2V2lMLW1IQ1JiR1FmNXkweHU3MzE3ck44RWpaZlAwVDA1a1hhbzI3UjFWVW0xVG0xYS1OamFZWg?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    },
-    {
-     "name": "au Webポータル",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZTNDNmZydURmOWxpQ2NYR21DNTJVLXdmbEhBZDVSQXJSWU85aUQtNXlqb1J1cUt4RXVjdEpVQ3RSel9YX3NaTWNodHNyR0xRbDE2SDVxU2psd2hHaXJSQ0JDak5kOF9UQ2lnZFdR?oc=5",
-     "via": "Googleニュース「PS5 発売」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "【Amazon予約数ランキング】『レイトン教授と蒸気の新世界』が首位。『ドラクエモンスターズ4』は2～4位独占【11/15～11/21】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JSE1tdlBPUnhvTDhnSHJ3NHRmQWs0WnhnZkNnTnI0UVRWNXhtWlZWV2J0Z2h6T2hWTjhTNFpVZkY5dkR3cEdHWVgxMGozWmJqenJYRFhYSQ?oc=5",
-   "pubDate": "2026-11-28T05:44:00.000Z",
-   "firstSeen": "2026-11-28T05:47:36.685Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "ranking"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "レイトン教授と蒸気の新世界",
-    "ドラクエモンスターズ4"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JSE1tdlBPUnhvTDhnSHJ3NHRmQWs0WnhnZkNnTnI0UVRWNXhtWlZWV2J0Z2h6T2hWTjhTNFpVZkY5dkR3cEdHWVgxMGozWmJqenJYRFhYSQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "『マインクラフト』で「地球丸ごと1/1スケールで再現」するマルチサーバーが出現。推定“約2ペタバイト”の巨大忠実マップ、みんなの自宅もある",
-   "summary": "個人開発者のThijs Simonian氏は11月17日、『マインクラフト』にて地球上のあらゆる土地を実寸大で再現する非公式プロジェクト「WorldCraft」を発表した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261128-481441/",
-   "pubDate": "2026-11-28T05:00:04.000Z",
-   "firstSeen": "2026-11-28T05:47:36.685Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261128-481441-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "indie",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "マインクラフト"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261128-481441/"
-    }
-   ]
-  },
-  {
-   "title": "1月8日(金)「AI時代のデータセンターを支える液冷技術の基礎と導入・運用設計～DLC・液浸・リアドアの方式比較からCDU・配管設備、海外動向と国内DCへの適用課題まで～」Zoomセミナーを開講予定",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000001896.000080053.html",
-   "pubDate": "2026-11-28T04:40:40.000Z",
-   "firstSeen": "2026-11-28T04:47:36.349Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000001896.000080053.html"
-    }
-   ]
-  },
-  {
-   "title": "手がかりはすべて読んだページに。本格推理ノベル『正午の影』がSteamで配信中【電撃インディー#1558】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOT0dvZ2F6eHN5TTFRNmdmRkZEaUJVakFBX0owWWVFc3ZhY3A3bkZvX2pyN09KZTRXYjJEUWxrcFU4elJ5MzhDQ3BpRHdKbEZpUlQ5Nl94bFFjUQ?oc=5",
-   "pubDate": "2026-11-28T04:30:00.000Z",
-   "firstSeen": "2026-11-28T21:47:36.795Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "正午の影"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOT0dvZ2F6eHN5TTFRNmdmRkZEaUJVakFBX0owWWVFc3ZhY3A3bkZvX2pyN09KZTRXYjJEUWxrcFU4elJ5MzhDQ3BpRHdKbEZpUlQ5Nl94bFFjUQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "「エヴァ初号機 夜間戦闘Ver」ハイクオリティスタチューがお買い得セール！暴走に至ったシーンをLEDライトで演出",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/28/191724.html",
-   "pubDate": "2026-11-28T04:20:02.000Z",
-   "firstSeen": "2026-11-28T04:47:36.349Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/28/191724.html"
-    }
-   ]
-  },
-  {
-   "title": "好評配信中の「ロマンシング サガ リ・ユニバース」、「8周年記念 厄淵 第1弾」を開催！",
-   "summary": "株式会社アカツキゲームス（本社：東京都品川区、代表取締役：戸塚 佑貴、株式会社アカツキ100％子会社）は、株式会社スクウェア・エニックス（本社：東京都新宿区、代表取締役社長：桐生 隆司、以下スクウェア・...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000250.000097851.html",
-   "pubDate": "2026-11-28T04:15:18.000Z",
-   "firstSeen": "2026-11-28T04:47:36.349Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000250.000097851.html"
     }
    ]
   }
