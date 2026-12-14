@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T00:47:55.545Z",
+ "generatedAt": "2026-12-14T01:47:50.208Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1357,
+  "exact": 1340,
   "syndicated": 61,
-  "similar": 319,
-  "syndicatedTotal": 455,
+  "similar": 320,
+  "syndicatedTotal": 454,
   "syndicatedLeft": 28
  },
  "calendar": [
@@ -6703,6 +6703,20 @@
   {
    "date": "2026-12-16",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "しまむら店舗で「DISNEY・PIXAR」ハッピーバッグ8点セットが12月16日発売！「グローグー」や「トイ・ストーリー」など",
+   "link": "https://www.inside-games.jp/article/2026/12/14/192623.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-16",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -9031,6 +9045,22 @@
    "source": "電ファミニコゲーマー",
    "sources": 1,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-25",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "ボンボンドロップシールより「ドラクエ」デザインの新商品が1月25日に発売決定！スライムやドラキー、はぐれメタルたちがぷっくりシール化",
+   "link": "https://game.watch.impress.co.jp/docs/news/2164416.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -11876,8 +11906,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 535,
-   "accepted": 528
+   "archived": 536,
+   "accepted": 529
   },
   {
    "id": "denfaminico",
@@ -11887,8 +11917,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1175,
-   "accepted": 1014
+   "archived": 1177,
+   "accepted": 1016
   },
   {
    "id": "gamewatch",
@@ -11898,8 +11928,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 584,
-   "accepted": 546
+   "archived": 587,
+   "accepted": 549
   },
   {
    "id": "gamespark",
@@ -11909,8 +11939,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1223,
-   "accepted": 1198
+   "archived": 1224,
+   "accepted": 1199
   },
   {
    "id": "inside-games",
@@ -11920,8 +11950,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1682,
-   "accepted": 1279
+   "archived": 1683,
+   "accepted": 1278
   },
   {
    "id": "ps-blog",
@@ -11964,8 +11994,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 629,
-   "accepted": 482
+   "archived": 631,
+   "accepted": 484
   },
   {
    "id": "gnews-dengeki",
@@ -11975,8 +12005,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 568,
-   "accepted": 338
+   "archived": 572,
+   "accepted": 339
   },
   {
    "id": "gnews-newgame",
@@ -11986,8 +12016,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 716,
-   "accepted": 679
+   "archived": 718,
+   "accepted": 680
   },
   {
    "id": "gnews-switch2",
@@ -11997,8 +12027,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1192,
-   "accepted": 1010
+   "archived": 1190,
+   "accepted": 1008
   },
   {
    "id": "gnews-ps5",
@@ -12008,8 +12038,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 714,
-   "accepted": 666
+   "archived": 697,
+   "accepted": 648
   },
   {
    "id": "gnews-update",
@@ -12019,8 +12049,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 439,
-   "accepted": 349
+   "archived": 441,
+   "accepted": 350
   },
   {
    "id": "prtimes",
@@ -12030,8 +12060,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25414,
-   "accepted": 400
+   "archived": 25480,
+   "accepted": 401
   },
   {
    "id": "gematsu",
@@ -12052,8 +12082,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1158,
-   "accepted": 1158
+   "archived": 1156,
+   "accepted": 1156
   },
   {
    "id": "eurogamer",
@@ -12085,8 +12115,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 357,
-   "accepted": 357
+   "archived": 356,
+   "accepted": 356
   },
   {
    "id": "pcgamer",
@@ -12096,11 +12126,356 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 653,
-   "accepted": 653
+   "archived": 654,
+   "accepted": 654
   }
  ],
  "items": [
+  {
+   "title": "基本プレイ無料化したハクスラRPG『Path of Exile 2』Steam同接68万人超で過去最高を更新！早期アクセス時の記録を10万人上回る",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/14/176091.html",
+   "pubDate": "2026-12-14T01:45:03.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 24,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "Path of Exile 2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/14/176091.html"
+    }
+   ]
+  },
+  {
+   "title": "『Escape from Tarkov』突如メンテナンス入り、そのまま“再開時期未定”に。原因は不明、新シーズン開始直前に異変",
+   "summary": "Battlestate Gamesは12月14日、『Escape from Tarkov』のサーバーメンテナンスを開始した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261214-484813/",
+   "pubDate": "2026-12-14T01:41:29.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484813-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Escape from Tarkov"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261214-484813/"
+    }
+   ]
+  },
+  {
+   "title": "PlayVital、Nintendo Switch 2対応の単色カラー収納ケースを発売",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000020.000159276.html",
+   "pubDate": "2026-12-14T01:40:50.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000020.000159276.html"
+    }
+   ]
+  },
+  {
+   "title": "ボンボンドロップシールより「ドラクエ」デザインの新商品が1月25日に発売決定！スライムやドラキー、はぐれメタルたちがぷっくりシール化",
+   "summary": "クーリアは、「ドラゴンクエスト（ドラクエ）」デザインのボンボンドロップシールを2027年1月25日より順次発売する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2164416.html",
+   "pubDate": "2026-12-14T01:28:25.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2164416.html"
+    }
+   ]
+  },
+  {
+   "title": "「スト6」団体戦も高校生たちのハイレベルな戦いに！ N高等学校「神々のたけの味噌煮」が総合優勝【第4回 NASEF JAPAN全日本高校eスポーツ選手権】",
+   "summary": "国際教育eスポーツ連盟ネットワーク日本本部（NASEF JAPAN）は12月13日、東京・新宿のHAL東京にて「第4回 NASEF JAPAN全日本高校eスポーツ選手権」の「ストリートファイター6（以下、スト6）」団体部門の全国決勝を開催した。",
+   "link": "https://game.watch.impress.co.jp/docs/kikaku/2164404.html",
+   "pubDate": "2026-12-14T01:24:47.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/kikaku/2164404.html"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】炭酸飲料「サントリー 天然水 SPARKLING」（500ml×24本）がお買い得。まとめ買いにぴったり",
+   "summary": "Amazonにて、サントリーの炭酸飲料「サントリー 天然水 SPARKLING」（500ml×24本）が特別価格で販売されている。セール価格は参考価格から44%オフの1,747円。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2164375.html",
+   "pubDate": "2026-12-14T01:21:53.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2164375.html"
+    }
+   ]
+  },
+  {
+   "title": "プレバンでガンプラ3商品が再販！「ガンダムTR-6［ハイゼンスレイII・ラー］（ADVANCE OF Z ティターンズの旗のもとに）」や「ゼータプラスC1」も",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/14/192626.html",
+   "pubDate": "2026-12-14T01:10:03.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/14/192626.html"
+    }
+   ]
+  },
+  {
+   "title": "【最大12人対戦】高速で一般車の隙間をすり抜けるレースゲーム『クイックドライブ』が「非常に好評」スタート。隙間を抜けるスリルや中毒性、フレンドと遊ぶおもしろさを評価する声が多数",
+   "summary": "対戦では一般車に触れたら脱落で、最初にゴールした人が勝ち。脱落したら助手席からちょっかいを出せる。12月25日まで30％オフの980円",
+   "link": "https://news.denfaminicogamer.jp/news/261214d",
+   "pubDate": "2026-12-14T01:05:43.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_6eb1305e08c40f72047cbf5c7cadf745a4af0c28.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "クイックドライブ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261214d"
+    }
+   ]
+  },
+  {
+   "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+   "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
+   "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+   "pubDate": "2026-12-14T01:00:46.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/"
+    }
+   ]
+  },
+  {
+   "title": "【9,020円→1,353円】『テイルズ オブ』シリーズの穴吹健児氏が手がけた、念力で怪異を討つARPG『SCARLET NEXUS』Steamで最安値セール中",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/14/176090.html",
+   "pubDate": "2026-12-14T01:00:03.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "steam"
+    ],
+    "off": null,
+    "free": false
+   },
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "テイルズ オブ",
+    "SCARLET NEXUS"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/14/176090.html"
+    }
+   ]
+  },
+  {
+   "title": "「ゴールデンカムイ ヒグマのスープ」先行体験。原作ファンだからこそ遠回りしてしまう？ あの名場面や“迷”場面の数々が水平思考クイズに",
+   "summary": "原作ファンだからこそ，ひっかけにはまる？ 「ゴールデンカムイ」の名場面や珍場面が水平思考クイズになったナゾトキカードゲーム「ゴールデンカムイヒグマのスープ」を先行体験したところ，原作を知っている人も知らない人も，それぞれの知識や着眼点を生かして楽しめるゲームだった。",
+   "link": "https://www.4gamer.net/games/991/G999103/20261130016/",
+   "pubDate": "2026-12-14T01:00:00.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 1,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999103/20261130016/"
+    }
+   ]
+  },
+  {
+   "title": "『タルコフ』のメンテナンスが“無期限”で実施中、技術的な問題への対策のため。補償の実施も告知",
+   "summary": "全システムの正常な動作が確認でき次第サーバーを再開するとのこと。停止期間に対しては全プレイヤーへの補償も予告",
+   "link": "https://news.denfaminicogamer.jp/news/261214f",
+   "pubDate": "2026-12-14T00:57:00.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_ce1407465e6207a69dafd22e7e071097c4a56757.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "タルコフ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261214f"
+    }
+   ]
+  },
   {
    "title": "JR東日本脱出ゲーム「踊る山手大捜査線 山手線を駆け抜けろ！」が全国どこからでも遊べる「アーカイブ版」に！12月13日（日）21時よりプレイキット販売開始",
    "summary": "",
@@ -12126,6 +12501,32 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000197.000148619.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむら店舗で「DISNEY・PIXAR」ハッピーバッグ8点セットが12月16日発売！「グローグー」や「トイ・ストーリー」など",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/14/192623.html",
+   "pubDate": "2026-12-14T00:40:03.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/14/192623.html"
     }
    ]
   },
@@ -14843,6 +15244,35 @@
    ]
   },
   {
+   "title": "David Grebeň、ローグライク要素を取り入れた放置タワーディフェンス『Nadir:放置タワーディフェンス』をリリース",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FdWhZVkNaazdBNGczYnV3MFRtbTZfSFlJVXczdFlwN05aY0VqcUxSdUlPMlRxX0s4Wk1IbXJ4N0F5WHhV?oc=5",
+   "pubDate": "2026-12-13T07:51:00.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "gamebiz【ゲームビズ】",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Nadir:放置タワーディフェンス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "gamebiz【ゲームビズ】",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1FdWhZVkNaazdBNGczYnV3MFRtbTZfSFlJVXczdFlwN05aY0VqcUxSdUlPMlRxX0s4Wk1IbXJ4N0F5WHhV?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
    "title": "「三國志」シリーズ最新作『三國志15』の開発が正式発表。シブサワ・コウ氏が「TGS2026」にて「必ず作ります」と意気込みを語っていた",
    "summary": "公開された告知ムービーでは過去作を振り返りつつ、「まだ見ぬ進化に刮目せよ」「変化を制し、乱世を制す」という文言も",
    "link": "https://news.denfaminicogamer.jp/news/261213c",
@@ -15202,38 +15632,6 @@
    ]
   },
   {
-   "title": "RAIDENWORKS、『煉獄』の影響を受けたダーク3DアクションRPG『EGO DESCENT』をSteam向けにリリース | gamebiz",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9USmF1SjJPZHZsOUhVaEF0ejl5bnZBM3lvRDRYMm1HUTNNNzFseVZGcUJXenNZWkhTZWtB?oc=5",
-   "pubDate": "2026-12-13T05:49:00.000Z",
-   "firstSeen": "2026-12-13T06:47:32.396Z",
-   "image": null,
-   "source": "Howl.Link",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "煉獄",
-    "EGO DESCENT"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9USmF1SjJPZHZsOUhVaEF0ejl5bnZBM3lvRDRYMm1HUTNNNzFseVZGcUJXenNZWkhTZWtB?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
    "title": "コントローラと光線銃で一風変わった協力プレイを楽しめる，NES向け新作のクラウドファンディングが実施中。ジェットパックを背負ったサンタになり，オモチャをラッピング",
    "summary": "コントローラと光線銃で一風変わった協力プレイを楽しめるNES（海外ファミコン）向けの新作ソフト「SantaSoars」のクラウドファンディングが行われている。プレイヤーはジェットパックを背負ったサンタクロースとなり，洗脳されたオモチャたちを再びラッピングしていく。",
    "link": "https://www.4gamer.net/games/999/G999905/20261213004/",
@@ -15258,6 +15656,44 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/999/G999905/20261213004/"
+    }
+   ]
+  },
+  {
+   "title": "RAIDENWORKS、『煉獄』の影響を受けたダーク3DアクションRPG『EGO DESCENT』をSteam向けにリリース | gamebiz",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9USmF1SjJPZHZsOUhVaEF0ejl5bnZBM3lvRDRYMm1HUTNNNzFseVZGcUJXenNZWkhTZWtB?oc=5",
+   "pubDate": "2026-12-13T05:19:00.000Z",
+   "firstSeen": "2026-12-13T06:47:32.396Z",
+   "image": null,
+   "source": "Howl.Link",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "煉獄",
+    "EGO DESCENT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9USmF1SjJPZHZsOUhVaEF0ejl5bnZBM3lvRDRYMm1HUTNNNzFseVZGcUJXenNZWkhTZWtB?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "gamebiz【ゲームビズ】",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43RmdXS3lhUTMzQ1QwbnJLdTBCU1JTT2pQRHg1eE5ja0VLQ0d5ZTAyNUV1Rm9qWGNlbDIxazVWa005QVhj?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -47785,7 +48221,7 @@
    "firstSeen": "2026-12-11T01:47:33.844Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -47803,9 +48239,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03YWFlbFlHbXgxQkhVRkk5ek43cmxhWld3cTBWZl9RSGZ0ZHRxZU93S0FJLW15T0ZzOF9NSHNrajZCS0o1c2tCdng0dWFsM2Z1MVhOeHJTNA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -57185,6 +57621,37 @@
      "name": "ファミ通",
      "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKT3NsbjJPcmFHUVlyUjZKcU5VQkxjczVlX285QlJMMjRZVW15QUJ0cTQ1RThoSXo1ckNPcEZQaGZFVUN3SkZQOC11VG54WDZ0aEVWOHNlYw?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
+   "title": "『PUKEY GODDESS SHOT TRICK』の販売数が100万本を突破。わずか2日でウィッシュリスト登録数の“ほぼ100％”を売り上げる",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jRUItRUx1TlRmcmFocFVBMVkzNnpQSHdNSi1iNVl2YTdBelk4cWo4OXhoUTBQTW9YRmQ2SlNaUERwa1g5YUZScTJsWVdMMDB5VnFXdTRpTQ?oc=5",
+   "pubDate": "2026-12-10T08:55:00.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "PUKEY GODDESS SHOT TRICK"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jRUItRUx1TlRmcmFocFVBMVkzNnpQSHdNSi1iNVl2YTdBelk4cWo4OXhoUTBQTW9YRmQ2SlNaUERwa1g5YUZScTJsWVdMMDB5VnFXdTRpTQ?oc=5",
      "via": "Googleニュース「ファミ通」"
     }
    ]
@@ -73931,7 +74398,7 @@
    "firstSeen": "2026-12-09T06:48:07.213Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -73948,9 +74415,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DcnpFMTVTenc1MDY4aEZTd2Zxd0ViVHBCeVFVS3pwU2p2azkzdTVuQXppc1hPTXdyNzRWNDhyU0ZocGtqNXRBTVZuTjBBbjhGNTU5eXk2NA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -85486,6 +85953,35 @@
      "name": "Gematsu",
      "sourceId": "gematsu",
      "link": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb"
+    }
+   ]
+  },
+  {
+   "title": "『魔法使いの夜』入場者特典第4弾は“蒼崎青子ビジュアルブック”。12/12より配布開始",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RNGtfQ1Jlazl5TDdQUlJROThFYUJfT1VHbnl2VFh6MzYtWmFtOXk1YllLcUVDd1FFa29QSi1aSVBhQWt0SzBHcVhQTERYdC1IWmRlVVFoQlQ5UQ?oc=5",
+   "pubDate": "2026-12-08T05:49:00.000Z",
+   "firstSeen": "2026-12-14T01:47:34.299Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "魔法使いの夜"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RNGtfQ1Jlazl5TDdQUlJROThFYUJfT1VHbnl2VFh6MzYtWmFtOXk1YllLcUVDd1FFa29QSi1aSVBhQWt0SzBHcVhQTERYdC1IWmRlVVFoQlQ5UQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -190921,452 +191417,6 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/"
-    }
-   ]
-  },
-  {
-   "title": "Shrek 5 Teaser Reveals First Look at Updated Designs for Dragon and More Classic Characters",
-   "summary": "DreamWorks has revealed a new Shrek 5 teaser video that shows off a first look at updated designs for Dragon and other classic characters.",
-   "link": "https://www.ign.com/articles/shrek-5-teaser-reveals-first-look-at-updated-designs-for-dragon-and-more-classic-characters",
-   "pubDate": "2026-11-28T17:30:09.000Z",
-   "firstSeen": "2026-11-28T18:47:43.300Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/28/shrek-5-dragon-1795886845659.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/shrek-5-teaser-reveals-first-look-at-updated-designs-for-dragon-and-more-classic-characters"
-    }
-   ]
-  },
-  {
-   "title": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
-   "summary": "After 4 hours in Blackrock Depths, I'm not sure anymore.",
-   "link": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
-   "pubDate": "2026-11-28T17:00:00.000Z",
-   "firstSeen": "2026-11-28T17:47:35.611Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/Eb7Lyk5fXT9XMLtLfPVys8-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/"
-    }
-   ]
-  },
-  {
-   "title": "Call of Duty movie will \"probably\" feature Captain Price",
-   "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more",
-   "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-   "pubDate": "2026-11-28T16:33:40.000Z",
-   "firstSeen": "2026-11-28T16:47:40.761Z",
-   "image": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg"
-    }
-   ]
-  },
-  {
-   "title": "Don’t Snooze on These Sleeping Pokémon Plushies, Now 50% Off for Black Friday Weekend",
-   "summary": "Gotta catch some Zzzs!",
-   "link": "https://www.ign.com/articles/sleeping-pokemon-plushies-deal-black-friday-2026",
-   "pubDate": "2026-11-28T16:17:00.000Z",
-   "firstSeen": "2026-11-28T16:47:40.761Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/28/untitled-design-23-1795878233421.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 50,
-    "free": false
-   },
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/sleeping-pokemon-plushies-deal-black-friday-2026"
-    }
-   ]
-  },
-  {
-   "title": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo's Best Credits Sequence",
-   "summary": "Credit where credit's due. Editor's note: It really should go without saying...so we're not going to say it. Common sense is your friend, as…",
-   "link": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
-   "pubDate": "2026-11-28T16:00:00.000Z",
-   "firstSeen": "2026-11-28T16:47:40.761Z",
-   "image": "https://images.nintendolife.com/30dda5634c006/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
-   "summary": "I'm obsessed with Leonida's nightlife.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
-   "pubDate": "2026-11-28T16:00:00.000Z",
-   "firstSeen": "2026-11-28T16:47:40.761Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/uH4HVCG6DkzwRjendWpp2D-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/"
-    }
-   ]
-  },
-  {
-   "title": "『めっちゃカメレオン』ハイパーゲーム大会用のステージが後日一般公開へ。「すごい素敵なステージだった」と称賛の声",
-   "summary": "同作の競技はシステムの不都合により中止となっていた。SNSでは「作ってくれてありがとう」「じっくり見たい」と、制作への感謝や公開を楽しみにする反応も",
-   "link": "https://news.denfaminicogamer.jp/news/261128n",
-   "pubDate": "2026-11-28T15:36:45.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/HYNRx3dbIAEwySc-1024x593.jpeg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "めっちゃカメレオン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261128n"
-    }
-   ]
-  },
-  {
-   "title": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
-   "summary": "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Per…",
-   "link": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-p-studio-head-kazuhisa-wada-ign30-interview",
-   "pubDate": "2026-11-28T15:18:40.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/28/ign-icons-kazuhisa-wada-persona-4-revival-blogroll-1795878922147.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-p-studio-head-kazuhisa-wada-ign30-interview"
-    }
-   ]
-  },
-  {
-   "title": "「ファイナルファンタジーXV」10周年世界を愛した王子ノクトと駆け抜けた、永遠のロードトリップの長い長い記憶を振り返る",
-   "summary": "「自分はこのイオスという世界を、こんなにも隅々まで愛してしまったのだ」",
-   "link": "https://game.watch.impress.co.jp/docs/kikaku/2159026.html",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/kikaku/2159026.html"
-    }
-   ]
-  },
-  {
-   "title": "東京ディズニーシーのアトラクション「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」が明日11月30日より運営再開",
-   "summary": "東京ディズニーシーは、アトラクション「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」の運営を明日11月30日より再開する。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2158530.html",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2158530.html"
-    }
-   ]
-  },
-  {
-   "title": "中古ソフト・ゲーム機がお買い得。ゲオのセール「GEO BLACK FRIDAY SALE 2026」が本日11月29日まで",
-   "summary": "ゲオストアは、セール「GEO BLACK FRIDAY SALE 2026」を全国のゲオショップ・ゲオモバイル約950店舗およびゲオオンラインストアで開催している。期間は本日11月29日まで。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2158525.html",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2158525.html"
-    }
-   ]
-  },
-  {
-   "title": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better",
-   "summary": "Night Street Games' team-based shooter may not be perfect, but it is pretty clever.",
-   "link": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/wcrhQxUfagCcLxicbTER9R-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/"
-    }
-   ]
-  },
-  {
-   "title": "Queen's Domain review: The finest metroidvania ever made",
-   "summary": "50 hours, four endings, and 52 achievements of pure videogames.",
-   "link": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/rpg/queens-domain-review/"
-    }
-   ]
-  },
-  {
-   "title": "『FF15』10周年。「悪い やっぱ辛えわ」と、旅の終着で仲間に打ち明けたノクトの本音の言葉に涙……【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92eVZXckVHcU9mWmNhX2MtMjNIT0JYZm5DU1NQVzZnMTVjeUV3a0tvQmdCRzdTZGp4aVVpOHZxNWI3WXhoQkRLcFdPTTJfMzlGSy1wcUYwdw?oc=5",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-28T17:47:35.611Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FF15"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92eVZXckVHcU9mWmNhX2MtMjNIT0JYZm5DU1NQVzZnMTVjeUV3a0tvQmdCRzdTZGp4aVVpOHZxNWI3WXhoQkRLcFdPTTJfMzlGSy1wcUYwdw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "『メタルギア ソリッド 2』日本発売25周年。ハードの進化でより臨場感が増したステルスアクション。新主人公“雷電”にも驚かされた【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tNHlETnEzaTBpd29sSUJrZTV4clNPdVh4THFVQk50dlVucTVOVnFiX1ltWFQ0RmF0ZWZxaW5FNDB1M3FQYVpCZ21pckJ2TVVTbGJSc3NiSQ?oc=5",
-   "pubDate": "2026-11-28T15:00:00.000Z",
-   "firstSeen": "2026-11-29T14:47:32.015Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "メタルギア ソリッド 2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tNHlETnEzaTBpd29sSUJrZTV4clNPdVh4THFVQk50dlVucTVOVnFiX1ltWFQ0RmF0ZWZxaW5FNDB1M3FQYVpCZ21pckJ2TVVTbGJSc3NiSQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "『アイマス シンデレラガールズ』15周年イベントのDAY1をリポート。LOVE&CHILLなPartyをテーマに、DJプレイや生バンドによるパフォーマンス、過去の好評企画のリバイバルチャレンジなどてんこ盛りの4時間に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85MGhOLW9oeHFxTTIxV21Hc2JaeEh0cUxrZHIwSWc2bTdBNU81Umx6MWFVYlZhSkZ3SWVKNzdhMllXQnp3eXlvQ3pwdlJVTlFFZnpZY29Ldw?oc=5",
-   "pubDate": "2026-11-28T14:30:00.000Z",
-   "firstSeen": "2026-11-28T15:47:34.493Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "アイマス シンデレラガールズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85MGhOLW9oeHFxTTIxV21Hc2JaeEh0cUxrZHIwSWc2bTdBNU81Umx6MWFVYlZhSkZ3SWVKNzdhMllXQnp3eXlvQ3pwdlJVTlFFZnpZY29Ldw?oc=5",
-     "via": "Googleニュース「ファミ通」"
     }
    ]
   }
