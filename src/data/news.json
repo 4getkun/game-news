@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-14T04:47:57.789Z",
+ "generatedAt": "2026-12-14T05:47:57.473Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1336,
+  "exact": 1331,
   "syndicated": 62,
   "similar": 321,
-  "syndicatedTotal": 452,
-  "syndicatedLeft": 29
+  "syndicatedTotal": 451,
+  "syndicatedLeft": 30
  },
  "calendar": [
   {
@@ -6641,6 +6641,20 @@
   {
    "date": "2026-12-16",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "セガ・奥成洋輔氏が「ゲームの保存活動」について語る。第5回ゲームアーカイブ推進連絡協議会カンファレンスが12月16日17時よりニコ生で無料配信",
+   "link": "https://news.denfaminicogamer.jp/news/261214m",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-16",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -8233,6 +8247,22 @@
    "sources": 1,
    "categories": [
     "new"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-31",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "TYPE-MOONの特番「TYPE-MOON Project 大晦日TVスペシャル2026」がTOKYO MXで12月31日22時から放送決定「FGO」などの楽曲のスペシャルパフォーマンス映像も",
+   "link": "https://game.watch.impress.co.jp/docs/news/2164532.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [
+    "trailer"
    ],
    "platforms": [],
    "spoiler": false
@@ -10861,23 +10891,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-03-25",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "異形の精霊たちに立ち向かうオープンワールド・デッキ構築型ローグライク「Death Howl」PS5/Switchパッケージ版が2027年3月25日に発売！",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Y2xBeUlEaWFiMGFzQ3dnSXNySWlkbHBzNXE0ZkxXVmR2TEZCZjBiSmRJQm95ajZIRVpwV1pwdEttMm9Fd0JlMFluODBUelJQdkZwcA?oc=5",
-   "source": "Gamer",
-   "sources": 1,
-   "categories": [],
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "spoiler": false
-  },
-  {
    "date": "2027-03-26",
    "precision": "day",
    "verb": "release",
@@ -11902,8 +11915,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 976,
-   "accepted": 950
+   "archived": 977,
+   "accepted": 951
   },
   {
    "id": "4gamer-sp",
@@ -11935,8 +11948,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1179,
-   "accepted": 1020
+   "archived": 1181,
+   "accepted": 1022
   },
   {
    "id": "gamewatch",
@@ -11946,8 +11959,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 592,
-   "accepted": 554
+   "archived": 593,
+   "accepted": 555
   },
   {
    "id": "gamespark",
@@ -11957,8 +11970,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1232,
-   "accepted": 1206
+   "archived": 1231,
+   "accepted": 1205
   },
   {
    "id": "inside-games",
@@ -11968,8 +11981,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1693,
-   "accepted": 1285
+   "archived": 1695,
+   "accepted": 1287
   },
   {
    "id": "ps-blog",
@@ -12012,8 +12025,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 627,
-   "accepted": 480
+   "archived": 628,
+   "accepted": 481
   },
   {
    "id": "gnews-dengeki",
@@ -12023,7 +12036,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 570,
+   "archived": 569,
    "accepted": 336
   },
   {
@@ -12034,8 +12047,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 715,
-   "accepted": 675
+   "archived": 713,
+   "accepted": 673
   },
   {
    "id": "gnews-switch2",
@@ -12045,8 +12058,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1200,
-   "accepted": 1016
+   "archived": 1205,
+   "accepted": 1020
   },
   {
    "id": "gnews-ps5",
@@ -12056,8 +12069,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 694,
-   "accepted": 645
+   "archived": 685,
+   "accepted": 636
   },
   {
    "id": "gnews-update",
@@ -12067,8 +12080,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 443,
-   "accepted": 352
+   "archived": 441,
+   "accepted": 350
   },
   {
    "id": "prtimes",
@@ -12078,7 +12091,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25628,
+   "archived": 25696,
    "accepted": 399
   },
   {
@@ -12149,6 +12162,259 @@
   }
  ],
  "items": [
+  {
+   "title": "「ジャンプフェスタ2027」にフリューが出展！クレーンゲームやカプセルトイ、クリアトレカ作成など多彩な体験企画を実施",
+   "summary": "フリュー株式会社（本社：東京都渋谷区、代表取締役社長：榎本雅仁、以下フリュー）は、2026年12月19日（土）・20日（日）に千葉・幕張メッセにて開催される「ジャンプ」の一大エンタメイベント「ジャンプフェ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000002349.000005167.html",
+   "pubDate": "2026-12-14T05:40:42.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000002349.000005167.html"
+    }
+   ]
+  },
+  {
+   "title": "“お姉さん系上司”との微百合ADV『余燼列車』、好評率100％の熱烈スタート。「量子パズル」や経営パートもある、怪しい巨大企業でのSF推理劇",
+   "summary": "WindField Gamesは12月11日、plasmafallが手がける『余燼列車』をリリースした。リリース後、本作は100％の好評率を誇る高評価を獲得している。",
+   "link": "https://automaton-media.com/articles/newsjp/20261214-484870/",
+   "pubDate": "2026-12-14T05:40:15.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484870-002.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "余燼列車"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261214-484870/"
+    }
+   ]
+  },
+  {
+   "title": "『プロジェクト・ヘイル・メアリー』や『反ミーム部門は存在しない』など早川書房の電子書籍約1400点以上をお得に購入できる冬の大型セールが開催中！2026年12月24日までの開催",
+   "summary": "『三体』『記銘師ディンの事件録』『土人形と動死体』など話題作も数多く対象に。2026年12月24日まで開催",
+   "link": "https://news.denfaminicogamer.jp/news/261214n",
+   "pubDate": "2026-12-14T05:37:03.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/4709a467990852d9408e395abace0eba-697x1024.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "プロジェクト・ヘイル・メアリー",
+    "反ミーム部門は存在しない"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261214n"
+    }
+   ]
+  },
+  {
+   "title": "麻雀中に乱闘開始！牌を投げ場外でも戦う、作者自ら「治安極悪麻雀ゲーム」と評した『深夜雀荘』開発映像がバズる。Steamでリリースされるかも",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/14/176100.html",
+   "pubDate": "2026-12-14T05:30:03.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "深夜雀荘"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/14/176100.html"
+    }
+   ]
+  },
+  {
+   "title": "「サンリオキャラクターズ」ハローキティ、クロミたちと楽しく“推し活”！うちわプレート付き貯金箱全6種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/14/192647.html",
+   "pubDate": "2026-12-14T05:30:03.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/14/192647.html"
+    }
+   ]
+  },
+  {
+   "title": "セガ・奥成洋輔氏が「ゲームの保存活動」について語る。第5回ゲームアーカイブ推進連絡協議会カンファレンスが12月16日17時よりニコ生で無料配信",
+   "summary": "海外でのアーケードゲーム保存の現状や日本の立ち位置を解説する、おにたま氏の講演も実施",
+   "link": "https://news.denfaminicogamer.jp/news/261214m",
+   "pubDate": "2026-12-14T05:15:06.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/1797223996920-4ca6a32d-423f-4607-b6a2-d907ba726009_1.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261214m"
+    }
+   ]
+  },
+  {
+   "title": "カヌードスの乱を背景にしたブラジル産サバイバルADV「ARIDA 2: Rise of the Brave」，日本語対応で2027年内にリリースへ",
+   "summary": "ブラジルのAocaGameLabは，技術見本市「BahiaTechExperience2026」で，開発中のサバイバルADV「ARIDA2:RiseoftheBrave」の最新デモを披露した。19世紀末のブラジルを舞台に少女の旅を描く作品で，日本語に対応し，2027年内にリリース…",
+   "link": "https://www.4gamer.net/games/004/G100471/20261214010/",
+   "pubDate": "2026-12-14T05:05:18.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/004/G100471/20261214010/"
+    }
+   ]
+  },
+  {
+   "title": "ユニクロに「スヌーピー」男女兼用の新作UT登場！さりげないユーモアを表現した全4種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/14/192646.html",
+   "pubDate": "2026-12-14T05:00:03.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/14/192646.html"
+    }
+   ]
+  },
+  {
+   "title": "TYPE-MOONの特番「TYPE-MOON Project 大晦日TVスペシャル2026」がTOKYO MXで12月31日22時から放送決定「FGO」などの楽曲のスペシャルパフォーマンス映像も",
+   "summary": "TOKYO MX（東京メトロポリタンテレビジョン）は、12月31日22時から特別番組「TYPE-MOON Project 大晦日TVスペシャル2026」を放送する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2164532.html",
+   "pubDate": "2026-12-14T04:45:38.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2164532.html"
+    }
+   ]
+  },
   {
    "title": "『崩壊：スターレイル』Ver.5.0では「星5キャラを無料でもらえるショップ」実装へ。ロビンや花火など限定星5キャラ16体も対象、2バージョン分のミッション達成で交換できる",
    "summary": "『崩壊：スターレイル』のVer.5.0では星5キャラクターが交換対象のショップ「星夜の回廊」が登場する。",
@@ -13093,6 +13359,35 @@
    ]
   },
   {
+   "title": "『仁王３』新モード“修羅の戦場”は全100階層！ DLC2開発秘話",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96WE42b2ZRWE5SbVFrZHhuM2JrVTZuTWVGSHJQaldxY1JaNlJzY01PbV9UVlNIelFjSEtjcEtreVRKQ0s5dGNtUWVYRktGWUVMRDBlSG13M2xQUQ?oc=5",
+   "pubDate": "2026-12-14T03:00:00.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "仁王3"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96WE42b2ZRWE5SbVFrZHhuM2JrVTZuTWVGSHJQaldxY1JaNlJzY01PbV9UVlNIelFjSEtjcEtreVRKQ0s5dGNtUWVYRktGWUVMRDBlSG13M2xQUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "文字NG“絵文字だけ”のチャットサービス『emoji2emoji』が公開約3日で利用者「177万人」の大盛況。日本国外の利用者が約61％を占める",
    "summary": "ランダムにマッチングした人と1対1での絵文字チャットが楽しめる無料・登録不要のWebアプリ。一期一会の会話を画像に残すことも可能",
    "link": "https://news.denfaminicogamer.jp/news/261214k",
@@ -13248,6 +13543,37 @@
    ]
   },
   {
+   "title": "任天堂、Switch2の売れ行き鈍化で減収 値上げなどで増益確保",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXZ5RnNDRlBWRWFac0pOWWZIYXhDU3RuaklhdkYyWmZPZnpuSVUzclFkTlI2b3ZKZnJTWTdmNTZmSWlNYU5YZHpDa2NobjFTVEcyMGx4ODNLai1JcHM0b2xVUFBaczJ2OHJIaGpUWlozYWpvU0MwY1ZYb2Y5eTRfZjJSaWNXcV8yMUI4aHZsdjdfdDNDNERRaG9tZXVMei1yeUE?oc=5",
+   "pubDate": "2026-12-14T02:32:59.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "朝日新聞",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "朝日新聞",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXZ5RnNDRlBWRWFac0pOWWZIYXhDU3RuaklhdkYyWmZPZnpuSVUzclFkTlI2b3ZKZnJTWTdmNTZmSWlNYU5YZHpDa2NobjFTVEcyMGx4ODNLai1JcHM0b2xVUFBaczJ2OHJIaGpUWlozYWpvU0MwY1ZYb2Y5eTRfZjJSaWNXcV8yMUI4aHZsdjdfdDNDNERRaG9tZXVMei1yeUE?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
    "title": "“病み系配信者”を育成する『NEEDY GIRL OVERDOSE』が897円！ SF人狼や90年代インドネシアジュブナイルなど、Steamで高評価のADVもお買い得【eショップ・PS Storeのお薦めセール】",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2026/12/14/192632.html",
@@ -13337,36 +13663,6 @@
    ]
   },
   {
-   "title": "「ハイキュー!!」新作ゲーム、川西太一役の声優変更を発表 アニメから変更 大森大樹→井上雄貴へ（スポニチアネックス）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45RTgzVk1OYzF5NzZ5Vy1fV0tqbDhOTWhjUThmUE5TWkJ3U1c2NlBWbmhGdVR0NHQtVGhmU3ctWjd4T2ZFaXpTbFNrRlE1eXpLVjZVcThfcmRkZWNoYnNzTTlnNXdEbWlCb1JRRmFTODQzMWc0ZDFSaVlTZFdNUmM?oc=5",
-   "pubDate": "2026-12-14T02:19:17.000Z",
-   "firstSeen": "2026-12-14T02:47:32.998Z",
-   "image": null,
-   "source": "スポニチアネックス（Yahoo!ニュース）",
-   "sourceId": "gnews-newgame",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "スポニチアネックス（Yahoo!ニュース）",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45RTgzVk1OYzF5NzZ5Vy1fV0tqbDhOTWhjUThmUE5TWkJ3U1c2NlBWbmhGdVR0NHQtVGhmU3ctWjd4T2ZFaXpTbFNrRlE1eXpLVjZVcThfcmRkZWNoYnNzTTlnNXdEbWlCb1JRRmFTODQzMWc0ZDFSaVlTZFdNUmM?oc=5",
-     "via": "Googleニュース「新作ゲーム」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
    "title": "PlayVital、Switch2対応の単色カラー収納ケース5種を発売。単色カラーの保護ケースと組み合わせて楽しめる",
    "summary": "PlayVitalは、Nintendo Switch 2対応の単色カラーの収納ケースを発売した。5種類あり、価格は各6,980円。",
    "link": "https://game.watch.impress.co.jp/docs/news/2164448.html",
@@ -13427,7 +13723,7 @@
    ]
   },
   {
-   "title": "「ハイキュー!!」新作ゲーム、川西太一役の声優変更 井上雄貴が担当へ",
+   "title": "ゲーム版「ハイキュー!!」声優交代を発表 川西太一役がアニメから変更 大森大樹→井上雄貴へ",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaDA3WnlVQzlrcVNqVWVXeGJ3QjUyWDU1SkVqX2RoTVZCNVc3N3IydTZ1N0lnVm5LRGxVc3ZVVWFKSDNxZFJJaEtGclFCeFVDZkdsdHBFWDBpNDJkQk01RW9zd05YTnNzNGRZbkpFVF9sOERvNHhoZnZPdFhXWmFsUzByaUhGM3oyeUhsdTJzVHBZai0zZFE?oc=5",
    "pubDate": "2026-12-14T02:18:00.000Z",
@@ -13444,7 +13740,9 @@
    ],
    "deal": null,
    "platforms": [],
-   "works": [],
+   "works": [
+    "ハイキュー!!"
+   ],
    "spoiler": false,
    "sources": [
     {
@@ -13452,6 +13750,13 @@
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaDA3WnlVQzlrcVNqVWVXeGJ3QjUyWDU1SkVqX2RoTVZCNVc3N3IydTZ1N0lnVm5LRGxVc3ZVVWFKSDNxZFJJaEtGclFCeFVDZkdsdHBFWDBpNDJkQk01RW9zd05YTnNzNGRZbkpFVF9sOERvNHhoZnZPdFhXWmFsUzByaUhGM3oyeUhsdTJzVHBZai0zZFE?oc=5",
      "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "スポニチアネックス（Yahoo!ニュース）",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45RTgzVk1OYzF5NzZ5Vy1fV0tqbDhOTWhjUThmUE5TWkJ3U1c2NlBWbmhGdVR0NHQtVGhmU3ctWjd4T2ZFaXpTbFNrRlE1eXpLVjZVcThfcmRkZWNoYnNzTTlnNXdEbWlCb1JRRmFTODQzMWc0ZDFSaVlTZFdNUmM?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
     }
    ]
   },
@@ -14717,6 +15022,68 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/066/G106608/20261211087/"
+    }
+   ]
+  },
+  {
+   "title": "小学生の親が悩む「Nintendo Switch格差」持たざる子どもとトラブルも (2026年12月14日掲載)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cnRMOUpTTDRIdHVGcmE0eWQ4N1Y3WkN0U2NRQ0Y0NGdwTlJKbDFTb19VWURIcjlxeHBrQzlqZERQMUl0Y3Bfa1NNNFFsaFJNU0pBbEJOUmpEVkhZaGc?oc=5",
+   "pubDate": "2026-12-13T22:00:00.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "2026年12月14日掲載（ライブドアニュース）",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "2026年12月14日掲載（ライブドアニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82cnRMOUpTTDRIdHVGcmE0eWQ4N1Y3WkN0U2NRQ0Y0NGdwTlJKbDFTb19VWURIcjlxeHBrQzlqZERQMUl0Y3Bfa1NNNFFsaFJNU0pBbEJOUmpEVkhZaGc?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "【吉沢 さりぃ】小学生の親が悩む「Nintendo Switch格差」…持たざる子が本体を壊し、弁償拒否の親は「貸したほうが悪い」と開き直り",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTjZqMm5jMHZ0RVN2cE83MWtGSFEzR25kazRMQWpWb0k1ZGxVTW5JQXg4Z2pOUWY2NkJOMHdtZHBGZkQySU5tSHZKbkFvcW54MnhWc0doSnZIb19VYnJr?oc=5",
+   "pubDate": "2026-12-13T22:00:00.000Z",
+   "firstSeen": "2026-12-14T05:47:41.166Z",
+   "image": null,
+   "source": "ライブドアニュース",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ライブドアニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zTjZqMm5jMHZ0RVN2cE83MWtGSFEzR25kazRMQWpWb0k1ZGxVTW5JQXg4Z2pOUWY2NkJOMHdtZHBGZkQySU5tSHZKbkFvcW54MnhWc0doSnZIb19VYnJr?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
     }
    ]
   },
@@ -191213,357 +191580,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/11/29/191758.html"
-    }
-   ]
-  },
-  {
-   "title": "Kindleで『ひげを剃る。そして女子高生を拾う。』『蜘蛛ですが、なにか？』『異種族レビュアーズ』が1巻99円【漫画セール情報】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xYTg3ejI1WXFPUDdERktfWnZLUC04d2VGX2xVWUZQa01QSW1hbnltcDJWR1ptVXFReWl0bHhSd0JZUjU0N1V3VkVUUzE1Q0ZzM21HcEVCcw?oc=5",
-   "pubDate": "2026-11-29T05:00:00.000Z",
-   "firstSeen": "2026-11-29T12:40:40.583Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ひげを剃る。そして女子高生を拾う。",
-    "蜘蛛ですが、なにか?",
-    "異種族レビュアーズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xYTg3ejI1WXFPUDdERktfWnZLUC04d2VGX2xVWUZQa01QSW1hbnltcDJWR1ptVXFReWl0bHhSd0JZUjU0N1V3VkVUUzE1Q0ZzM21HcEVCcw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
-   "summary": "\"We'll consider all good opportunities\". Rayman's revival continues this December with the return of Rayman Legends (and Rayman Origins), an…",
-   "link": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
-   "pubDate": "2026-11-29T04:45:00.000Z",
-   "firstSeen": "2026-11-29T05:47:40.252Z",
-   "image": "https://images.nintendolife.com/6c2b37b2b3c61/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now"
-    }
-   ]
-  },
-  {
-   "title": "クトゥルフ神話ものなど5冊のゲームブックをデジタル化するクラウドファンディングが展開中。選択肢を選ぶだけで細かな計算はお任せ，ゲームブックとデジタルのいいとこ取りだ",
-   "summary": "クトゥルフ神話やファンタジーのゲームブック5冊をデジタルで楽しめる「FoundryVTT」向けモジュールのクラウドファンディングが行われている。プレイヤーは文章を読んで選択肢を選び，ダイスを振るだけで，細かな計算や管理はシステム側が行ってくれる。ゲームブックの面白さとデジタルの便…",
-   "link": "https://www.4gamer.net/games/999/G999901/20261129004/",
-   "pubDate": "2026-11-29T04:39:14.000Z",
-   "firstSeen": "2026-11-29T04:52:11.339Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 5,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/999/G999901/20261129004/"
-    }
-   ]
-  },
-  {
-   "title": "『ツインビー』40周年。マドカ（声優：國府田マリ子）アイドル風衣装など公開",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QVVZqVzhQRk52QV9od3VnNUJNQmxqd3cyemQ4am92MGVnRk1GTGQ0dmRvdTRoeHowR3EzWE12eE52X25kdHk1d29wbTF3WlFWRzYtb3BfQ0FhQQ?oc=5",
-   "pubDate": "2026-11-29T04:30:00.000Z",
-   "firstSeen": "2026-11-29T10:47:33.912Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ツインビー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QVVZqVzhQRk52QV9od3VnNUJNQmxqd3cyemQ4am92MGVnRk1GTGQ0dmRvdTRoeHowR3EzWE12eE52X25kdHk1d29wbTF3WlFWRzYtb3BfQ0FhQQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "「不思議の国のアリス」をダークファンタジーとして再解釈。脱出要素もある美少女ソウルライクACT『Project Rabbit』がマルチプレイにも対応して開発中【今週のインディー3選】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/29/175431.html",
-   "pubDate": "2026-11-29T04:00:03.000Z",
-   "firstSeen": "2026-11-29T04:52:11.339Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "new",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Project Rabbit"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/29/175431.html"
-    }
-   ]
-  },
-  {
-   "title": "しまむらの「ポケモン」福袋/ハッピーバッグに備えて！メンズルームウェアセット、キッズのアパレル4点セットなど用意",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/29/191757.html",
-   "pubDate": "2026-11-29T04:00:03.000Z",
-   "firstSeen": "2026-11-29T04:52:11.339Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/29/191757.html"
-    }
-   ]
-  },
-  {
-   "title": "異形の精霊たちに立ち向かうオープンワールド・デッキ構築型ローグライク「Death Howl」PS5/Switchパッケージ版が2027年3月25日に発売！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Y2xBeUlEaWFiMGFzQ3dnSXNySWlkbHBzNXE0ZkxXVmR2TEZCZjBiSmRJQm95ajZIRVpwV1pwdEttMm9Fd0JlMFluODBUelJQdkZwcA?oc=5",
-   "pubDate": "2026-11-29T04:00:00.000Z",
-   "firstSeen": "2026-11-29T05:47:40.252Z",
-   "image": null,
-   "source": "Gamer",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 26,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gamer",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Y2xBeUlEaWFiMGFzQ3dnSXNySWlkbHBzNXE0ZkxXVmR2TEZCZjBiSmRJQm95ajZIRVpwV1pwdEttMm9Fd0JlMFluODBUelJQdkZwcA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "【最大94％オフ】今週のお得ゲーム10選：『ソニックレーシング』『魔法使いの夜』『大神 絶景版』などSwitch・Switch2ソフトまとめ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DY1lxQURJS0lFdEhLSnVNSkhCdkpwYVpGeE4tdVZRRHlfcG0zRlpaNjR2SlpzZVFTOFptdzNPY29IRzdGaHdTdDY1YXM0WE5wdDR3REFtSjFJdw?oc=5",
-   "pubDate": "2026-11-29T04:00:00.000Z",
-   "firstSeen": "2026-11-29T10:47:33.912Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 94,
-    "free": false
-   },
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [
-    "ソニックレーシング",
-    "魔法使いの夜",
-    "大神 絶景版"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DY1lxQURJS0lFdEhLSnVNSkhCdkpwYVpGeE4tdVZRRHlfcG0zRlpaNjR2SlpzZVFTOFptdzNPY29IRzdGaHdTdDY1YXM0WE5wdDR3REFtSjFJdw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "【先行公開】因習村乙女ゲーム『百目ノ花贄』岩田アンジ、杉山里穂ら8名の声優出演情報解禁",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBidjlfWGZXeUwyWDZMMjVTbTRuRXZqbE5kMUxnMDBfWV9uLUF6VmkzVHBIY3dJNDFZUk51cTUtNFB3TlNfSGlDZk1ITmwzUXluSTRJd001OTk2QQ?oc=5",
-   "pubDate": "2026-11-29T03:54:00.000Z",
-   "firstSeen": "2026-11-29T10:47:33.912Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "百目ノ花贄"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBidjlfWGZXeUwyWDZMMjVTbTRuRXZqbE5kMUxnMDBfWV9uLUF6VmkzVHBIY3dJNDFZUk51cTUtNFB3TlNfSGlDZk1ITmwzUXluSTRJd001OTk2QQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10",
-   "summary": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
-   "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps",
-   "pubDate": "2026-11-29T03:47:53.000Z",
-   "firstSeen": "2026-11-29T04:52:11.339Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps"
-    }
-   ]
-  },
-  {
-   "title": "『アークナイツ：エンドフィールド』サービス開始10か月レビュー。まとめると、ストーリーは面白くなってきた、戦闘は楽しい、工業は問題あり",
-   "summary": "『アークナイツ：エンドフィールド』がサービス開始から何を描いてきたのか、何をプレイヤーに遊ばせてきたのかを振り返る。",
-   "link": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/",
-   "pubDate": "2026-11-29T03:41:13.000Z",
-   "firstSeen": "2026-11-29T03:47:32.513Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/arknights-endfield-review-20261129-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "release",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "アークナイツ:エンドフィールド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/columnjp/ake-20261129-481524/"
-    }
-   ]
-  },
-  {
-   "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
-   "summary": "Make sense?",
-   "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-   "pubDate": "2026-11-29T03:38:38.000Z",
-   "firstSeen": "2026-11-29T03:47:32.513Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/f9SFoKfPoDBbhCkwzYuZWm-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
     }
    ]
   }
