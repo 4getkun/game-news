@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-14T11:47:50.220Z",
+ "generatedAt": "2026-12-14T12:47:47.901Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1329,
+  "exact": 1331,
   "syndicated": 63,
   "similar": 319,
-  "syndicatedTotal": 451,
-  "syndicatedLeft": 29
+  "syndicatedTotal": 452,
+  "syndicatedLeft": 30
  },
  "calendar": [
   {
@@ -1085,20 +1085,6 @@
    "categories": [
     "event"
    ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-01",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催・放送",
-   "work": null,
-   "title": "チョコ好き必見！ 「ファミマがチョコだらけ！」キャンペーンが12月1日から全国のファミマで開催チョコを贅沢に楽しめる過去最大の全15種類が展開",
-   "link": "https://game.watch.impress.co.jp/docs/news/2160295.html",
-   "source": "GAME Watch",
-   "sources": 1,
-   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -2842,22 +2828,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-05",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "ルパンのしましまパンツも買えちゃう！？アベイルで「ルパン三世」グッズが12月5日発売",
-   "link": "https://www.inside-games.jp/article/2026/11/30/191779.html",
-   "source": "インサイド",
-   "sources": 1,
-   "categories": [
-    "collab"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-06",
    "precision": "day",
    "verb": "release",
@@ -3935,22 +3905,6 @@
    "platforms": [
     "mobile"
    ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-09",
-   "precision": "day",
-   "verb": "update",
-   "label": "アップデート",
-   "work": null,
-   "title": "12月9日アップデート「11機体バランス調整」！ガンダムゲーム初の「企業対抗戦」エントリー開始！",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fbk9pTHhYbXdwRE9jVzJSMVhrSmJ1dlVmZVJiLWQ5SWhsU1lWRExuUzh2b3hxdFVOR2RYeHNiemFzaTRtOTVoQ19KenVFMkR0WTkwVFE5OTBqb05wTGxESTRYaHNEYVpp?oc=5",
-   "source": "GUNDAM Official",
-   "sources": 1,
-   "categories": [
-    "update"
-   ],
-   "platforms": [],
    "spoiler": false
   },
   {
@@ -6038,16 +5992,17 @@
    "verb": "launch",
    "label": "配信",
    "work": "白銀の城",
-   "title": "『白銀の城』は12月14日リリースへ。開発チームが語る探偵体験へのこだわりと、ヨコオタロウとの対談など日本独自の展開",
-   "link": "https://jp.ign.com/android/84780/1214",
-   "source": "IGN Japan",
-   "sources": 6,
+   "title": "『白銀の城』PS5、PC、スマホで本日（12/14）正式リリース。オープンワールドの幻想都市を駆け回り、奇怪な事件に挑むミステリーアクションRPG",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91SExLbG9zVi14QzFYcGh1cFZqbUZpVWZhQXN2STFITFljaFlabUpuVlRMQXJFOXdFc2R1Z2kwNXJVbmtIZGdnSzlULTVNdTBPU2FmLUpZQQ?oc=5",
+   "source": "ファミ通",
+   "sources": 7,
    "categories": [
-    "update",
-    "event",
-    "collab"
+    "release"
    ],
-   "platforms": [],
+   "platforms": [
+    "ps5",
+    "mobile"
+   ],
    "spoiler": false
   },
   {
@@ -12096,8 +12051,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 992,
-   "accepted": 965
+   "archived": 995,
+   "accepted": 968
   },
   {
    "id": "4gamer-sp",
@@ -12129,8 +12084,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1185,
-   "accepted": 1025
+   "archived": 1184,
+   "accepted": 1023
   },
   {
    "id": "gamewatch",
@@ -12151,8 +12106,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1239,
-   "accepted": 1213
+   "archived": 1240,
+   "accepted": 1214
   },
   {
    "id": "inside-games",
@@ -12162,8 +12117,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1721,
-   "accepted": 1307
+   "archived": 1723,
+   "accepted": 1308
   },
   {
    "id": "ps-blog",
@@ -12207,7 +12162,7 @@
    "error": null,
    "fetched": 100,
    "archived": 630,
-   "accepted": 483
+   "accepted": 484
   },
   {
    "id": "gnews-dengeki",
@@ -12217,7 +12172,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 569,
+   "archived": 570,
    "accepted": 335
   },
   {
@@ -12228,8 +12183,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 714,
-   "accepted": 673
+   "archived": 715,
+   "accepted": 674
   },
   {
    "id": "gnews-switch2",
@@ -12239,8 +12194,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1203,
-   "accepted": 1018
+   "archived": 1205,
+   "accepted": 1020
   },
   {
    "id": "gnews-ps5",
@@ -12250,8 +12205,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 687,
-   "accepted": 639
+   "archived": 689,
+   "accepted": 641
   },
   {
    "id": "gnews-update",
@@ -12272,7 +12227,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25911,
+   "archived": 25918,
    "accepted": 402
   },
   {
@@ -12294,8 +12249,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1157,
-   "accepted": 1157
+   "archived": 1159,
+   "accepted": 1159
   },
   {
    "id": "eurogamer",
@@ -12338,11 +12293,378 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 654,
-   "accepted": 654
+   "archived": 657,
+   "accepted": 657
   }
  ],
  "items": [
+  {
+   "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+   "summary": "The Japanese X account is either warning gamers it's going to get even tougher... or is just, y'know, marketing.",
+   "link": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
+   "pubDate": "2026-12-14T12:40:08.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/CgHoVicGNwLPFSBKVVZA4a-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/"
+    }
+   ]
+  },
+  {
+   "title": "全部ぶっ壊せる3Dメカアクション『SPARE（仮称）』が注目集める。FPS・TPS視点と上空からのRTS視点をヌルヌル切り替えて戦闘",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/14/176124.html",
+   "pubDate": "2026-12-14T12:30:03.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "SPARE(仮称)"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/14/176124.html"
+    }
+   ]
+  },
+  {
+   "title": "オープンベータが盛り上がり中！「モンハンワイルズ」Switch 2版を始めるタイミングは“今”",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wQmF4Q2ZwWUdnRThGV3ZNR1U5Q1dsUk9rQ1dmTmhFbTVfT2dILWMwSmdnaThZNTA2T3UzQ0dDWFhaU09tOTVTQXVKUEh1SkVLQ2VyV0VWMTBHX3lQR0tIVEUtektKdXBC?oc=5",
+   "pubDate": "2026-12-14T12:12:06.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "ニコニコニュース",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 14,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wQmF4Q2ZwWUdnRThGV3ZNR1U5Q1dsUk9rQ1dmTmhFbTVfT2dILWMwSmdnaThZNTA2T3UzQ0dDWFhaU09tOTVTQXVKUEh1SkVLQ2VyV0VWMTBHX3lQR0tIVEUtektKdXBC?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
+   "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introd…",
+   "link": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+   "pubDate": "2026-12-14T12:11:00.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition"
+    }
+   ]
+  },
+  {
+   "title": "「Atomic Heart: The CUBE」，プレイテストの参加登録受付をスタート",
+   "summary": "Mundfishは2026年12月12日，開発中の新作タイトル「AtomicHeart:TheCUBE」のプレイテストへの参加登録受付を開始した。本作は，2023年に発売されたFPS「AtomicHeart」と世界設定を共有するマルチプレイRPGシューターだ。",
+   "link": "https://www.4gamer.net/games/917/G091741/20261214041/",
+   "pubDate": "2026-12-14T12:10:18.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/917/G091741/20261214041/"
+    }
+   ]
+  },
+  {
+   "title": "The Reason Why CD Projekt Red Finds Casting A-List Stars 'Extremely Valuable'",
+   "summary": "CD Projekt Red keeps casting A-list stars like Lady Gaga and Keanu Reeves because \"they’re capable of bringing additional layers of believab…",
+   "link": "https://www.ign.com/articles/the-reason-why-cd-projekt-red-finds-casting-a-list-stars-extremely-valuable",
+   "pubDate": "2026-12-14T12:07:35.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/screenshot-2026-12-11-012933-1796952590105.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/the-reason-why-cd-projekt-red-finds-casting-a-list-stars-extremely-valuable"
+    }
+   ]
+  },
+  {
+   "title": "110兆の蚊1匹たりとも逃すべからず！最大4人協力駆除アクション『No More BzZz』発表―フライパンから電気ラケット、果ては火炎放射まで",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/14/176123.html",
+   "pubDate": "2026-12-14T12:00:04.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "No More BzZz"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/14/176123.html"
+    }
+   ]
+  },
+  {
+   "title": "成歩堂龍一が帰ってきた！『逆転裁判』完全新作や『テイルズ オブ ジ アビス』リメイクなど、TGA 2026の新作発表7選【特集】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/14/192685.html",
+   "pubDate": "2026-12-14T12:00:03.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "逆転裁判",
+    "テイルズ オブ ジ アビス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/14/192685.html"
+    }
+   ]
+  },
+  {
+   "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+   "summary": "Ciara Berkeley's been getting her mocap legs.",
+   "link": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+   "pubDate": "2026-12-14T11:55:31.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/JNnPn2cEPatmUTG9JiMowA-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/"
+    }
+   ]
+  },
+  {
+   "title": "「信長の野望・飛翔」のテーマソングはポルノグラフィティの書き下ろし楽曲「剣の舞」。コラボPVを12月16日22：00にプレミア公開",
+   "summary": "コーエーテクモゲームスは本日（2026年12月14日），歴史SLG「信長の野望・飛翔」のテーマソングが，ロックバンド「ポルノグラフィティ」の書き下ろし楽曲「剣の舞」に決定したことを発表した。さらに，本作と同楽曲のコラボPVが12月16日22：00にプレミア公開される。",
+   "link": "https://www.4gamer.net/games/015/G101576/20261214040/",
+   "pubDate": "2026-12-14T11:49:41.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "trailer",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/015/G101576/20261214040/"
+    }
+   ]
+  },
+  {
+   "title": "魚たちの泳ぎ方を観察して，適した方法で狙う。80種類以上の魚が登場する素潜り漁SLG「Spear Dive」，Steamで配信開始",
+   "summary": "SobaStudioは本日，PC用ソフト「SpearDive」の配信をSteamで開始した。本作は，魚との距離を慎重に詰め，狙いを定めて銛を放つ一人称視点の素潜り漁シミュレーションゲームだ。",
+   "link": "https://www.4gamer.net/games/066/G106681/20261214039/",
+   "pubDate": "2026-12-14T11:49:11.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 11,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/066/G106681/20261214039/"
+    }
+   ]
+  },
+  {
+   "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+   "summary": "Think of my precious gigabytes.",
+   "link": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+   "pubDate": "2026-12-14T11:48:25.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/uF2XfcsQfehZqyDk9BSemN-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/"
+    }
+   ]
+  },
+  {
+   "title": "Nintendo's Holiday Sale is Live, These Are the Best Deals",
+   "summary": "Nintendo’s 2026 Holiday Sale is now live, and runs through Dec. 19. Top offers include $30 off the Switch 2 + Switch Sports Resort bundle an…",
+   "link": "https://www.ign.com/articles/nintendos-holiday-sale-is-live-these-are-the-best-deals",
+   "pubDate": "2026-12-14T11:47:05.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/07/switch-holiday-sale-ign-2026-1796665806875.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/nintendos-holiday-sale-is-live-these-are-the-best-deals"
+    }
+   ]
+  },
   {
    "title": "「ショットガン」と「ショットグラス」が交錯！？デスゲーム繋がりの『PUKEY GODDESS SHOT TRICK』と『Buckshot Roulette』がXで交流―ファンからはコラボ期待の声も",
    "summary": "",
@@ -12488,6 +12810,33 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/14/176121.html"
+    }
+   ]
+  },
+  {
+   "title": "OpenAIの新モデルが中国A株ゲーム株のストップ高ラッシュを誘発、ヒト型ロボットの物語も同時に加熱",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5URkNNNzBlTzlueWRHTDJCcmJMQzY3bEt4Zy0yU2w3OU13WThHUFNWVlBSUnRrc3VrQlRMUGEzazhCa19VeFJaX0p4dW1ONHpZNG0tWkF4YTh5blQ2Q2hYcUc3NFh3VGRmSXFNM2dEYnQyVlVO?oc=5",
+   "pubDate": "2026-12-14T11:25:00.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "BigGo ファイナンス",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "BigGo ファイナンス",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5URkNNNzBlTzlueWRHTDJCcmJMQzY3bEt4Zy0yU2w3OU13WThHUFNWVlBSUnRrc3VrQlRMUGEzazhCa19VeFJaX0p4dW1ONHpZNG0tWkF4YTh5blQ2Q2hYcUc3NFh3VGRmSXFNM2dEYnQyVlVO?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -13335,6 +13684,37 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/kevin-feige-says-miles-morales-isnt-in-avengers-secret-wars-but-plays-coy-on-tom-hollands-spider-man-turning-up"
+    }
+   ]
+  },
+  {
+   "title": "『ネタバレが激しすぎるRPG』シリーズ2作品がひとつに。Switchで2027年上期に発売。ネタバレされても笑って感動できるRPGシリーズ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zTVZ2TENHU18xNV8tR0F6VjZTSldUc1lmZl9hTVVGN0Y2b2cxY3V0Nzc4REhNY1llc2xScmlRWkkwaWtfUTQtQVZwbHNhRU1pSGVrWEtFWQ?oc=5",
+   "pubDate": "2026-12-14T10:10:00.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [
+    "ネタバレが激しすぎるRPG"
+   ],
+   "spoiler": true,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zTVZ2TENHU18xNV8tR0F6VjZTSldUc1lmZl9hTVVGN0Y2b2cxY3V0Nzc4REhNY1llc2xScmlRWkkwaWtfUTQtQVZwbHNhRU1pSGVrWEtFWQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -17007,6 +17387,40 @@
      "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96WE42b2ZRWE5SbVFrZHhuM2JrVTZuTWVGSHJQaldxY1JaNlJzY01PbV9UVlNIelFjSEtjcEtreVRKQ0s5dGNtUWVYRktGWUVMRDBlSG13M2xQUQ?oc=5",
      "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
+   "title": "『白銀の城』PS5、PC、スマホで本日（12/14）正式リリース。オープンワールドの幻想都市を駆け回り、奇怪な事件に挑むミステリーアクションRPG",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91SExLbG9zVi14QzFYcGh1cFZqbUZpVWZhQXN2STFITFljaFlabUpuVlRMQXJFOXdFc2R1Z2kwNXJVbmtIZGdnSzlULTVNdTBPU2FmLUpZQQ?oc=5",
+   "pubDate": "2026-12-14T03:00:00.000Z",
+   "firstSeen": "2026-12-14T12:47:35.474Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 24,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "mobile"
+   ],
+   "works": [
+    "白銀の城"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91SExLbG9zVi14QzFYcGh1cFZqbUZpVWZhQXN2STFITFljaFlabUpuVlRMQXJFOXdFc2R1Z2kwNXJVbmtIZGdnSzlULTVNdTBPU2FmLUpZQQ?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -22213,6 +22627,12 @@
      "name": "毎日新聞",
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84SWNmUk45Y3kzZUlfUGlKcHh2eUNkWTM2dHZJY3RDWFh1ZUUyUTZFOWVDaFlZOE5Mbmhfd05CMS1qS2ZDd2FmNWhOaExDOVdyWWZKRS1SbFM2SGMtMmZ3Z3lCX0lPU0xl?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    },
+    {
+     "name": "西日本新聞me",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nb0lTWjA4b0wyWjB3bFc0Vm9CVGtCRm9uR2djY1F4NlN0NmtDTnhnZVIybG9XaTRBM0kxOC1aNkREbERuaktVdlBTdm5MTzBjeGs4Vm13?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
@@ -44757,6 +45177,12 @@
      "name": "PlayStation.Blog",
      "sourceId": "ps-blog",
      "link": "https://blog.ja.playstation.com/2026/12/11/20261211-monthly-ps-store-ranking-s/"
+    },
+    {
+     "name": "PlayStation.Blog 日本語",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdVpsSGVpQ3ZxYWIzdllKR3dQQURoWFBKQzhnZWFlUENVOTg1RE1xVkI0VUIwMWptWDEzcXdmSmdRLUgtN2tFUG9aaHM5bXg2bXJpTlRKUk1hU2g4ckZOZmJnNnpEek8yRTlyMUFRTkJpMmk2ZmVsWXRTQ1daWnUxSU9UX3dsUQ?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -191261,481 +191687,6 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/261130f"
-    }
-   ]
-  },
-  {
-   "title": "GTA6のPS5 Pro版と無印PS5の画質設定の違いは光と影だけ。車や人の密度は同じと判明",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hX3R6UjBhcUM3bWhKNTdoczVtbTJiS0xib3dxUVUyczlWcUF6Rzc2T3VtRXp5M1RDZ2c1WTVqbVZOdzRQTG94OVFDdkk4M1R6MWpmWEM3N1pOb3hNdTdjcg?oc=5",
-   "pubDate": "2026-11-30T02:02:00.000Z",
-   "firstSeen": "2026-11-30T06:47:34.240Z",
-   "image": null,
-   "source": "GAZLOG",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAZLOG",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hX3R6UjBhcUM3bWhKNTdoczVtbTJiS0xib3dxUVUyczlWcUF6Rzc2T3VtRXp5M1RDZ2c1WTVqbVZOdzRQTG94OVFDdkk4M1R6MWpmWEM3N1pOb3hNdTdjcg?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "チョコ好き必見！ 「ファミマがチョコだらけ！」キャンペーンが12月1日から全国のファミマで開催チョコを贅沢に楽しめる過去最大の全15種類が展開",
-   "summary": "ファミリーマートは、「ファミマがチョコだらけ！」キャンペーンを12月1日から全国のファミリーマート約16,500店にて実施する。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2160295.html",
-   "pubDate": "2026-11-30T02:00:00.000Z",
-   "firstSeen": "2026-11-30T02:47:34.612Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2160295.html"
-    }
-   ]
-  },
-  {
-   "title": "「やよい軒」20周年!! 公式アプリ限定！Nintendo Switch 2（日本語・国内専用）を含む豪華福袋が当たる20周年よいもの祭『年末の福袋感謝祭』",
-   "summary": "株式会社プレナスは、定食レストラン「やよい軒」を、日本国内にて2026年10月末現在382店舗展開しております。「やよい軒」では公式SNS『X・Instagram・LINE』でも新商品情報を配信しております。(＃やよい軒) ...",
-   "link": "https://prtimes.jp/main/html/rd/p/000001756.000054093.html",
-   "pubDate": "2026-11-30T02:00:00.000Z",
-   "firstSeen": "2026-11-30T03:52:06.478Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 18,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "mobile"
-   ],
-   "works": [
-    "年末の福袋感謝祭"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000001756.000054093.html"
-    },
-    {
-     "name": "Infoseek",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2NDRoSVZqNTdfaVVCa0ZvQlZCLUN1NzlpdUpiMnZ0c3BfdzFNYnQxeGJUWlE5VFRlVWR5TU9kU0dxLU1nbC1FRlB5NmtMY0p2NDh3U0RhQlF3S1RPZFhuWUN0YnczVTZCNV8yc0k4Tkt1Zw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』の無許可PC版移植作業を「Claude」が拒否するようになったとの報告。AIに丸投げする“にわか開発者”も参入するなかで",
-   "summary": "Claudeが『GTA6』のリバースエンジニアリング作業への協力を拒否するようになったとの報告がおこなわれている。",
-   "link": "https://automaton-media.com/articles/newsjp/20261130-481595/",
-   "pubDate": "2026-11-30T01:57:18.000Z",
-   "firstSeen": "2026-11-30T02:47:34.612Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481595-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261130-481595/"
-    }
-   ]
-  },
-  {
-   "title": "『サイレントヒル f』キャラ人気ランキングTOP10（2026年10月最新版）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LSnJoeUdRWDYwQmtEb2NCOWlVNHVjUktKUjZVYnN5VmlRNUoyUHVvOE51Z0FUdWFEM0RJV01GRVV5ei1zbDJPQ2taMmtjUVNWaWRJM0VyRW1lZw?oc=5",
-   "pubDate": "2026-11-30T01:50:00.000Z",
-   "firstSeen": "2026-11-30T07:47:33.420Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "ranking"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "サイレントヒル f"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LSnJoeUdRWDYwQmtEb2NCOWlVNHVjUktKUjZVYnN5VmlRNUoyUHVvOE51Z0FUdWFEM0RJV01GRVV5ei1zbDJPQ2taMmtjUVNWaWRJM0VyRW1lZw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "コミュニティ発のデジタル版「桜降る代に決闘を 〜絢爛競演〜」，アーリーアクセスを開始。相手のキャラクターを見てデッキを組む対戦カードゲーム",
-   "summary": "TheSakuraScholarは本日（2026年11月30日），「桜降る代に決闘を〜絢爛競演〜」のアーリーアクセスをSteamで開始した。原作元の公認・監修を受けた対戦カードゲームで，相手のメガミを見てから10枚のデッキを構築するシステム「眼前構築」が最大の特徴だ。",
-   "link": "https://www.4gamer.net/games/982/G098246/20261130004/",
-   "pubDate": "2026-11-30T01:48:48.000Z",
-   "firstSeen": "2026-11-30T02:47:34.612Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "桜降る代に決闘を〜絢爛競演〜"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/982/G098246/20261130004/"
-    }
-   ]
-  },
-  {
-   "title": "まるでアトラクションのHDR化！東京ディズニーシー「インディ・ジョーンズ」リニューアル版体験レポート",
-   "summary": "東京ディズニーシーは、アトラクション「インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮」を11月30日より運営再開した。本稿では、運営再開後、リニューアルした本アトラクションの体験レポートをお送りする。",
-   "link": "https://game.watch.impress.co.jp/docs/preview/2160318.html",
-   "pubDate": "2026-11-30T01:47:16.000Z",
-   "firstSeen": "2026-11-30T02:47:34.612Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/preview/2160318.html"
-    }
-   ]
-  },
-  {
-   "title": "『The Elder Scrolls VI: Sentinel』は全面的な制作段階に入っている…トッド・ハワード氏が海外メディアのインタビューに答える",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/11/30/175444.html",
-   "pubDate": "2026-11-30T01:45:02.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Elder Scrolls VI: Sentinel"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/11/30/175444.html"
-    }
-   ]
-  },
-  {
-   "title": "ルパンのしましまパンツも買えちゃう！？アベイルで「ルパン三世」グッズが12月5日発売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/30/191779.html",
-   "pubDate": "2026-11-30T01:45:02.000Z",
-   "firstSeen": "2026-11-30T02:47:34.612Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/30/191779.html"
-    }
-   ]
-  },
-  {
-   "title": "12月9日アップデート「11機体バランス調整」！ガンダムゲーム初の「企業対抗戦」エントリー開始！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fbk9pTHhYbXdwRE9jVzJSMVhrSmJ1dlVmZVJiLWQ5SWhsU1lWRExuUzh2b3hxdFVOR2RYeHNiemFzaTRtOTVoQ19KenVFMkR0WTkwVFE5OTBqb05wTGxESTRYaHNEYVpp?oc=5",
-   "pubDate": "2026-11-30T01:44:35.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": null,
-   "source": "GUNDAM Official",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GUNDAM Official",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fbk9pTHhYbXdwRE9jVzJSMVhrSmJ1dlVmZVJiLWQ5SWhsU1lWRExuUzh2b3hxdFVOR2RYeHNiemFzaTRtOTVoQ19KenVFMkR0WTkwVFE5OTBqb05wTGxESTRYaHNEYVpp?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "「スチールケース」のオフィスチェアが最大で「約5万円」オフとなる期間限定セールがAmazonにて開催中。「Leap」や「Series1」など、5シリーズがラインナップ",
-   "summary": "Amazonにて、Steelcase（スチールケース）社のオフィスチェアが最大で「約5万円」オフとなる期間限定セールが開催中だ。 今回のセールの対象となっているのは、3D LiveBackテクノロジーを採用した「Gesture」、省スペースでコストパフォーマンスが高い「Serie…",
-   "link": "https://news.denfaminicogamer.jp/news/261130g",
-   "pubDate": "2026-11-30T01:29:23.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/6347c42c46b1cf1e7c2f81f6a6e72301-1024x784.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261130g"
-    }
-   ]
-  },
-  {
-   "title": "『レッド・デッド・リデンプション2』Steam版、ここにきて初の「同接10万人」突破。“『GTA6』待ち”のPCゲーマーが、西部開拓に押し寄せる",
-   "summary": "『レッド・デッド・リデンプション2（RDR2）』のSteam版にて、最高同時接続プレイヤー数が更新され、10万人を突破した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261130-481579/",
-   "pubDate": "2026-11-30T01:24:13.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/11/20261130-481579-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 13,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "レッド・デッド・リデンプション2",
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261130-481579/"
-    }
-   ]
-  },
-  {
-   "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
-   "summary": "\"Here's the experience we want, do we feel we're getting it?\"",
-   "link": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
-   "pubDate": "2026-11-30T01:23:19.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/4Taq5FPtXRPzwaftWTkQSf-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
-    }
-   ]
-  },
-  {
-   "title": "『ドラクエ』約60cmの「ロトの剣」に注目！実用性を備えた「スライムのなべ敷」ほか5プライズが12月順次展開",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/11/30/191777.html",
-   "pubDate": "2026-11-30T01:15:02.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラクエ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/11/30/191777.html"
-    }
-   ]
-  },
-  {
-   "title": "ポータルで重力も，体の大きさも変わる。混乱必至の“法則シャッフル”ポータルパズル「Orio」，Steamストアページを公開",
-   "summary": "Frankは2026年11月29日，新作PC用ソフト「Orio」のSteamストアページを公開した。本作は，ポータルで向きや大きさを変えながら出口を探す2Dパズルアクションだ。発売時期は未定で，ストアページには日本語対応の記載がある。",
-   "link": "https://www.4gamer.net/games/062/G106233/20261130003/",
-   "pubDate": "2026-11-30T01:13:14.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/062/G106233/20261130003/"
-    }
-   ]
-  },
-  {
-   "title": "【58％オフ】「Adobe Creative Cloud Pro」オンラインコード版12か月分が58％オフとなる大型セール開催中！参考価格10万2960円→「4万2811円」で購入できる大特価",
-   "summary": "「Photoshop」や「Premiere Pro」、「Illustrator」などが利用できるサブスク。Adobeが運営する生成AIも利用可能",
-   "link": "https://news.denfaminicogamer.jp/news/261130i",
-   "pubDate": "2026-11-30T01:09:10.000Z",
-   "firstSeen": "2026-11-30T01:47:33.465Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/11/51qPXhfruaL._AC_SL1000_.avif",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 58,
-    "free": false
-   },
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261130i"
     }
    ]
   }
