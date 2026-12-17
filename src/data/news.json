@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-17T10:47:55.941Z",
+ "generatedAt": "2026-12-17T11:48:02.122Z",
  "count": 6000,
  "dedupe": {
   "exact": 1360,
   "syndicated": 66,
-  "similar": 338,
-  "syndicatedTotal": 457,
+  "similar": 339,
+  "syndicatedTotal": 458,
   "syndicatedLeft": 28
  },
  "calendar": [
@@ -319,20 +319,6 @@
   {
    "date": "2026-12-03",
    "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
-   "title": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』2026年12月3日（木）発売！",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SREVDWmNNNjM0YWk2TkN5eWtqN1RvbFR1dzdVb1FwTGVLWUJ6LXpXT25nMlgxUjlWWnVONFJscDZKbmtTV1VBZlNXMFNCS05HY3pQNGRwdGtjUlU?oc=5",
-   "source": "GameWith",
-   "sources": 6,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-03",
-   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "インボキア-呪いのダイスゲーム-",
@@ -345,6 +331,20 @@
     "update",
     "business"
    ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-03",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ",
+   "title": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』2026年12月3日（木）発売！",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SREVDWmNNNjM0YWk2TkN5eWtqN1RvbFR1dzdVb1FwTGVLWUJ6LXpXT25nMlgxUjlWWnVONFJscDZKbmtTV1VBZlNXMFNCS05HY3pQNGRwdGtjUlU?oc=5",
+   "source": "GameWith",
+   "sources": 4,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -881,23 +881,6 @@
     "ps5",
     "xbox"
    ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-03",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "DQM4",
-   "title": "『DQM４』発売記念特集にて開発者インタビューをお届け！ 『アナデン』×『サガ』コラボ開催記念特集の市川Pインタビューや大永Dが語るこだわりポイントも必見【今週の週刊ファミ通】（2026年12月3日発売）",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKb0MtcVdyZ2Q0ZjNJeVFFNTZyX3NyY2lfcUhCeXRsODBPRGJBR1JDWEFBMUlaOFI3X2tRRW9KdlZEVEpwZnFYVkEzUGpfU0lBLThlcE9nTQ?oc=5",
-   "source": "ファミ通",
-   "sources": 1,
-   "categories": [
-    "review",
-    "collab"
-   ],
-   "platforms": [],
    "spoiler": false
   },
   {
@@ -5924,6 +5907,25 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
+   "work": "溶鉄のマルフーシャ",
+   "title": "スマホ版「溶鉄のマルフーシャ」，本日配信開始。兵士として招集された少女を操作して，国の防衛に努める",
+   "link": "https://www.4gamer.net/games/068/G106819/20261217042/",
+   "source": "4Gamer.net（スマホ）",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [
+    "pc",
+    "mobile"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-17",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
    "work": null,
    "title": "宇宙と地上，2人の主人公の視点から探査機を巡る謎に迫るSFサスペンスADV「EGGコンソール サイオブレード PC-8801mkIISR」本日配信",
    "link": "https://www.4gamer.net/games/068/G106823/20261217047/",
@@ -5953,6 +5955,39 @@
    "platforms": [
     "switch2"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-17",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "ロックマン: デュアル オーバーライド",
+   "title": "『ロックマン: デュアル オーバーライド』予約開始を記念したSNSキャンペーンが本日開催！",
+   "link": "https://prtimes.jp/main/html/rd/p/000006249.000013450.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "release"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-17",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "餓狼伝説 City of the Wolves",
+   "title": "『餓狼伝説 City of the Wolves』 × 『鉄拳8』 Season Pass3 DLCキャラクターとして「麗奈」が本日より配信開始！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000929.000028651.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -6704,6 +6739,25 @@
    "categories": [],
    "platforms": [
     "ps5"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-18",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "五等分の花嫁",
+   "title": "クリスマス仕様でかわいさ1,000％！モンスターストライク×『五等分の花嫁』コラボを12月18日（金）12：00より開催！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000902.000025121.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "mobile",
+    "collab"
+   ],
+   "platforms": [
+    "mobile"
    ],
    "spoiler": false
   },
@@ -11122,6 +11176,25 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": "GUNGRAVE G.O.R.E: BLOOD HEAT",
+   "title": "内藤泰弘とコラボ！ PS5／Steam『GUNGRAVE G.O.R.E: BLOOD HEAT』が3月25日発売",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aWJwdmZ6NVdlelRPbFRLR2t5SGZ1S3JrNlktZmJEMVhnYXluOURaaEhYQXpmbzZiWmQ5Z3lwLXRqeWVuRUU0YlRqSjU4MW8xZ3RvTW13N296cDVJM2lNRg?oc=5",
+   "source": "AppBank",
+   "sources": 4,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [
+    "ps5",
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-03-25",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "ウイニングポスト",
    "title": "『ウイニングポスト』最新作『Winning Post DREAMS』が2027年3月25日に発売決定！新たな秘書のほか、馬主モード、ドリーム配合モード、ジョッキーモードなどを収録",
    "link": "https://news.denfaminicogamer.jp/news/2612083e",
@@ -11134,20 +11207,6 @@
    "platforms": [
     "switch"
    ],
-   "spoiler": false
-  },
-  {
-   "date": "2027-03-25",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "GUNGRAVE G.O.R.E: BLOOD HEAT",
-   "title": "死神二丁拳銃アクション『GUNGRAVE G.O.R.E: BLOOD HEAT』来年3月25日に発売へ。UE5で“もっとスタイリッシュに”生まれ変わる、銃撃＆パリィ殺戮活劇",
-   "link": "https://automaton-media.com/articles/newsjp/20261217-485656/",
-   "source": "AUTOMATON",
-   "sources": 2,
-   "categories": [],
-   "platforms": [],
    "spoiler": false
   },
   {
@@ -12457,8 +12516,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1038,
-   "accepted": 1014
+   "archived": 1036,
+   "accepted": 1012
   },
   {
    "id": "4gamer-sp",
@@ -12468,8 +12527,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 269,
-   "accepted": 250
+   "archived": 271,
+   "accepted": 252
   },
   {
    "id": "automaton",
@@ -12479,8 +12538,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 569,
-   "accepted": 563
+   "archived": 570,
+   "accepted": 564
   },
   {
    "id": "denfaminico",
@@ -12490,8 +12549,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1228,
-   "accepted": 1061
+   "archived": 1230,
+   "accepted": 1063
   },
   {
    "id": "gamewatch",
@@ -12512,8 +12571,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1268,
-   "accepted": 1243
+   "archived": 1265,
+   "accepted": 1240
   },
   {
    "id": "inside-games",
@@ -12523,8 +12582,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1754,
-   "accepted": 1335
+   "archived": 1747,
+   "accepted": 1329
   },
   {
    "id": "ps-blog",
@@ -12556,8 +12615,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 155,
-   "accepted": 106
+   "archived": 154,
+   "accepted": 105
   },
   {
    "id": "gnews-famitsu",
@@ -12568,7 +12627,7 @@
    "error": null,
    "fetched": 100,
    "archived": 647,
-   "accepted": 499
+   "accepted": 498
   },
   {
    "id": "gnews-dengeki",
@@ -12578,8 +12637,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 579,
-   "accepted": 336
+   "archived": 578,
+   "accepted": 337
   },
   {
    "id": "gnews-newgame",
@@ -12600,8 +12659,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1249,
-   "accepted": 1053
+   "archived": 1250,
+   "accepted": 1054
   },
   {
    "id": "gnews-ps5",
@@ -12622,8 +12681,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 448,
-   "accepted": 352
+   "archived": 445,
+   "accepted": 349
   },
   {
    "id": "prtimes",
@@ -12633,8 +12692,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27369,
-   "accepted": 439
+   "archived": 27394,
+   "accepted": 444
   },
   {
    "id": "gematsu",
@@ -12655,8 +12714,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1213,
-   "accepted": 1213
+   "archived": 1215,
+   "accepted": 1215
   },
   {
    "id": "eurogamer",
@@ -12666,8 +12725,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 324,
-   "accepted": 324
+   "archived": 322,
+   "accepted": 322
   },
   {
    "id": "gamespot",
@@ -12677,8 +12736,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 307,
-   "accepted": 307
+   "archived": 306,
+   "accepted": 306
   },
   {
    "id": "nintendolife",
@@ -12688,8 +12747,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 369,
-   "accepted": 369
+   "archived": 370,
+   "accepted": 370
   },
   {
    "id": "pcgamer",
@@ -12699,11 +12758,519 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 676,
-   "accepted": 676
+   "archived": 675,
+   "accepted": 675
   }
  ],
  "items": [
+  {
+   "title": "App Storeの2026年国内ゲームランキングが公開。iPhone，iPadともに無料ゲームは「ブロックブラスト」，有料ゲームは「Minecraft」が首位",
+   "summary": "Appleは，2026年の国内AppStoreにおけるアプリとゲームのダウンロードランキングを公開した。iPhone，iPadともに無料ゲームは「ブロックブラスト」，有料ゲームは「Minecraft」が首位となった。無料アプリではAIアシスタントが1位と2位を占めた。",
+   "link": "https://www.4gamer.net/games/982/G098245/20261217051/",
+   "pubDate": "2026-12-17T11:43:07.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "mobile",
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/982/G098245/20261217051/"
+    }
+   ]
+  },
+  {
+   "title": "とある個人開発者、実写ダンスPVを“ボツ覚悟”で提案したらほんとに踊ることに。パブリッシャーが乗り気なので、体を張る",
+   "summary": "パブリッシャーは、より多くの人に本作のトレイラーを視聴してもらうため、一風変わった方法を取った。それは、開発者本人を踊らせることだ。",
+   "link": "https://automaton-media.com/articles/newsjp/20261217-485725/",
+   "pubDate": "2026-12-17T11:35:44.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485725-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "trailer",
+    "indie",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261217-485725/"
+    }
+   ]
+  },
+  {
+   "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
+   "summary": "We don't yet have a release date or price.",
+   "link": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
+   "pubDate": "2026-12-17T11:34:29.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/pziH88Q2QG9gconcK6pgq3-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/"
+    }
+   ]
+  },
+  {
+   "title": "あらゆるテクノロジーが停止した極寒の世界を生き延びるサバイバルACT「Blackfrost: The Long Dark II」，約20分間のゲームプレイ映像を公開",
+   "summary": "HinterlandStudioは本日（2026年12月17日），開発中の新作タイトル「Blackfrost:TheLongDarkII」のゲームプレイトレイラーを公開した。本作は，極寒の雪山で厳しい自然に耐えながら生き残るサバイバルアドベンチャー「TheLongDark」の続編…",
+   "link": "https://www.4gamer.net/games/865/G086586/20261217050/",
+   "pubDate": "2026-12-17T11:31:06.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/865/G086586/20261217050/"
+    }
+   ]
+  },
+  {
+   "title": "『ほの暮しの庭』有料DLCの正式名称が「外来種」に決定。新キャラクター「ハルチカ」は“都会から来た観光客？”",
+   "summary": "ハルチカは20代前半で「親切だがデリカシーに欠ける」人物。新シナリオや単発イベント、新システム、新キャラクターを追加し、2027年春に配信予定",
+   "link": "https://news.denfaminicogamer.jp/news/2612172s",
+   "pubDate": "2026-12-17T11:27:41.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A_56-910x1024.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "update",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ほの暮しの庭"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612172s"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
+   "summary": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involv…",
+   "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
+   "pubDate": "2026-12-17T11:19:38.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/peggy-gta-6-1797506124616.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter"
+    }
+   ]
+  },
+  {
+   "title": "『魔界戦記ディスガイア7』Switch 2版＆新規DLCが配信開始【日本一ソフトウェア UNTITLED//Lite】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lYl9FVDJWQlhYSHhmNGVQMDk0VTI2RE1WdGozYXl0alZBVm9LenFTbWJCOUxYZjBkM2s0cG5LTW5aTDFJQVdxdWl4SG5seloyS3pIeUtwTnpsdw?oc=5",
+   "pubDate": "2026-12-17T11:15:00.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "魔界戦記ディスガイア7"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lYl9FVDJWQlhYSHhmNGVQMDk0VTI2RE1WdGozYXl0alZBVm9LenFTbWJCOUxYZjBkM2s0cG5LTW5aTDFJQVdxdWl4SG5seloyS3pIeUtwTnpsdw?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
+   "summary": "A reverse Castlevania? If you haven't heard of ReVamp yet, listen up, because it looks awesome. Launching on both Switch 1 and 2 in Spring 2…",
+   "link": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+   "pubDate": "2026-12-17T11:15:00.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://images.nintendolife.com/eb32095e63b5e/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed"
+    }
+   ]
+  },
+  {
+   "title": "狂気の美少女ゲームに「ワイフホラー」なる新ジャンル名が提唱され話題沸騰。『ドキドキ文芸部！』や『PUKEY GODDESS SHOT TRICK』など、“俺の嫁が怖い”系ゲーム",
+   "summary": "とある海外のユーザーが、「ワイフホラー（Waifu Horror）」というゲームジャンルを提唱し、SNSで話題になっている。",
+   "link": "https://automaton-media.com/articles/newsjp/20261217-485422/",
+   "pubDate": "2026-12-17T11:13:52.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261217-485422-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドキドキ文芸部!",
+    "PUKEY GODDESS SHOT TRICK"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261217-485422/"
+    }
+   ]
+  },
+  {
+   "title": "【スト6】プリティなカラーや衣装がもらえる『名探偵プリキュア！』コラボコンテンツ配信開始。メカ本田や水着姿のエドとリリーの衣装も追加",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uT0tFQWUwbzR3NFBaU0RUdW1sb2JNQ1Z5WWtpT0h2UFJMM0hiczBxWmFMWnhYRHk5Y0lCTVNnWExNdFhkd1c0R2hMOUUxX2pBU2Fvei1wWQ?oc=5",
+   "pubDate": "2026-12-17T11:10:00.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "名探偵プリキュア!"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uT0tFQWUwbzR3NFBaU0RUdW1sb2JNQ1Z5WWtpT0h2UFJMM0hiczBxWmFMWnhYRHk5Y0lCTVNnWExNdFhkd1c0R2hMOUUxX2pBU2Fvei1wWQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『バニーガーデン』シリーズ初のライブイベント「バニーガーデンフェス2027 ドキッ!バニーだらけの大感謝祭」開催決定",
+   "summary": "『バニーガーデン』シリーズ初のライブイベント「バニーガーデンフェス2027」開催決定",
+   "link": "https://news.denfaminicogamer.jp/news/2612172q",
+   "pubDate": "2026-12-17T11:05:57.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/93e5f31afa21b1842f9fe00b1f24a637-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "バニーガーデン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612172q"
+    }
+   ]
+  },
+  {
+   "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+   "summary": "YoYoGames revealed it was shifting to a new licensing model earlier this year.",
+   "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+   "pubDate": "2026-12-17T11:04:09.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/9fdcac4b56f642b31b2b4cb17fdd63f6-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new",
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】チラリと覗くおへそと小悪魔な表情に誘惑されちゃう！？「To LOVEる」ナナの花嫁姿があざと可愛くて目が離せない【写真7枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/17/192883.html",
+   "pubDate": "2026-12-17T11:00:03.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/17/192883.html"
+    }
+   ]
+  },
+  {
+   "title": "Denis Villeneuve Explains Why Robert Pattinson Is His Perfect Bond",
+   "summary": "The next James Bond director, Denis Villeneuve, says that he wanted Robert Pattinson to play the lead because he's \"like a wild animal.\"",
+   "link": "https://www.ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve",
+   "pubDate": "2026-12-17T10:56:04.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/17/robert-pattinson-bond-1794872211564-1794954686723.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/why-robert-pattinson-is-james-bond-denis-villeneuve"
+    }
+   ]
+  },
+  {
+   "title": "『Elin』のマップを3Dで暴れる『エリンリン（仮）』公開。小規模な実験デモとして、『Elin』のマップを3Dに変換したもの",
+   "summary": "町中で暴れ回れる。なお作者は『Elin』のアップデートを疎かにしてはいけないとして、本作の開発は「このあたりに」とコメント",
+   "link": "https://news.denfaminicogamer.jp/news/2612172p",
+   "pubDate": "2026-12-17T10:52:32.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_14-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Elin",
+    "エリンリン(仮)"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612172p"
+    }
+   ]
+  },
+  {
+   "title": "スマホ版「溶鉄のマルフーシャ」，本日配信開始。兵士として招集された少女を操作して，国の防衛に努める",
+   "summary": "アクティブゲーミングメディアは本日，スマホ版「溶鉄のマルフーシャ」の配信を開始した。本作は，イラストレーターのhinyari9氏が個人で開発し，2021年8月にSteamで発売したハイテンポシューティングゲームだ。",
+   "link": "https://www.4gamer.net/games/068/G106819/20261217042/",
+   "pubDate": "2026-12-17T10:50:20.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc",
+    "mobile"
+   ],
+   "works": [
+    "溶鉄のマルフーシャ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/068/G106819/20261217042/"
+    }
+   ]
+  },
+  {
+   "title": "内藤泰弘とコラボ！ PS5／Steam『GUNGRAVE G.O.R.E: BLOOD HEAT』が3月25日発売",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aWJwdmZ6NVdlelRPbFRLR2t5SGZ1S3JrNlktZmJEMVhnYXluOURaaEhYQXpmbzZiWmQ5Z3lwLXRqeWVuRUU0YlRqSjU4MW8xZ3RvTW13N296cDVJM2lNRg?oc=5",
+   "pubDate": "2026-12-17T10:50:00.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "AppBank",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "pc"
+   ],
+   "works": [
+    "GUNGRAVE G.O.R.E: BLOOD HEAT"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AppBank",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aWJwdmZ6NVdlelRPbFRLR2t5SGZ1S3JrNlktZmJEMVhnYXluOURaaEhYQXpmbzZiWmQ5Z3lwLXRqeWVuRUU0YlRqSjU4MW8xZ3RvTW13N296cDVJM2lNRg?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
   {
    "title": "基本プレイ無料・地形破壊STG『カオス★スマッシュ』クリスマスイベント開催。“限定武器”無料配布に5種のくじ、豪華聖夜仕様",
    "summary": "ムーンラビットは12月17日、『カオス★スマッシュ』にてクリスマスイベント「聖夜のクリスマス祭」を開始した。",
@@ -12764,6 +13331,32 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/17/176249.html"
+    }
+   ]
+  },
+  {
+   "title": "Avengers: Secret Wars Reportedly Secures Imax Exclusivity for December 2027",
+   "summary": "Dune: Part 3 has Imax exclusivity ahead of Avengers: Doomsday in this week’s box office bonanza, but it sounds like it will be different whe…",
+   "link": "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027",
+   "pubDate": "2026-12-17T10:43:59.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/gettyimages-2163996735-1797504215988.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/avengers-secret-wars-reportedly-secures-imax-exclusivity-for-december-2027"
     }
    ]
   },
@@ -13130,6 +13723,11 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/17/192881.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/17/176250.html"
     }
    ]
   },
@@ -13956,6 +14554,37 @@
    ]
   },
   {
+   "title": "【SAOEoA】新パートナー・ミトの性能紹介＆プレイ動画を公開【DLC“創世の巫女”最速レビュー】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTzZmTl9STlVKd0QyOXhKbnFRYzVNRTZ4Q1F5MTZPbU52NllxZ2dVMmFiRDIxLVhETjJyWnFETkthQ1I1R0NMaHZGa2ZmNmVrRDdXLUxkM3pJUQ?oc=5",
+   "pubDate": "2026-12-17T09:00:00.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "update",
+    "trailer",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xTzZmTl9STlVKd0QyOXhKbnFRYzVNRTZ4Q1F5MTZPbU52NllxZ2dVMmFiRDIxLVhETjJyWnFETkthQ1I1R0NMaHZGa2ZmNmVrRDdXLUxkM3pJUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "AI兵士が自身で判断し，状況に応じた行動を取るミリタリーRTS「Defilade」，Steamで早期アクセスを開始",
    "summary": "RBGamesは2026年12月15日，新作タイトル「Defilade」の早期アクセス版をSteamでリリースした。本作は，現代を舞台に，西側，東側，反乱軍の3つの勢力が，塹壕戦から市街戦，砂漠地帯での戦闘まで，さまざまな戦場で激しい戦いを繰り広げるミリタリーRTSだ。",
    "link": "https://www.4gamer.net/games/068/G106817/20261217035/",
@@ -14335,6 +14964,163 @@
    ]
   },
   {
+   "title": "『ロックマン: デュアル オーバーライド』予約開始を記念したSNSキャンペーンが本日開催！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000006249.000013450.html",
+   "pubDate": "2026-12-17T08:15:20.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ロックマン: デュアル オーバーライド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000006249.000013450.html"
+    }
+   ]
+  },
+  {
+   "title": "『ジョジョの奇妙な冒険』誕生40周年を記念した様々な企画が始動！ 初の電子書籍100円セールの実施や「ウルトラジャンプ」1月特大号での＜40周年特製Tシャツ＞の応募者全員サービス企画も。",
+   "summary": "荒木飛呂彦氏が「週刊少年ジャンプ」1987年1・2合併号（1986年12月２日発売）より連載を開始した『ジョジョの奇妙な冒険』は2026年12月で誕生から40周年を迎えます。これを記念して、40周年イヤーを彩る様々な企...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000973.000011454.html",
+   "pubDate": "2026-12-17T08:15:20.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ジョジョの奇妙な冒険"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000973.000011454.html"
+    }
+   ]
+  },
+  {
+   "title": "『餓狼伝説 City of the Wolves』 × 『鉄拳8』 Season Pass3 DLCキャラクターとして「麗奈」が本日より配信開始！",
+   "summary": "株式会社SNKは、好評発売中の対戦格闘ゲーム『餓狼伝説 City of the Wolves』（以下、『餓狼伝説 CotW』）において、Season 3の第6弾、7体目のDLCキャラクターとして、バンダイナムコエンターテインメント『鉄拳8...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000929.000028651.html",
+   "pubDate": "2026-12-17T08:15:20.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 23,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "餓狼伝説 City of the Wolves",
+    "鉄拳8"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000929.000028651.html"
+    }
+   ]
+  },
+  {
+   "title": "『アーティス インパクト』大型アップデート第一弾、配信開始！新戦闘システム導入や従来の要素改善に加え、UIなどを追加。",
+   "summary": "株式会社ハピネット（本社：東京都台東区、代表取締役社長：水谷 敏之、証券コード：7552）は、おもしろいインディーゲームを世界中からセレクトして発売するゲームレーベル「Happinet Indie Collection」より...",
+   "link": "https://prtimes.jp/main/html/rd/p/000003000.000031422.html",
+   "pubDate": "2026-12-17T08:15:20.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "release",
+    "update",
+    "indie"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "アーティス インパクト"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000003000.000031422.html"
+    }
+   ]
+  },
+  {
+   "title": "クリスマス仕様でかわいさ1,000％！モンスターストライク×『五等分の花嫁』コラボを12月18日（金）12：00より開催！",
+   "summary": "株式会社MIXI（東京都渋谷区、代表取締役社長 上級執行役員 CEO：木村 弘毅）は、スマホアプリのひっぱりハンティングRPG「モンスターストライク」（以下モンスト）において、『五等分の花嫁』とのクリスマス仕...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000902.000025121.html",
+   "pubDate": "2026-12-17T08:15:20.000Z",
+   "firstSeen": "2026-12-17T11:47:46.205Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "mobile",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "五等分の花嫁"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000902.000025121.html"
+    }
+   ]
+  },
+  {
    "title": "終末世界ぬるぬるドット絵RPG『アーティス インパクト』Switch版、大型アプデでバトルシステムがぐっとテコ入れ。“リソースを削る”とステータスが変わる、温存も大事な新システム",
    "summary": "株式会社ハピネットは12月17日、個人ゲーム開発者のMas氏が手がけたアドベンチャーRPG『アーティス インパクト』のNintendo Switch版向け大型アップデート第一弾の配信を開始した。",
    "link": "https://automaton-media.com/articles/newsjp/20261217-485575/",
@@ -14601,16 +15387,16 @@
    ]
   },
   {
-   "title": "進化したのは、破壊の美学。スタイリッシュ・ガンアクションゲーム『GUNGRAVE G.O.R.E: BLOOD HEAT』が2027年3月25日（木）発売！",
-   "summary": "株式会社セガは、IGGYMOBが開発するPlayStation(R)5、PC（Steam）向けアクションゲーム『GUNGRAVE G.O.R.E: BLOOD HEAT』を、2027年3月25日（木）に発売することをお知らせいたします。 セガは、IGGYMOB/Lithi...",
-   "link": "https://prtimes.jp/main/html/rd/p/000007906.000005397.html",
+   "title": "スタイリッシュ・ガンアクション「GUNGRAVE G.O.R.E: BLOOD HEAT」，2027年3月25日に発売",
+   "summary": "セガは，IGGYMOBが開発するアクションゲーム「GUNGRAVEG.O.R.E:BLOODHEAT」を2027年3月25日に発売すると発表した。本作は，2022年11月に発売された「GUNGRAVEG.O.R.E」のビジュアルとレベルデザインを一新し，戦闘システムをさらに進化さ…",
+   "link": "https://www.4gamer.net/games/948/G094848/20261217048/",
    "pubDate": "2026-12-17T07:41:25.000Z",
    "firstSeen": "2026-12-17T07:47:38.738Z",
    "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
    "syndicated": false,
-   "kind": "press",
+   "kind": "specialist",
    "lang": "ja",
    "score": 23,
    "categories": [],
@@ -14623,6 +15409,11 @@
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/948/G094848/20261217048/"
+    },
     {
      "name": "PR TIMES",
      "sourceId": "prtimes",
@@ -19427,6 +20218,13 @@
      "name": "Infoseek",
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tTXRLWThwQ3NMenB6aWt5TUQ2bzdkSUUtd3lmcFdWZHoyTEtLcjRyMnlSWUh2RXRuSkNJUnlGVlBuUEd1NVJQbk5oNzZwNHFLb2ZzemVmTDBiU1A0SzgyVlRB?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3N2Q4SVNpdDJfUFNmTzh4dGs1Wm56R2dnclg0dnByakhWRVBUQlkybDd2X1ZKdHE4MUlRdVNZMzAtcFFzRXFzRTd5cy1xZWtjYkplY0dmQzhoVHJYX3djRU4tUHhJcENiNUQ4cmxMVDVvSUdHWGt2LUtGaw?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」",
      "syndicated": true
     }
@@ -191421,712 +192219,6 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2160256.html"
-    }
-   ]
-  },
-  {
-   "title": "Switch 2版『モンハンワイルズ』はすべてのハンターが体験すべき新たな到達点だ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVczFQSlZxUkp6NXF3QUU4VDJjYzlETWdJQUJGS3plMjUxYnpTWG9MbGtnQVI1YnQ1bU5adHlqSFpKazBDbnhkZmd4WDR5MWhZbC1kNA?oc=5",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": null,
-   "source": "ASCII.jp",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "モンスターハンターワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ASCII.jp",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVczFQSlZxUkp6NXF3QUU4VDJjYzlETWdJQUJGS3plMjUxYnpTWG9MbGtnQVI1YnQ1bU5adHlqSFpKazBDbnhkZmd4WDR5MWhZbC1kNA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "週刊アスキー",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ONmtya3ozVFFUQkd0LXBGZjEtOWFNaEswbFRxeE16X3hfYTNEOWFtVVh3OFlJenA5UTBnQXZVMDNGQ0VnaWRkUnQ4VFZ0bmYycGVTcDJlYmNZMVM3SEE?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "『モンハンワイルズ』Switch2版はジャイロ操作のエイムが想像以上に快適。弓、ボウガン、操虫棍は唯一無二の操作性を実現【先行プレイ】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX2cyQ0dDVkhCZmdEMFZWVUM3RFdPMDhsZ0hSZE1Cb2RUb2ZMSmhUTFdhbzlnRkZkcHFqTzVpWXUyX1RkdkxpMmRfMjFBYVREUXZxWjFOOA?oc=5",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "モンスターハンターワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvX2cyQ0dDVkhCZmdEMFZWVUM3RFdPMDhsZ0hSZE1Cb2RUb2ZMSmhUTFdhbzlnRkZkcHFqTzVpWXUyX1RkdkxpMmRfMjFBYVREUXZxWjFOOA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "シリーズ最新作「ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ」本日発売",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ycVVIaHZYYVRvbmdRVWRRc2FJWFl1cnVmU1RUZ3VoM1p3NlpQWTEwVURteEtweThvQVBHbkRvSGYwakdobzZZSlg1cjBvdnpJZTlYRWxleFNJT0VFdHhqa1d6ZUFsUQ?oc=5",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ycVVIaHZYYVRvbmdRVWRRc2FJWFl1cnVmU1RUZ3VoM1p3NlpQWTEwVURteEtweThvQVBHbkRvSGYwakdobzZZSlg1cjBvdnpJZTlYRWxleFNJT0VFdHhqa1d6ZUFsUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "GAME Watch（Yahoo!ニュース）",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aUHo5amNwY0NSZDZydjV1MlFHOGZVa1pxekFpY09nUE9TeksxWHVKM2JKTEVFTG9WVjhCUUxfcmxiTWFZZG5WMEVOUmF1T3p3eDNLY0NTODNFRUI2Vk9qdFlrS3Y0dDNDbGYtZFNIUU9OS2tVVDlzS0ZwblQySzQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "Switch2版「モンスターハンターワイルズ」は「アセンダンス」配信前の新たな選択肢に！寝転がってのプレイは堪らないし発売後はローカル通信での協力プレイも試したい",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1teWZhSWxqSktPaHJjTFpVTE93TGxMVVJVaTRidThDbDJ5eFJTVUdWSFRxdVJqTFVoOXRubXZHOS1GTUUyVmxOdTRPM0x0VTdnTEtsVA?oc=5",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": null,
-   "source": "Gamer",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "モンスターハンターワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gamer",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1teWZhSWxqSktPaHJjTFpVTE93TGxMVVJVaTRidThDbDJ5eFJTVUdWSFRxdVJqTFVoOXRubXZHOS1GTUUyVmxOdTRPM0x0VTdnTEtsVA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "Metro 2039 Shows Off 18 Minutes of Exclusive New Gameplay – IGN First",
-   "summary": "Metro 2039 is the latest in the post-apocalyptic first-person shooter series from developer 4A Games. IGN is kicking off a month of exclusiv…",
-   "link": "https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/ignfirst-metro2039-1-gameplay-blogroll-1796156455023.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first"
-    }
-   ]
-  },
-  {
-   "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
-   "summary": "State of Decay 3, which was put into limbo earlier this year when developer Undead Labs was one of five studios that Microsoft parted ways w…",
-   "link": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/sod3-2-1795038108424.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced"
-    }
-   ]
-  },
-  {
-   "title": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-   "summary": "There are many dramatic things you can do in Grand Theft Auto 6 - gang wars, parachuting, car chases at unbelievable speeds. But there are a…",
-   "link": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://assetsio.gnwcdn.com/Brian_Heder_01_y9CwJAd.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction"
-    }
-   ]
-  },
-  {
-   "title": "Review: Monster Hunter Wilds (Switch 2) - A Wild Port Filled With Capcom's Seikret Sauce",
-   "summary": "A monster mash. The Monster Hunter franchise just feels right on a handheld. With nearly 30 years of success behind it, some of the biggest…",
-   "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://images.nintendolife.com/a454163bd2bec/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/reviews/nintendo-switch-2/monster-hunter-wilds"
-    }
-   ]
-  },
-  {
-   "title": "Switch2版『モンハンワイルズ』は買い？ 快適さや画質を検証。ローカル通信にも注目",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cc2R0NVF5ZDRVODdYU0NDODA5S0ZSaWhHMllDY1N5WE5kbGR4ZkY2anBsTjZUUVZDNXdNaVFHWVhUVUZ1NGJCNGl1QkI4bjhuTE5pWDVaUWlTUQ?oc=5",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-02T21:47:34.978Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "モンスターハンターワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cc2R0NVF5ZDRVODdYU0NDODA5S0ZSaWhHMllDY1N5WE5kbGR4ZkY2anBsTjZUUVZDNXdNaVFHWVhUVUZ1NGJCNGl1QkI4bjhuTE5pWDVaUWlTUQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『DQM４』発売記念特集にて開発者インタビューをお届け！ 『アナデン』×『サガ』コラボ開催記念特集の市川Pインタビューや大永Dが語るこだわりポイントも必見【今週の週刊ファミ通】（2026年12月3日発売）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKb0MtcVdyZ2Q0ZjNJeVFFNTZyX3NyY2lfcUhCeXRsODBPRGJBR1JDWEFBMUlaOFI3X2tRRW9KdlZEVEpwZnFYVkEzUGpfU0lBLThlcE9nTQ?oc=5",
-   "pubDate": "2026-12-02T15:00:00.000Z",
-   "firstSeen": "2026-12-03T03:47:43.260Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "DQM4",
-    "アナデン",
-    "サガ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKb0MtcVdyZ2Q0ZjNJeVFFNTZyX3NyY2lfcUhCeXRsODBPRGJBR1JDWEFBMUlaOFI3X2tRRW9KdlZEVEpwZnFYVkEzUGpfU0lBLThlcE9nTQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "「PvP派」vs「PvE派」の対立はスペースコンバットシムでも―『Star Citizen』PvEサーバー投票で議論白熱",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/02/175604.html",
-   "pubDate": "2026-12-02T14:57:19.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Star Citizen"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/02/175604.html"
-    }
-   ]
-  },
-  {
-   "title": "Final Fantasy 14 has brought Americans and Europeans together, and it's off to a surprisingly great start",
-   "summary": "The Eorzea Exchange Programme.",
-   "link": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/",
-   "pubDate": "2026-12-02T14:54:35.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/3qwcRy87A2yFXxdhA74TK6-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/final-fantasy/final-fantasy-14-has-brought-americans-and-europeans-together-and-its-off-to-a-surprisingly-great-start/"
-    }
-   ]
-  },
-  {
-   "title": "Food Devils Dev Breaks Down How Steam Screwed The Sexy Tactics Game’s Launch Up",
-   "summary": "Food Devils is a Steam Early Access food-themed tactics game where you also manage a restaurant and romance devils who give you additional p…",
-   "link": "https://www.gamespot.com/articles/food-devil-dev-breaks-down-how-steam-screwed-the-sexy-tactics-games-launch-up/",
-   "pubDate": "2026-12-02T14:52:16.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Food-Devils.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/food-devil-dev-breaks-down-how-steam-screwed-the-sexy-tactics-games-launch-up/"
-    }
-   ]
-  },
-  {
-   "title": "『ぽこ あ ポケモン』にマホイップ（めちゃもり）が登場。“マホぽよ”と呼ばれており、オシャレのコツを教えてくれる。写真撮影がより楽しくなる無料アップデート（Ver.3.0.0）も配信",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KTVRQanZEWWNiWV9jdXZ3TW41TGI3VExxRlBnOGk5SURwNFd4TXFPQWRFYVBMY091MnlCTngxblVSUU1lZUFjSkJFRW92cklNSFFuTElzcw?oc=5",
-   "pubDate": "2026-12-02T14:51:00.000Z",
-   "firstSeen": "2026-12-02T20:47:43.145Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ぽこ あ ポケモン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KTVRQanZEWWNiWV9jdXZ3TW41TGI3VExxRlBnOGk5SURwNFd4TXFPQWRFYVBMY091MnlCTngxblVSUU1lZUFjSkJFRW92cklNSFFuTElzcw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Pokopia Embraces The Festive Season In Next Limited-Time Event",
-   "summary": "Special Delibird-ry. You didn't think Pokémon Pokopia would be ignoring the Holiday season, did you? Just a few days after the previous Limi…",
-   "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-embraces-the-festive-season-in-next-limited-time-event",
-   "pubDate": "2026-12-02T14:50:00.000Z",
-   "firstSeen": "2026-12-02T15:47:36.683Z",
-   "image": "https://images.nintendolife.com/2e30ce0453bb6/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-embraces-the-festive-season-in-next-limited-time-event"
-    }
-   ]
-  },
-  {
-   "title": "Smilegate to publish Absurd Ventures’ untitled AAA open-world satirical action adventure game",
-   "summary": "Smilegate will publish an untitled AAA open-world satirical action adventure game from Dan Houser’s Absurd …",
-   "link": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game",
-   "pubDate": "2026-12-02T14:35:14.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Absurd-Smilegate_12-02-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game"
-    }
-   ]
-  },
-  {
-   "title": "無料ゲーム投稿配信サイト「ふりーむ！」が、同サイトを引き継ぎたい企業の募集を開始。利用者の急増で現体制ではキャパ超えが続き、新しい運営体制が必要と感じたため",
-   "summary": "12月2日、無料ゲーム投稿配信サイト「ふりーむ！」は、同サイトを引き継ぎたい企業を募集するポストを、Xにて投稿した。 募集理由については、利用者の急増で現体制ではキャパ超えが続き、新しい運営体制が必要と感じたためだとしている。個人作家に対して熱量が高く、運営の引き継ぎに関心がある…",
-   "link": "https://news.denfaminicogamer.jp/news/2612023d",
-   "pubDate": "2026-12-02T14:33:38.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/1fef00f4bec10d33b671ae8e6131c99f-1-1024x503.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612023d"
-    }
-   ]
-  },
-  {
-   "title": "Upcoming OLED gaming monitors look to be cheaper, brighter, and just generally more awesome, so roll on 2027",
-   "summary": "I'm digging the new esports panels, myself.",
-   "link": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/",
-   "pubDate": "2026-12-02T14:31:55.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/GjGArGQvVC82mT2LRupjG4-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/gaming-monitors/upcoming-oled-gaming-monitors-look-to-be-cheaper-brighter-and-just-generally-more-awesome-so-roll-on-2027/"
-    }
-   ]
-  },
-  {
-   "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
-   "summary": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new …",
-   "link": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update",
-   "pubDate": "2026-12-02T14:21:56.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
-   "summary": "Rockstar parent company Take-Two has filed a number of fresh DMCA notices with GitHub as part of a purge of unofficial GTA 6 PC port project…",
-   "link": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
-   "pubDate": "2026-12-02T14:15:54.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Pokopia 'Dazzling Decoration' DLC Introduces 'Galcremie'",
-   "summary": "Another newbie. The Pokémon Company sure knows how to do a countdown these days, huh? After hosting a stream for hours, showing various 'mon…",
-   "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie",
-   "pubDate": "2026-12-02T14:15:00.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://images.nintendolife.com/7ec07b3d6165d/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie"
-    }
-   ]
-  },
-  {
-   "title": "『ぽこ あ ポケモン』新たに「マホイップ（めちゃもり）」が登場！ニックネームは「マホぽよ」、“マブ”や“ばえる”などの言葉を使いこなすギャル",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/02/175603.html",
-   "pubDate": "2026-12-02T14:14:15.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ぽこ あ ポケモン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/02/175603.html"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/02/191980.html"
-    }
-   ]
-  },
-  {
-   "title": "GTA VIの発売に向けてポーランドのModiboxでゲーム機の修理依頼が急増中",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNZzd1MXU0Z0JEX0RhVlI5ak1DSmotZTViRmllNExTZ2ljOFpvUGlaRDRnMWxDLTdfR215SFY2V0dGZEtfUm5DZUhiQ1FLdkdBSVduNHNCOVdvaVNaUFNTbURycWZvUmc3emY0UnNkczhILVNJX001V0xzZVVURkFBb05kOXAzdVp2R18wSXd4THVRNUFXdEJBMXROYUo4NmM3WGdtbWxfQjRHRUoxeVdoTjBRRjduaER2cm1NOVdOTFZHSkZxMjZkVHpBLXA2Q2RScTd5YWZNb2ZsWnFYX28yR0JWX3BFUmRsWUpvcmZsMzJ3dlhobUduMDlHcU1adG1ZbGFDN29pZGJNQWdLTmV4YW1Eb2xtb1VwZXZ2WjkxUm5EOG9EQkloblZsYVc2eEdZWXFsOFh4UzdYQ1c1eHlCSFppa002QUJkVXNKbXpNdkNhUWpOWDdRUQ?oc=5",
-   "pubDate": "2026-12-02T14:10:11.000Z",
-   "firstSeen": "2026-12-03T14:47:36.637Z",
-   "image": null,
-   "source": "games.gg",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "games.gg",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNZzd1MXU0Z0JEX0RhVlI5ak1DSmotZTViRmllNExTZ2ljOFpvUGlaRDRnMWxDLTdfR215SFY2V0dGZEtfUm5DZUhiQ1FLdkdBSVduNHNCOVdvaVNaUFNTbURycWZvUmc3emY0UnNkczhILVNJX001V0xzZVVURkFBb05kOXAzdVp2R18wSXd4THVRNUFXdEJBMXROYUo4NmM3WGdtbWxfQjRHRUoxeVdoTjBRRjduaER2cm1NOVdOTFZHSkZxMjZkVHpBLXA2Q2RScTd5YWZNb2ZsWnFYX28yR0JWX3BFUmRsWUpvcmZsMzJ3dlhobUduMDlHcU1adG1ZbGFDN29pZGJNQWdLTmV4YW1Eb2xtb1VwZXZ2WjkxUm5EOG9EQkloblZsYVc2eEdZWXFsOFh4UzdYQ1c1eHlCSFppa002QUJkVXNKbXpNdkNhUWpOWDdRUQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Finally some CPU action: Intel drops Core Ultra Series 4 teaser for Nova Lake CPUs – more to come at CES '27",
-   "summary": "Dare I say I'm a little excited to see what Intel's been cooking up?",
-   "link": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/",
-   "pubDate": "2026-12-02T14:07:14.000Z",
-   "firstSeen": "2026-12-02T14:47:34.578Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/PMoa2WGKet4vA7bkuGN6EA-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/processors/finally-some-cpu-action-intel-drops-core-ultra-series-4-teaser-for-nova-lake-cpus-more-to-come-at-ces-27/"
     }
    ]
   }
