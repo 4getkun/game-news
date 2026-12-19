@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T02:48:06.837Z",
+ "generatedAt": "2026-12-19T03:48:14.451Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1344,
+  "exact": 1341,
   "syndicated": 69,
-  "similar": 331,
-  "syndicatedTotal": 446,
+  "similar": 326,
+  "syndicatedTotal": 444,
   "syndicatedLeft": 23
  },
  "calendar": [
@@ -3895,23 +3895,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-15",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": null,
-   "title": "「Palworld / パルワールド」，バージョン1.1アップデート「Side by Side」が12月15日に配信決定。塔ボスたちを仲間にできるように",
-   "link": "https://www.4gamer.net/games/574/G057444/20261204008/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-16",
    "precision": "day",
    "verb": "launch",
@@ -6132,6 +6115,22 @@
    "source": "電ファミニコゲーマー",
    "sources": 2,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-19",
+   "precision": "day",
+   "verb": "demo",
+   "label": "体験版・テスト",
+   "work": "ミリアサンズ",
+   "title": "「ケモミミ剣士」や「メカクレ麗人」などが登場するデッキ構築×ローグライクRPG『ミリアサンズ』2027年PC・モバイル向けに基本無料で配信へ",
+   "link": "https://news.denfaminicogamer.jp/news/2612192d",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "demo"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -10070,24 +10069,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-03-02",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": null,
-   "title": "「State of Decay 3」，2027年3月2日にPC早期アクセス開始。独立したUndead Labsの新パブリッシャはSecret Modeに",
-   "link": "https://www.4gamer.net/games/014/G101414/20261204011/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [
-    "release"
-   ],
-   "platforms": [
-    "xbox"
-   ],
-   "spoiler": false
-  },
-  {
    "date": "2027-03-03",
    "precision": "day",
    "verb": "release",
@@ -12097,8 +12078,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1058,
-   "accepted": 1035
+   "archived": 1059,
+   "accepted": 1036
   },
   {
    "id": "4gamer-sp",
@@ -12108,8 +12089,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 270,
-   "accepted": 251
+   "archived": 272,
+   "accepted": 252
   },
   {
    "id": "automaton",
@@ -12119,7 +12100,7 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 570,
+   "archived": 569,
    "accepted": 564
   },
   {
@@ -12130,8 +12111,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1221,
-   "accepted": 1056
+   "archived": 1224,
+   "accepted": 1057
   },
   {
    "id": "gamewatch",
@@ -12141,8 +12122,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 625,
-   "accepted": 585
+   "archived": 622,
+   "accepted": 582
   },
   {
    "id": "gamespark",
@@ -12152,8 +12133,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1252,
-   "accepted": 1227
+   "archived": 1250,
+   "accepted": 1225
   },
   {
    "id": "inside-games",
@@ -12163,8 +12144,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1766,
-   "accepted": 1338
+   "archived": 1762,
+   "accepted": 1333
   },
   {
    "id": "ps-blog",
@@ -12196,8 +12177,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 152,
-   "accepted": 101
+   "archived": 151,
+   "accepted": 100
   },
   {
    "id": "gnews-famitsu",
@@ -12207,8 +12188,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 655,
-   "accepted": 502
+   "archived": 653,
+   "accepted": 500
   },
   {
    "id": "gnews-dengeki",
@@ -12229,8 +12210,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 737,
-   "accepted": 697
+   "archived": 735,
+   "accepted": 695
   },
   {
    "id": "gnews-switch2",
@@ -12240,8 +12221,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1217,
-   "accepted": 1025
+   "archived": 1202,
+   "accepted": 1011
   },
   {
    "id": "gnews-ps5",
@@ -12252,7 +12233,7 @@
    "error": null,
    "fetched": 100,
    "archived": 704,
-   "accepted": 651
+   "accepted": 650
   },
   {
    "id": "gnews-update",
@@ -12273,8 +12254,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27119,
-   "accepted": 474
+   "archived": 27043,
+   "accepted": 472
   },
   {
    "id": "gematsu",
@@ -12284,8 +12265,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 431,
-   "accepted": 431
+   "archived": 429,
+   "accepted": 429
   },
   {
    "id": "ign",
@@ -12339,11 +12320,423 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 645,
-   "accepted": 645
+   "archived": 643,
+   "accepted": 643
   }
  ],
  "items": [
+  {
+   "title": "『ナルト』新作モバイル向けゲーム『NARUTO 忍者デュエル』2027年に配信へ。少年編から疾風伝まで多くのキャラが参戦し自分だけの“スリーマンセル”を編成",
+   "summary": "あわせてPVが公開、オンラインで他プレイヤーとド派手な忍術バトルが楽しめる。開催中のジャンフェス2027では試遊を実施",
+   "link": "https://news.denfaminicogamer.jp/news/261219k",
+   "pubDate": "2026-12-19T03:43:05.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HUTSgI5a0AATwRb-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 13,
+   "categories": [
+    "new",
+    "trailer",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ナルト",
+    "NARUTO 忍者デュエル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261219k"
+    }
+   ]
+  },
+  {
+   "title": "「Heroes of Might and Magic: Olden Era」，今年最後の大規模アップデートを実施。新マップや新ドラゴン，多数のアーティファクトなどが登場",
+   "summary": "HoodedHorseは，アーリーアクセス版を配信中のターン制ストラテジー「HeroesofMightandMagic:OldenEra」の新たなアップデートを配信したと発表し，トレイラーを公開した。アップデートでは，シリーズ従来作から2つのマップが復活するほか，新たなドラゴンや…",
+   "link": "https://www.4gamer.net/games/833/G083384/20261219008/",
+   "pubDate": "2026-12-19T03:32:45.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/833/G083384/20261219008/"
+    }
+   ]
+  },
+  {
+   "title": "米サンソフトの元副社長が残した約1万ページの資料が無料公開。小売チェーン別の販売本数やタイトルごとの販促費の明細まで",
+   "summary": "米国の非営利団体であるVideoGameHistoryFoundationは2026年12月18日，米サンソフトの副社長を務めたRitaZimmerer氏が残した約1万ページの資料「RitaZimmererpapers」を無料公開した。内容はZimmerer氏が米サンソフトに在籍…",
+   "link": "https://www.4gamer.net/games/999/G999905/20261219007/",
+   "pubDate": "2026-12-19T03:26:50.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/999/G999905/20261219007/"
+    }
+   ]
+  },
+  {
+   "title": "eスポーツの感動を映像で届ける！プロから学ぶカメラ撮影の特別授業を実施",
+   "summary": "ＮＳＧグループの国際アート＆デザイン大学校（福島県郡山市、以下Ａ＆Ｄ）は、2026年12月14日（月）と12月16日（水）の2日間、eスポーツビジネス科の学生を対象に、カメラ撮影の実践技術を学ぶ特別授業を実施し...",
+   "link": "https://prtimes.jp/main/html/rd/p/000002362.000032951.html",
+   "pubDate": "2026-12-19T03:15:18.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "trailer",
+    "esports"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000002362.000032951.html"
+    }
+   ]
+  },
+  {
+   "title": "「Suicaのペンギン Yogibo Hugger」の再販に備えて！数量限定、12月21日昼12時～がラストチャンス",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/19/192989.html",
+   "pubDate": "2026-12-19T03:10:03.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/19/192989.html"
+    }
+   ]
+  },
+  {
+   "title": "【最大4人】カオスなバー経営ゲーム『Barfender』が25％オフの1275円。昇給要求を2回断ると従業員が辞めてしまう新要素も",
+   "summary": "お酒を提供しながら、酔っ払いの粗相を片付けたり乱闘を止めたり。最新アプデではバーテンダーを雇い、ドリンクづくりを任せることも可能に",
+   "link": "https://news.denfaminicogamer.jp/news/2612192a",
+   "pubDate": "2026-12-19T03:00:29.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/48-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 25,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "Barfender"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612192a"
+    }
+   ]
+  },
+  {
+   "title": "「ケモミミ剣士」や「メカクレ麗人」などが登場するデッキ構築×ローグライクRPG『ミリアサンズ』2027年PC・モバイル向けに基本無料で配信へ",
+   "summary": "13人の魔法使いの1人となって奪われた玉座を取り戻す物語。本日12月19日よりβテストの参加者募集を開始",
+   "link": "https://news.denfaminicogamer.jp/news/2612192d",
+   "pubDate": "2026-12-19T03:00:18.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/2-3-1024x559.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ミリアサンズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612192d"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】むっちり美ボディ×愛らしい笑顔に心がほどける！『ブルアカ』聖園ミカの美女レイヤーが魅せる健康美にうっとり【写真8枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/19/192988.html",
+   "pubDate": "2026-12-19T03:00:02.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ブルアカ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/19/192988.html"
+    }
+   ]
+  },
+  {
+   "title": "ゲームが完成しなくてもいいゲームジャムを。インディーゲームの文化祭「MIxJAM SHIBUYA」が本気で作る“目的のない場所”とは［インタビュー］",
+   "summary": "MIXIGlobalInvestmentsとSkeletonCrewStudioが手を組み，インディーゲームの文化祭を開催する。なぜ今，あえてゲームの完成を求めないイベントを行うのか。「MIxJAMSHIBUYA」を立ち上げた2人に話を聞いた。",
+   "link": "https://www.4gamer.net/games/991/G999110/20261216003/",
+   "pubDate": "2026-12-19T03:00:00.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "event",
+    "indie",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999110/20261216003/"
+    }
+   ]
+  },
+  {
+   "title": "世界に残された13人の魔法使いの1人となり，王座奪還を目指せ！ デッキ構築とローグライク探索を組み合わせたRPG「ミリアサンズ」発表。CBT参加者を本日から募集",
+   "summary": "NYOTAGAMESは本日，デッキ構築とローグライク探索を組み合わせた新作RPG「ミリアサンズ」を発表した。PCとスマートフォン向けに2027年に配信予定で，第1回クローズドβテスト「起筆テスト」の参加者を本日から募集する。",
+   "link": "https://www.4gamer.net/games/067/G106788/20261216054/",
+   "pubDate": "2026-12-19T03:00:00.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "new",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "ミリアサンズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/067/G106788/20261216054/"
+    }
+   ]
+  },
+  {
+   "title": "新たなデッキ構築大型RPG『ミリアサンズ』発表。能登麻美子さん出演、ケモミミ騎士や目隠れ女王も出てくるフェチ濃いめ重厚ファンタジー",
+   "summary": "NYOTA GAMESは12月19日、ファンタジーデッキ構築RPG『ミリアサンズ』を発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261218-486004/",
+   "pubDate": "2026-12-19T03:00:00.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-486004-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ミリアサンズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261218-486004/"
+    }
+   ]
+  },
+  {
+   "title": "Amazonギフトカード1万円分を5名様にプレゼント！ デッキ構築型カードバトルRPG『ミリアサンズ』CBT1“起筆テスト”開催記念キャンペーン",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Jd2JXN2VlTDhaUTlSNi1Gc0NRbndlWlNzZERNSDBsV1J4RGNMc2tpbTFoNzhXNXNJbVREd1dSdWtQajBlZDJoNkpISGlmc0FMZTNOT0c4QQ?oc=5",
+   "pubDate": "2026-12-19T03:00:00.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ミリアサンズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Jd2JXN2VlTDhaUTlSNi1Gc0NRbndlWlNzZERNSDBsV1J4RGNMc2tpbTFoNzhXNXNJbVREd1dSdWtQajBlZDJoNkpISGlmc0FMZTNOT0c4QQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
+   "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2",
+   "summary": "Try campaign, multiplayer and DMZ. If you haven't already tried out Call of Duty: Modern Warfare 4 on the Switch 2, Activision has now launc…",
+   "link": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2",
+   "pubDate": "2026-12-19T02:55:00.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": "https://images.nintendolife.com/1f45c53d85278/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
+    }
+   ]
+  },
+  {
+   "title": "サントリー×『ドラクエ』ボトルキャップが受注販売！キングスライム、ベビーパンサーなどモンスター全9種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/19/192987.html",
+   "pubDate": "2026-12-19T02:45:02.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドラクエ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/19/192987.html"
+    }
+   ]
+  },
   {
    "title": "今年のクリスマスプレゼントは「最強の休息装備」を贈ろう。ゲームも、くつろぎも、睡眠も、ゲーミング枕「YOKONEGU GAME」ひとつで極上のリフレッシュを！",
    "summary": "",
@@ -12679,6 +13072,35 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/223/G022384/20261218052/"
+    }
+   ]
+  },
+  {
+   "title": "PS5を買ったら、まず最初にやるべきこと10選。性能と快適性を高める必須設定＆テクニック",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUmg1clc2ekgzN1hvSmFydDhpRUxITXZoT09fM2RtbzNST2VKd3RFdTlXaDRVMC1MUW5HZUJuaXRINm9PbjBBMkRldUtVMGJjQzl4UWNjTzJBQQ?oc=5",
+   "pubDate": "2026-12-19T02:00:00.000Z",
+   "firstSeen": "2026-12-19T03:47:52.512Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwUmg1clc2ekgzN1hvSmFydDhpRUxITXZoT09fM2RtbzNST2VKd3RFdTlXaDRVMC1MUW5HZUJuaXRINm9PbjBBMkRldUtVMGJjQzl4UWNjTzJBQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -13233,6 +13655,12 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000045.000038257.html"
+    },
+    {
+     "name": "ASCII.jp",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05TUtjYldNNGduelhoNmNMWktGTGdpMlFzNm5XdEZDa01QZ1JpVVQzS2drdUpvZ3RZTEMtaF9aZHZPQmVTbEVBczY5d01aamRMNnZsRA?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -15479,6 +15907,12 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/068/G106859/20261218063/"
+    },
+    {
+     "name": "4Gamer.net",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xWVU5eVZBZXZuVWlMRGtnRXJ1WFo5b2xkck0yRjVNM2IyWFJCVXEwSXIxM19Za095NWFhVE1NWUF5STFWZnpONVBVUmdaU1R5Y2V1dlk1UXh3Y2h5YVpNQ1ZWMA?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -25324,6 +25758,12 @@
      "name": "時事ドットコム",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BSkZvTHRkZlgyN2VqUzYyLVVCUnM0cGtwNTFmQXhqZWlhYTZpVHF0OWx3NlpYak5BMXE4NWdGbllaM01jTUV3SHNTc2N1eUwtdlZhZGZWM3lHTldtNHdSYTVFaXIzcDg4RVBv?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "アニメ！アニメ！",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtdmhDdkgwLVlSbThSaDVlN0JXbzBWMlgyN0pLRzJnc2gtcnBuS1ExM3d0MnlsWUU3bTZsaGUwLVVKTDJIRzVNNUY5c1ZQcFRVVEhHTlNKbDBwdEhYS3NTSW45QkJMcFpUNWc?oc=5",
      "via": "Googleニュース「新作ゲーム」"
     },
     {
@@ -191693,470 +192133,6 @@
      "name": "Nintendo Life",
      "sourceId": "nintendolife",
      "link": "https://www.nintendolife.com/news/2026/12/nintendo-store-adds-new-zelda-ocarina-of-time-switch-2-reward-north-america"
-    }
-   ]
-  },
-  {
-   "title": "終末世界ガチ農業オープンワールド『エコーランチ』発表。機械が支配する地球で農業＆畜産＆戦闘、殺伐牧場ライフ",
-   "summary": "XDは12月4日、オープンワールド牧場経営サバイバルゲーム『Echoranch エコーランチ』を発表した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261204-482631/",
-   "pubDate": "2026-12-04T02:50:50.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482631-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "エコーランチ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261204-482631/"
-    }
-   ]
-  },
-  {
-   "title": "「ちいかわ」ウエハースの勇気を届けるエールカード全種公開！やハチワレの「がんばってねッ！！」などメタリックに輝く全25種",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192063.html",
-   "pubDate": "2026-12-04T02:50:03.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192063.html"
-    }
-   ]
-  },
-  {
-   "title": "「Palworld / パルワールド」，バージョン1.1アップデート「Side by Side」が12月15日に配信決定。塔ボスたちを仲間にできるように",
-   "summary": "ポケットペアは本日，モンスター育成オープンワールドサバイバルクラフトゲーム「Palworld/パルワールド」のバージョン1.1アップデート「パルワールド：SidebySide」を12月15日に配信すると発表した。",
-   "link": "https://www.4gamer.net/games/574/G057444/20261204008/",
-   "pubDate": "2026-12-04T02:47:50.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/574/G057444/20261204008/"
-    }
-   ]
-  },
-  {
-   "title": "『モンハンワイルズ』全長約45cmの“メガBIG”オトモアイルーぬいぐるみが当たるオンラインくじがSwitch 2版発売を記念して再販。「簡易キャンプ型きんちゃく」など作中アイテムを模した全21種",
-   "summary": "「簡易キャンプ型きんちゃく」など作中アイテムを模した全21種がハズレなしであたる。1回880円、10連は1回分お得な7920円",
-   "link": "https://news.denfaminicogamer.jp/news/2612042u",
-   "pubDate": "2026-12-04T02:46:00.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub2-6-1024x573.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 18,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "モンスターハンターワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612042u"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192102.html"
-    }
-   ]
-  },
-  {
-   "title": "シンが乗る機体は？映画「ガンダムSEED FREEDOM ZERO」キャラクターPVが順次公開―ストフリやルナマリアなど、キャラ・MSの新規ビジュアルも",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192062.html",
-   "pubDate": "2026-12-04T02:45:03.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192062.html"
-    }
-   ]
-  },
-  {
-   "title": "「State of Decay 3」，2027年3月2日にPC早期アクセス開始。独立したUndead Labsの新パブリッシャはSecret Modeに",
-   "summary": "UndeadLabsとSecretModeは，最大4人協力プレイ対応のゾンビサバイバル「StateofDecay3」のPC向け早期アクセスを2027年3月2日に開始すると発表した。開発元は2026年9月にXBOX傘下から独立しており，シリーズ3作品のパブリッシングはSecretM…",
-   "link": "https://www.4gamer.net/games/014/G101414/20261204011/",
-   "pubDate": "2026-12-04T02:42:33.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 11,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/014/G101414/20261204011/"
-    }
-   ]
-  },
-  {
-   "title": "開拓者必見！『崩壊：スターレイル』オンラインくじが12月8日販売開始、目玉のS賞は「フィギュア・ちびフィギュアボックス・キーボード」",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192061.html",
-   "pubDate": "2026-12-04T02:40:02.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "崩壊:スターレイル"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192061.html"
-    }
-   ]
-  },
-  {
-   "title": "「アストラエ・オラティオ」PV原画など秘蔵資料も！試遊やグッズも盛り沢山の「AGF2026」ブースフォトレポ",
-   "summary": "12月4日より6日にかけて韓国で開催されている「Anime x Game Festival 2026」において、Dynamis Oneが開発中の「アストラエ・オラティオ」がブースを出展している。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2161914.html",
-   "pubDate": "2026-12-04T02:38:55.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "new",
-    "trailer",
-    "demo",
-    "media",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2161914.html"
-    }
-   ]
-  },
-  {
-   "title": "HoYoverse新作“スローライフ”ゲーム『プチプラネット』本日12月4日リリース！基本プレイ無料でPC、iOS、Android向けに展開",
-   "summary": "「1000点以上」の衣装や家具で暮らしを彩りながら、自分だけの星で作物の栽培や釣り、クラフトに打ち込める。Nintendo Switch 2版は2027年に配信予定",
-   "link": "https://news.denfaminicogamer.jp/news/2612042n",
-   "pubDate": "2026-12-04T02:36:00.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub3-6-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 28,
-   "categories": [
-    "new",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "mobile"
-   ],
-   "works": [
-    "プチプラネット"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612042n"
-    },
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pazRtc3BMbnJZYjlROUxtc3BCV0JORTJLT2t4ZXhQN1BRM0RadEl0UzNHT3FRSDVQTVVJMmktM3FnME1wOE5WQU1vZno0ajZvbEhqZG1ab3ZhQXBLTGRRWmh5ZkQ0ZFdTeTQ5XzAzT1NOdU0?oc=5",
-     "via": "Googleニュース「新作ゲーム」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "「第71回 有馬記念」×「ジョジョ7部」コラボ「JOJO ARIMA」が開催！オリジナルグッズ販売やスローダンサーに乗れる企画など盛り沢山",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192060.html",
-   "pubDate": "2026-12-04T02:35:02.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192060.html"
-    }
-   ]
-  },
-  {
-   "title": "『バルダーズ・ゲート3』開発元の新作『DIVINITY』は『BG3』でさえ「一本道のゲームに見えてしまう」ほどの大作に。セリフ量も『BG3』の“100万行”より上と開発陣が語り、期待大",
-   "summary": "マルチでは各自異なる冒頭からはじまり、互いの行動が影響。なおトカゲ種の性器は自由にカスタムできる",
-   "link": "https://news.denfaminicogamer.jp/news/261204t",
-   "pubDate": "2026-12-04T02:32:59.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_3-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バルダーズ・ゲート3",
-    "Divinity",
-    "BG3"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261204t"
-    }
-   ]
-  },
-  {
-   "title": "【4,888円→0円】大群を蹴散らす『ウォーハンマー』暴力SFアクションTPS『WH40k: Space Marine』Amazonプライム会員向けに無料配布！",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/04/175668.html",
-   "pubDate": "2026-12-04T02:30:02.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "other"
-    ],
-    "off": null,
-    "free": true
-   },
-   "platforms": [],
-   "works": [
-    "ウォーハンマー",
-    "WH40k: Space Marine"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/04/175668.html"
-    }
-   ]
-  },
-  {
-   "title": "【8点】『大戦略SSB2』レビュー。強い戦車ばかり育てたい私が、安価な兵器や歩兵の重要性に気づくまで",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRZ2p1ZmFGVmtlVFd3RW1sMVZPNkV2bHdMX0JmRUNlNjdOWlpiak9ZblZCRnlGQXNhanpMb2ZvcnlyZmlKU04wTl9wcGJQZnZMYmVfeEJRYlZMdw?oc=5",
-   "pubDate": "2026-12-04T02:30:00.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "大戦略SSB2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRZ2p1ZmFGVmtlVFd3RW1sMVZPNkV2bHdMX0JmRUNlNjdOWlpiak9ZblZCRnlGQXNhanpMb2ZvcnlyZmlKU04wTl9wcGJQZnZMYmVfeEJRYlZMdw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『オクトパストラベラー0』リリース1周年記念 無料アップデートのお知らせ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNzF0NXBweDUtam1BbjhKamhScl9qaFZKZTAxeExaR1gxODZaWjVLU1lQVDc4bzBrZ0gzR2IyNkFHaTNIenRVSE5lbUU0MVZRU0VoWk5nbC1rZURoOERF?oc=5",
-   "pubDate": "2026-12-04T02:25:00.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": null,
-   "source": "Square Enix, Ltd.",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "オクトパストラベラー0"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Square Enix, Ltd.",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNzF0NXBweDUtam1BbjhKamhScl9qaFZKZTAxeExaR1gxODZaWjVLU1lQVDc4bzBrZ0gzR2IyNkFHaTNIenRVSE5lbUU0MVZRU0VoWk5nbC1rZURoOERF?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "しまむらで「パンどろぼう」アイテムが12月8日販売！お家で活躍するダイカットクッションやひざ掛けサイズブランケットなど用意",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192058.html",
-   "pubDate": "2026-12-04T02:20:03.000Z",
-   "firstSeen": "2026-12-04T02:47:31.017Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192058.html"
     }
    ]
   }
