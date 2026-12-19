@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T14:47:59.150Z",
+ "generatedAt": "2026-12-19T15:47:54.237Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1332,
+  "exact": 1329,
   "syndicated": 69,
   "similar": 322,
-  "syndicatedTotal": 447,
+  "syndicatedTotal": 446,
   "syndicatedLeft": 24
  },
  "calendar": [
@@ -6345,6 +6345,22 @@
   {
    "date": "2026-12-20",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "デジモンアドベンチャー",
+   "title": "リマスター版『デジモンアドベンチャー』第54話が12月20日9時に放送。ファン投票1位の最終回エピソード",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZF9lVEJvTVNDWGZId3Y3ZmpyYTNPZ3E5QThEczVXeEM2TmpSWFUtR3FSQ1ZjaUVFX0VWNHF6a0VzOWZYYnpPX0FUZzYzWlhpZDlwN0hyTQ?oc=5",
+   "source": "ファミ通",
+   "sources": 1,
+   "categories": [
+    "new"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-20",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "ひだまりスケッチ",
@@ -7509,20 +7525,6 @@
     "update",
     "trailer"
    ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-29",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催・放送",
-   "work": "機動戦士ガンダムSEED FREEDOM",
-   "title": "『機動戦士ガンダムSEED FREEDOM』12月29日に本編ノーカットで地上波初放送！",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JMHZfYlRyd3lLcHljV19KLWRuWDBVWHdDOVFuMEVsRGF0VWRUdVEzSURZZWpHbnlDT21wWlpmNDQ0RHBiTjlGNWJmcjdKRzc5bGFvbFBDdHQ1UQ?oc=5",
-   "source": "電撃オンライン",
-   "sources": 1,
-   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -12017,8 +12019,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1032,
-   "accepted": 1010
+   "archived": 1030,
+   "accepted": 1008
   },
   {
    "id": "4gamer-sp",
@@ -12050,7 +12052,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1213,
+   "archived": 1211,
    "accepted": 1040
   },
   {
@@ -12061,8 +12063,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 622,
-   "accepted": 583
+   "archived": 618,
+   "accepted": 578
   },
   {
    "id": "gamespark",
@@ -12072,8 +12074,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1238,
-   "accepted": 1214
+   "archived": 1235,
+   "accepted": 1211
   },
   {
    "id": "inside-games",
@@ -12083,7 +12085,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1735,
+   "archived": 1736,
    "accepted": 1309
   },
   {
@@ -12127,8 +12129,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 638,
-   "accepted": 490
+   "archived": 641,
+   "accepted": 492
   },
   {
    "id": "gnews-dengeki",
@@ -12138,7 +12140,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 583,
+   "archived": 584,
    "accepted": 350
   },
   {
@@ -12149,8 +12151,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 750,
-   "accepted": 712
+   "archived": 746,
+   "accepted": 708
   },
   {
    "id": "gnews-switch2",
@@ -12160,8 +12162,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1178,
-   "accepted": 992
+   "archived": 1174,
+   "accepted": 987
   },
   {
    "id": "gnews-ps5",
@@ -12172,7 +12174,7 @@
    "error": null,
    "fetched": 100,
    "archived": 688,
-   "accepted": 634
+   "accepted": 633
   },
   {
    "id": "gnews-update",
@@ -12193,8 +12195,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26579,
-   "accepted": 467
+   "archived": 26552,
+   "accepted": 466
   },
   {
    "id": "gematsu",
@@ -12204,8 +12206,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 427,
-   "accepted": 427
+   "archived": 426,
+   "accepted": 426
   },
   {
    "id": "ign",
@@ -12226,8 +12228,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 300,
-   "accepted": 300
+   "archived": 299,
+   "accepted": 299
   },
   {
    "id": "gamespot",
@@ -12259,11 +12261,149 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 636,
-   "accepted": 636
+   "archived": 635,
+   "accepted": 635
   }
  ],
  "items": [
+  {
+   "title": "【12/20限定】『ちいかわ』『ドリフターズ』『亜人』がKindleで50%ポイント還元セール中",
+   "summary": "『ELDEN RING 黄金樹への道』『ザ・ファブル』『Fate/stay night [HF]』『魔法少女まどか☆マギカ【新装完全版】』『うえきの法則』『東京卍リベンジャーズ』『魁！！男塾』など",
+   "link": "https://news.denfaminicogamer.jp/news/2612202j",
+   "pubDate": "2026-12-19T15:38:54.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A_35-717x1024.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ちいかわ",
+    "ドリフターズ",
+    "亜人"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612202j"
+    }
+   ]
+  },
+  {
+   "title": "「ポケモン」たちがブリスター入りでミニチュアチャーム化！手のひらサイズの「ピカチュウ」「ミュウ」など6種類",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/20/193001.html",
+   "pubDate": "2026-12-19T15:30:02.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/20/193001.html"
+    }
+   ]
+  },
+  {
+   "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+   "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
+   "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+   "pubDate": "2026-12-19T15:20:50.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz"
+    }
+   ]
+  },
+  {
+   "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
+   "summary": "",
+   "link": "https://www.ign.com/articles/best-deals-for-december-19-2026",
+   "pubDate": "2026-12-19T15:17:14.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/best-deals-for-december-19-2026"
+    }
+   ]
+  },
+  {
+   "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+   "summary": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor…",
+   "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+   "pubDate": "2026-12-19T15:05:00.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-4ee0fb0453908893c1f21ef7b9a80b3d3b634e83-1920x1080-1797544456329.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level"
+    }
+   ]
+  },
   {
    "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
    "summary": "Stepping into a numbered sequel for what is widely considered the best game in that style is a tall order, but I got to sit down and watch U…",
@@ -12521,6 +12661,37 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/261219y"
+    }
+   ]
+  },
+  {
+   "title": "『シャドバWB』にオードリー春日が再び登場!? 豪運があれば勝てる破天荒なイベントの気配",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rZnZSV29aRUF3U0VOVTd0ck9iZHdkSVpUN0dTdmRXRDlPX0kwUXFodWRaQ204YnRxcGJuQU5rclVDUml5WUxqOG9aTExuY0JyWXY2NTJFWmZOQQ?oc=5",
+   "pubDate": "2026-12-19T12:55:00.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "シャドバWB"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rZnZSV29aRUF3U0VOVTd0ck9iZHdkSVpUN0dTdmRXRDlPX0kwUXFodWRaQ204YnRxcGJuQU5rclVDUml5WUxqOG9aTExuY0JyWXY2NTJFWmZOQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -15356,6 +15527,37 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance"
+    }
+   ]
+  },
+  {
+   "title": "リマスター版『デジモンアドベンチャー』第54話が12月20日9時に放送。ファン投票1位の最終回エピソード",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZF9lVEJvTVNDWGZId3Y3ZmpyYTNPZ3E5QThEczVXeEM2TmpSWFUtR3FSQ1ZjaUVFX0VWNHF6a0VzOWZYYnpPX0FUZzYzWlhpZDlwN0hyTQ?oc=5",
+   "pubDate": "2026-12-19T02:21:00.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "デジモンアドベンチャー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZF9lVEJvTVNDWGZId3Y3ZmpyYTNPZ3E5QThEczVXeEM2TmpSWFUtR3FSQ1ZjaUVFX0VWNHF6a0VzOWZYYnpPX0FUZzYzWlhpZDlwN0hyTQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -19624,7 +19826,7 @@
    "firstSeen": "2026-12-18T14:47:37.773Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-newgame",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -19642,9 +19844,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-newgame",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16dy1FZ2Z5VUtZbmhYZy1vSm9VSVRJS2x4Qy1Nak5iREZTdktZbHhiR0ZjYlEwTVdINERWRVBWelZncFhLbTAtTjBFbldVdGJzYWtsVjVPNA?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
+     "via": "Googleニュース「ファミ通」"
     },
     {
      "name": "電撃オンライン",
@@ -24338,34 +24540,6 @@
    ]
   },
   {
-   "title": "『機動戦士ガンダムSEED FREEDOM』の箔押し掛軸が全3種で登場！A-on STORE・プレミアムバンダイで12月18日より受注受付開始！",
-   "summary": "株式会社バンダイナムコフィルムワークス［住所：東京都杉並区、代表取締役社長：河野 聡］は、 『機動戦士ガンダムSEED FREEDOM』の豪華箔押し仕様の掛軸（全3種）を、受注生産商品として販売します。掛軸の絵...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000738.000029654.html",
-   "pubDate": "2026-12-18T08:00:00.000Z",
-   "firstSeen": "2026-12-18T08:47:38.626Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "機動戦士ガンダムSEED FREEDOM"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000738.000029654.html"
-    }
-   ]
-  },
-  {
    "title": "12月予約開始、新発売のカプコンキャラクターグッズをご紹介！",
    "summary": "■『ロックマン: デュアル オーバーライド』に登場するロックマンとブルースがamiibo(TM)になって予約開始！",
    "link": "https://prtimes.jp/main/html/rd/p/000006246.000013450.html",
@@ -25009,6 +25183,37 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/18/176285.html"
+    }
+   ]
+  },
+  {
+   "title": "『FF』×ケンタッキーコラボ発表。黒魔道士風のカーネル立像や限定バーレル全16種が記念展に登場、2027年2月には全国KFC店舗でキャンペーンも開催",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12OU1sSEtySDZGS1pHcnRKTzVGUjU1UU5vVWs0OUNQTTM3dDV0Y3BxSHZSbzJreThWaFh0cGtzUGhRMlVoVUtlVEhwYjJsdVVUTGxLSHhwMA?oc=5",
+   "pubDate": "2026-12-18T07:00:00.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "FF"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12OU1sSEtySDZGS1pHcnRKTzVGUjU1UU5vVWs0OUNQTTM3dDV0Y3BxSHZSbzJreThWaFh0cGtzUGhRMlVoVUtlVEhwYjJsdVVUTGxLSHhwMA?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -39445,33 +39650,6 @@
    ]
   },
   {
-   "title": "任天堂ホームページ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYbEtfMTd3bUt4MjE3elAxU2tDYjdKUWwyRS02MVVTR3diUzRDRE1XNnlSdlZoTmFwUkNDR3I4OFRYMVhlc1EycTZVcTg4RlVEeEtuYlZSOE9CQ1NOdVc2emZHeG5PV0Z6N1BOZFhWX1lDNXZF?oc=5",
-   "pubDate": "2026-12-17T08:00:00.000Z",
-   "firstSeen": "2026-12-19T12:47:38.833Z",
-   "image": null,
-   "source": "Nintendo",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYbEtfMTd3bUt4MjE3elAxU2tDYjdKUWwyRS02MVVTR3diUzRDRE1XNnlSdlZoTmFwUkNDR3I4OFRYMVhlc1EycTZVcTg4RlVEeEtuYlZSOE9CQ1NOdVc2emZHeG5PV0Z6N1BOZFhWX1lDNXZF?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
    "title": "「はり差し」「はず押し」「猫だまし」と聖飢魔IIが歌い上げる。「ストリートファイター6」“メカ本田”テーマ曲「押忍 -Os-」のMV公開",
    "summary": "カプコンは本日，「ストリートファイター6」に登場するエドモンド本田の新コスチューム「メカ本田」のテーマ曲「押忍-Os-」のMVを公開した。聖飢魔IIが書き下ろした楽曲で，作詞を担当するのはボーカルのデーモン閣下である。",
    "link": "https://www.4gamer.net/games/635/G063504/20261217030/",
@@ -52913,6 +53091,35 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000009290.000001719.html"
+    }
+   ]
+  },
+  {
+   "title": "開催初日からガチャ15000回突破！「POP ON」1周年を記念してVTuberが集結！録り下ろしボイスが楽しめる無料ガチャ開催中！",
+   "summary": "仮想ラボラトリー株式会社が運営するオンラインガチャサービス「POP ON」は、2026年12月19日（土）にサービス始動から1周年を迎えます。 これまでサービスを支えてくださった皆様への感謝を込めて、30名のVTuber...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000001.000181160.html",
+   "pubDate": "2026-12-16T09:15:18.000Z",
+   "firstSeen": "2026-12-19T15:47:37.563Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000001.000181160.html"
     }
    ]
   },
@@ -134636,35 +134843,6 @@
    ]
   },
   {
-   "title": "『機動戦士ガンダムSEED FREEDOM』12月29日に本編ノーカットで地上波初放送！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JMHZfYlRyd3lLcHljV19KLWRuWDBVWHdDOVFuMEVsRGF0VWRUdVEzSURZZWpHbnlDT21wWlpmNDQ0RHBiTjlGNWJmcjdKRzc5bGFvbFBDdHQ1UQ?oc=5",
-   "pubDate": "2026-12-10T02:00:00.000Z",
-   "firstSeen": "2026-12-10T03:47:33.409Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "機動戦士ガンダムSEED FREEDOM"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JMHZfYlRyd3lLcHljV19KLWRuWDBVWHdDOVFuMEVsRGF0VWRUdVEzSURZZWpHbnlDT21wWlpmNDQ0RHBiTjlGNWJmcjdKRzc5bGFvbFBDdHQ1UQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
    "title": "【PS Plus】『真・三國無双 ORIGINS』が12月15日にゲームカタログへ追加。クラシックスカタログにはPS2『ラチェット＆クランク』も登場",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DVEJiNFJvQVlqeHF4d2xRLTN4RWM3UUtYZ3lFYVYtcEVvUURjeTJZX2F4c0V6QzNGU1B0OG5qRDBUYnlKNnJtaUFBaXM1QmVjNjYtbDU3aw?oc=5",
@@ -192036,178 +192214,6 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000255.000087703.html"
-    }
-   ]
-  },
-  {
-   "title": "【本日発売】子どもに大人気のミームキャラクター「ブレインロット」初のゲームブックが登場！ 『ブレインロットゲームブック 無限のルームから大大大脱出！』が12月4日（金）発売！",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000465.000029007.html",
-   "pubDate": "2026-12-04T05:41:17.000Z",
-   "firstSeen": "2026-12-04T05:47:37.572Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ブレインロットゲームブック 無限のルームから大大大脱出!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000465.000029007.html"
-    }
-   ]
-  },
-  {
-   "title": "ガンダムベースの期間限定イベントが沖縄初上陸！限定ガンプラや約2mのガンダム立像、「ガンダムZERO」の先行展示も",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192080.html",
-   "pubDate": "2026-12-04T05:40:03.000Z",
-   "firstSeen": "2026-12-04T05:47:37.572Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192080.html"
-    }
-   ]
-  },
-  {
-   "title": "『パラッパラッパー』発売30周年記念特設サイト",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SM09FVW9LVW9MTXI1c3Z1djVNZVJ4TTZaNFZoTl9pR1BMRUVYWGhUbVhkUVZBbDRQYThXcFFOeXlnUzRfRU90N2MzZGlQZTNqVGFBWUxuMmtsMHg0MDN0cFBuMmJsNUltaUNj?oc=5",
-   "pubDate": "2026-12-04T05:35:04.000Z",
-   "firstSeen": "2026-12-04T08:47:41.269Z",
-   "image": null,
-   "source": "PlayStation",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "パラッパラッパー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PlayStation",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SM09FVW9LVW9MTXI1c3Z1djVNZVJ4TTZaNFZoTl9pR1BMRUVYWGhUbVhkUVZBbDRQYThXcFFOeXlnUzRfRU90N2MzZGlQZTNqVGFBWUxuMmtsMHg0MDN0cFBuMmJsNUltaUNj?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "インディーゲームのパブリッシャは何をしてくれるの？ PLAYISM，Phoenixx，あまた，松竹の4社が開発，宣伝，発売後の支援などを語る［IDC2026］",
-   "summary": "2026年11月28日に開催された「IDC2026」にて，パネルディスカッション「『パブリッシャーは結局何をしてくれるの？』座談会」が行われた。PLAYISM，Phoenixx，あまた，松竹の4社が登壇し，開発中のフィードバックから移植，宣伝，発売後の展開まで，パブリッシャの役割…",
-   "link": "https://www.4gamer.net/games/991/G999104/20261203038/",
-   "pubDate": "2026-12-04T05:33:53.000Z",
-   "firstSeen": "2026-12-04T05:47:37.572Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "new",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/991/G999104/20261203038/"
-    }
-   ]
-  },
-  {
-   "title": "リズムアクションゲーム「パラッパラッパー」，発売30周年を記念した特設ページを開設",
-   "summary": "SIEは2026年12月4日，リズムアクションゲーム「パラッパラッパー」の発売30周年を記念した特設ページを，PlayStation公式サイト内に開設したことを発表した。同ページでは，描き下ろしイラストを使った壁紙の配布やキャラクター診断など，さまざまなコンテンツが公開されている…",
-   "link": "https://www.4gamer.net/games/364/G036480/20261204025/",
-   "pubDate": "2026-12-04T05:31:37.000Z",
-   "firstSeen": "2026-12-04T05:47:37.572Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 20,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "パラッパラッパー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/364/G036480/20261204025/"
-    }
-   ]
-  },
-  {
-   "title": "ユーモアに満ちた世界で，馬の捕獲から繁殖，ゲノム編集まで行える競馬シム「おウマさんゲーム」が日本語に対応",
-   "summary": "CaptainGamesは2026年12月3日，「おウマさんゲーム」の日本語対応を含むアップデートを配信した。本作は，レトロでノスタルジックなビジュアルと独特なユーモアが特徴の競馬シミュレーションゲームだ。馬の捕獲から繁殖，ゲノム編集まで行えるなど，さまざまな遊び方が用意されてい…",
-   "link": "https://www.4gamer.net/games/063/G106388/20261204026/",
-   "pubDate": "2026-12-04T05:31:15.000Z",
-   "firstSeen": "2026-12-04T05:47:37.572Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/063/G106388/20261204026/"
     }
    ]
   }
