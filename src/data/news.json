@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T07:47:50.853Z",
+ "generatedAt": "2026-12-19T08:40:43.800Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1341,
+  "exact": 1337,
   "syndicated": 69,
-  "similar": 325,
-  "syndicatedTotal": 445,
+  "similar": 324,
+  "syndicatedTotal": 444,
   "syndicatedLeft": 23
  },
  "calendar": [
@@ -2697,22 +2697,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-11",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "マクドナルド、ハッピーセット「おさるのジョージ」「マイメロディ&クロミ」12月11日発売決定",
-   "link": "https://game.watch.impress.co.jp/docs/news/2161951.html",
-   "source": "GAME Watch",
-   "sources": 1,
-   "categories": [
-    "release"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-12",
    "precision": "day",
    "verb": "release",
@@ -3375,6 +3359,26 @@
   {
    "date": "2026-12-15",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "異世界キッチン",
+   "title": "『異世界キッチン』の世界が協力クッキングゲームに！新作スマホゲーム『ごちそうギルド』12月15日配信開始",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000194016.html",
+   "source": "PR TIMES",
+   "sources": 2,
+   "categories": [
+    "new",
+    "release",
+    "mobile"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-15",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "メダロット クラシックス プラス",
@@ -3419,26 +3423,6 @@
    "categories": [],
    "platforms": [
     "pc"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-15",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "異世界キッチン",
-   "title": "『異世界キッチン』の世界が協力クッキングゲームに！新作スマホゲーム『ごちそうギルド』12月15日配信開始",
-   "link": "https://prtimes.jp/main/html/rd/p/000000002.000194016.html",
-   "source": "PR TIMES",
-   "sources": 1,
-   "categories": [
-    "new",
-    "release",
-    "mobile"
-   ],
-   "platforms": [
-    "mobile"
    ],
    "spoiler": false
   },
@@ -7788,20 +7772,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-01-01",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "にじさんじの「げまじょ」が振り袖姿に！ドン・キホーテでラッキーバッグが1月1日発売",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192069.html",
-   "source": "インサイド",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-01-06",
    "precision": "day",
    "verb": "demo",
@@ -8628,23 +8598,6 @@
    "sources": 1,
    "categories": [
     "trailer"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-22",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "Frostrail",
-   "title": "最大4人マルチ・極寒機関車サバイバルFPS『Frostrail』来年1月22日に早期アクセス配信へ。寒いだけじゃなく怪物も襲来、人気極限サバイバル開発元は最新作も超過酷",
-   "link": "https://automaton-media.com/articles/newsjp/20261204-482638/",
-   "source": "AUTOMATON",
-   "sources": 1,
-   "categories": [
-    "new",
-    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -12093,8 +12046,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1053,
-   "accepted": 1030
+   "archived": 1049,
+   "accepted": 1026
   },
   {
    "id": "4gamer-sp",
@@ -12126,8 +12079,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1220,
-   "accepted": 1048
+   "archived": 1219,
+   "accepted": 1046
   },
   {
    "id": "gamewatch",
@@ -12159,8 +12112,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1756,
-   "accepted": 1327
+   "archived": 1751,
+   "accepted": 1324
   },
   {
    "id": "ps-blog",
@@ -12170,8 +12123,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 46,
-   "accepted": 46
+   "archived": 45,
+   "accepted": 45
   },
   {
    "id": "xbox-wire",
@@ -12214,8 +12167,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 588,
-   "accepted": 349
+   "archived": 587,
+   "accepted": 351
   },
   {
    "id": "gnews-newgame",
@@ -12225,8 +12178,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 741,
-   "accepted": 702
+   "archived": 744,
+   "accepted": 705
   },
   {
    "id": "gnews-switch2",
@@ -12236,8 +12189,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1193,
-   "accepted": 1004
+   "archived": 1188,
+   "accepted": 999
   },
   {
    "id": "gnews-ps5",
@@ -12247,8 +12200,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 691,
-   "accepted": 637
+   "archived": 689,
+   "accepted": 635
   },
   {
    "id": "gnews-update",
@@ -12258,8 +12211,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 461,
-   "accepted": 362
+   "archived": 458,
+   "accepted": 359
   },
   {
    "id": "prtimes",
@@ -12269,7 +12222,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26832,
+   "archived": 26810,
    "accepted": 473
   },
   {
@@ -12280,8 +12233,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 426,
-   "accepted": 426
+   "archived": 429,
+   "accepted": 429
   },
   {
    "id": "ign",
@@ -12291,8 +12244,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1194,
-   "accepted": 1194
+   "archived": 1188,
+   "accepted": 1188
   },
   {
    "id": "eurogamer",
@@ -12341,37 +12294,183 @@
  ],
  "items": [
   {
-   "title": "『異世界キッチン』の世界が協力クッキングゲームに！新作スマホゲーム『ごちそうギルド』12月15日配信開始",
-   "summary": "MJ株式会社は、スマートフォン向け新作ゲーム『ごちそうギルド 美食の戦い ～ガストロ・トゥルニル～』（以下、『ごちギル』）を、2026年12月15日（火）よりApp StoreおよびGoogle Playにて配信開始いたしました...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000002.000194016.html",
-   "pubDate": "2026-12-19T07:40:42.000Z",
-   "firstSeen": "2026-12-19T07:47:37.193Z",
+   "title": "『遊戯王OCG』ブルーアイズの「滅びのバーンストリーム」など、15枚以上もの新カード公開！カルビーコラボ第2弾、『デュエルリンクス』先行登場モンスターも",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/19/192996.html",
+   "pubDate": "2026-12-19T08:30:03.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
    "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
+   "source": "インサイド",
+   "sourceId": "inside-games",
    "syndicated": false,
-   "kind": "press",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 16,
+   "score": 4,
    "categories": [
-    "new",
-    "release",
-    "mobile"
+    "collab"
    ],
    "deal": null,
-   "platforms": [
-    "mobile"
-   ],
+   "platforms": [],
    "works": [
-    "異世界キッチン",
-    "ごちそうギルド"
+    "遊戯王OCG",
+    "デュエルリンクス"
    ],
    "spoiler": false,
    "sources": [
     {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000002.000194016.html"
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/19/192996.html"
+    }
+   ]
+  },
+  {
+   "title": "リリースから早速人気な『白銀の城』、★5恒常キャラを選んで貰えるアイテム配布へ。サービス開始直後の太っ腹対応とともに、今後の“積極的&継続的ブラッシュアップ”も誓う",
+   "summary": "Elementaは12月19日、『白銀の城』にて、★5キャラクターおよび★5モーティヴを選んで入手できるアイテムを配布すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261219-486114/",
+   "pubDate": "2026-12-19T08:24:17.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/header-4.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "白銀の城"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261219-486114/"
+    }
+   ]
+  },
+  {
+   "title": "『NARUTO-ナルト-』岸本斉史先生の完全描きおろし新作『NARUTO-ナルト- SHADOW RISING』2027年に連載決定！",
+   "summary": "『NARUTO-ナルト-』岸本斉史先生の完全描きおろし新作『NARUTO-ナルト- SHADOW RISING』2027年に連載決定！",
+   "link": "https://news.denfaminicogamer.jp/news/2612192c",
+   "pubDate": "2026-12-19T08:23:04.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/4_kv.2n80lkvpwv7pq-1024x574.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NARUTO-ナルト-",
+    "NARUTO-ナルト- SHADOW RISING"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612192c"
+    }
+   ]
+  },
+  {
+   "title": "新作渋谷実写ADV、まさかのダンカン出演決定！『シブヤスクランブルストーリーズ』に北陽・伊藤さおり、増田雄一ら『街』の面々が集結",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/19/176326.html",
+   "pubDate": "2026-12-19T08:09:12.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "シブヤスクランブルストーリーズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/19/176326.html"
+    }
+   ]
+  },
+  {
+   "title": "メカに乗り込み異星を開拓するSFサバイバルクラフト『Voskae』トレイラー！ロボットに農作業を任せて拠点づくり",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/19/176325.html",
+   "pubDate": "2026-12-19T08:00:03.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Voskae"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/19/176325.html"
+    }
+   ]
+  },
+  {
+   "title": "イシイジロウ氏の新作『シブヤスクランブルストーリーズ』の「撮影直前応援クラウドファンディング」が本日スタート。ダンカンさん、北陽・伊藤さおりさん、増田雄一さんの出演も決定",
+   "summary": "サイン入りのシナリオ全集や撮影の打ち入りイベント参加権などを用意。CAMPFIREで2027年1月31日まで",
+   "link": "https://news.denfaminicogamer.jp/news/2612192b",
+   "pubDate": "2026-12-19T07:55:29.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/c381282f-b36f-46ce-ac0a-771dd6ab488a.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "シブヤスクランブルストーリーズ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612192b"
     }
    ]
   },
@@ -12504,6 +12603,47 @@
    ]
   },
   {
+   "title": "『異世界キッチン』の世界が協力クッキングゲームに！新作スマホゲーム『ごちそうギルド』12月15日配信開始",
+   "summary": "MJ株式会社は、スマートフォン向け新作ゲーム『ごちそうギルド 美食の戦い ～ガストロ・トゥルニル～』（以下、『ごちギル』）を、2026年12月15日（火）よりApp StoreおよびGoogle Playにて配信開始いたしました...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000002.000194016.html",
+   "pubDate": "2026-12-19T07:16:25.000Z",
+   "firstSeen": "2026-12-19T07:47:37.193Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "new",
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "異世界キッチン",
+    "ごちそうギルド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000002.000194016.html"
+    },
+    {
+     "name": "イザ！",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VSlRoUVFfTEdUbnZIYk1jbjFNVG5nbkp6cXRHNGZWMlVYbmpTcWl3azZiVnhyUGxvTTAwT25pUzgtMGZrUUxHak1fOUlINjE3cjYwTW5kbWFicjJadUJKNnM1T3draTRJR0V1TnU0UzNnOXdXeTg1MFBR?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
    "title": "【Amazonクリスマスセール】ポケモンGO(R)対応・挿すだけオートキャッチ「Pocket Hunter」が今年最後の特別価格｜歩きスマホゼロで座ったままポケ活、冬のお出かけも快適に",
    "summary": "ONO貿易株式会社（本社：東京都港区赤坂）は、台湾発のゲーム周辺機器メーカー「Brook Gaming」の日本正規代理店として、ポケモンGO(R)対応のARゲームサポートツール「Pocket Hunter（ポケットハンター）」を、「...",
    "link": "https://prtimes.jp/main/html/rd/p/000000246.000084333.html",
@@ -12590,6 +12730,32 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/newsjp/20261219-486095/"
+    }
+   ]
+  },
+  {
+   "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+   "summary": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble: …",
+   "link": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+   "pubDate": "2026-12-19T07:00:07.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo"
     }
    ]
   },
@@ -13036,6 +13202,47 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/19/176320.html"
+    }
+   ]
+  },
+  {
+   "title": "『ヴァンサバ』シリーズ新作『Vampire Party』がSteamで突如無料配布！ 12月21日1時までの期間限定",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFVlFjR1hQS0dPdERFcDVkdEMzNFE2TDlVVXFrSGNmWGlQM0ZnWks3VUktOFdMV1gtd05tWHl5bXVYTWxyS3pyd0ltLVRST1RjcXAxaDl3Rnd3dw?oc=5",
+   "pubDate": "2026-12-19T04:55:00.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new",
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "steam"
+    ],
+    "off": null,
+    "free": true
+   },
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "ヴァンサバ",
+    "Vampire Party"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFVlFjR1hQS0dPdERFcDVkdEMzNFE2TDlVVXFrSGNmWGlQM0ZnWks3VUktOFdMV1gtd05tWHl5bXVYTWxyS3pyd0ltLVRST1RjcXAxaDl3Rnd3dw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -14020,6 +14227,36 @@
    ]
   },
   {
+   "title": "Xbox expands partnership with Skydance to develop Halo film, Warcraft TV series",
+   "summary": "Xbox has expanded its partnership with Skydance to develop a Halo feature film and a …",
+   "link": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+   "pubDate": "2026-12-19T01:55:00.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Skydance_12-18-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [
+    "media"
+   ],
+   "deal": null,
+   "platforms": [
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series"
+    }
+   ]
+  },
+  {
    "title": "アニメ『チェンソーマン』初のスマートフォンゲーム 『チェンソーマン デビルクラッシュ』12月18日（金）より全世界同時に事前登録を開始！",
    "summary": "",
    "link": "https://prtimes.jp/main/html/rd/p/000000163.000031968.html",
@@ -14576,6 +14813,37 @@
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05TUtjYldNNGduelhoNmNMWktGTGdpMlFzNm5XdEZDa01QZ1JpVVQzS2drdUpvZ3RZTEMtaF9aZHZPQmVTbEVBczY5d01aamRMNnZsRA?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "Naruto: Ninja Duel launches in 2027 worldwide",
+   "summary": "The global version of the MoreFun Studios-developed fighting game Naruto Mobile will launch for iOS …",
+   "link": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
+   "pubDate": "2026-12-18T23:30:59.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Naruto-Ninja-Duel-Release_12-18-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide"
     }
    ]
   },
@@ -20880,6 +21148,37 @@
    ]
   },
   {
+   "title": "マクドナルド×『超かぐや姫！』倍バーガーコラボ動画公開",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NNFNHSFhxRFN0dUU5WDIwbHJ2c3JzYVBhNzBvM2pTbWpCSzNkeV8tZHR2Rk9QdGVEYzQteV9QTno4MjI2SkxRcW5nRjlSMFdfQ1pneHBJWnlRdw?oc=5",
+   "pubDate": "2026-12-18T09:42:00.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "超かぐや姫!"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NNFNHSFhxRFN0dUU5WDIwbHJ2c3JzYVBhNzBvM2pTbWpCSzNkeV8tZHR2Rk9QdGVEYzQteV9QTno4MjI2SkxRcW5nRjlSMFdfQ1pneHBJWnlRdw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "『Delta Force』冬の祭典「ウィンターフェス」開催中！ホリデー限定スキンや豪華報酬が続々登場！年末年始も仲間と戦場へ",
    "summary": "高品質なタクティカルFPSタイトルを手掛けるTeam Jadeは、『Delta Force』において、2026年12月11日（金）よりホリデーシーズンを彩る特別イベント「ウィンターフェス」を開催していることをお知らせします。 [画...",
    "link": "https://prtimes.jp/main/html/rd/p/000000059.000150971.html",
@@ -23351,6 +23650,35 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/916/G091619/20261218020/"
+    }
+   ]
+  },
+  {
+   "title": "『ドラクエウォーク』自宅に入るだけで1,000ジェム＆メタキンコイン！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TMmozdHpNZWw5V093Xy04d1BwU3IySDJ6UURELWxBaWtmQlJiUDB3NEZucGRnVEJQeGJZX05SckRYdDFaa2FXckdqT2xaTnNNSW1rRzlRUUtxQQ?oc=5",
+   "pubDate": "2026-12-18T06:42:00.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドラクエウォーク"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TMmozdHpNZWw5V093Xy04d1BwU3IySDJ6UURELWxBaWtmQlJiUDB3NEZucGRnVEJQeGJZX05SckRYdDFaa2FXckdqT2xaTnNNSW1rRzlRUUtxQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -25939,7 +26267,7 @@
    "firstSeen": "2026-12-18T03:47:39.275Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
+   "sourceId": "gnews-newgame",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -25960,9 +26288,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
+     "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12TjZ0Q3pVdEZxN3NTRGxORjhvUHlDaEhPczFkNHBmUUlkc05reTFpc05kSnNLS3Y3TjFZdHk3QTRLUTA0ckd6dmpnYzl2c0RqQXV3Um9UVWpIdw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -34374,7 +34702,7 @@
    "firstSeen": "2026-12-17T12:47:31.942Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -34396,9 +34724,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uQi1NT2hLV1JEa0s1eWdscktSLUVNSGhJZ3dpZVYtdEVCZ1dlLWFmR3N6eGFLTm5kcm5iU0Z0THdQdExkNVM2bDZCZjNDT0lfS2prSlVDUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -38614,6 +38942,36 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/870/G087007/20261217025/"
+    }
+   ]
+  },
+  {
+   "title": "12月18日“世界改変の日”記念。ABEMAで『涼宮ハルヒの憂鬱』全28話と『消失』無料配信",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YbUJSUGV3RjRPejVCUjdjYzJTTXQwSDYzZlRLSkc1aEpYLS13LURTcGlSNmdmemtJVHlnUFR6SFZxWk1oUG83c2ttM2tERUtNRnFXSUl3SUg2UQ?oc=5",
+   "pubDate": "2026-12-17T06:27:00.000Z",
+   "firstSeen": "2026-12-19T08:40:30.890Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "涼宮ハルヒの憂鬱",
+    "消失"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YbUJSUGV3RjRPejVCUjdjYzJTTXQwSDYzZlRLSkc1aEpYLS13LURTcGlSNmdmemtJVHlnUFR6SFZxWk1oUG83c2ttM2tERUtNRnFXSUl3SUg2UQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -51881,7 +52239,7 @@
    "firstSeen": "2026-12-16T12:47:31.401Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -51905,9 +52263,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02a0tJalJOWTV5NS1ZUkZYU0huYl9JWHFXLTVVZXFnS1U3SGJ6cnlxWm5pQTRSOFU2UW02c2VDaHhxdjVjdEVKSWl0RDNIRktuUVhXV2F6S2RIQQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -191810,397 +192168,6 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/reportjp/pp-20261204-482373/"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Switch 2版「モンスターハンターワイルズ」が発売！本体を持ち寄って仲間と一狩りいこう",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMN2F2dzlWcHpwcWR6ZWUyd0UwTkZ4X1FRMVZ0cFhTNGp2RnBBOG5BYVJDWDlfZDRnZzhMbFVqenprNW4yazdHaGk4YTd5RWRHaTBXYk5IXzRzanFpYTF4MU9jd24zNlVocmZwa9IBckFVX3lxTE1URzhnb09yRnV0dHRzdExkOFhvbGFNaU1RV0d1SGRtYzNtRXg4SGc3c3QwOTRfYTJTQmRmMFBHRl90b20zMHFDbkxvSHNRQ3JMYjN3dm04TkJWSDk4cGpWV3VTZFAyc3N6ZV8zdDExMTh0dw?oc=5",
-   "pubDate": "2026-12-04T03:29:00.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "Saiga NAK",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "モンスターハンターワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Saiga NAK",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMN2F2dzlWcHpwcWR6ZWUyd0UwTkZ4X1FRMVZ0cFhTNGp2RnBBOG5BYVJDWDlfZDRnZzhMbFVqenprNW4yazdHaGk4YTd5RWRHaTBXYk5IXzRzanFpYTF4MU9jd24zNlVocmZwa9IBckFVX3lxTE1URzhnb09yRnV0dHRzdExkOFhvbGFNaU1RV0d1SGRtYzNtRXg4SGc3c3QwOTRfYTJTQmRmMFBHRl90b20zMHFDbkxvSHNRQ3JMYjN3dm04TkJWSDk4cGpWV3VTZFAyc3N6ZV8zdDExMTh0dw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "Saiga NAK（ｄメニューニュース）",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2p5dGpEQzFZLXV4WnRxX2VINWFoLTk1R3prU1BGb1N1SmFtSzhvT1ZTQkxTczF5c0JCbGljX2V0NThIWllzZER1T3pUVERJUHNaaDNxb214Rjg5ZUVnUDd0THdmbFNOVE9lVzBxSVpuZjUtVnZ2c0F4RUhMQlNEeXFiWXM1aUNMdnRIeQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "知らない人に話しかけられないのは、才能のせいではなく練習不足のせいだ。気まずくなったらまた全員初対面になれる『VRChat』が、人見知りにとって最高の「会話の練習場」である理由【VRChat連載 第1回】",
-   "summary": "知らない人に話しかけられないのは、才能のせいではなく練習不足のせいだ。気まずくなったらまた全員初対面になれる『VRChat』が、人見知りにとって最高の「会話の練習場」である理由【VRChat連載 第1回】",
-   "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042v",
-   "pubDate": "2026-12-04T03:25:51.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/VR1_03-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "VRChat"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042v"
-    }
-   ]
-  },
-  {
-   "title": "にじさんじの「げまじょ」が振り袖姿に！ドン・キホーテでラッキーバッグが1月1日発売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192069.html",
-   "pubDate": "2026-12-04T03:25:03.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192069.html"
-    }
-   ]
-  },
-  {
-   "title": "今年11月にSteamで発売されたゲーム、80％以上が「同接10人未満」であると調査報告される。供給過多",
-   "summary": "市場調査会社Alinea Analyticsは、先月Steamでリリースされたゲームのうち、同時接続プレイヤー数が10人を超えた作品が全体のわずか17％であると明かした",
-   "link": "https://automaton-media.com/articles/newsjp/20261204-482680/",
-   "pubDate": "2026-12-04T03:21:20.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482680-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "ranking"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261204-482680/"
-    }
-   ]
-  },
-  {
-   "title": "「GTA6」がギネスに認定！ メタスコア99点の「批評家に高く評価されたビデオゲーム」として同率1位は「ゼルダの伝説 時のオカリナ」（1998）",
-   "summary": "ロックスター・ゲームスのプレイステーション 5/Xbox Series X|S用オープンワールドクライムアクション「グランド・セフト・オートVI（GTA6）」が「批評家に高く評価されたビデオゲーム」としてギネスに認定された。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2161949.html",
-   "pubDate": "2026-12-04T03:21:07.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 23,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2161949.html"
-    }
-   ]
-  },
-  {
-   "title": "「機動戦士ガンダムSEED」DESTINYとFREEDOMが期間限定再上映！入場特典は「カードスリーブ」や「ポスター」など",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192068.html",
-   "pubDate": "2026-12-04T03:20:03.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192068.html"
-    }
-   ]
-  },
-  {
-   "title": "『VIVANT』の生成AI活用、TBSの3人が明かした舞台裏「AIはガチャ」【The Beyond Series: The Next Canvas】",
-   "summary": "Googleが2026年12月3日にフェアモント東京で開催したクリエイター向けイベント「The Beyond Series: The Next Canvas」。その特別企画として行われたのが、セッション「『VIVANT』の舞台裏で起きたこと：AI 時代のドラマ制作のリアル」だ。",
-   "link": "https://game.watch.impress.co.jp/docs/kikaku/2161881.html",
-   "pubDate": "2026-12-04T03:19:52.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "event",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "VIVANT"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/kikaku/2161881.html"
-    }
-   ]
-  },
-  {
-   "title": "「ARC Raiders」，アジアでは言葉を使わない交流が人気と開発陣が分析。裏切りや協力のジレンマが本作ならではの魅力",
-   "summary": "ソニー・インタラクティブエンタテインメント（SIE）は2026年12月3日，「PlayStationPartnerAwards2026JapanAsia」を東京都内で開催した。本稿では，GRANDAWARDを受賞した「ARCRaiders」の受賞会見の模様をお伝えする。",
-   "link": "https://www.4gamer.net/games/609/G060942/20261204012/",
-   "pubDate": "2026-12-04T03:19:27.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/609/G060942/20261204012/"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』サントラが豪華すぎて異常事態なので、語らせてくれ！音楽界のアカデミー賞ことグラミー受賞者が「16組」も参加・トロフィー「計43個」で、もはや、”洋楽版アベンジャーズ”。とにかく、ありえないことが起きてる",
-   "summary": "音楽界のアカデミー賞ことグラミー受賞者が「16組」も参加(トロフィー計43個)。『GTA6』だから叶う異色コラボもカマし、怒涛の34曲を新録。とにかく、ありえないことが起きてる",
-   "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042z",
-   "pubDate": "2026-12-04T03:17:38.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/th_d04f9211-64a7-4f6c-8a3b-c755d91c8ad5-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042z"
-    }
-   ]
-  },
-  {
-   "title": "マクドナルド、ハッピーセット「おさるのジョージ」「マイメロディ&クロミ」12月11日発売決定",
-   "summary": "日本マクドナルドは、ハッピーセット「おさるのジョージ」と「マイメロディ&クロミ」を12月11日より発売する。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2161951.html",
-   "pubDate": "2026-12-04T03:15:35.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2161951.html"
-    }
-   ]
-  },
-  {
-   "title": "最大4人マルチ・極寒機関車サバイバルFPS『Frostrail』来年1月22日に早期アクセス配信へ。寒いだけじゃなく怪物も襲来、人気極限サバイバル開発元は最新作も超過酷",
-   "summary": "Shiro Unlimitedは12月4日、FakeFishが手がける『Frostrail』を日本時間2027年1月22日に早期アクセス配信すると発表した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261204-482638/",
-   "pubDate": "2026-12-04T03:11:01.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482638-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Frostrail"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261204-482638/"
-    }
-   ]
-  },
-  {
-   "title": "HoYoverse最新作『プチプラネット』配信開始！可愛いキャラクターとコーデを楽しみ、星の海を冒険できる本作の推しポイントをレポート",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192066.html",
-   "pubDate": "2026-12-04T03:10:03.000Z",
-   "firstSeen": "2026-12-04T03:47:34.831Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "プチプラネット"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192066.html"
-    },
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/04/175673.html"
-    }
-   ]
-  },
-  {
-   "title": "『グランド・セフト・オートⅥ』連載企画【レオナイダ ダイアリー】Day1 ～陽気なアメリカに潜むドン詰まり生活の始まり～",
-   "summary": "トレーラーハウスの散らかった庭、プールサイドを歩く中年カップル。画質だけじゃなく、アメリカの描き方まで解像度が高い",
-   "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042x",
-   "pubDate": "2026-12-04T03:10:00.000Z",
-   "firstSeen": "2026-12-04T04:47:32.967Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/12/image4-1-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "グランド・セフト・オートⅥ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612042x"
     }
    ]
   }
