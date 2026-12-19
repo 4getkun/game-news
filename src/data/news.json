@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T10:48:08.924Z",
+ "generatedAt": "2026-12-19T11:52:29.592Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1333,
+  "exact": 1328,
   "syndicated": 69,
   "similar": 321,
-  "syndicatedTotal": 448,
+  "syndicatedTotal": 445,
   "syndicatedLeft": 23
  },
  "calendar": [
@@ -2275,23 +2275,6 @@
    "title": "1,400匹以上のネコを探せる『A Tower Full of Cats』Switch・PS5向けに12月10日発売！",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Pb054U3B1LUt3dFcxeWR1b0E5UWJfY0ZCWE01SDFwRkFteU1nQ1oxdC1tc0lPR0VRLVJDQ2FFcG8tYkJuNDZKRkNpcVlTbjRmQlJWTldaMEJtemNtTVRxTQ?oc=5",
    "source": "AppBank",
-   "sources": 1,
-   "categories": [],
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-10",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "「Arctic Eggs」PS5 / Nintendo Switch版を12月10日に発売。2091年の南極で違法な目玉焼きを焼くSF料理シム",
-   "link": "https://www.4gamer.net/games/052/G105202/20261204017/",
-   "source": "4Gamer.net",
    "sources": 1,
    "categories": [],
    "platforms": [
@@ -5579,23 +5562,6 @@
   {
    "date": "2026-12-18",
    "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "Fate/EXTRA Record",
-   "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
-   "link": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
-   "source": "AUTOMATON",
-   "sources": 6,
-   "categories": [
-    "new",
-    "demo"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-18",
-   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "Summer Pockets Sunnyside Stories",
@@ -5605,6 +5571,23 @@
    "sources": 5,
    "categories": [
     "new"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-18",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "Fate/EXTRA Record",
+   "title": "『Fate/EXTRA Record』体験版8時間プレイ感想。シナリオもバトルも大胆に作り変え、原作の軸は据えつつ大変化した「ほとんど新作」なフルリメイク",
+   "link": "https://automaton-media.com/articles/reportjp/fate-20261218-485757/",
+   "source": "AUTOMATON",
+   "sources": 5,
+   "categories": [
+    "new",
+    "demo"
    ],
    "platforms": [],
    "spoiler": false
@@ -12032,8 +12015,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1040,
-   "accepted": 1017
+   "archived": 1035,
+   "accepted": 1013
   },
   {
    "id": "4gamer-sp",
@@ -12054,8 +12037,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 566,
-   "accepted": 561
+   "archived": 563,
+   "accepted": 558
   },
   {
    "id": "denfaminico",
@@ -12065,8 +12048,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1217,
-   "accepted": 1044
+   "archived": 1215,
+   "accepted": 1042
   },
   {
    "id": "gamewatch",
@@ -12098,8 +12081,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1739,
-   "accepted": 1313
+   "archived": 1736,
+   "accepted": 1310
   },
   {
    "id": "ps-blog",
@@ -12139,21 +12122,21 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 643,
-   "accepted": 495
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 642,
+   "accepted": 494
   },
   {
    "id": "gnews-dengeki",
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 583,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 581,
    "accepted": 349
   },
   {
@@ -12161,9 +12144,9 @@
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 745,
    "accepted": 707
   },
@@ -12172,31 +12155,31 @@
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 1183,
-   "accepted": 994
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 1173,
+   "accepted": 987
   },
   {
    "id": "gnews-ps5",
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 688,
-   "accepted": 634
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 686,
+   "accepted": 632
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 456,
    "accepted": 357
   },
@@ -12208,7 +12191,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26705,
+   "archived": 26700,
    "accepted": 469
   },
   {
@@ -12219,8 +12202,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 429,
-   "accepted": 429
+   "archived": 428,
+   "accepted": 428
   },
   {
    "id": "ign",
@@ -12230,8 +12213,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1185,
-   "accepted": 1185
+   "archived": 1181,
+   "accepted": 1181
   },
   {
    "id": "eurogamer",
@@ -12241,8 +12224,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 305,
-   "accepted": 305
+   "archived": 306,
+   "accepted": 306
   },
   {
    "id": "gamespot",
@@ -12252,8 +12235,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 286,
-   "accepted": 286
+   "archived": 285,
+   "accepted": 285
   },
   {
    "id": "nintendolife",
@@ -12263,8 +12246,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 367,
-   "accepted": 367
+   "archived": 366,
+   "accepted": 366
   },
   {
    "id": "pcgamer",
@@ -12279,6 +12262,149 @@
   }
  ],
  "items": [
+  {
+   "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+   "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that…",
+   "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+   "pubDate": "2026-12-19T11:33:50.000Z",
+   "firstSeen": "2026-12-19T11:52:13.891Z",
+   "image": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+    }
+   ]
+  },
+  {
+   "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+   "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance w…",
+   "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+   "pubDate": "2026-12-19T11:28:15.000Z",
+   "firstSeen": "2026-12-19T11:52:13.891Z",
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
+   "source": "GameSpot",
+   "sourceId": "gamespot",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "new",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [
+    "xbox"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameSpot",
+     "sourceId": "gamespot",
+     "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/"
+    }
+   ]
+  },
+  {
+   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+   "summary": "Toss your friends in Vampire Party.",
+   "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+   "pubDate": "2026-12-19T11:00:27.000Z",
+   "firstSeen": "2026-12-19T11:52:13.891Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】メリハリのある美ボディ×ショーパン美脚に目が釘付け！『無職転生』成長したエリスの気高い美貌に魅了される【写真8枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/19/192998.html",
+   "pubDate": "2026-12-19T11:00:03.000Z",
+   "firstSeen": "2026-12-19T11:52:13.891Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "無職転生"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/19/192998.html"
+    }
+   ]
+  },
+  {
+   "title": "ケモミミ姿の新キャラ・イクミが「ブルアカ」に実装決定！マミと同じくトリニティの新生徒",
+   "summary": "Yostarは、Android/iOS/PC用RPG「ブルーアーカイブ（ブルアカ）」において新キャラクター「イクミ」を実装する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166320.html",
+   "pubDate": "2026-12-19T10:43:46.000Z",
+   "firstSeen": "2026-12-19T11:52:13.891Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166320.html"
+    }
+   ]
+  },
   {
    "title": "What we've been playing - \"I liked the talking frogs\"",
    "summary": "Hello and welcome back to our regular feature where we get together for a natter about the games we've been playing this week. Read more",
@@ -12306,19 +12432,21 @@
    ]
   },
   {
-   "title": "『ブルアカ』マミ(CV:宮松芽叶)が実装。いきなり知らないギャル(？)がきた",
+   "title": "『ブルアカ』新生徒「マミ」（CV：宮松芽叶）と「イクミ」（CV：山根綺）が12月23日に登場。ニコ（CV：浅見春那）とナグサ（CV：佐倉薫）のASMRも発売決定",
    "summary": "目元、首元、鎖骨に並ぶ3つのほくろ。もし夜空が真っ白だったら、星はきっとこんなふうに輝くのだろう。 メモロビはうなじが映える大胆な構図。パッと見は気だるげなギャル。どんな子なのか楽しみ。",
    "link": "https://news.denfaminicogamer.jp/news/2612192e",
    "pubDate": "2026-12-19T10:31:02.000Z",
    "firstSeen": "2026-12-19T10:47:52.950Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ5TTvibIAAw1Ds-1024x576.jpeg",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ5TTvibIAAw1Ds-910x1024.jpg",
    "source": "電ファミニコゲーマー",
    "sourceId": "denfaminico",
    "syndicated": false,
    "kind": "specialist",
    "lang": "ja",
-   "score": 8,
-   "categories": [],
+   "score": 4,
+   "categories": [
+    "release"
+   ],
    "deal": null,
    "platforms": [],
    "works": [
@@ -15025,7 +15153,7 @@
   },
   {
    "title": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
-   "summary": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary this week, and to celebrate t…",
+   "summary": "Celebrating 40 years of adventure. The legendary JRPG series Final Fantasy is celebrating its 40th anniversary next year in 2027, and to cel…",
    "link": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
    "pubDate": "2026-12-19T01:05:00.000Z",
    "firstSeen": "2026-12-19T01:47:52.111Z",
@@ -21330,6 +21458,11 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/18/192948.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/19/176333.html"
     }
    ]
   },
@@ -192052,153 +192185,6 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/"
-    }
-   ]
-  },
-  {
-   "title": "『Project ZETA』第3回グローバルコミュニティテスト「GCT #3」が12月3日（木）より5日間限定で開催！対応プラットフォームにPS5が追加！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcXdSYkJWSHROeC1BY1RqaFM5aFBjc25uZzh4VVktNDFHRG1IQ21MekVWeXRiV0FGQ2MxakFKLWxmRHJ1bjd2YWI0bmtRWm9nN2VvMlRmb3hCRHc?oc=5",
-   "pubDate": "2026-12-04T04:07:12.000Z",
-   "firstSeen": "2026-12-04T04:47:32.967Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "ProjectZETA"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mcXdSYkJWSHROeC1BY1RqaFM5aFBjc25uZzh4VVktNDFHRG1IQ21MekVWeXRiV0FGQ2MxakFKLWxmRHJ1bjd2YWI0bmtRWm9nN2VvMlRmb3hCRHc?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "「Arctic Eggs」PS5 / Nintendo Switch版を12月10日に発売。2091年の南極で違法な目玉焼きを焼くSF料理シム",
-   "summary": "CRITICALREFLEXは本日（2026年12月4日），TheWaterMuseumが開発した「ArcticEggs」のPS5/NintendoSwitch版を12月10日に発売すると発表した。本作は，2091年の南極を舞台に，フライパンを使って違法な目玉焼きを焼くSF料理シ…",
-   "link": "https://www.4gamer.net/games/052/G105202/20261204017/",
-   "pubDate": "2026-12-04T04:03:10.000Z",
-   "firstSeen": "2026-12-04T04:47:32.967Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch",
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/052/G105202/20261204017/"
-    }
-   ]
-  },
-  {
-   "title": "『Fate/EXTRA Record』体験版12/18配信。製品版へデータ引継ぎも可能",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53djhBUmh0TjUwTXlBZjl1M3kxNThKN0JuVktlV25VdWJlcjNhTjFVWmRPTnNwQ1B4T1hzMTJmLVNCeTZsN09tWk9sU0dzZzNONGNlT3hjRmktUQ?oc=5",
-   "pubDate": "2026-12-04T04:01:00.000Z",
-   "firstSeen": "2026-12-04T04:47:32.967Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Fate/EXTRA Record"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53djhBUmh0TjUwTXlBZjl1M3kxNThKN0JuVktlV25VdWJlcjNhTjFVWmRPTnNwQ1B4T1hzMTJmLVNCeTZsN09tWk9sU0dzZzNONGNlT3hjRmktUQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『FF7』カスタムバイク「ハーディ＝デイトナ」がプラモ化！「クラウド」とのセットで、ライディングポーズから立ち姿まで幅広く楽しめる",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/04/192073.html",
-   "pubDate": "2026-12-04T04:00:04.000Z",
-   "firstSeen": "2026-12-04T04:47:32.967Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FF7"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/04/192073.html"
-    }
-   ]
-  },
-  {
-   "title": "『RimWorld』最新の正式アプデで動作2～4倍速、1,500個Mod環境の読み込みは14分→6分に短縮。自社製エンジン移行でめっちゃ高速になる",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/04/175672.html",
-   "pubDate": "2026-12-04T04:00:03.000Z",
-   "firstSeen": "2026-12-04T04:47:32.967Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "RimWorld"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/04/175672.html"
     }
    ]
   }
