@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-21T09:47:59.811Z",
+ "generatedAt": "2026-12-21T10:52:27.466Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1321,
+  "exact": 1320,
   "syndicated": 69,
   "similar": 312,
   "syndicatedTotal": 441,
-  "syndicatedLeft": 24
+  "syndicatedLeft": 23
  },
  "calendar": [
   {
@@ -4143,20 +4143,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-16",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "原神",
-   "title": "『原神』Ver.7.3「彼女が愛する世界」が12月16日（水）にリリース！もう後戻りはできない、テイワット終局の戦いがついに幕を開ける！",
-   "link": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
-   "source": "PR TIMES",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-17",
    "precision": "day",
    "verb": "launch",
@@ -6558,6 +6544,22 @@
   {
    "date": "2026-12-23",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "しまむらで「競走馬」グッズが12月23日発売！ゴールドシップ、トウカイテイオーなど4頭のアパレルや雑貨をラインナップ",
+   "link": "https://www.inside-games.jp/article/2026/12/21/193101.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": "カオスゼロナイトメア",
@@ -7099,6 +7101,23 @@
    "categories": [
     "update",
     "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-26",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "機動戦士ガンダム RG XARX-ZERO",
+   "title": "ガンダム最新作『機動戦士ガンダム RG XARX-ZERO』最新PVが年末特番にて初公開！12月26日20時の公式配信でお披露目",
+   "link": "https://news.denfaminicogamer.jp/news/261221x",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "new",
+    "trailer"
    ],
    "platforms": [],
    "spoiler": false
@@ -11829,8 +11848,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 991,
-   "accepted": 971
+   "archived": 995,
+   "accepted": 975
   },
   {
    "id": "4gamer-sp",
@@ -11851,8 +11870,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 565,
-   "accepted": 559
+   "archived": 566,
+   "accepted": 560
   },
   {
    "id": "denfaminico",
@@ -11862,8 +11881,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1203,
-   "accepted": 1028
+   "archived": 1205,
+   "accepted": 1029
   },
   {
    "id": "gamewatch",
@@ -11873,8 +11892,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 604,
-   "accepted": 562
+   "archived": 605,
+   "accepted": 563
   },
   {
    "id": "gamespark",
@@ -11895,8 +11914,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1719,
-   "accepted": 1284
+   "archived": 1724,
+   "accepted": 1287
   },
   {
    "id": "ps-blog",
@@ -11928,17 +11947,17 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 150,
-   "accepted": 100
+   "archived": 151,
+   "accepted": 101
   },
   {
    "id": "gnews-famitsu",
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 639,
    "accepted": 485
   },
@@ -11947,10 +11966,10 @@
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 572,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 571,
    "accepted": 350
   },
   {
@@ -11958,9 +11977,9 @@
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 767,
    "accepted": 729
   },
@@ -11969,9 +11988,9 @@
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 1136,
    "accepted": 956
   },
@@ -11980,20 +11999,20 @@
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
-   "archived": 648,
-   "accepted": 594
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
+   "archived": 647,
+   "accepted": 593
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 100,
+   "ok": false,
+   "error": "Status code 503",
+   "fetched": 0,
    "archived": 463,
    "accepted": 364
   },
@@ -12005,7 +12024,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25614,
+   "archived": 25642,
    "accepted": 449
   },
   {
@@ -12027,8 +12046,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1077,
-   "accepted": 1077
+   "archived": 1097,
+   "accepted": 1097
   },
   {
    "id": "eurogamer",
@@ -12038,8 +12057,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 285,
-   "accepted": 285
+   "archived": 286,
+   "accepted": 286
   },
   {
    "id": "gamespot",
@@ -12060,8 +12079,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 358,
-   "accepted": 358
+   "archived": 357,
+   "accepted": 357
   },
   {
    "id": "pcgamer",
@@ -12071,11 +12090,1037 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 609,
-   "accepted": 609
+   "archived": 610,
+   "accepted": 610
   }
  ],
  "items": [
+  {
+   "title": "「圧倒的に好評」“輪”リズムゲーム『Beatblock』正式リリース。ぐるぐるパドルでビートを刻む人気作、日本語テストも開始",
+   "summary": "SKY HOUR WORKSは12月16日、BubbleTabbyが手がける『Beatblock』を正式リリースした。",
+   "link": "https://automaton-media.com/articles/newsjp/20261221-486348/",
+   "pubDate": "2026-12-21T10:46:51.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486348-Heresize.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Beatblock"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261221-486348/"
+    }
+   ]
+  },
+  {
+   "title": "「アーケードアーカイブス」年末年始セールがスタート。「エアーコンバット22」や「幕末浪漫第二幕 月華の剣士」など25作品が最大50％オフ",
+   "summary": "ハムスターは本日，「アーケードアーカイブス年末年始セール2026-2027」を開始した。「エアーコンバット22」などナムコの15作品が30％オフとなり，「幕末浪漫第二幕月華の剣士」など「アケアカNEOGEO」の10作品が50％オフとなる。セール期間は2027年1月8日23：59ま…",
+   "link": "https://www.4gamer.net/games/409/G040963/20261221039/",
+   "pubDate": "2026-12-21T10:40:14.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 50,
+    "free": false
+   },
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/409/G040963/20261221039/"
+    }
+   ]
+  },
+  {
+   "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+   "summary": "Saber has been upfront about how KOTOR Remake will make changes from the original. Now, the directors explain what influenced these changes.",
+   "link": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+   "pubDate": "2026-12-21T10:30:22.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/13/kotor-2-1797139975596.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books"
+    }
+   ]
+  },
+  {
+   "title": "ゾンビも謎解きもリアルを目指したサバイバルホラー『Undead Chronicles』日本からの注目が凄いと報告。1923年イスタンブールで過酷なサバイバル",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/21/176370.html",
+   "pubDate": "2026-12-21T10:30:03.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Undead Chronicles"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/21/176370.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむらで「競走馬」グッズが12月23日発売！ゴールドシップ、トウカイテイオーなど4頭のアパレルや雑貨をラインナップ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/21/193101.html",
+   "pubDate": "2026-12-21T10:30:03.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": -1,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/21/193101.html"
+    }
+   ]
+  },
+  {
+   "title": "AIが演じる応募者を面接して，村の救世主を見つけ出す「ワケあり？即採用！〜村が地図から消えそうです！〜」，体験版をSteamで公開",
+   "summary": "VTuberの能丸メイト氏は本日，PC用ソフト「ワケあり？即採用！〜村が地図から消えそうです！〜」の体験版をSteamで公開した。本作は，このままでは地図から消えてしまう小さな村の村長として，村を救ってくれる人を採用していく村おこしシミュレーションゲームだ。",
+   "link": "https://www.4gamer.net/games/068/G106889/20261221037/",
+   "pubDate": "2026-12-21T10:27:14.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 17,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/068/G106889/20261221037/"
+    }
+   ]
+  },
+  {
+   "title": "『デレマス』がなんと競馬情報サービス「netkeiba」とコラボ。オリジナルグッズの販売や「有馬記念」にちなんだキャンペーンを実施",
+   "summary": "年末の大一番「有馬記念」で1着になる馬の世代を予想するクイズなどのキャンペーンを実施。※彼女たちは全員20歳以上です",
+   "link": "https://news.denfaminicogamer.jp/news/261221z",
+   "pubDate": "2026-12-21T10:23:23.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/16EeqTiT78VQtDlHsOSa5dHyctAOksT1.jpeg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": -2,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "デレマス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261221z"
+    }
+   ]
+  },
+  {
+   "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+   "summary": "A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed c…",
+   "link": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+   "pubDate": "2026-12-21T10:18:30.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://assetsio.gnwcdn.com/soul-calibur-6-mitsurigi.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game"
+    }
+   ]
+  },
+  {
+   "title": "『テラリア』『Stardew Valley』好きな作者による2Dサバイバル『Delverium』NPC・クエスト大型改修や公式Modサポート予告―新バイオームなど追加も",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/21/176369.html",
+   "pubDate": "2026-12-21T10:15:02.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "テラリア",
+    "Stardew Valley",
+    "Delverium"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/21/176369.html"
+    }
+   ]
+  },
+  {
+   "title": "Transformers: Revenge of the Fallen Decepticons Review",
+   "summary": "I've been a fan of Vicarious Visions' handheld work for several years now, but I just couldn't turn a blind eye to the shoddy work it did on…",
+   "link": "https://www.ign.com/articles/transformers-revenge-of-the-fallen-decepticons-review",
+   "pubDate": "2026-12-21T10:11:24.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/transformers-revenge-of-the-fallen-decepticons-review"
+    }
+   ]
+  },
+  {
+   "title": "Toy Story 3: The Videogame Review",
+   "summary": "I wish I'd had the Toy Story 3 game when I was a kid. Back then I hardly had any good cooperative games to play with my siblings, and playin…",
+   "link": "https://www.ign.com/articles/toy-story-3-the-videogame-review-3",
+   "pubDate": "2026-12-21T10:11:10.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://media.ignimgs.com/xbox360/xbox360/image/object/061/061770/Toy-Story-3_BLOGROLL.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/toy-story-3-the-videogame-review-3"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon White Review",
+   "summary": "Are Pokemon Black and White the greatest Pokemon games ever made?",
+   "link": "https://www.ign.com/articles/pokemon-white-review",
+   "pubDate": "2026-12-21T10:10:09.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://media.ignimgs.com/ds/ds/image/object/059/059687/redactedblogroll.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/pokemon-white-review"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Silver",
+   "summary": "Pok¿mon Gold and Silver is going to be the top-selling game on the Game Boy Color system, regardless of what this review says. Pok¿mon is no…",
+   "link": "https://www.ign.com/articles/pokemon-silver",
+   "pubDate": "2026-12-21T10:09:45.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://assets1.ignimgs.com/2019/04/30/blogroll-pokemon-silver-1556662643487_160w.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/pokemon-silver"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon: Sapphire Version",
+   "summary": "The game that really set the Game Boy market ablaze in the past few years was a little game known as Pokemon. Nearly a half-decade and six v…",
+   "link": "https://www.ign.com/articles/pokemon-sapphire-version",
+   "pubDate": "2026-12-21T10:09:22.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/pokemon-sapphire-version"
+    }
+   ]
+  },
+  {
+   "title": "Pokemon Blue",
+   "summary": "Pokemon Blue has been available in the States since the end of 1998, but the original Red and Blue editions of Pokémon continue to sell like…",
+   "link": "https://www.ign.com/articles/pokemon-blue",
+   "pubDate": "2026-12-21T10:08:40.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://assets1.ignimgs.com/2019/04/30/blogroll-pokemon-blue-1556662671418_160w.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/pokemon-blue"
+    }
+   ]
+  },
+  {
+   "title": "Mega Man Star Force: Pegasus Review",
+   "summary": "In 2001, gamers around the world were introduced to a great experiment by Capcom, one of the world's foremost video gaming companies. What i…",
+   "link": "https://www.ign.com/articles/mega-man-star-force-pegasus-review",
+   "pubDate": "2026-12-21T10:08:22.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/mega-man-star-force-pegasus-review"
+    }
+   ]
+  },
+  {
+   "title": "Mega Man Battle Network 6: Cybeast Gregar",
+   "summary": "To say that the Mega Man Battle Network series has reached critical…",
+   "link": "https://www.ign.com/articles/mega-man-battle-network-6-cybeast-gregar",
+   "pubDate": "2026-12-21T10:07:49.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/mega-man-battle-network-6-cybeast-gregar"
+    }
+   ]
+  },
+  {
+   "title": "Mega Man Battle Network 3 White Version",
+   "summary": "Capcom's virtual hero gets a third adventure that's not a whole lot different from the first two.",
+   "link": "https://www.ign.com/articles/mega-man-battle-network-3-white-version",
+   "pubDate": "2026-12-21T10:07:37.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/mega-man-battle-network-3-white-version"
+    }
+   ]
+  },
+  {
+   "title": "Medabots AX Rokusho",
+   "summary": "Part platformer, part fighting game, part pocket monster battler -- Medabot AX games (released in Metabee and Rokusho versions, nearly ident…",
+   "link": "https://www.ign.com/articles/medabots-ax-rokusho",
+   "pubDate": "2026-12-21T10:07:17.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/medabots-ax-rokusho"
+    }
+   ]
+  },
+  {
+   "title": "Dragon Warrior Monsters 2: Tara's Adventure",
+   "summary": "Any game that involves collecting monsters is going to draw comparisons to the all-holy Pokemon. It's unavoidable. So let's dismiss the assu…",
+   "link": "https://www.ign.com/articles/dragon-warrior-monsters-2-taras-adventure",
+   "pubDate": "2026-12-21T10:07:04.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/dragon-warrior-monsters-2-taras-adventure"
+    }
+   ]
+  },
+  {
+   "title": "要望の多かった“アンダーグロウ”カスタマイズが登場。「Forza Horizon 6」，シリーズ10の無料コンテンツを紹介する開発者動画を公開",
+   "summary": "PlaygroundGamesは2026年12月20日，「ForzaHorizon6」の最新動画「DevTalk:FreeContentUpdate?Underglow,Color-ShiftPaints,&More」を公開した。動画では，シニアゲームデザイナーのWillHume…",
+   "link": "https://www.4gamer.net/games/948/G094864/20261221035/",
+   "pubDate": "2026-12-21T10:07:01.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/948/G094864/20261221035/"
+    }
+   ]
+  },
+  {
+   "title": "Dragon Age: Origins Awakening Review",
+   "summary": "Dragon Age Origins is easily one of my favorite games of the last few years and I think that I love it for exactly the same reason that many…",
+   "link": "https://www.ign.com/articles/dragon-age-origins-awakening-review",
+   "pubDate": "2026-12-21T10:06:16.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://media.ignimgs.com/pc/pc/image/object/056/056427/daoawakening_010510_blogroll.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/dragon-age-origins-awakening-review"
+    }
+   ]
+  },
+  {
+   "title": "Dive Alert, Becky's Version",
+   "summary": "It's been a long time coming, but SNK's long-awaited RPG for the NeoGeo…",
+   "link": "https://www.ign.com/articles/dive-alert-beckys-version",
+   "pubDate": "2026-12-21T10:05:52.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/dive-alert-beckys-version"
+    }
+   ]
+  },
+  {
+   "title": "Digimon World: Dusk Review",
+   "summary": "Digimon has seen a bit of resurrection on the Nintendo DS. Last December's Digimon World DS was a pretty decent RPG, and arguably the best D…",
+   "link": "https://www.ign.com/articles/digimon-world-dusk-review",
+   "pubDate": "2026-12-21T10:05:01.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/digimon-world-dusk-review"
+    }
+   ]
+  },
+  {
+   "title": "DemiKids: Light Version",
+   "summary": "Another Game Boy game attempts to capitalize on the Pokemon success with its own take on the design.",
+   "link": "https://www.ign.com/articles/demikids-light-version",
+   "pubDate": "2026-12-21T10:04:42.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/demikids-light-version"
+    }
+   ]
+  },
+  {
+   "title": "Aliens, Terminator, and Mass Effect Star Lance Henriksen Dies Aged 86",
+   "summary": "Lance Henriksen, star of a number of huge sci-fi franchises such as Alien and Terminator, has died aged 86.",
+   "link": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86",
+   "pubDate": "2026-12-21T10:04:24.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/gettyimages-1202156278-1797847413177.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/aliens-terminator-and-mass-effect-star-lance-henriksen-dies-aged-86"
+    }
+   ]
+  },
+  {
+   "title": "ガンダム最新作『機動戦士ガンダム RG XARX-ZERO』最新PVが年末特番にて初公開！12月26日20時の公式配信でお披露目",
+   "summary": "MCは2027年1月15日に公開の『機動戦士ガンダム SEED FREEDOM ZERO』主人公を演じる鈴村健一さん、ガンダム好き声優の大河元気さん",
+   "link": "https://news.denfaminicogamer.jp/news/261221x",
+   "pubDate": "2026-12-21T10:02:23.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/5f5758a5bfa486ee83a6026600f8851d-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "機動戦士ガンダム RG XARX-ZERO"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261221x"
+    }
+   ]
+  },
+  {
+   "title": "Bomberman Max 2: Blue Advance",
+   "summary": "The bombs blast again in this GBA adventure featuring the familiar Bomberman gameplay.",
+   "link": "https://www.ign.com/articles/bomberman-max-2-blue-advance",
+   "pubDate": "2026-12-21T10:00:35.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 3,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/bomberman-max-2-blue-advance"
+    }
+   ]
+  },
+  {
+   "title": "IGN JAPAN GOTY 2026部門最優秀賞を発表！",
+   "summary": "最多受賞は意外にも…… 2026年のベストゲームを決めるIGN JAPANゲーム・オブ・ザ・イヤー2026（IGN JAPAN GOTY 2026）。本日12月21日は各部門の最優秀作を発表したい。 発表を始める前に、アワードの対象範囲と注意点を確認してほしい。 2025年12月…",
+   "link": "https://jp.ign.com/goty2026/84865/ign-japan-goty-2026",
+   "pubDate": "2026-12-21T10:00:33.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://sm.ign.com/ign_jp/screenshot/default/1_ayaq.png",
+   "source": "IGN Japan",
+   "sourceId": "ign-jp",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN Japan",
+     "sourceId": "ign-jp",
+     "link": "https://jp.ign.com/goty2026/84865/ign-japan-goty-2026"
+    }
+   ]
+  },
+  {
+   "title": "「ちいかわ」お寿司になったキーホルダーが、ガチャガチャの森で12月25日再入荷！たまごのハチワレなど、お品書きプレート付きのカプセルトイ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/21/193098.html",
+   "pubDate": "2026-12-21T10:00:03.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/21/193098.html"
+    }
+   ]
+  },
+  {
+   "title": "Teamwork and joyful determination conquered a seemingly impossible challenge in Big Walk, and it's the most fun I've had all year",
+   "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments…",
+   "link": "https://www.eurogamer.net/big-walk-best-of-2026",
+   "pubDate": "2026-12-21T10:00:00.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://assetsio.gnwcdn.com/best-of-2026-header-big-walk.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/big-walk-best-of-2026"
+    }
+   ]
+  },
+  {
+   "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+   "summary": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
+   "link": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+   "pubDate": "2026-12-21T10:00:00.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/rkRM8dB2p3CTEwgM3qhWvL-1920-80.png",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/"
+    }
+   ]
+  },
+  {
+   "title": "Assassin's Creed Brotherhood: The Da Vinci Disappearance Review",
+   "summary": "Leonardo da Vinci's gone missing and Ezio must save him, but should you care?",
+   "link": "https://www.ign.com/articles/assassins-creed-brotherhood-the-da-vinci-disappearance-review",
+   "pubDate": "2026-12-21T09:59:26.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": "https://media.ignimgs.com/xboxlive/xboxlive/image/article/115/1150703/blog_1297968332.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/assassins-creed-brotherhood-the-da-vinci-disappearance-review"
+    }
+   ]
+  },
+  {
+   "title": "Animal Crossing Calculator Review",
+   "summary": "The Nintendo DS system can be taken anywhere and kept with you 24 hours a day. That's the beauty of a handheld. And though it's been deemed…",
+   "link": "https://www.ign.com/articles/animal-crossing-calculator-review",
+   "pubDate": "2026-12-21T09:56:37.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/animal-crossing-calculator-review"
+    }
+   ]
+  },
+  {
+   "title": "甲鉄城を守りながら各地を巡るタワーディフェンス「甲鉄城のカバネリ 鋼の誓い」が発表に。アニメ放送10周年の節目に事前登録開始",
+   "summary": "CTWは本日，新作ブラウザゲーム「甲鉄城のカバネリ鋼の誓い」を発表し，事前登録の受付を開始した。放送10周年を迎えたTVアニメ「甲鉄城のカバネリ」を題材としており，生駒や無名らとともに，迫りくるカバネを撃退しながら各地を旅するタワーディフェンスゲームだ。",
+   "link": "https://www.4gamer.net/games/068/G106888/20261221033/",
+   "pubDate": "2026-12-21T09:49:15.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new",
+    "release",
+    "mobile",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/068/G106888/20261221033/"
+    }
+   ]
+  },
+  {
+   "title": "【訃報】声優の野田圭一さんが大動脈解離のため逝去「燃えろ！ロボコン」のガンツ先生や「グレートマジンガー」の剣鉄也などを演じた人物",
+   "summary": "青二プロダクションは、声優の野田圭一さんが12月4日に大動脈解離のため逝去したことを明らかにした。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166657.html",
+   "pubDate": "2026-12-21T09:48:44.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166657.html"
+    }
+   ]
+  },
+  {
+   "title": "「ゴジラ-0.0」大ヒット記念コラボグッズが完全受注！浜辺美波描き下ろしのキングギドラが最高にゆる～い",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/21/193097.html",
+   "pubDate": "2026-12-21T09:45:03.000Z",
+   "firstSeen": "2026-12-21T10:52:12.403Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/21/193097.html"
+    }
+   ]
+  },
   {
    "title": "開発者も「ほぼ不可能」と語っていた「Blue Prince」のローカライズに有志が挑戦。英語の言葉遊びを取り入れたパズルADVの非公式日本語化MODを公開",
    "summary": "燻丸氏は2026年12月20日，パズルADV「BluePrince」の非公式日本語化MODをGitHubで公開した。ゲーム内テキストの日本語訳は約34万字に及び。英語の言葉遊びを取り入れたパズルの日本語化にも挑んでいる。",
@@ -191208,1093 +192253,6 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/991/G999110/20261205004/"
-    }
-   ]
-  },
-  {
-   "title": "世界最高速記録を持つYANGWANG「U9 Xtreme」、『グランツーリスモ７』に登場",
-   "summary": "- 12月10日（木）より『グランツーリスモ７』に登場。PlayStation(R)4およびPlayStation(R)5で、世界中のプレイヤーがU9 Xtremeを体験可能に。 - 最高速度503.17km/h。量産車として初めて時速500kmを突破し、...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000260.000043078.html",
-   "pubDate": "2026-12-05T02:40:36.000Z",
-   "firstSeen": "2026-12-05T02:47:33.208Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "グランツーリスモ7"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000260.000043078.html"
-    }
-   ]
-  },
-  {
-   "title": "『アストラエ・オラティオ』先行プレイ。初のPC版試遊で出会った新キャラは、前髪で目元を隠すのに、それ以外は全然隠せてなかった。まんまとベタ惚れ",
-   "summary": "杖は振らず拳で殴るこの魔法使い、豊満に揺らすし、魅せつけてくる。韓国「AGF 2026」でCBT未登場の新キャラ6人を先行体験",
-   "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612052j",
-   "pubDate": "2026-12-05T02:30:44.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/6ad8624ee2267f6a6429548b92500fe5-1024x598.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "アストラエ・オラティオ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/kikakuthetower/2612052j"
-    }
-   ]
-  },
-  {
-   "title": "“ブロッケンJR.一強”じゃなくなった？令和に復活した『キン肉マン マッスルタッグマッチ』でチャンピオンを目指せ",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192143.html",
-   "pubDate": "2026-12-05T02:30:02.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "キン肉マン マッスルタッグマッチ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192143.html"
-    }
-   ]
-  },
-  {
-   "title": "『Million Depth』「時間停止×アクション」バトル、自由度の高い武器改造を駆使して、100万階層の地底世界に挑め。Switch版もリリースされた“個性の塊”ローグライク【とっておきインディー】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ZHZfcW1DU0cxMTY2TG9VSjRweU1YR1BFNGNuM282TjQzUnNZbk1WWjl6aktRVVpheHBQdGQ2TVlOdFllY1ZiYlJtdTV2dldsUGxFcEZ5aw?oc=5",
-   "pubDate": "2026-12-05T02:30:00.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch"
-   ],
-   "works": [
-    "Million Depth"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81ZHZfcW1DU0cxMTY2TG9VSjRweU1YR1BFNGNuM282TjQzUnNZbk1WWjl6aktRVVpheHBQdGQ2TVlOdFllY1ZiYlJtdTV2dldsUGxFcEZ5aw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In",
-   "summary": "Here's what the critics had to say. Xenoblade Chronicles 3 officially arrived on the Switch 2 this week, and this paid upgrade comes loaded…",
-   "link": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-   "pubDate": "2026-12-05T02:30:00.000Z",
-   "firstSeen": "2026-12-05T02:47:33.208Z",
-   "image": "https://images.nintendolife.com/39e81fca7318b/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in"
-    }
-   ]
-  },
-  {
-   "title": "PS5『マーベル ウルヴァリン』無料大型アプデ発表、いきなり配信開始。“ボスラッシュ”追加、バトル向け新テクニックも登場で戦闘要素ががっつり強化",
-   "summary": "Insomniac Gamesは12月5日、『Marvel’s Wolverine』にてアップデート1.003.000を配信した。新ナイトメアトライアルなどが追加されている。",
-   "link": "https://automaton-media.com/articles/newsjp/20261205-482968/",
-   "pubDate": "2026-12-05T02:21:30.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482968-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 15,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "マーベル ウルヴァリン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261205-482968/"
-    }
-   ]
-  },
-  {
-   "title": "企画からストア公開まで、アプリとゲームをまるごと。MetAI、アプリ・ゲーム開発サービス「MetAI App Builder」を開始 自社の新作ゲーム『バンドバッシュ』もまもなく公開",
-   "summary": "合同会社MetAI（本社：東京都板橋区、代表社員：ロザノデビット）は、スマートフォン向けアプリ・ゲームの開発を、企画からGoogle Play・App Storeでの公開まで一貫して請け負う「アプリ・ゲーム開発サービス『Me...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000032.000126494.html",
-   "pubDate": "2026-12-05T02:20:01.000Z",
-   "firstSeen": "2026-12-05T04:47:31.402Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "new",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [
-    "バンドバッシュ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000032.000126494.html"
-    },
-    {
-     "name": "毎日新聞",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2UWpnUkpIQXJNZ1ZpTzRmbk5wRmxRaFlGWGRCTVJlWmVKbFBHR21iVm1YOVR5T3FhRFNCSzRyS21DXzFwMkx4VGtzNllQOEREM1o5cXVjN1F3elJ0NzcwTms2Uk8xZWpv?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    },
-    {
-     "name": "Excite エキサイト",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ORXhKczRGSFZfeVhKSTEtNTZGdjNPa2psVkZzcXpEQjdVZWFlRm8yVWxucmhLbXhSWXJkN3NSaDVPNDBoc21yV1RDNG05QmZyVFI5QkdMZHpvS1BPR2ktZjVLU2pONU9KY0NCcTdseTJuT2NnRUE?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "エディオンの「ガンプラMGSD福袋」が激アツ！人気の「フリーダム」「デスティニー」など3点セット",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192142.html",
-   "pubDate": "2026-12-05T02:10:03.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192142.html"
-    }
-   ]
-  },
-  {
-   "title": "「ちいかわ」 期間限定クリスマスデザインは見逃せない！ブランケットなどのほか、うさぎのライティングアクリルスタンドも",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192141.html",
-   "pubDate": "2026-12-05T02:00:02.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192141.html"
-    }
-   ]
-  },
-  {
-   "title": "鈴木雅之氏の「違う、そうじゃない」GIFアニメがXで使用可能に。検索画面で「違う、そうじゃない」と入力すると使えると公式が告知。「公式フリー素材が提供された」と話題",
-   "summary": "ネットミームとしても名高い鈴木雅之氏の名曲GIFが公式から供給。なお、「検索すると他にもスタンプが」と案内も",
-   "link": "https://news.denfaminicogamer.jp/news/261205e",
-   "pubDate": "2026-12-05T01:59:33.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_9-1016x1024.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261205e"
-    }
-   ]
-  },
-  {
-   "title": "解禁が迫る「Marathon」PvEモード“遠征”の本格的なゲームプレイ映像がお披露目",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vMDdwN1NZSjZ2Q2FwREFtN2Y0NnpQQ2diYkprZ0tPU0RyQ2hOei1QYTRoQkttNHZEemxHYm0wRnBwNkdZaUNRSmk4SQ?oc=5",
-   "pubDate": "2026-12-05T01:53:11.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "doope!",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "doope!",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vMDdwN1NZSjZ2Q2FwREFtN2Y0NnpQQ2diYkprZ0tPU0RyQ2hOei1QYTRoQkttNHZEemxHYm0wRnBwNkdZaUNRSmk4SQ?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "『ドラクエビルダーズ2』小3の娘は3周目へ！ 娘と父のゲーム日記",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ySEExY0syYzhHWjB6djRBLWJMbm1hRUtGX1pzMUhqX3drdUoxSERWeWk1eXkxWURlX2ZRTld1dHo4bU5FRlJXM3R1eHp3NDhGYndZSERfWEE2dw?oc=5",
-   "pubDate": "2026-12-05T01:50:00.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラクエビルダーズ2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ySEExY0syYzhHWjB6djRBLWJMbm1hRUtGX1pzMUhqX3drdUoxSERWeWk1eXkxWURlX2ZRTld1dHo4bU5FRlJXM3R1eHp3NDhGYndZSERfWEE2dw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "「原神CAFE」の来店予約受付が本日12月4日(金)より開始！さらに公式サイトを正式オープン、グランドメニューやグッズを紹介する映像も公開！",
-   "summary": "グローバルに展開するインタラクティブエンターテインメントブランドのHoYoverseは、マルチプラットフォーム対応オープンワールドRPG『原神（げんしん）』の日本初の常設カフェ「原神CAFE」において、本日12月4日...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000478.000096124.html",
-   "pubDate": "2026-12-05T01:40:40.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "release",
-    "trailer",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000478.000096124.html"
-    }
-   ]
-  },
-  {
-   "title": "『原神』Ver.7.3「彼女が愛する世界」が12月16日（水）にリリース！もう後戻りはできない、テイワット終局の戦いがついに幕を開ける！",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html",
-   "pubDate": "2026-12-05T01:40:40.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "原神"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000479.000096124.html"
-    }
-   ]
-  },
-  {
-   "title": "『PUBG』生みの親によるゲーム開発スタジオ、すでに破産していた。『Prologue: Go Wayback!』無料化、レイオフまでするも実らず",
-   "summary": "PLAYERUNKNOWN Productionsについて、8月18日にすでに破産宣告がおこなわれていたという。",
-   "link": "https://automaton-media.com/articles/newsjp/20261205-482959/",
-   "pubDate": "2026-12-05T01:34:44.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482959-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "PUBG",
-    "Prologue: Go Wayback!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261205-482959/"
-    }
-   ]
-  },
-  {
-   "title": "今週のゲームニュースTOP10｜2026年12月5日（土）",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tWTdQQnE5M2dzRXBaclBfRXI5WlZwOEw3SnBTeTlTdFpYVEVMbFlMZHlvcFJENVJXX2RvN0kzNUI3ajRTanQwZGJoS1kxN0VjOGhkOGpR?oc=5",
-   "pubDate": "2026-12-05T01:21:24.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "note",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "ranking"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "note",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tWTdQQnE5M2dzRXBaclBfRXI5WlZwOEw3SnBTeTlTdFpYVEVMbFlMZHlvcFJENVJXX2RvN0kzNUI3ajRTanQwZGJoS1kxN0VjOGhkOGpR?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "FANY GAMESの新作アプリ『銀次チャーハン道 -益々荘おもてなし生活-』12月4日（金）より配信開始 ～YouTube「それいけ益々荘」でおなじみの「銀次チャーハン」がゲーム化！～",
-   "summary": "吉本興業グループの株式会社FANYは、YouTubeチャンネル「それいけ益々荘」にて、関連動画の累計再生回数220万回超え（※2026年12月時点）の人気コンテンツ「銀次チャーハン」を題材にした新作スマートフォン向けゲ...",
-   "link": "https://prtimes.jp/main/html/rd/p/000005541.000029501.html",
-   "pubDate": "2026-12-05T01:15:18.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "new",
-    "release",
-    "mobile",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [
-    "銀次チャーハン道 -益々荘おもてなし生活-"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000005541.000029501.html"
-    }
-   ]
-  },
-  {
-   "title": "まだ間に合う！新作ガンプラ「HG 1/144 ガンダムアシュタロン」が抽選販売、アトミックシザースは展開・収納が可能",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192139.html",
-   "pubDate": "2026-12-05T01:15:03.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192139.html"
-    }
-   ]
-  },
-  {
-   "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
-   "summary": "Available now at Pokémon Centers in Japan. Pokémon Winds & Waves will introduce a new generation of Pokémon, and as usual, you can expect al…",
-   "link": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
-   "pubDate": "2026-12-05T01:15:00.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": "https://images.nintendolife.com/9ba5fff5f265a/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed"
-    }
-   ]
-  },
-  {
-   "title": "【楽天スーパーセール】半額以上割引のSwitch・Switch2ソフトまとめ｜『ヒプノシスマイク』特装版が半額、『ディスガイア7』1,842円など",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xd0xfWFBNY1pkb2dXdWJCVDV5YjVTN0R2dFN4OVJkUmx2TFMxdkUzaXVvbzV2SEdLV2tuWWdpS2VoRzE1TG1CNTE0N0p6dFNNVXI1czY2RUhpQQ?oc=5",
-   "pubDate": "2026-12-05T00:55:00.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": null,
-    "free": false
-   },
-   "platforms": [
-    "switch2",
-    "switch"
-   ],
-   "works": [
-    "ヒプノシスマイク",
-    "ディスガイア7"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xd0xfWFBNY1pkb2dXdWJCVDV5YjVTN0R2dFN4OVJkUmx2TFMxdkUzaXVvbzV2SEdLV2tuWWdpS2VoRzE1TG1CNTE0N0p6dFNNVXI1czY2RUhpQQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately",
-   "summary": "\"For now we wanted to make it only available to Retold\". Ubisoft revived Rayman this week with Rayman Legends Retold and it also came bundle…",
-   "link": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
-   "pubDate": "2026-12-05T00:45:00.000Z",
-   "firstSeen": "2026-12-05T01:47:31.987Z",
-   "image": "https://images.nintendolife.com/4ce5d6910a27d/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately"
-    }
-   ]
-  },
-  {
-   "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
-   "summary": "Something called \"Soul\" will supposedly put all of our lives on a new trajectory.",
-   "link": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
-   "pubDate": "2026-12-05T00:41:02.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/DhEnqf9GXJjQe4EvNVtoQj-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
-    }
-   ]
-  },
-  {
-   "title": "2027年に放映開始15周年を迎えるアニメ『ジョジョの奇妙な冒険』のコラボカフェ開催決定！渋谷、心斎橋、名古屋PARCOで12月スタート。静岡では本企画のドリンクスタンドとカフェグッズショップ開催！",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000004191.000003639.html",
-   "pubDate": "2026-12-05T00:40:42.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ジョジョの奇妙な冒険"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000004191.000003639.html"
-    }
-   ]
-  },
-  {
-   "title": "『ドラクエ』12月プライズまとめ！約60cmの「ロトの剣」や、実用性を備えた「スライムのなべ敷」など",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192138.html",
-   "pubDate": "2026-12-05T00:30:03.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラクエ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192138.html"
-    }
-   ]
-  },
-  {
-   "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
-   "summary": "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the comp…",
-   "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
-   "pubDate": "2026-12-05T00:15:44.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash"
-    }
-   ]
-  },
-  {
-   "title": "「ジョジョ 第3部」“命を掛けた最終決戦”を再現！対決シーンも再現可能な空条承太郎やDIOなど全6種",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192136.html",
-   "pubDate": "2026-12-05T00:10:03.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192136.html"
-    }
-   ]
-  },
-  {
-   "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-   "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of…",
-   "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-   "pubDate": "2026-12-05T00:06:34.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
-    }
-   ]
-  },
-  {
-   "title": "「騎士ガンダム」や「Hi-ν」「ナイチンゲール」までラインナップ！食玩プラモ「MOBILITY JOINT GUNDAM」第13弾が超豪華",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192135.html",
-   "pubDate": "2026-12-05T00:00:03.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192135.html"
-    }
-   ]
-  },
-  {
-   "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-   "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed.",
-   "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-   "pubDate": "2026-12-04T23:38:18.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
-    }
-   ]
-  },
-  {
-   "title": "『The Ascent「アセント」』Nintendo Switch 2版が12月3日発売！ 本編とDLC3種を収録したアルティメットエディション",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUDhlc0J4R29tR3F1YzJQQmp6MmNCQ3pHcW9xcFF5ZUU4MzNJZ2xPaWZLSmtzTjI4OTN4TU8xdFJMLVpsd1F4NnFNdjRSQ2JJTWFWbGZHMW1qVGo5YmhNdA?oc=5",
-   "pubDate": "2026-12-04T23:30:48.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": null,
-   "source": "AppBank",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "The Ascent「アセント」"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AppBank",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUDhlc0J4R29tR3F1YzJQQmp6MmNCQ3pHcW9xcFF5ZUU4MzNJZ2xPaWZLSmtzTjI4OTN4TU8xdFJMLVpsd1F4NnFNdjRSQ2JJTWFWbGZHMW1qVGo5YmhNdA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "【しゃあっ！】kindleで『タフ』シリーズが100円セール！ 合計119冊で11,900円、クーポンでさらに半額5,950円!!",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WE1sbU50SlQ0SFJUOXBkX2l3NUozTE1RYUI2bWlRTjdudWVuNmhTWmVDeVRldUd2dXpuQXpqZFlPc3dFN0E3eFJia3h4TVYyZlRmRGhvZmxDZw?oc=5",
-   "pubDate": "2026-12-04T23:30:00.000Z",
-   "firstSeen": "2026-12-05T02:41:59.997Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "タフ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92WE1sbU50SlQ0SFJUOXBkX2l3NUozTE1RYUI2bWlRTjdudWVuNmhTWmVDeVRldUd2dXpuQXpqZFlPc3dFN0E3eFJia3h4TVYyZlRmRGhvZmxDZw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『GTA6』の強盗、手口が自由すぎる。レッカー車でATMを壁から引き抜く、巨大タンカーに大量の高級車を積んで海を渡るなど多彩な強盗が話題に",
-   "summary": "セキリュティを無効化して気づかれずに強盗を進めるユーザーや、タクシーで華麗に現場が去る者も現れる。逃走の概念が覆りそう",
-   "link": "https://news.denfaminicogamer.jp/news/261205d",
-   "pubDate": "2026-12-04T23:26:39.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Snapshot_6-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "GTA6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261205d"
-    }
-   ]
-  },
-  {
-   "title": "『パルワールド』新アプデで塔ボスが仲間に！ゾーイやサヤと共闘可能に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMlBtb196SG92ZC1zTXJBVE5IN2gxT052b2FiUzhLQlF2dGh5UW5ydDFMUWRoOFd6WWp5OXg3NmxQNXdfNkdiMEtfeWhkeGRHYWNsSjNVSUtmMzNJTmFwb3R1ZHFPY3RkR0RLMTdzMDFwNUJYUVE?oc=5",
-   "pubDate": "2026-12-04T23:18:11.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": null,
-   "source": "ニコニコニュース",
-   "sourceId": "gnews-update",
-   "syndicated": true,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "パルワールド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ニコニコニュース",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kMlBtb196SG92ZC1zTXJBVE5IN2gxT052b2FiUzhLQlF2dGh5UW5ydDFMUWRoOFd6WWp5OXg3NmxQNXdfNkdiMEtfeWhkeGRHYWNsSjNVSUtmMzNJTmFwb3R1ZHFPY3RkR0RLMTdzMDFwNUJYUVE?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」",
-     "syndicated": true
-    }
-   ]
-  },
-  {
-   "title": "もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192133.html",
-   "pubDate": "2026-12-04T23:15:03.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ポケカ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192133.html"
-    }
-   ]
-  },
-  {
-   "title": "「致命傷になるとこだったぞ」――カービィ新作のキーカード採用、ゲームカード価格高騰1年で7倍に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tMlhISmxUVDFoLUNYbjBRM1VmX0hRS3hYaVY1VDRubG1VT3hkczRZYjZNWExrOWFsOFF5SmxBTDB6SWlT?oc=5",
-   "pubDate": "2026-12-04T23:06:13.000Z",
-   "firstSeen": "2026-12-05T00:47:35.882Z",
-   "image": null,
-   "source": "shiritomo",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "shiritomo",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tMlhISmxUVDFoLUNYbjBRM1VmX0hRS3hYaVY1VDRubG1VT3hkczRZYjZNWExrOWFsOFF5SmxBTDB6SWlT?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】大胆な胸元とチラリと見せるおへそにドキドキ！自信たっぷりの勝気な表情も魅力的な『ゼンゼロ』ニコの美女レイヤー【写真9枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/05/192132.html",
-   "pubDate": "2026-12-04T23:00:03.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ゼンゼロ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/05/192132.html"
-    }
-   ]
-  },
-  {
-   "title": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
-   "summary": "A new teaser trailer for Spider-Man: Beyond the Spider-Verse suggests that Spider-Man: Brand New Day's Spidey Tracker post-credits scene was…",
-   "link": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
-   "pubDate": "2026-12-04T22:48:18.000Z",
-   "firstSeen": "2026-12-04T23:47:40.804Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/screenshot-2026-12-04-230045-1796425299244.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 1,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along"
     }
    ]
   }
