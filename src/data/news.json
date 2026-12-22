@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T18:48:00.939Z",
+ "generatedAt": "2026-12-22T19:47:49.248Z",
  "count": 6000,
  "dedupe": {
   "exact": 1399,
-  "syndicated": 68,
+  "syndicated": 69,
   "similar": 324,
-  "syndicatedTotal": 446,
+  "syndicatedTotal": 447,
   "syndicatedLeft": 24
  },
  "calendar": [
@@ -2179,22 +2179,6 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
-   "work": "イナズマイレブン 英雄たちのヴィクトリーロード",
-   "title": "『イナズマイレブン 英雄たちのヴィクトリーロード』無料体験版を12月14日より配信",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSnRTU3VJMDZlbkxoOHptVnBMQy1GNTNEaF8wYXRsWE0tdVlOSF95VnRTTlJhMmlNWkMyc1Y5V3NXMHJfdVlENlhDdFVHR1dOMnNscmJmdTROQQ?oc=5",
-   "source": "電撃オンライン",
-   "sources": 2,
-   "categories": [
-    "demo"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-14",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
    "work": null,
    "title": "「白銀の城」，本日正式リリース。さまざまな能力を持つ仲間とともに，隠された真相を探るミステリーアクションRPG",
    "link": "https://www.4gamer.net/games/908/G090896/20261214009/",
@@ -2301,6 +2285,22 @@
    "sources": 1,
    "categories": [
     "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-14",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "イナズマイレブン 英雄たちのヴィクトリーロード",
+   "title": "『イナズマイレブン 英雄たちのヴィクトリーロード』無料体験版を12月14日より配信",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSnRTU3VJMDZlbkxoOHptVnBMQy1GNTNEaF8wYXRsWE0tdVlOSF95VnRTTlJhMmlNWkMyc1Y5V3NXMHJfdVlENlhDdFVHR1dOMnNscmJmdTROQQ?oc=5",
+   "source": "電撃オンライン",
+   "sources": 1,
+   "categories": [
+    "demo"
    ],
    "platforms": [],
    "spoiler": false
@@ -5892,6 +5892,22 @@
   {
    "date": "2026-12-23",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "七つの大罪:Origin",
+   "title": "アニメーションオープンワールドRPG『七つの大罪：Origin』、最新アップデート情報を公開する生放送「第7回 ナナオリLIVE」を12月23日（水）20時より開催",
+   "link": "https://prtimes.jp/main/html/rd/p/000002682.000007736.html",
+   "source": "PR TIMES",
+   "sources": 2,
+   "categories": [
+    "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
    "verb": "update",
    "label": "アップデート",
    "work": null,
@@ -5900,22 +5916,6 @@
    "source": "インサイド",
    "sources": 1,
    "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-23",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催・放送",
-   "work": "七つの大罪:Origin",
-   "title": "アニメーションオープンワールドRPG『七つの大罪：Origin』、最新アップデート情報を公開する生放送「第7回 ナナオリLIVE」を12月23日（水）20時より開催",
-   "link": "https://prtimes.jp/main/html/rd/p/000002682.000007736.html",
-   "source": "PR TIMES",
-   "sources": 1,
-   "categories": [
-    "update"
-   ],
    "platforms": [],
    "spoiler": false
   },
@@ -11592,8 +11592,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 661,
-   "accepted": 503
+   "archived": 662,
+   "accepted": 504
   },
   {
    "id": "gnews-dengeki",
@@ -11625,7 +11625,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1167,
+   "archived": 1168,
    "accepted": 981
   },
   {
@@ -11647,8 +11647,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 486,
-   "accepted": 383
+   "archived": 487,
+   "accepted": 384
   },
   {
    "id": "prtimes",
@@ -11658,8 +11658,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26853,
-   "accepted": 471
+   "archived": 26911,
+   "accepted": 472
   },
   {
    "id": "gematsu",
@@ -11680,8 +11680,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1135,
-   "accepted": 1135
+   "archived": 1139,
+   "accepted": 1139
   },
   {
    "id": "eurogamer",
@@ -11713,8 +11713,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 369,
-   "accepted": 369
+   "archived": 371,
+   "accepted": 371
   },
   {
    "id": "pcgamer",
@@ -11729,6 +11729,222 @@
   }
  ],
  "items": [
+  {
+   "title": "Guide: 60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America)",
+   "summary": "Every game we scored 9/10 or higher. Hot off the back of Europe's 'Holiday Deals' sale, Nintendo of America has introduced one of its own fo…",
+   "link": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america",
+   "pubDate": "2026-12-22T19:30:00.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://images.nintendolife.com/aa4bfdf59ce96/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america"
+    }
+   ]
+  },
+  {
+   "title": "Trigun Stampede Composer Responds After James Marsden Reveals His Love for the Anime Series",
+   "summary": "James Marsden is a self-professed anime fan, citing Trigun Stampede as one of his top three series during a Doomsday press junket that caugh…",
+   "link": "https://www.ign.com/articles/trigun-stampede-composer-responds-after-james-marsden-reveals-his-love-for-the-anime-series",
+   "pubDate": "2026-12-22T19:22:14.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/22/james-marsden-loves-trigun-stampede-1797965238666.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/trigun-stampede-composer-responds-after-james-marsden-reveals-his-love-for-the-anime-series"
+    }
+   ]
+  },
+  {
+   "title": "CD Projekt Red Has a Multiversal Way of Acknowledging The Witcher 3's Endings",
+   "summary": "The Witcher 4 is still a ways off, but one of the biggest questions looming around the RPG is how it's going to handle its predecessor's mul…",
+   "link": "https://www.ign.com/articles/cd-projekt-red-has-a-multiversal-way-of-acknowledging-the-witcher-3s-endings",
+   "pubDate": "2026-12-22T19:19:17.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://assets-prd.ignimgs.com/2025/02/26/witcher4thumb-1740578941673.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/cd-projekt-red-has-a-multiversal-way-of-acknowledging-the-witcher-3s-endings"
+    }
+   ]
+  },
+  {
+   "title": "Save $20 on Xteink’s Perfectly Pocketable X3 eReader and Score a Free Accessory",
+   "summary": "Kick-start your New Year’s reading resolution and actually stick to it.",
+   "link": "https://www.ign.com/articles/xteinks-x3-ereader-deal-december-2026",
+   "pubDate": "2026-12-22T19:15:00.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://assets-prd.ignimgs.com/2026/11/29/untitled-design-23-1795966499725.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/xteinks-x3-ereader-deal-december-2026"
+    }
+   ]
+  },
+  {
+   "title": "価値観を語り合うオンラインカードゲーム「カラバリューオンライン」の正式版をリリース。",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000009.000060882.html",
+   "pubDate": "2026-12-22T19:10:02.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "カラバリューオンライン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000009.000060882.html"
+    }
+   ]
+  },
+  {
+   "title": "Save $100 Off the Newest Generation Apple AirPods Pro 3 Wireless Noise Canceling Earbuds",
+   "summary": "Matches the best Black Friday deal.",
+   "link": "https://www.ign.com/articles/best-apple-airpods-pro-3-deal-december-2026",
+   "pubDate": "2026-12-22T19:00:00.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/22/appleairpodspro32-1797964997606.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/best-apple-airpods-pro-3-deal-december-2026"
+    }
+   ]
+  },
+  {
+   "title": "Solo Dev Speaks Out After Streamer xQc Cloned Their Game With AI During Livestream",
+   "summary": "A 25-year-old solo developer has issued a statement after xQc used AI to clone their game during a livestream.",
+   "link": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+   "pubDate": "2026-12-22T18:45:03.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/22/screenshot-2026-12-22-181512-1797963345907.png",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai"
+    }
+   ]
+  },
+  {
+   "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
+   "summary": "About time this little game got some recognition. Japanese publication Famitsu has revealed its Game of the Year, as decided by a total of 1…",
+   "link": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
+   "pubDate": "2026-12-22T18:45:00.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": "https://images.nintendolife.com/2ac7a44dc6ea0/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year"
+    }
+   ]
+  },
   {
    "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
    "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
@@ -11754,6 +11970,37 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/"
+    }
+   ]
+  },
+  {
+   "title": "映画『ゼルダの伝説』発表まとめ。ガノンドロフはウリ・ラトゥケフ、ローム王（ハイラル王）はサム・ニールが演じる。コログやゾーラ族の姿も。実写映画の映像が初公開に【ニンダイ】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NYzlOUENUaU1IZkxtSHRJY04zZ3pnLU1SV0RYV181emFXYUZZT3RyWHJtUXpxNXRqa2MwajF4eG1BRFN6U1hVNVlqSnlsQi1GZDV1Zm16Yw?oc=5",
+   "pubDate": "2026-12-22T18:16:49.000Z",
+   "firstSeen": "2026-12-22T19:47:36.610Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ゼルダの伝説"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NYzlOUENUaU1IZkxtSHRJY04zZ3pnLU1SV0RYV181emFXYUZZT3RyWHJtUXpxNXRqa2MwajF4eG1BRFN6U1hVNVlqSnlsQi1GZDV1Zm16Yw?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -16727,6 +16974,13 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000002682.000007736.html"
+    },
+    {
+     "name": "ニコニコニュース",
+     "sourceId": "gnews-update",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13THU2SW5OOUphRmM4cmxLVDlzalRhYnBqS19QLUVWOUtQMEZyekZGOG8tMndWdDlKdW5Pa3RJdmNYcU1TdzNKUVlIdUhPRGVtNGxXYWFFeGo0OXZRR09xekxJc0JwSlZ1V1FYcHdMZXUwZVBSMXc?oc=5",
+     "via": "Googleニュース「ゲーム アップデート」",
+     "syndicated": true
     }
    ]
   },
@@ -99200,8 +99454,8 @@
    ]
   },
   {
-   "title": "The Powerful and Ultra-Portable Asus ROG Flow Z13 Gaming Laptop Drops to as Low as $1,700",
-   "summary": "This 2.56 pound convertible is more powerful and versatile than any handheld gaming PC.",
+   "title": "Save $400 Off the Powerful and Ultra-Portable Asus ROG Flow Z13 Gaming Laptop, Starting at $1,699",
+   "summary": "Your order can still arrive before December 25.",
    "link": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-december-2026",
    "pubDate": "2026-12-14T22:00:00.000Z",
    "firstSeen": "2026-12-14T22:47:37.477Z",
@@ -191430,269 +191684,6 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/743/G074345/20261207043/"
-    }
-   ]
-  },
-  {
-   "title": "『イナズマイレブン 英雄たちのヴィクトリーロード』無料体験版が2026年12月14日(月)より配信決定！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjbFNHMGQwcUJKR2t4Njh1YTd0U09xYlJYNUNHQnVuQ0Jmbk1CV3FYLUhQU1l0OWM0eDhDSnpyR3VlZ0szTXMyOVNqeURmQ3ZtRXM5RkxjSXFmQQ?oc=5",
-   "pubDate": "2026-12-07T11:48:45.000Z",
-   "firstSeen": "2026-12-07T13:47:36.224Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "release",
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "イナズマイレブン 英雄たちのヴィクトリーロード"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjbFNHMGQwcUJKR2t4Njh1YTd0U09xYlJYNUNHQnVuQ0Jmbk1CV3FYLUhQU1l0OWM0eDhDSnpyR3VlZ0szTXMyOVNqeURmQ3ZtRXM5RkxjSXFmQQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Resident Evil Requiem Feedback Reportedly Pushed Veronica's Release Date",
-   "summary": "Remake will appear at The Game Awards. After its announcement back in June, it seems Resident Evil Veronica may get a firm release date at i…",
-   "link": "https://www.nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date",
-   "pubDate": "2026-12-07T11:45:00.000Z",
-   "firstSeen": "2026-12-07T12:47:35.782Z",
-   "image": "https://images.nintendolife.com/0993e12e4f6f7/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "new",
-    "release",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date"
-    }
-   ]
-  },
-  {
-   "title": "PS6(PlayStation 6)＆新型携帯機の発売日はいつ？スペックや価格、性能予想はどのくらい？噂・リーク情報まとめ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNlbWN4S0JxMEZ6OTJKVjRqZTFoWnhuaWlpeUlqejJvVUF2ZFMzd2wyU1JETDFPQWVTWTdaU1FmOEoxajZTaVdZYnQxTmFleWNoaHBDQW5KLWU2M3hLcms2SHF1Ny1fZVFERUZzbVZueEpwTmpnSmVMeWlMM1h6cDlUSEdFY3hhVS1sd05DU1BOZzRaQ1JITW9RWWxobERsRUhINkwwOVVqWnotd0IwVUhjYw?oc=5",
-   "pubDate": "2026-12-07T11:44:16.000Z",
-   "firstSeen": "2026-12-08T04:47:33.354Z",
-   "image": null,
-   "source": "Goal.com",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "release",
-    "hardware"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Goal.com",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUNlbWN4S0JxMEZ6OTJKVjRqZTFoWnhuaWlpeUlqejJvVUF2ZFMzd2wyU1JETDFPQWVTWTdaU1FmOEoxajZTaVdZYnQxTmFleWNoaHBDQW5KLWU2M3hLcms2SHF1Ny1fZVFERUZzbVZueEpwTmpnSmVMeWlMM1h6cDlUSEdFY3hhVS1sd05DU1BOZzRaQ1JITW9RWWxobERsRUhINkwwOVVqWnotd0IwVUhjYw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『うみねこのなく頃に』格ゲー『黄金夢想曲』新作アーケードゲームのロケテストが12月9日より実施。東京・大阪の2店舗で15日まで稼働",
-   "summary": "新スタイル「ゴールデン」が登場し、異なるスタイルのキャラクターも自由に選択可能。シリーズ歴代OP映像もフルHD化",
-   "link": "https://news.denfaminicogamer.jp/news/2612072f",
-   "pubDate": "2026-12-07T11:40:47.000Z",
-   "firstSeen": "2026-12-07T11:47:32.796Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f978d6cb5681dff930dc7fb718576b23-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "うみねこのなく頃に",
-    "黄金夢想曲"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612072f"
-    }
-   ]
-  },
-  {
-   "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
-   "summary": "In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is. The company's own, o…",
-   "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
-   "pubDate": "2026-12-07T11:38:50.000Z",
-   "firstSeen": "2026-12-07T11:47:32.796Z",
-   "image": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store"
-    }
-   ]
-  },
-  {
-   "title": "『Palia』に協力プレイ対応のダンジョンが追加され、Nintendo Switch 2版が発売",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdWlsLVdFUGhod09WdVoyUWdhZ2pVRENSUWRpSkdHMnhfNWtMb0dUX185UGw4SkRRQWo5VGRFYTBFUVE0dGdFNTk0anUwLXVvSnNaOXRWYnRKNGZkRmcxU2gwV1Bpd3ZiVk5jWWNzRzBudW9rN0FkUWtmQlhWLW9mbjZ1YTY3ek5LbDZTcWItOVpjemhKZlRCTFpEVHc4aXU3LVpjbXNhU2hHZHg0T2pnRzc2RFFJaGYtZXNxZTctSjMzOXN1RER4YXlWNlk0YlR3QWF5NjVfNUpFTjExdFVTRHB6cG9wVTNE?oc=5",
-   "pubDate": "2026-12-07T11:35:35.000Z",
-   "firstSeen": "2026-12-07T12:47:35.782Z",
-   "image": null,
-   "source": "Sortir à Paris",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 18,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "Palia"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Sortir à Paris",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdWlsLVdFUGhod09WdVoyUWdhZ2pVRENSUWRpSkdHMnhfNWtMb0dUX185UGw4SkRRQWo5VGRFYTBFUVE0dGdFNTk0anUwLXVvSnNaOXRWYnRKNGZkRmcxU2gwV1Bpd3ZiVk5jWWNzRzBudW9rN0FkUWtmQlhWLW9mbjZ1YTY3ek5LbDZTcWItOVpjemhKZlRCTFpEVHc4aXU3LVpjbXNhU2hHZHg0T2pnRzc2RFFJaGYtZXNxZTctSjMzOXN1RER4YXlWNlk0YlR3QWF5NjVfNUpFTjExdFVTRHB6cG9wVTNE?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "またもや開発ディレクターがやらかした！？人気2Dサンドボックス『Core Keeper』に「酸素バー」実装か―UIのMOD対応強化を報告するX投稿で“極秘情報”を堂々お漏らし",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/07/175773.html",
-   "pubDate": "2026-12-07T11:30:04.000Z",
-   "firstSeen": "2026-12-07T11:47:32.796Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Core Keeper"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/07/175773.html"
-    }
-   ]
-  },
-  {
-   "title": "しまむらで「パンどろぼう」アイテムが販売！お家で活躍するダイカットクッションやひざ掛けサイズブランケットなど用意",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/07/192255.html",
-   "pubDate": "2026-12-07T11:30:03.000Z",
-   "firstSeen": "2026-12-07T11:47:32.796Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/07/192255.html"
-    }
-   ]
-  },
-  {
-   "title": "「セガNET麻雀 MJ」， “第2回とある科学の超電磁砲T CUP” を開催",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/226/G022697/20261207040/",
-   "pubDate": "2026-12-07T11:25:54.000Z",
-   "firstSeen": "2026-12-07T11:47:32.796Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/226/G022697/20261207040/"
     }
    ]
   }
