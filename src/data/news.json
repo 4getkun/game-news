@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T09:36:30.714Z",
+ "generatedAt": "2026-12-22T09:47:59.708Z",
  "count": 6000,
  "dedupe": {
   "exact": 1350,
@@ -11684,8 +11684,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1233,
-   "accepted": 1058
+   "archived": 1232,
+   "accepted": 1057
   },
   {
    "id": "gamewatch",
@@ -11706,8 +11706,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1222,
-   "accepted": 1200
+   "archived": 1223,
+   "accepted": 1201
   },
   {
    "id": "inside-games",
@@ -11717,7 +11717,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1759,
+   "archived": 1760,
    "accepted": 1317
   },
   {
@@ -11761,8 +11761,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 652,
-   "accepted": 498
+   "archived": 651,
+   "accepted": 497
   },
   {
    "id": "gnews-dengeki",
@@ -11783,8 +11783,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 779,
-   "accepted": 741
+   "archived": 780,
+   "accepted": 742
   },
   {
    "id": "gnews-switch2",
@@ -11827,7 +11827,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26488,
+   "archived": 26514,
    "accepted": 464
   },
   {
@@ -11898,6 +11898,64 @@
   }
  ],
  "items": [
+  {
+   "title": "明日サービス再開の『ウマ娘』、「ジュエル最大7000個超」の“詫び配布”決定。これまた豪華",
+   "summary": "12月23日11時ごろにサービス再開予定。ジュエル最大7000個以上などを含むお詫びおよび補てんの内容も明かされている。",
+   "link": "https://automaton-media.com/articles/newsjp/20261222-486496/",
+   "pubDate": "2026-12-22T09:47:25.000Z",
+   "firstSeen": "2026-12-22T09:47:38.177Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486496-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261222-486496/"
+    }
+   ]
+  },
+  {
+   "title": "バニーガールが敵を撃つ、刎ねる！『CoD』『ブルアカ』好きによるアニメ風2.5D・FPS『ヘルキャット・クライシス』がセクシー＆キュートでカッコいい",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/22/176407.html",
+   "pubDate": "2026-12-22T09:45:03.000Z",
+   "firstSeen": "2026-12-22T09:47:38.177Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "CoD",
+    "ブルアカ",
+    "ヘルキャット・クライシス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/22/176407.html"
+    }
+   ]
+  },
   {
    "title": "「身体は闘争を求める」「私こそが企業だ！」PCパーツメーカーASRock日本公式が突然『アーマード・コア』を熱く語りだす。過去には『東方Project』への熱い想いも",
    "summary": "",
@@ -127024,7 +127082,7 @@
    "firstSeen": "2026-12-11T04:47:36.741Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-newgame",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -127043,9 +127101,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50U1dGamR1VTdadG9PSTg3X1ZzSHNMSm1yUy1lOC0yVkx6US15ckJyMkxDQ3Q2V3ExWW1oc2k1cTI1SjY1QVU2QkFUdFg2Q0tRNEVoVldfUQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -191842,63 +191900,6 @@
      "name": "IGN Japan",
      "sourceId": "ign-jp",
      "link": "https://jp.ign.com/grand-theft-auto-vi/84738/gta6pc"
-    }
-   ]
-  },
-  {
-   "title": "『遊戯王OCG』「オシリスの天空竜」を新規イラスト＋オーバーフレームで収録！「Vジャンプ2月特大号」付録＆応募者全員サービスのカード4枚が公開",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/07/192216.html",
-   "pubDate": "2026-12-07T04:15:03.000Z",
-   "firstSeen": "2026-12-07T04:47:33.668Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "遊戯王OCG"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/07/192216.html"
-    }
-   ]
-  },
-  {
-   "title": "3日目も大盛況だった「アストラエ・オラティオ」の特大ブースを紹介。PVの原画・絵コンテ，フィガロなど見応え十分［AGF2026］",
-   "summary": "韓国・KINTEXで開催された「AGF2026」に，NCが初めてメインスポンサーを務め「アストラエ・オラティオ」を単独出展した。出展社中最大となる150ブース分に広がった領地体験ゾーンや制作資料展示，試遊エリア，物販の模様をレポートしよう。",
-   "link": "https://www.4gamer.net/games/064/G106422/20261207006/",
-   "pubDate": "2026-12-07T04:12:28.000Z",
-   "firstSeen": "2026-12-07T04:47:33.668Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "trailer",
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/064/G106422/20261207006/"
     }
    ]
   }
