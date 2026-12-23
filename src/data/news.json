@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-23T04:47:57.780Z",
+ "generatedAt": "2026-12-23T05:47:53.688Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1428,
+  "exact": 1434,
   "syndicated": 70,
-  "similar": 327,
+  "similar": 326,
   "syndicatedTotal": 443,
-  "syndicatedLeft": 22
+  "syndicatedLeft": 23
  },
  "calendar": [
   {
@@ -21,6 +21,22 @@
    "sources": 2,
    "categories": [],
    "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12",
+   "precision": "month",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "2026年12月に発売・配信されたPS VR2タイトルはコレだ！（12月1日～23日）",
+   "link": "https://blog.ja.playstation.com/2026/12/23/20261223-psvr2-monthly-release-roundup-s/",
+   "source": "PlayStation.Blog",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "vr"
+   ],
    "spoiler": false
   },
   {
@@ -4067,20 +4083,6 @@
    "spoiler": false
   },
   {
-   "date": "2026-12-17",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "スト6",
-   "title": "『スト6』エドモンド本田の新衣装「メカ本田」が公開！なんと“聖飢魔II”がテーマソングを書き下ろし",
-   "link": "https://news.denfaminicogamer.jp/news/261208e",
-   "source": "電ファミニコゲーマー",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2026-12-18",
    "precision": "day",
    "verb": "release",
@@ -5547,6 +5549,23 @@
    "sources": 2,
    "categories": [
     "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-23",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "イナズマイレブン・ザ・ムービー 2025",
+   "title": "【無料】映画『イナズマイレブン・ザ・ムービー 2025』が本日12月23日よりYouTubeにて配信開始。2027年1月24日まで",
+   "link": "https://news.denfaminicogamer.jp/news/2612232b",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "release",
+    "media"
    ],
    "platforms": [],
    "spoiler": false
@@ -11341,8 +11360,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1028,
-   "accepted": 1006
+   "archived": 1027,
+   "accepted": 1005
   },
   {
    "id": "4gamer-sp",
@@ -11363,8 +11382,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 577,
-   "accepted": 571
+   "archived": 578,
+   "accepted": 572
   },
   {
    "id": "denfaminico",
@@ -11374,8 +11393,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1255,
-   "accepted": 1078
+   "archived": 1259,
+   "accepted": 1081
   },
   {
    "id": "gamewatch",
@@ -11385,8 +11404,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 636,
-   "accepted": 595
+   "archived": 637,
+   "accepted": 596
   },
   {
    "id": "gamespark",
@@ -11396,8 +11415,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1251,
-   "accepted": 1229
+   "archived": 1253,
+   "accepted": 1231
   },
   {
    "id": "inside-games",
@@ -11407,8 +11426,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1860,
-   "accepted": 1394
+   "archived": 1864,
+   "accepted": 1398
   },
   {
    "id": "ps-blog",
@@ -11418,8 +11437,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 51,
-   "accepted": 51
+   "archived": 52,
+   "accepted": 52
   },
   {
    "id": "xbox-wire",
@@ -11451,8 +11470,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 664,
-   "accepted": 504
+   "archived": 663,
+   "accepted": 503
   },
   {
    "id": "gnews-dengeki",
@@ -11462,8 +11481,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 591,
-   "accepted": 360
+   "archived": 590,
+   "accepted": 359
   },
   {
    "id": "gnews-newgame",
@@ -11473,8 +11492,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 792,
-   "accepted": 753
+   "archived": 796,
+   "accepted": 757
   },
   {
    "id": "gnews-switch2",
@@ -11484,8 +11503,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1174,
-   "accepted": 985
+   "archived": 1177,
+   "accepted": 988
   },
   {
    "id": "gnews-ps5",
@@ -11495,8 +11514,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 658,
-   "accepted": 603
+   "archived": 657,
+   "accepted": 602
   },
   {
    "id": "gnews-update",
@@ -11506,8 +11525,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 492,
-   "accepted": 384
+   "archived": 490,
+   "accepted": 382
   },
   {
    "id": "prtimes",
@@ -11517,8 +11536,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27125,
-   "accepted": 474
+   "archived": 27205,
+   "accepted": 476
   },
   {
    "id": "gematsu",
@@ -11528,8 +11547,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 416,
-   "accepted": 416
+   "archived": 417,
+   "accepted": 417
   },
   {
    "id": "ign",
@@ -11539,8 +11558,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1145,
-   "accepted": 1145
+   "archived": 1144,
+   "accepted": 1144
   },
   {
    "id": "eurogamer",
@@ -11588,6 +11607,598 @@
   }
  ],
  "items": [
+  {
+   "title": "4K/360Hz，1440p/520Hz，フルHD/680Hzのトリプルモードに対応する有機ELディスプレイなど5製品をASUSが発表",
+   "summary": "2026年12月23日，ASUSは，ゲーマー向け有機ELディスプレイ計5製品を発表した。解像度と垂直最大リフレッシュレートの組み合わせを3段階で切り替えられる「ROGTripleMode」に対応する4Kディスプレイが見どころだ。国内での発売時期や価格は未公開。",
+   "link": "https://www.4gamer.net/games/047/G004755/20261223020/",
+   "pubDate": "2026-12-23T05:45:28.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/047/G004755/20261223020/"
+    }
+   ]
+  },
+  {
+   "title": "対戦型カードアクションゲーム『英傑大戦 古幻相剋の八象』本日よりTVアニメ『逃げ上手の若君』とのコラボイベント第2弾開始！",
+   "summary": "セガグループの株式会社セガ フェイブ(本社：東京都品川区、代表取締役社長執行役員：杉野行雄)は、本日2026年12月23日（水）に、現在稼働中のアミューズメント施設向け対戦型カードアクションゲーム『英傑大戦...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000878.000016101.html",
+   "pubDate": "2026-12-23T05:40:39.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "event",
+    "media",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "英傑大戦 古幻相剋の八象",
+    "逃げ上手の若君"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000878.000016101.html"
+    }
+   ]
+  },
+  {
+   "title": "アニメ『ドロヘドロ Season2』より、カオスな魅力を詰め込んだアパレルラインをはじめ、存在感抜群のアクリルグッズや缶バッジなど注目の新商品が登場！",
+   "summary": "バナナスピリッツ株式会社（本社：東京都港区 代表取締役：米山博）が運営するアニメ・ゲーム関連グッズのECサイト「ANIGA-TER（アニゲーター）」は、2026年12月23日（水）よりアニメ『ドロヘドロ Season2』のグ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000170.000013704.html",
+   "pubDate": "2026-12-23T05:40:39.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ドロヘドロ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000170.000013704.html"
+    }
+   ]
+  },
+  {
+   "title": "『ホロウナイト：シルクソング』新DLC「Steelslayer」発表、2027年に“無料”で配信へ。「Sea of Sorrow」に続くふたつ目の拡張コンテンツ",
+   "summary": "「Sea of Sorrow」に続くふたつ目の拡張コンテンツ。新たなボス戦、新アイテム、クリストファー・ラーキン氏の新曲などが追加予定",
+   "link": "https://news.denfaminicogamer.jp/news/2612232e",
+   "pubDate": "2026-12-23T05:40:25.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/maxresdefault-15-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 15,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ホロウナイト シルクソング"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612232e"
+    }
+   ]
+  },
+  {
+   "title": "パズドラのスピンオフ作品「タスクバー＆ドラゴンズ」先行インプレッション。デスクトップの片隅で繰り広げられる，常駐型モンスターバトルを見逃すな",
+   "summary": "人気スマホゲーム「パズル＆ドラゴンズ」のスピンオフ作品「タスクバー＆ドラゴンズ」の早期アクセスが，Steamにて本日（2026年12月23日）スタートした。デスクトップに常駐し，“ながら”でプレイできる本作の基本システムを紹介していこう。",
+   "link": "https://www.4gamer.net/games/064/G106464/20261222057/",
+   "pubDate": "2026-12-23T05:39:29.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "release",
+    "mobile",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc",
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/064/G106464/20261222057/"
+    }
+   ]
+  },
+  {
+   "title": "映画『イナズマイレブン・ザ・ムービー 2025』無料公開。円堂守たちの総集編と笹波雲明＆円堂ハルの新たな物語を描く2本立て",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BS0E4akxQSUNaWlpFMUs1bkZ0WWJlcXZLQzZVVnFfdzhBVkdDTGt2dlJ5b0RhdlgtZVI1OUZ1NWRtM3dLQnRHdGNpQTVyNXpJNXZfNDFoOA?oc=5",
+   "pubDate": "2026-12-23T05:35:00.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "イナズマイレブン・ザ・ムービー 2025"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BS0E4akxQSUNaWlpFMUs1bkZ0WWJlcXZLQzZVVnFfdzhBVkdDTGt2dlJ5b0RhdlgtZVI1OUZ1NWRtM3dLQnRHdGNpQTVyNXpJNXZfNDFoOA?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "来月サービス終了のMMORPG『New World』、非公式存続プロジェクトが「権利元の要請」受け中止に。それでも今度は“完全新作”として再始動",
+   "summary": "Amazon Gamesが運営するMMORPG『New World: Aeternum』のサービス終了発表を受け、非公式の存続プロジェクトが登場していた。しかし、権利元からの要請を受けてプロジェクトが終了することになった。",
+   "link": "https://automaton-media.com/articles/newsjp/20261223-486633/",
+   "pubDate": "2026-12-23T05:34:30.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261223-486633-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "trouble"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "New World"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261223-486633/"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』プレイヤーが“最も手を染める”犯罪は？心理的なハードルが異なる2つの行為が同率トップに【アンケ結果】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/23/193218.html",
+   "pubDate": "2026-12-23T05:30:03.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/23/193218.html"
+    }
+   ]
+  },
+  {
+   "title": "Switch 2用ソフト『星のカービィ ワールドビヨンド』が予約受付中！限定特典まとめ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kZjhxcm9Cb2toUGZZdjNwVkVtMkR3X2JrUF9PcDgzTTlQV0dtTFo1cEp5UW9kRFQzalZiWWxabVJJNThkVHk4Snd2RWFVWkJreHdHNUZVNzg2WENEdHkwQ1NJMWpZNGxSOUhxLTNrTkt6YlFjZk1LaFFyUlc?oc=5",
+   "pubDate": "2026-12-23T05:29:07.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "Nintendo Switch 情報ブログ",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "星のカービィ ワールドビヨンド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Switch 情報ブログ",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kZjhxcm9Cb2toUGZZdjNwVkVtMkR3X2JrUF9PcDgzTTlQV0dtTFo1cEp5UW9kRFQzalZiWWxabVJJNThkVHk4Snd2RWFVWkJreHdHNUZVNzg2WENEdHkwQ1NJMWpZNGxSOUhxLTNrTkt6YlFjZk1LaFFyUlc?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『ホロウナイト: シルクソング』無料拡張第2弾いきなり発表！目覚めし“3人の暗殺者”との死闘が待つ「Steelslayer」2027年配信へ",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/23/176445.html",
+   "pubDate": "2026-12-23T05:22:48.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ホロウナイト シルクソング"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/23/176445.html"
+    }
+   ]
+  },
+  {
+   "title": "ドミノ・ピザが「クリスマスにPlayStationへデジタルピザを送ろうかな」と発言してソニーを挑発",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MYXNwN3o1OHJQMnR2RFFKZjVNZ045RnZmclF4eERyWjJyVkIzX2VkWjRCNDZJUHNjSmcyMUo2SU9PTjNyS1BVYkwyYWdaSk1SZHdhMDNLOVdBUnZVQlpmckJGdnRxa0Q0V1VsLVZB?oc=5",
+   "pubDate": "2026-12-23T05:20:00.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "au Webポータル",
+   "sourceId": "gnews-newgame",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "au Webポータル",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MYXNwN3o1OHJQMnR2RFFKZjVNZ045RnZmclF4eERyWjJyVkIzX2VkWjRCNDZJUHNjSmcyMUo2SU9PTjNyS1BVYkwyYWdaSk1SZHdhMDNLOVdBUnZVQlpmckJGdnRxa0Q0V1VsLVZB?oc=5",
+     "via": "Googleニュース「新作ゲーム」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+   "summary": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. …",
+   "link": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+   "pubDate": "2026-12-23T05:19:19.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "new",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+    }
+   ]
+  },
+  {
+   "title": "『ダスクブラッド』特別デザインのSwitch 2本体が予約受付開始。価格は62,979円、発売日は2027年3月18日",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RMDVfYjRmY0MtaUJlTlFna0c4MWt2dk9JdGk3SE9qMmprNEhxMjU0dGJldjVjYVp1N21Va0txT01yUkhscUliSzFwaFNjRFpGbVdRUzhMam9EQQ?oc=5",
+   "pubDate": "2026-12-23T05:15:00.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [
+    "release",
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "ダスクブラッド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RMDVfYjRmY0MtaUJlTlFna0c4MWt2dk9JdGk3SE9qMmprNEhxMjU0dGJldjVjYVp1N21Va0txT01yUkhscUliSzFwaFNjRFpGbVdRUzhMam9EQQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "「レッド デッド」シリーズにも大きな影響を与えた、米俳優クリント・イーストウッドさん逝去",
+   "summary": "米俳優クリント・イーストウッドさんが12月22日（現地時間）に逝去したことをCNNやロイターなどが伝えた。享年96歳。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2167306.html",
+   "pubDate": "2026-12-23T05:12:00.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2167306.html"
+    }
+   ]
+  },
+  {
+   "title": "『タスクバー＆ドラゴンズ』先行プレイ感想。PCの画面端で『パズドラ』のモンスターたちが奮闘、放っておけるのについ構いたくなる",
+   "summary": "設定次第ではPCのタスクバーに収まるほどの小さな画面で、おなじみのモンスターたちが勝手にダンジョンを攻略してくれる。",
+   "link": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/",
+   "pubDate": "2026-12-23T05:08:47.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/taskbar-dragons-20261223-486614-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "タスクバー&ドラゴンズ",
+    "パズドラ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/reportjp/taskbar-dragons-20261223-486614/"
+    }
+   ]
+  },
+  {
+   "title": "【無料】映画『イナズマイレブン・ザ・ムービー 2025』が本日12月23日よりYouTubeにて配信開始。2027年1月24日まで",
+   "summary": "シリーズの原点を描く『映画 イナズマイレブン総集編 伝説のキックオフ』と、新世代の幕開け『劇場版イナズマイレブン 新たなる英雄たちの序章』の豪華2本立て",
+   "link": "https://news.denfaminicogamer.jp/news/2612232b",
+   "pubDate": "2026-12-23T05:07:27.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/VUrYxtiU1U-maxresdefault-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "イナズマイレブン・ザ・ムービー 2025"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612232b"
+    }
+   ]
+  },
+  {
+   "title": "横乳とチラチラ見える太ももが目を引く新キャラ「ノクティア」！『Vindictus: Defying Fate』キャラトレイラー公開。開発ブログでは交流システムも紹介",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/23/176444.html",
+   "pubDate": "2026-12-23T05:00:03.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Vindictus: Defying Fate"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/23/176444.html"
+    }
+   ]
+  },
+  {
+   "title": "2026年12月に発売・配信されたPS VR2タイトルはコレだ！（12月1日～23日）",
+   "summary": "2026年12月発売のPlayStation®VR2ソフトをピックアップ！ 車体をぶつけ合い、多重衝突を生き延び、愛車が動くうちにゴールを目指すアーケードレースゲーム『FlatOut 4: Total Insanity […]",
+   "link": "https://blog.ja.playstation.com/2026/12/23/20261223-psvr2-monthly-release-roundup-s/",
+   "pubDate": "2026-12-23T05:00:00.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1112/e8f66e6447512325cd66e27a7ff2ffe3b1c75c55afd63304.png",
+   "source": "PlayStation.Blog",
+   "sourceId": "ps-blog",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "vr"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PlayStation.Blog",
+     "sourceId": "ps-blog",
+     "link": "https://blog.ja.playstation.com/2026/12/23/20261223-psvr2-monthly-release-roundup-s/"
+    }
+   ]
+  },
+  {
+   "title": "【無料】『ウルトラマンオーブ THE CHRONICLE』ババルウ星人（馬場先輩）に焦点を当てた人気回が配信中。高度な変身能力でニセオーブとして破壊活動を企むババリュー、しかし偶然にも子どもを助けてしまい……",
+   "summary": "高度な変身能力でニセオーブとして破壊活動を企むババリューは、偶然にも子どもを助けてしまう。作品を知らずとも見て欲しい、切実に",
+   "link": "https://news.denfaminicogamer.jp/news/261223r",
+   "pubDate": "2026-12-23T04:56:21.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaDfpfRbQAEttgH-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウルトラマンオーブ THE CHRONICLE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261223r"
+    }
+   ]
+  },
+  {
+   "title": "『ウマ娘』サービス再開。「おかえりなさい」「帰ってきてくれてありがとう」「こんなに嬉しいことはない」など喜びの声が寄せられる",
+   "summary": "12月7日からつづいていた緊急メンテナンスが終了。公式Xは「やっとみんな会えたね！」と書かれたイラストを投稿",
+   "link": "https://news.denfaminicogamer.jp/news/2612232c",
+   "pubDate": "2026-12-23T04:48:06.000Z",
+   "firstSeen": "2026-12-23T05:47:36.220Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaMFLOwakAAXv1s-1024x768.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612232c"
+    }
+   ]
+  },
   {
    "title": "『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す",
    "summary": "Notch氏は12月23日、『santasfactory』を発表、無料で公開した。本作はバイブコーディングで手がけられたというクラフトゲームだ。",
@@ -12857,6 +13468,11 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/069/G106937/20261223011/"
+    },
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000001676.000036635.html"
     },
     {
      "name": "G123",
@@ -18136,6 +18752,11 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/22/176412.html"
+    },
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/23/193217.html"
     }
    ]
   },
@@ -126696,7 +127317,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 8,
+   "score": 4,
    "categories": [],
    "deal": null,
    "platforms": [],
@@ -135788,7 +136409,7 @@
    "firstSeen": "2026-12-11T04:47:36.741Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-newgame",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -135812,9 +136433,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lcnVIN0VsektJSGNNaExqWnlEVkhLQ2Fkd0ZQdGM3NDBrMWU2elh6RWcteElmMnhBcDlWTDFxaWNYYjdoTEhjR1J3N1hNV3hsVUxqZXB6MA?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -191153,586 +191774,6 @@
      "name": "Gematsu",
      "sourceId": "gematsu",
      "link": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more"
-    }
-   ]
-  },
-  {
-   "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
-   "summary": "Sign-ups for the “First Loop Closed Beta Test” for Rewinding Cadence, a “time-loop RPG where …",
-   "link": "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available",
-   "pubDate": "2026-12-08T01:00:58.000Z",
-   "firstSeen": "2026-12-08T03:47:37.940Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rewinding-Cadence-PV_12-07-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available"
-    }
-   ]
-  },
-  {
-   "title": "しまむら・バースデイで「ちいかわ」グッズがオンライン販売！寝そべったポーズのクッション、リラックスピローなど新作お部屋アイテムがずらり",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/08/192269.html",
-   "pubDate": "2026-12-08T01:00:03.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "new",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/08/192269.html"
-    }
-   ]
-  },
-  {
-   "title": "PlayStation Portal™ リモートプレーヤーの最新アップデートが本日12月8日配信開始！",
-   "summary": "PlayStation Portal™ リモートプレーヤーの最新アップデートが本日12月8日（火）配信開始！ ファミリーメンバー（子ども）アカウントでのクラウドストリーミング対応や、クイックメニューのリニューアルなど。",
-   "link": "https://blog.ja.playstation.com/2026/12/08/20261208-playstation-portal-update-o/",
-   "pubDate": "2026-12-08T01:00:00.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": "https://i.ytimg.com/vi/miWRyv6gxPI/hqdefault.jpg",
-   "source": "PlayStation.Blog",
-   "sourceId": "ps-blog",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PlayStation.Blog",
-     "sourceId": "ps-blog",
-     "link": "https://blog.ja.playstation.com/2026/12/08/20261208-playstation-portal-update-o/"
-    }
-   ]
-  },
-  {
-   "title": "寂れたムシの王国を探索する大人気メトロイドヴァニア『ホロウナイト』がSteamで50%オフの850円、続編『シクルソング』も25%オフの1725円に。手描きで描かれた不気味で美しい世界と、超骨太バトルが好評",
-   "summary": "手描きで描かれた不気味で美しい世界と、超骨太なバトルが好評。レビューでは「探索・戦闘・収集、すべてが楽しい」との声も",
-   "link": "https://news.denfaminicogamer.jp/news/261208h",
-   "pubDate": "2026-12-08T00:56:32.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_2329fe632e788efd9ece9dcfc98c0ea723ac0d04.1920x1080-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new",
-    "review",
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "steam"
-    ],
-    "off": 50,
-    "free": false
-   },
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "ホロウナイト",
-    "シクルソング"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261208h"
-    }
-   ]
-  },
-  {
-   "title": "『スト6』エドモンド本田に“ジェット噴射”実装！Outfit 4「メカ本田」が衝撃的、イメージソングは聖飢魔Ⅱ書き下ろし「押忍 -Os-」",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/08/175789.html",
-   "pubDate": "2026-12-08T00:55:02.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スト6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/08/175789.html"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/08/192268.html"
-    }
-   ]
-  },
-  {
-   "title": "『オーバーウォッチ』×『Fallout』コラボ予告！『スト6』スキン復刻やBLIZZARD WORLDのリワークなどあるシーズン6のローンチトレイラー",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/08/175788.html",
-   "pubDate": "2026-12-08T00:50:23.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "update",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "オーバーウォッチ",
-    "Fallout",
-    "スト6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/08/175788.html"
-    }
-   ]
-  },
-  {
-   "title": "Kai Cenat Is Streaming Fifteen Marvel Movies on Twitch to Get Audiences Hype for Avengers: Doomsday",
-   "summary": "Kai Cenat, one of the most popular streamers in the world, is holding a Marvel movie marathon ahead of Avengers: Doomsday’s theatrical relea…",
-   "link": "https://www.ign.com/articles/kai-cenat-is-streaming-fifteen-marvel-movies-on-twitch-to-get-audiences-hype-for-avengers-doomsday",
-   "pubDate": "2026-12-08T00:46:16.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/08/kai-cenat-marvel-marathon-1796690476447.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/kai-cenat-is-streaming-fifteen-marvel-movies-on-twitch-to-get-audiences-hype-for-avengers-doomsday"
-    }
-   ]
-  },
-  {
-   "title": "Save Big During the Sonos Holiday Recertified Sale and Get Your Gifts Delivered Before Christmas",
-   "summary": "Certified refurbished in retail packaging and the same 1 year warranty as buying new.",
-   "link": "https://www.ign.com/articles/sonos-holiday-recertified-sale",
-   "pubDate": "2026-12-08T00:45:00.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/sonosspringsale-1796687469630.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/sonos-holiday-recertified-sale"
-    }
-   ]
-  },
-  {
-   "title": "人気キャラクター『ちいかわ』 × yutoriが展開するストリートブランド『9090』第2弾コラボレーションアイテムを発表",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html",
-   "pubDate": "2026-12-08T00:41:12.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ちいかわ",
-    "9090"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000211.000034263.html"
-    }
-   ]
-  },
-  {
-   "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
-   "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
-   "link": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-   "pubDate": "2026-12-08T00:39:07.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/CzoG3wkqr536KiAhiRAUAR-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/"
-    }
-   ]
-  },
-  {
-   "title": "「Coral Island」のNintendo Switch 2版と大型アップデート“Kids Grow Up”が本日配信、ローンチトレーラーも",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yVlhxRXF5NU1BUzhPUkx3NkdPVzJKY2ZMMDZLQ1Y5b0hHOS1zaXBGYmJCTFp2RTYtOVEwYTNvOWkyN0d4eUNkNEZ2cw?oc=5",
-   "pubDate": "2026-12-08T00:35:47.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": null,
-   "source": "doope!",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 24,
-   "categories": [
-    "release",
-    "update",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "doope!",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yVlhxRXF5NU1BUzhPUkx3NkdPVzJKY2ZMMDZLQ1Y5b0hHOS1zaXBGYmJCTFp2RTYtOVEwYTNvOWkyN0d4eUNkNEZ2cw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "抱えるほどデカい！「ゴジラ-0.0」全長約61cm、圧倒的サイズ感の「ゴジラ(2026)」が2次予約実施",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/08/192266.html",
-   "pubDate": "2026-12-08T00:30:02.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/08/192266.html"
-    }
-   ]
-  },
-  {
-   "title": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
-   "summary": "\"Devs are people, and without devs, there are no games\". Rayman returned last week with a remake of Rayman Legends Retold and it's been disc…",
-   "link": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message",
-   "pubDate": "2026-12-08T00:30:00.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": "https://images.nintendolife.com/d237b0fdcd638/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message"
-    }
-   ]
-  },
-  {
-   "title": "アウタープレーン、AGF 2026で大盛況！クリスマス大型アップデートを実施！",
-   "summary": "■ 韓国「AGF 2026」に出展！クリスマス仕様のブースや多彩な会場イベントで大盛況 ■ 新規限定キャラクター「サンタな彼女・ルナ」登場！限定スカウトチケット最大130枚をプレゼント ■ クリスマスイベントストーリ...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000021.000169288.html",
-   "pubDate": "2026-12-08T00:30:00.000Z",
-   "firstSeen": "2026-12-08T01:47:33.090Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "update",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000021.000169288.html"
-    }
-   ]
-  },
-  {
-   "title": "ガンプラと書道がコラボ！？硯、墨、墨入れペンを付属した特別セット「硯×GUNPLA RG 1/144 RX-78-2 ガンダムVer.2.0 墨入四宝一式」が抽選販売",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/08/192265.html",
-   "pubDate": "2026-12-08T00:15:03.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/08/192265.html"
-    }
-   ]
-  },
-  {
-   "title": "Marvel Shares Touching Tribute to Sir Patrick Stewart at London Fan Event Ahead of Avengers: Doomsday Release",
-   "summary": "The Avengers: Doomsday fan event in London has already produced a slew of viral moments, one of those being a tear-jerking tribute that Marv…",
-   "link": "https://www.ign.com/articles/marvel-shares-touching-tribute-to-sir-patrick-stewart-at-london-fan-event-ahead-of-avengers-doomsday-release",
-   "pubDate": "2026-12-08T00:08:14.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/marvel-tribute-patrick-stewart-1796687617081.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/marvel-shares-touching-tribute-to-sir-patrick-stewart-at-london-fan-event-ahead-of-avengers-doomsday-release"
-    }
-   ]
-  },
-  {
-   "title": "Save Big on 3D Printers During Creality's Holiday Sale",
-   "summary": "Fuel your creativity.",
-   "link": "https://www.ign.com/articles/save-big-on-3d-printers-during-crealitys-holiday-sale",
-   "pubDate": "2026-12-08T00:05:00.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/creality-1796684769330.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/save-big-on-3d-printers-during-crealitys-holiday-sale"
-    }
-   ]
-  },
-  {
-   "title": "Netflix Co-CEO Says 'Most of the People Who Debate' About AI 'Can't Identify Where It Is' Following Cliff Booth Backlash",
-   "summary": "Netflix Co-CEO Ted Sarandos has defended the decision to use AI in The Further Mis-Adventures of Cliff Booth, saying that \"most of the peopl…",
-   "link": "https://www.ign.com/articles/netflix-ceo-says-most-of-the-people-who-debate-about-ai-cant-identify-where-it-is-following-cliff-booth-backlash",
-   "pubDate": "2026-12-08T00:02:05.000Z",
-   "firstSeen": "2026-12-08T00:47:33.153Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/cliff-booth-ai-1796687586622.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/netflix-ceo-says-most-of-the-people-who-debate-about-ai-cant-identify-where-it-is-following-cliff-booth-backlash"
-    }
-   ]
-  },
-  {
-   "title": "How to get the Buckingham Windsor Drop in GTA 6",
-   "summary": "This stately ride is another luxury car on Randy's wishlist.",
-   "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
-   "pubDate": "2026-12-07T23:37:10.000Z",
-   "firstSeen": "2026-12-07T23:47:40.689Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/rhuWMCZiWhUCDEv3HKeu7a-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/"
-    }
-   ]
-  },
-  {
-   "title": "『スト6』エドモンド本田の新衣装「メカ本田」が公開！なんと“聖飢魔II”がテーマソングを書き下ろし",
-   "summary": "新曲のタイトルは「押忍 -Os-」。赤熱の張り手や、ジェット噴射による爆発的な推力をまとった姿が紹介。12月17日に発売予定",
-   "link": "https://news.denfaminicogamer.jp/news/261208e",
-   "pubDate": "2026-12-07T23:31:28.000Z",
-   "firstSeen": "2026-12-07T23:47:40.689Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/videoframe_14555-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "スト6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261208e"
     }
    ]
   }
