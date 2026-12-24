@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T03:44:22.505Z",
+ "generatedAt": "2026-12-24T03:48:16.449Z",
  "count": 6000,
  "dedupe": {
   "exact": 1433,
   "syndicated": 66,
-  "similar": 328,
+  "similar": 329,
   "syndicatedTotal": 441,
   "syndicatedLeft": 25
  },
@@ -5320,6 +5320,24 @@
   {
    "date": "2026-12-24",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "Aeruta(アルタ)",
+   "title": "パン屋経営×ダンジョン探索アクションRPG『Aeruta（アルタ）』、Nintendo Switch(TM) / PS5(R) パッケージ版が本日12月24日（木）発売！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000516.000071574.html",
+   "source": "PR TIMES",
+   "sources": 3,
+   "categories": [],
+   "platforms": [
+    "switch",
+    "ps5",
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-24",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "雷電DX",
@@ -5402,6 +5420,25 @@
   {
    "date": "2026-12-24",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "ゆるキャン△",
+   "title": "TVアニメ『ゆるキャン△』のゲーム『ゆるキャン△ みんなでワチャワチャ！キャンピングクック！』 Nintendo Switch版、スマートフォン版を本日リリース！",
+   "link": "https://prtimes.jp/main/html/rd/p/000001125.000012086.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "media"
+   ],
+   "platforms": [
+    "switch",
+    "mobile"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-24",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "例外配達",
@@ -5416,25 +5453,6 @@
    "platforms": [
     "switch2",
     "switch"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-24",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": "Aeruta(アルタ)",
-   "title": "『Aeruta（アルタ）』Switch／PS5パッケージ版が本日発売 数量限定「コレクターズBOX」も同時発売 - EnterJam？-エンタジャム",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcFYyb3g5anJyZTlLQUlMNk5LZzdNVkJtb0dqeVFCZlZuSEczNl92VVVsT1otLWQ1a0p1VDVFLTJpdU94bndXWFEzQ0w?oc=5",
-   "source": "Googleニュース「PS5 発売」",
-   "sources": 1,
-   "categories": [
-    "release"
-   ],
-   "platforms": [
-    "switch",
-    "ps5"
    ],
    "spoiler": false
   },
@@ -11529,8 +11547,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 576,
-   "accepted": 570
+   "archived": 577,
+   "accepted": 571
   },
   {
    "id": "denfaminico",
@@ -11562,8 +11580,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1244,
-   "accepted": 1224
+   "archived": 1245,
+   "accepted": 1225
   },
   {
    "id": "inside-games",
@@ -11573,7 +11591,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1887,
+   "archived": 1888,
    "accepted": 1413
   },
   {
@@ -11617,8 +11635,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 675,
-   "accepted": 513
+   "archived": 674,
+   "accepted": 512
   },
   {
    "id": "gnews-dengeki",
@@ -11628,8 +11646,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 594,
-   "accepted": 366
+   "archived": 593,
+   "accepted": 370
   },
   {
    "id": "gnews-newgame",
@@ -11639,8 +11657,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 792,
-   "accepted": 753
+   "archived": 791,
+   "accepted": 752
   },
   {
    "id": "gnews-switch2",
@@ -11650,8 +11668,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1202,
-   "accepted": 1008
+   "archived": 1203,
+   "accepted": 1009
   },
   {
    "id": "gnews-ps5",
@@ -11683,8 +11701,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27819,
-   "accepted": 489
+   "archived": 27911,
+   "accepted": 491
   },
   {
    "id": "gematsu",
@@ -11755,6 +11773,62 @@
  ],
  "items": [
   {
+   "title": "往年のTRPGセッションツール「どどんとふ」、“リメイク版”として復活。Flashとともに消えた老舗サービスが蘇る",
+   "summary": "たいたい竹流氏は12月24日、リメイク版「どどんとふ２」を公開した。従来の「どどんとふ」と同様のUIを備えたクラシックモードと、「ふに」の名で現代風に一新されたモダンモードの2モードを備えている。",
+   "link": "https://automaton-media.com/articles/newsjp/20261224-486852/",
+   "pubDate": "2026-12-24T03:46:40.000Z",
+   "firstSeen": "2026-12-24T03:48:00.420Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486852-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261224-486852/"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』から現実世界にルシアが飛び出してきた！？ルシア俳優がトラヴィス・スコットのMVに出演―髪型や「ルー」呼びまで一緒",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/24/176479.html",
+   "pubDate": "2026-12-24T03:45:02.000Z",
+   "firstSeen": "2026-12-24T03:48:00.420Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/24/176479.html"
+    }
+   ]
+  },
+  {
    "title": "Wizardry Selection – Wizardry VI: Bane of the Cosmic Forge (Console, 1995) details new features",
    "summary": "Drecom has released new information about its September-announced port of Wizardry VI: Bane of the …",
    "link": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features",
@@ -11779,6 +11853,40 @@
      "name": "Gematsu",
      "sourceId": "gematsu",
      "link": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『ゆるキャン△』のゲーム『ゆるキャン△ みんなでワチャワチャ！キャンピングクック！』 Nintendo Switch版、スマートフォン版を本日リリース！",
+   "summary": "株式会社enish（本社：東京都港区、代表取締役社長：安徳 孝平、以下enish）は、2026年12月24日（木）、TVアニメ『ゆるキャン△』を原作とした『ゆるキャン△ みんなでワチャワチャ！キャンピングクック！』（略称...",
+   "link": "https://prtimes.jp/main/html/rd/p/000001125.000012086.html",
+   "pubDate": "2026-12-24T03:41:18.000Z",
+   "firstSeen": "2026-12-24T03:48:00.420Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "media"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch",
+    "mobile"
+   ],
+   "works": [
+    "ゆるキャン△",
+    "ゆるキャン△ みんなでワチャワチャ!キャンピングクック!"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000001125.000012086.html"
     }
    ]
   },
@@ -12707,29 +12815,35 @@
    ]
   },
   {
-   "title": "パン屋経営×ダンジョン探索RPG『Aeruta（アルタ）』のSwitch／PS5向けパッケージ版が発売！豪華特典付き限定版も",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBIVDl4VDAta2RMUFR2RlZKQUt1R3lEenJTdXFWVHMweGd4Y2k3YU1vZkY1WkhtaXBLcnk0Nm1qMHo4VWQyNkxsUE1SdXd1dw?oc=5",
+   "title": "パン屋経営×ダンジョン探索アクションRPG『Aeruta（アルタ）』、Nintendo Switch(TM) / PS5(R) パッケージ版が本日12月24日（木）発売！",
+   "summary": "グラビティゲームアライズ株式会社(所在地：東京都中央区)は、Nintendo Switch(TM) / PlayStation(R)5 / PlayStation(R)4 / Steam(R)にて好評配信中のダンジョン探索×パン屋経営ハイブリッドアクションRPG『Aerut...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000516.000071574.html",
    "pubDate": "2026-12-24T02:39:32.000Z",
    "firstSeen": "2026-12-24T02:47:37.540Z",
    "image": null,
-   "source": "LevelUp Logy",
-   "sourceId": "gnews-ps5",
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "press",
    "lang": "ja",
-   "score": 22,
+   "score": 39,
    "categories": [],
    "deal": null,
    "platforms": [
     "switch",
-    "ps5"
+    "ps5",
+    "pc"
    ],
    "works": [
     "Aeruta(アルタ)"
    ],
    "spoiler": false,
    "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000516.000071574.html"
+    },
     {
      "name": "LevelUp Logy",
      "sourceId": "gnews-ps5",
@@ -68284,6 +68398,37 @@
    ]
   },
   {
+   "title": "『ガンダムSEED FREEDOM ZERO』がJR東海《推し旅》とコラボ。新幹線車内でシンたちの声を聴ける！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUGJDQm1UbUpNaV9iWTBqeGhuTHJkeXZ0dG4zQ2RsRzl3Yzc3Vkh4OEFLOHVQajBDQUg5b0QzU2hKejlGTTNWOUYxenBHSXM0Yjh2TWthRGZzdw?oc=5",
+   "pubDate": "2026-12-18T04:18:00.000Z",
+   "firstSeen": "2026-12-18T10:47:48.034Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ガンダムSEED FREEDOM ZERO"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUGJDQm1UbUpNaV9iWTBqeGhuTHJkeXZ0dG4zQ2RsRzl3Yzc3Vkh4OEFLOHVQajBDQUg5b0QzU2hKejlGTTNWOUYxenBHSXM0Yjh2TWthRGZzdw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "Keyの新作ノベルゲーム「Summer Pockets Sunnyside Stories」，PC向けに本日発売。「Summer Pockets」の公式短編をフルボイスで収録",
    "summary": "ビジュアルアーツは本日，ゲームブランド「Key」の新作となるPCゲーム「SummerPocketsSunnysideStories」を発売した。本作は，恋愛アドベンチャーゲーム「SummerPockets」の公式サイトや書籍などで発表されてきた短編を再構築し，フルボイスで収録した…",
    "link": "https://www.4gamer.net/games/045/G104569/20261218009/",
@@ -90165,6 +90310,37 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2165374.html"
+    }
+   ]
+  },
+  {
+   "title": "『ガンダムSEED FREEDOM ZERO』公開まで1カ月でカウントダウン開始。キラ＆ラクスのキャラPVも公開",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVmppeFFydUxmdGVTcXlDZm5wOU5TeWQ3Q2plTGpEMFJRZk5kZFRqaC1SUEtxUklvcE4wRE5tMFdCZmcyM0hsYjloSTVjYmdjRGROT3NjVUFzdw?oc=5",
+   "pubDate": "2026-12-16T15:05:00.000Z",
+   "firstSeen": "2026-12-17T01:47:34.399Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "trailer"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ガンダムSEED FREEDOM ZERO"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wVmppeFFydUxmdGVTcXlDZm5wOU5TeWQ3Q2plTGpEMFJRZk5kZFRqaC1SUEtxUklvcE4wRE5tMFdCZmcyM0hsYjloSTVjYmdjRGROT3NjVUFzdw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -191835,147 +192011,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/09/192318.html"
-    }
-   ]
-  },
-  {
-   "title": "Warframe’s Rebb Ford Talks Surviving Live-Service Challenges Without “Turning Into A Piece Of Shit”",
-   "summary": "These days, live-service titles rarely die of old age. Instead, they burn out--oftentimes in a blaze of crunch, overly-optimistic roadmaps,…",
-   "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
-   "pubDate": "2026-12-08T20:54:22.000Z",
-   "firstSeen": "2026-12-08T21:47:33.420Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/warframenew-Large.jpeg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/"
-    }
-   ]
-  },
-  {
-   "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
-   "summary": "Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take…",
-   "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
-   "pubDate": "2026-12-08T20:26:43.000Z",
-   "firstSeen": "2026-12-08T20:47:34.737Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/fallout.png?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/"
-    }
-   ]
-  },
-  {
-   "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
-   "summary": "Fallout Shelter: The Experiment begins in January.",
-   "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
-   "pubDate": "2026-12-08T19:53:42.000Z",
-   "firstSeen": "2026-12-08T20:47:34.737Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/rmUkMwTbemh3zrUy4N354h-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/"
-    }
-   ]
-  },
-  {
-   "title": "『サイバーパンク2077』アップデート2.51でまさかの物議！二丁拳銃がさらに弱体化、プレイヤー「もともと弱すぎたのに」",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13NHVWRHZqNzc5cGNXdjY4MHhzaDI2MnRsanFzTUpsaWl2S1BuR0VXeWRZWTFpU1dFQlJJUVNSQnhHMVZuMzEzUFFFaUh1akZH?oc=5",
-   "pubDate": "2026-12-08T19:53:20.000Z",
-   "firstSeen": "2026-12-09T08:48:07.918Z",
-   "image": null,
-   "source": "玩具人 TOY PEOPLE",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "サイバーパンク2077"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "玩具人 TOY PEOPLE",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13NHVWRHZqNzc5cGNXdjY4MHhzaDI2MnRsanFzTUpsaWl2S1BuR0VXeWRZWTFpU1dFQlJJUVNSQnhHMVZuMzEzUFFFaUh1akZH?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
-   "summary": "Virtual reality off-road racing game FlatOut 4: Total Insanity VR will launch for PlayStation VR2 …",
-   "link": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
-   "pubDate": "2026-12-08T19:34:10.000Z",
-   "firstSeen": "2026-12-08T20:47:34.737Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/FlatOut-4-VR_12-08-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 7,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "vr"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15"
     }
    ]
   }
