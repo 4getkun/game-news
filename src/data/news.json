@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T14:47:51.102Z",
+ "generatedAt": "2026-12-24T15:47:54.268Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1428,
+  "exact": 1429,
   "syndicated": 68,
   "similar": 334,
   "syndicatedTotal": 438,
@@ -200,20 +200,6 @@
   {
    "date": "2026-12-10",
    "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "フロントライン",
-   "title": "『フロントライン』の8ビット家庭用ゲーム機版が「コンソールアーカイブス」で12月10日に配信！",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MMkFfREFjaEVIY1JWc1ZNZjlpbm1ySFlCbHNsanhrM3MtTHJyUFRWTFdaTzJuZGplUmYtSHlPQjVtYWo5VHJnMHAydGo5Q3djclV3YQ?oc=5",
-   "source": "ASCII.jp",
-   "sources": 8,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-10",
-   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "レイトン教授と蒸気の新世界",
@@ -228,6 +214,20 @@
     "switch2",
     "switch"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-10",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "フロントライン",
+   "title": "『フロントライン』の8ビット家庭用ゲーム機版が「コンソールアーカイブス」で12月10日に配信！",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MMkFfREFjaEVIY1JWc1ZNZjlpbm1ySFlCbHNsanhrM3MtTHJyUFRWTFdaTzJuZGplUmYtSHlPQjVtYWo5VHJnMHAydGo5Q3djclV3YQ?oc=5",
+   "source": "ASCII.jp",
+   "sources": 6,
+   "categories": [],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -965,20 +965,6 @@
    "work": null,
    "title": "戦車や装甲車を乗りこなし，敵陣の破壊を目指す「コンソールアーカイブス フロントライン」，12月10日配信。1985年発売の家庭用ゲームの復刻版",
    "link": "https://www.4gamer.net/games/065/G106527/20261209024/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-10",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": null,
-   "title": "ピストルや手榴弾を駆使して敵陣を目指す「アーケードアーカイブス2 フロントライン」，12月10日配信。戦車や装甲車にも搭乗できる",
-   "link": "https://www.4gamer.net/games/065/G106523/20261209018/",
    "source": "4Gamer.net",
    "sources": 1,
    "categories": [],
@@ -5799,6 +5785,36 @@
    "categories": [
     "release",
     "trailer"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "通話やSMSなどシンプルな機能に特化した携帯電話「INFOBAR ZERO」が本日12月25日発売「NISHIKIGOI」「ICHIMATSU」と新色「SUNANEKO」の3色展開",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166343.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "ポケモン30周年を記念した一番くじ第2弾が再販売！ 本日12月25日より順次発売",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166307.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [
+    "collab"
    ],
    "platforms": [],
    "spoiler": false
@@ -11845,8 +11861,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1043,
-   "accepted": 1018
+   "archived": 1042,
+   "accepted": 1017
   },
   {
    "id": "4gamer-sp",
@@ -11879,7 +11895,7 @@
    "error": null,
    "fetched": 50,
    "archived": 1255,
-   "accepted": 1079
+   "accepted": 1080
   },
   {
    "id": "gamewatch",
@@ -11889,8 +11905,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 635,
-   "accepted": 592
+   "archived": 638,
+   "accepted": 596
   },
   {
    "id": "gamespark",
@@ -11900,8 +11916,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1241,
-   "accepted": 1222
+   "archived": 1240,
+   "accepted": 1221
   },
   {
    "id": "inside-games",
@@ -11919,9 +11935,9 @@
    "name": "PlayStation.Blog",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 10,
+   "ok": false,
+   "error": "Status code 502",
+   "fetched": 0,
    "archived": 52,
    "accepted": 52
   },
@@ -11967,7 +11983,7 @@
    "error": null,
    "fetched": 100,
    "archived": 592,
-   "accepted": 368
+   "accepted": 369
   },
   {
    "id": "gnews-newgame",
@@ -11977,8 +11993,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 787,
-   "accepted": 749
+   "archived": 788,
+   "accepted": 750
   },
   {
    "id": "gnews-switch2",
@@ -11988,8 +12004,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1213,
-   "accepted": 1014
+   "archived": 1212,
+   "accepted": 1012
   },
   {
    "id": "gnews-ps5",
@@ -11999,8 +12015,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 685,
-   "accepted": 627
+   "archived": 686,
+   "accepted": 628
   },
   {
    "id": "gnews-update",
@@ -12021,7 +12037,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27868,
+   "archived": 27870,
    "accepted": 496
   },
   {
@@ -12032,8 +12048,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 419,
-   "accepted": 419
+   "archived": 418,
+   "accepted": 418
   },
   {
    "id": "ign",
@@ -12043,8 +12059,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1105,
-   "accepted": 1105
+   "archived": 1101,
+   "accepted": 1101
   },
   {
    "id": "eurogamer",
@@ -12054,8 +12070,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 282,
-   "accepted": 282
+   "archived": 281,
+   "accepted": 281
   },
   {
    "id": "gamespot",
@@ -12065,8 +12081,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 252,
-   "accepted": 252
+   "archived": 249,
+   "accepted": 249
   },
   {
    "id": "nintendolife",
@@ -12076,8 +12092,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 373,
-   "accepted": 373
+   "archived": 374,
+   "accepted": 374
   },
   {
    "id": "pcgamer",
@@ -12087,11 +12103,401 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 596,
-   "accepted": 596
+   "archived": 594,
+   "accepted": 594
   }
  ],
  "items": [
+  {
+   "title": "★商品情報★1月21日(木)～映画『カイジ 人生リベンジゲーム』公開記念！『墓場昇天録カイジ POP UP STORE』。カイジの世界をこれでもかと詰め込んだ新作商品が、ついに一挙公開っ……！！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000727.000073415.html",
+   "pubDate": "2026-12-24T15:40:02.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "カイジ 人生リベンジゲーム",
+    "墓場昇天録カイジ POP UP STORE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000727.000073415.html"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』がイランでも販売禁止に―イラクに続く形で規制",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/25/176508.html",
+   "pubDate": "2026-12-24T15:30:03.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/25/176508.html"
+    }
+   ]
+  },
+  {
+   "title": "DMM GAMES最新作『リリコレ』事前登録者数5万人突破！事前登録ガチャに新規キャラクターを追加！特別なASMRも公開！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000006685.000032953.html",
+   "pubDate": "2026-12-24T15:10:03.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "new",
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リリコレ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000006685.000032953.html"
+    }
+   ]
+  },
+  {
+   "title": "『AION2』英雄級防具がドロップ！ 新たな遠征「死んだドラマタの巣」を実装！第二回 カスタマイズコンテストを開催！",
+   "summary": "NC Corporation (本社:韓国 板橋(パンギョ)、共同代表:金 澤辰(キム テクジン)/朴 炳武(パク ビョンム)、以下NC)は、『AION2』に関する情報をお知らせします。 ■新たな遠征「死んだドラマタの巣」が登場！ [画像...",
+   "link": "https://prtimes.jp/main/html/rd/p/000003129.000001868.html",
+   "pubDate": "2026-12-24T15:10:03.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "AION2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000003129.000001868.html"
+    }
+   ]
+  },
+  {
+   "title": "任天堂、AI画像認識技術に強みを持つ「PUX」を連結子会社化へ。技術開発体制のさらなる強化を図る",
+   "summary": "パナソニックの社内ベンチャー制度から誕生したソフトウェア開発会社。ニンテンドー3DSやWii Uにも同社のソフトウェアエンジンが採用されていた",
+   "link": "https://news.denfaminicogamer.jp/news/2612242l",
+   "pubDate": "2026-12-24T15:08:20.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/0e9fb148b4f53059c459b0839ee286f7.png.webp",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612242l"
+    }
+   ]
+  },
+  {
+   "title": "緑なのになぜ「青りんご」？日本語を学ぶ開発者の疑問から、本当に青いりんごがRPGに登場",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/25/176507.html",
+   "pubDate": "2026-12-24T15:00:03.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/25/176507.html"
+    }
+   ]
+  },
+  {
+   "title": "GTA6連載「道草人生まっしぐら」第4回：バイスシティのバスケゴールを制覇する！バスケがしたい……のにギャングとバトルで大乱闘！",
+   "summary": "おっす。みんな「グランド・セフト・オートVI(以下、GTA6)」を遊んでるか？ 俺は相変わらず電車に乗ってのんびりしたり、街中で暴れたりして楽しんでいるぜ。そんな今回の道草は「バスケ」だ。悪さばかりやってる俺だが、実はもともと高校時代にバスケ部だったこともあって、バスケが大好きで…",
+   "link": "https://game.watch.impress.co.jp/docs/kikaku/2167461.html",
+   "pubDate": "2026-12-24T15:00:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": -1,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/kikaku/2167461.html"
+    }
+   ]
+  },
+  {
+   "title": "通話やSMSなどシンプルな機能に特化した携帯電話「INFOBAR ZERO」が本日12月25日発売「NISHIKIGOI」「ICHIMATSU」と新色「SUNANEKO」の3色展開",
+   "summary": "KDDI、沖縄セルラーは、携帯電話「INFOBAR ZERO（インフォバーゼロ）」を12月25日より発売する。価格は32,780円。全国のKDDI・沖縄セルラー直営店/au Style/auショップ/au Online Shop/Amazon.co.jpおよび一部の家電量販店（エ…",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166343.html",
+   "pubDate": "2026-12-24T15:00:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166343.html"
+    }
+   ]
+  },
+  {
+   "title": "ポケモン30周年を記念した一番くじ第2弾が再販売！ 本日12月25日より順次発売",
+   "summary": "BANDAI SPIRITSは、ハズレなしのキャラクターくじ「一番くじ Pokémon 30th ANNIVERSARY vol.2」の再販売を12月25日より順次開始する。価格は1回750円。書店、ホビーショップ、一部のドラッグストア、一番くじ公式ショップなどで販売される。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166307.html",
+   "pubDate": "2026-12-24T15:00:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166307.html"
+    }
+   ]
+  },
+  {
+   "title": "「GEO クリスマス SALE 2026」が本日12月25日までSwitch2「ドラゴンクエストVII リイマジンド」など中古ソフトもお買い得",
+   "summary": "ゲオストアは、セール「GEO クリスマスSALE 2026」を全国のゲオショップ・ゲオモバイル約950店舗およびゲオオンラインストアで開催している。期間は本日12月25日まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166303.html",
+   "pubDate": "2026-12-24T15:00:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166303.html"
+    }
+   ]
+  },
+  {
+   "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+   "summary": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of…",
+   "link": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+   "pubDate": "2026-12-24T15:00:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": "https://images.nintendolife.com/d0d5f411c62a2/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】ロジクールのゲーミングキーボード、ゲーミングマウスなどのデバイスがお買い得",
+   "summary": "Amazonにて、ロジクールのゲーミングキーボード、ゲーミングマウスなどのデバイスが特別価格で販売されている。期間は2027年1月6日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166856.html",
+   "pubDate": "2026-12-24T14:50:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166856.html"
+    }
+   ]
+  },
+  {
+   "title": "【Amazonセール】Logicool Gのハンコン「RS50 System」などがお買い得。「RS Pedals」「RS H-SHIFTER」も対象に",
+   "summary": "Amazonにて、Logicool Gのレーシングゲーム向けコントローラーが特別価格で販売されている。期間は2027年1月6日23時59分まで。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2166822.html",
+   "pubDate": "2026-12-24T14:50:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2166822.html"
+    }
+   ]
+  },
+  {
+   "title": "『アーケードアーカイブス（2） ガイアポリス 黄金鷹の剣』のゲーム紹介【最新情報まとめ】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXSHJhZ2llUF9SRmItM3dWQnNJQk8yc0ROaDFmOUtCZW0zdnBaTUhsWElNT0ZIeTZyQWZwQU03cDNaRU5yNnhB?oc=5",
+   "pubDate": "2026-12-24T14:46:44.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "アーケードアーカイブス(2) ガイアポリス 黄金鷹の剣"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXSHJhZ2llUF9SRmItM3dWQnNJQk8yc0ROaDFmOUtCZW0zdnBaTUhsWElNT0ZIeTZyQWZwQU03cDNaRU5yNnhB?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
   {
    "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'",
    "summary": "OpenAI's full report on the AI agents who were encouraged to generate \"art\" and pursue relationships makes for a bizarre read.",
@@ -18230,7 +18636,7 @@
    "firstSeen": "2026-12-24T04:47:39.851Z",
    "image": null,
    "source": "Gamer",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-ps5",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -18248,9 +18654,9 @@
    "sources": [
     {
      "name": "Gamer",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11VWRDZUhqV3dUV3ZyT2xtVUNucExJN1d1YnpGSGFYTWZsQnVzb2RWbkl2aTJraGxmbmJUWlFTRlRaVzFldEN2LXR2aDZWWDBjQjIyMg?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「PS5 発売」"
     },
     {
      "name": "千葉テレビ放送株式会社",
@@ -18516,7 +18922,7 @@
    "firstSeen": "2026-12-24T03:44:05.204Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -18533,9 +18939,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PdVhqbng1Tk9LQk1vRk5KTmFDdnNqWVQ3MHgySUg2QXpIclRPR2UyN1lfdHc1bW0wYzZkeUNYTlpnYm90NkJ1MUc5OW55T1ZZejI2cDVGZw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -36407,6 +36813,33 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/486/G048621/20261222039/"
+    }
+   ]
+  },
+  {
+   "title": "ポケモンたちと宇宙の不思議を学ぶ“ポケモン天文台”が長崎県にて開催",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MOEIyMjZyUk1PQUZVcDhRT1ZiV0U4b0hfNHUzaXVMTGxiU19OWVBYVjlsMTN4QnM4TWxtSEFqUUNBa05LblFSaU1nRTRKXzQ1QjBsTnQ5Rnc5dw?oc=5",
+   "pubDate": "2026-12-22T11:10:00.000Z",
+   "firstSeen": "2026-12-24T15:47:40.400Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MOEIyMjZyUk1PQUZVcDhRT1ZiV0U4b0hfNHUzaXVMTGxiU19OWVBYVjlsMTN4QnM4TWxtSEFqUUNBa05LblFSaU1nRTRKXzQ1QjBsTnQ5Rnc5dw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -191966,451 +192399,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/09/192373.html"
-    }
-   ]
-  },
-  {
-   "title": "神々しさ感じる本編さながらの姿！「ゴジラ-0.0」より「S.H.MonsterArts キングギドラ (2026)」が2次予約決定",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/09/192372.html",
-   "pubDate": "2026-12-09T09:15:03.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/09/192372.html"
-    }
-   ]
-  },
-  {
-   "title": "Echoes of Aincrad: Sword Art Online DLC ‘Genesis Maidens’ launches December 18",
-   "summary": "Echoes of Aincrad: Sword Art Online downloadable content “Genesis Maidens” will launch on December 18, …",
-   "link": "https://www.gematsu.com/2026/12/echoes-of-aincrad-sword-art-online-dlc-genesis-maidens-launches-december-18",
-   "pubDate": "2026-12-09T09:10:25.000Z",
-   "firstSeen": "2026-12-09T13:47:34.538Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/SAO-DLC_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 10,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/echoes-of-aincrad-sword-art-online-dlc-genesis-maidens-launches-december-18"
-    }
-   ]
-  },
-  {
-   "title": "ナース衣装の「金色の闇」が可愛い！「To LOVEる ダークネス」不慣れながらも強気に診察する姿で立体化",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/09/192371.html",
-   "pubDate": "2026-12-09T09:10:03.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/09/192371.html"
-    }
-   ]
-  },
-  {
-   "title": "いよいよ明日発売！発売を目前に控えた『進撃の巨人３』の魅力をあらためて紹介！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uLUZ3UkVkdVBIWHc2TTJoeGxtY1FVeW1La1JiZkMyX2RoanNmRVlreXRxTmJxMmwteFFNY3lwZkYzV0ZXWC1Db01rSDYxQURFX0VoVW95YlF1OVE?oc=5",
-   "pubDate": "2026-12-09T09:07:28.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "進撃の巨人3"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uLUZ3UkVkdVBIWHc2TTJoeGxtY1FVeW1La1JiZkMyX2RoanNmRVlreXRxTmJxMmwteFFNY3lwZkYzV0ZXWC1Db01rSDYxQURFX0VoVW95YlF1OVE?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "『薬屋のひとりごと 猫猫のマージパズル【まおまじ】』事前登録開始。8214人達成で“やぶ医者”、20万人で“あのキャラクター”が実装決定",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMaFhjTjhkRUtaMHVoZHA2N3ZsdHRpbm1zVDBBakJVUUJhMU5oNGhKb0lSbUFIZk84Q05KT1czYUxPNzg2b3ZKcnFZYktfTlpwcV9GazZvRQ?oc=5",
-   "pubDate": "2026-12-09T09:06:00.000Z",
-   "firstSeen": "2026-12-10T10:47:40.813Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "release",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "薬屋のひとりごと 猫猫のマージパズル【まおまじ】"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMaFhjTjhkRUtaMHVoZHA2N3ZsdHRpbm1zVDBBakJVUUJhMU5oNGhKb0lSbUFIZk84Q05KT1czYUxPNzg2b3ZKcnFZYktfTlpwcV9GazZvRQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "1983年にタイトーから発売されたアクションゲーム『フロントライン』が「アケアカ2」で復刻へ。ピストルや手榴弾を駆使して、単身で敵陣を目指して進んでいく",
-   "summary": "ピストルや手榴弾を駆使して、単身で敵陣を目指して進んでいく。12月10日よりPS5、Xbox Series X|S、PCにて販売",
-   "link": "https://news.denfaminicogamer.jp/news/2612092a",
-   "pubDate": "2026-12-09T09:00:43.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 30,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [
-    "フロントライン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612092a"
-    }
-   ]
-  },
-  {
-   "title": "生放送でニュースを批評する世論操作系報道ノベルゲーム『コメンテーター』をプレイ。自分の意見を堂々と語るつもりが、番組を降ろされないために、いつの間にか視聴者とスポンサーの顔色ばかりうかがっていた",
-   "summary": "生放送でニュースを批評する世論操作系報道ノベルゲーム『コメンテーター』をプレイ。自分の意見を堂々と語るつもりが、番組を降ろされないために、いつの間にか視聴者とスポンサーの顔色ばかりうかがっていた",
-   "link": "https://news.denfaminicogamer.jp/kikakuthetower/261209c",
-   "pubDate": "2026-12-09T09:00:13.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/com_15-1-1024x577.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "コメンテーター"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/kikakuthetower/261209c"
-    }
-   ]
-  },
-  {
-   "title": "【追悼特集】麻枝准氏―「泣きゲー」と日本語ロック、『AIR』『CLANNAD』『リトルバスターズ！』とその時代",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/09/175857.html",
-   "pubDate": "2026-12-09T09:00:03.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "AIR",
-    "CLANNAD",
-    "リトルバスターズ!"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/09/175857.html"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/10/192412.html"
-    }
-   ]
-  },
-  {
-   "title": "『勝利の女神：NIKKE』ソーダが迫力満点の戦闘ポーズでフィギュア化！可愛らしいメイド姿と、背中を覆うほど大型な武器のギャップに注目",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/09/192370.html",
-   "pubDate": "2026-12-09T09:00:03.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "勝利の女神:NIKKE"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/09/192370.html"
-    },
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/09/175868.html"
-    }
-   ]
-  },
-  {
-   "title": "ピストルや手榴弾を駆使して敵陣を目指す「アーケードアーカイブス2 フロントライン」，12月10日配信。戦車や装甲車にも搭乗できる",
-   "summary": "ハムスターは，「アーケードアーカイブス2フロントライン」を2026年12月10日に配信すると発表した。「フロントライン」は，1983年にタイトーから発売されたアクションゲームだ。ピストルや手榴弾で敵と戦いながら進軍する作品で，戦車や装甲車にも乗り込める。",
-   "link": "https://www.4gamer.net/games/065/G106523/20261209018/",
-   "pubDate": "2026-12-09T09:00:00.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/065/G106523/20261209018/"
-    }
-   ]
-  },
-  {
-   "title": "【アケアカ2】『フロントライン』12月10日配信。ピストルと手榴弾で敵陣を目指し、戦車や装甲車にも乗り込める1983年発売のタイトーのアクション",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfZ1NybGItMzFmeWFJVGFRZUI3Y2xSXzNpeHB1ZEFxaEZvVGVwcmRTTXBBSTctUlhrQjE0eXlyTGdzdTZzcm9SRXBfYl9SUnhsZkFxdWMzdw?oc=5",
-   "pubDate": "2026-12-09T09:00:00.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "フロントライン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfZ1NybGItMzFmeWFJVGFRZUI3Y2xSXzNpeHB1ZEFxaEZvVGVwcmRTTXBBSTctUlhrQjE0eXlyTGdzdTZzcm9SRXBfYl9SUnhsZkFxdWMzdw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "タイトーの『フロントライン』が「アーケードアーカイブス2」にて12月10日に配信！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4RWxCQXI5UXVseWRmTXByNXhidTc1MHo4emNiLTRYRjZ3bWcwVFZCSnY3SUZsWGJLdGppRGxZSmJWa3RpenJvMXgwWHdGVzNrVjZ2Sw?oc=5",
-   "pubDate": "2026-12-09T09:00:00.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "ASCII.jp",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "フロントライン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ASCII.jp",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4RWxCQXI5UXVseWRmTXByNXhidTc1MHo4emNiLTRYRjZ3bWcwVFZCSnY3SUZsWGJLdGppRGxZSmJWa3RpenJvMXgwWHdGVzNrVjZ2Sw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "The Precinct、Switch 2版は発売時よりずっとにぎやかな街に Game Passにも登場",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVmw4elR4VlVfeUtqNjdZR2hrQTZMQ0NqRFBGQmlQVUZiSDFsbUZhT1pLZjV2TWN2N3Jabi10alFHY0hzODl1ZGUzdk0ycl92OGRYNmRDS09wTDVDUndwZC10QkllNWhDWUQzaE9MZEFnY3pPSHN4YTh4ZmVFRGsxQ2xvUlA0ajdKbzBvWllfX3cxdlJTcHFMZjFtYjFkTzJmWHN5UUljQXl2bV9nZ1E?oc=5",
-   "pubDate": "2026-12-09T09:00:00.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": null,
-   "source": "Martin Cid Magazine",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Martin Cid Magazine",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVmw4elR4VlVfeUtqNjdZR2hrQTZMQ0NqRFBGQmlQVUZiSDFsbUZhT1pLZjV2TWN2N3Jabi10alFHY0hzODl1ZGUzdk0ycl92OGRYNmRDS09wTDVDUndwZC10QkllNWhDWUQzaE9MZEFnY3pPSHN4YTh4ZmVFRGsxQ2xvUlA0ajdKbzBvWllfX3cxdlJTcHFMZjFtYjFkTzJmWHN5UUljQXl2bV9nZ1E?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "インディーゲームパブリッシャー座談会。年間2万本が販売される厳しい市場をどう生き抜くか？",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZE82cXlGNl80OV93LUVzSS15b2xCTEkxaEdtelNKdWRGcXFiNkRuOHdyY0IySG90T09sWHNLTUM0eTFILXFTb2JKU1cya3VuUHVjR3NIeDhpdw?oc=5",
-   "pubDate": "2026-12-09T09:00:00.000Z",
-   "firstSeen": "2026-12-10T09:47:48.409Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "indie",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLZE82cXlGNl80OV93LUVzSS15b2xCTEkxaEdtelNKdWRGcXFiNkRuOHdyY0IySG90T09sWHNLTUM0eTFILXFTb2JKU1cya3VuUHVjR3NIeDhpdw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『テイルズ オブ』シリーズと「ラウンドワン」とのコラボキャンペーンが開催決定。ラウンドワンの制服に身を包んだクレスやリッド、アイゼン、エドナらのキービジュアルも公開",
-   "summary": "12月9日、株式会社バンダイナムコエンターテインメントは、『テイルズ オブ』シリーズと「ラウンドワン」とのコラボキャンペーンの開催決定を発表した。 今回のコラボは、『テイルズ オブ』シリーズの30周年フィナーレを記念したコラボとなる。発表と同時に、ラウンドワンの制服に身を包んだク…",
-   "link": "https://news.denfaminicogamer.jp/news/2612092r",
-   "pubDate": "2026-12-09T08:55:35.000Z",
-   "firstSeen": "2026-12-09T09:47:31.167Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZFVTV5bYAAlUGb-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 7,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "テイルズ オブ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612092r"
     }
    ]
   }
