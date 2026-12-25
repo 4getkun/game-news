@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-25T06:48:04.101Z",
+ "generatedAt": "2026-12-25T07:48:03.888Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1474,
+  "exact": 1475,
   "syndicated": 68,
-  "similar": 325,
-  "syndicatedTotal": 432,
-  "syndicatedLeft": 25
+  "similar": 323,
+  "syndicatedTotal": 433,
+  "syndicatedLeft": 26
  },
  "calendar": [
   {
@@ -5543,6 +5543,22 @@
   {
    "date": "2026-12-27",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "中止されたホロライブ・宝鐘マリン「ガンダムF91」同時視聴、ガンダム公式が謝罪「弊社の不手際」ー12月27日にリベンジ配信へ",
+   "link": "https://www.inside-games.jp/article/2026/12/25/193341.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "trouble"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-27",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": null,
@@ -5637,7 +5653,7 @@
    "label": "開催・放送",
    "work": "マインクラフト",
    "title": "Nintendo Switch 2/Switchの新作もお安い「新春セール」12月28日より開催へ。激レア『マインクラフト』や、『ゼルダ無双 封印戦記』『FFレゾナンス』などがセール対象に",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2MjF6alBjeVN4MG1zajczZ0dMa3VqbmZIbGNxQm9LQXVlX3dpOG1YNjVENjU2S1hyYTBYT1VnaDFVZ3BzakNXdjJDX0dGNld5NlNwMkJieWZaYVR2aS1HNGZ2RmR4RUxyY19BSA?oc=5",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487050/",
    "source": "AUTOMATON",
    "sources": 1,
    "categories": [
@@ -6243,7 +6259,7 @@
    "title": "「ザ・スーパーマリオギャラクシー・ムービー」プライムビデオで1月2日より見放題最速配信！『Fallout』のVault生活リアリティ番組も13日に独占配信",
    "link": "http://www.gamespark.jp/article/2026/12/25/176520.html",
    "source": "Game*Spark",
-   "sources": 1,
+   "sources": 2,
    "categories": [],
    "platforms": [],
    "spoiler": false
@@ -8397,6 +8413,22 @@
   {
    "date": "2027-02-05",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "Homemade Oxygen",
+   "title": "原子を組み合わせるところからスタートするカード型サバイバルゲーム「Homemade Oxygen」，2027年2月5日にSteamで発売",
+   "link": "https://www.4gamer.net/games/070/G107035/20261225026/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-05",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": "ダンガンロンパ",
@@ -8526,6 +8558,22 @@
    "categories": [
     "update",
     "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02-17",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "Zeverland",
+   "title": "総面積5,000㎢の世界で武器も乗り物も自由にクラフト。ゾンビに感染しても生き残れる協力サバイバル『Zeverland』2027年2月17日に早期アクセスへ",
+   "link": "http://www.gamespark.jp/article/2026/12/25/176523.html",
+   "source": "Game*Spark",
+   "sources": 2,
+   "categories": [
+    "release"
    ],
    "platforms": [],
    "spoiler": false
@@ -11337,8 +11385,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1043,
-   "accepted": 1015
+   "archived": 1044,
+   "accepted": 1016
   },
   {
    "id": "4gamer-sp",
@@ -11359,8 +11407,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 572,
-   "accepted": 566
+   "archived": 582,
+   "accepted": 576
   },
   {
    "id": "denfaminico",
@@ -11370,7 +11418,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1265,
+   "archived": 1264,
    "accepted": 1086
   },
   {
@@ -11381,8 +11429,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 636,
-   "accepted": 592
+   "archived": 637,
+   "accepted": 593
   },
   {
    "id": "gamespark",
@@ -11392,8 +11440,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1235,
-   "accepted": 1216
+   "archived": 1234,
+   "accepted": 1215
   },
   {
    "id": "inside-games",
@@ -11403,8 +11451,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1954,
-   "accepted": 1463
+   "archived": 1955,
+   "accepted": 1465
   },
   {
    "id": "ps-blog",
@@ -11447,8 +11495,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 666,
-   "accepted": 510
+   "archived": 668,
+   "accepted": 512
   },
   {
    "id": "gnews-dengeki",
@@ -11480,8 +11528,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1212,
-   "accepted": 1003
+   "archived": 1217,
+   "accepted": 1004
   },
   {
    "id": "gnews-ps5",
@@ -11491,7 +11539,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 669,
+   "archived": 668,
    "accepted": 611
   },
   {
@@ -11502,8 +11550,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 496,
-   "accepted": 384
+   "archived": 493,
+   "accepted": 381
   },
   {
    "id": "prtimes",
@@ -11513,8 +11561,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27789,
-   "accepted": 497
+   "archived": 27802,
+   "accepted": 496
   },
   {
    "id": "gematsu",
@@ -11535,8 +11583,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1075,
-   "accepted": 1075
+   "archived": 1074,
+   "accepted": 1074
   },
   {
    "id": "eurogamer",
@@ -11584,6 +11632,391 @@
   }
  ],
  "items": [
+  {
+   "title": "舞台で踊るような華やかさを演出！『ウマ娘』勝負服姿の「ウインバリアシオン」がバレエの一幕を思わせる優雅なポージングで立体化",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/25/193344.html",
+   "pubDate": "2026-12-25T07:45:03.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/25/193344.html"
+    }
+   ]
+  },
+  {
+   "title": "イード、エンタメプリントの新コンテンツとして、『Cygames Magazine』連載企画「サイゲームス メモリーズ」と連動し『ワールドフリッパー』のブロマイドを12月25日（金）より販売開始",
+   "summary": "株式会社イード（本社：東京都中野区、代表取締役：宮川 洋）は、「エンタメプリント」の新コンテンツとして、『ワールドフリッパー』のブロマイドを2026年12月25日（金）より販売開始いたします。 本ブロマイ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000639.000004642.html",
+   "pubDate": "2026-12-25T07:40:37.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Cygames Magazine",
+    "ワールドフリッパー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000639.000004642.html"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『ギルティクラウン』放送15周年を記念して、ノンクレジットオープニング・エンディング映像集が公開",
+   "summary": "12月25日、YouTubeのアニプレックスチャンネルは、TVアニメ『ギルティクラウン』のノンクレジットオープニング・エンディング映像集を公開した。 同映像は、2011年に放送された『ギルティクラウン』の放送15周年を記念したものだ。第1クールのオープニングテーマ「My Dear…",
+   "link": "https://news.denfaminicogamer.jp/news/2612252u",
+   "pubDate": "2026-12-25T07:39:16.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/maxresdefault-17-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "trailer",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ギルティクラウン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612252u"
+    }
+   ]
+  },
+  {
+   "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
+   "summary": "“積みゲー”消化に本気で取り組み、1年で160本以上をクリアしたプレイヤーが現れた。しかし、今年新たに購入したゲームは100本以上あるそうだ。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487135/",
+   "pubDate": "2026-12-25T07:34:21.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487135-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 15,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487135/"
+    }
+   ]
+  },
+  {
+   "title": "総面積5,000㎢の世界で武器も乗り物も自由にクラフト。ゾンビに感染しても生き残れる協力サバイバル『Zeverland』2027年2月17日に早期アクセスへ",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/25/176523.html",
+   "pubDate": "2026-12-25T07:30:03.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Zeverland"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/25/176523.html"
+    }
+   ]
+  },
+  {
+   "title": "セカンドストリート、クレジットカード番号全桁を含む5万件超の情報漏えいを発表",
+   "summary": "セカンドリテイリングは12月25日、「不正アクセスによる個人情報漏えいに関するお詫びとお知らせ」を発表した。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2168178.html",
+   "pubDate": "2026-12-25T07:27:06.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2168178.html"
+    }
+   ]
+  },
+  {
+   "title": "『スト6』が50％オフ、Years 1-2 ファイターズ版も35％オフ！ ティファ参戦前にお得に買えるカプコンのウィンターセールが開催中",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mdzR0WkUyRy1DRHZVbmJ6aXIwT2tBZTFRNlRUM1RtQXU0SVRrY2JFeVdsb1hQaFRmT2lpWkItZ3JpMkVTeHFRcDhWNUJ3TjRvenZsUHpXZw?oc=5",
+   "pubDate": "2026-12-25T07:11:00.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 50,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "スト6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mdzR0WkUyRy1DRHZVbmJ6aXIwT2tBZTFRNlRUM1RtQXU0SVRrY2JFeVdsb1hQaFRmT2lpWkItZ3JpMkVTeHFRcDhWNUJ3TjRvenZsUHpXZw?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "“メイド風サンタコス”の美少女と「バックルームズ」をデートするホラーゲーム『ルートフーム』が面白そう。不穏なのに不思議と目が離せない",
+   "summary": "デジカメで撮影しているような視点で、現代日本風の無人空間から脱出を目指す。胸が高鳴るのは恐怖のせいか、それとも彼女のせいか",
+   "link": "https://news.denfaminicogamer.jp/news/2612252s",
+   "pubDate": "2026-12-25T07:07:29.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PhotoshopExtension_Image_1-13-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ルートフーム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612252s"
+    }
+   ]
+  },
+  {
+   "title": "原子を組み合わせるところからスタートするカード型サバイバルゲーム「Homemade Oxygen」，2027年2月5日にSteamで発売",
+   "summary": "OverbakedStudioは2027年2月5日，日本語対応のPCゲーム「HomemadeOxygen」をSteamで発売する。本作は，カードを組み合わせて生産網を築き，入植者を探索に送り出して，仲間の命を守りながら脱出用の船を組み立てる，カード型のサバイバルゲームだ。",
+   "link": "https://www.4gamer.net/games/070/G107035/20261225026/",
+   "pubDate": "2026-12-25T07:05:04.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 20,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "Homemade Oxygen"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/070/G107035/20261225026/"
+    }
+   ]
+  },
+  {
+   "title": "箱いっぱいにネコを詰め込むパズルゲーム『Catomino』、ウィッシュリストが一挙に“3万5000件”増える。ユーザー希望の「ネコを切る機能」にNOを伝える動画が大ウケ",
+   "summary": "ユーザー希望の「ネコを切る機能」にNOを伝える動画が大ウケし、1700万再生を記録。開発者は「クリスマスの奇跡」と大喜びし、雪のステージを紹介する新たな動画も公開した",
+   "link": "https://news.denfaminicogamer.jp/news/2612252r",
+   "pubDate": "2026-12-25T07:04:23.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/4d6f9443265b22226afd24d8fcb3238f-1024x613.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Catomino"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612252r"
+    }
+   ]
+  },
+  {
+   "title": "中止されたホロライブ・宝鐘マリン「ガンダムF91」同時視聴、ガンダム公式が謝罪「弊社の不手際」ー12月27日にリベンジ配信へ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/25/193341.html",
+   "pubDate": "2026-12-25T07:00:03.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "trouble"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/25/193341.html"
+    }
+   ]
+  },
+  {
+   "title": "Switch 2をXRグラスで遊ぶXREAL Neo発売中止「市場環境の変化等を総合的に勘案」（テクノエッジ）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DWlNpcVF1eG1nUzVIY2VmLUpKMDE0cWVza0Z2R0pZVVR2cnBNMEFYOWtvM2VsMUxNVVpFS0JrZHo3d2RpVkVLbEZfUlhMNExNQ25Sdy15TkdwR1dudjc4V2h5ODRLT0o5djFlRHlWR3B2VlJoTGc2cTBJRVdTVmc?oc=5",
+   "pubDate": "2026-12-25T06:59:34.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "テクノエッジ（Yahoo!ニュース）",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "テクノエッジ（Yahoo!ニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DWlNpcVF1eG1nUzVIY2VmLUpKMDE0cWVza0Z2R0pZVVR2cnBNMEFYOWtvM2VsMUxNVVpFS0JrZHo3d2RpVkVLbEZfUlhMNExNQ25Sdy15TkdwR1dudjc4V2h5ODRLT0o5djFlRHlWR3B2VlJoTGc2cTBJRVdTVmc?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "自分の声でAI客と会話するコンビニ接客ゲーム『いらっしゃいませ』無料体験版がSteamで配信中。客の返事は生成AIがその場で作る",
+   "summary": "「トイレ貸して」と言う客に「5万」と答えると、「金取んのかよ。」と返される。なにを言えばいいか迷ったら、隣のレジの先輩が助けてくれる",
+   "link": "https://news.denfaminicogamer.jp/news/2612252j",
+   "pubDate": "2026-12-25T06:52:25.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_5a2a9b78367fc4fbcfd42129ca04f495fb380441.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "いらっしゃいませ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612252j"
+    }
+   ]
+  },
   {
    "title": "8京ものピースがある地球を剥がし尽くす最大4人協力『Peel the Earth』日本語対応デモ版配信中。所持金54万ドルで進捗0.00000000005165%！？",
    "summary": "",
@@ -11753,6 +12186,34 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/2612252m"
+    }
+   ]
+  },
+  {
+   "title": "VTuber特化のAWUがSteam向けに「3つのゲームブランド」を一挙新設。VTuberと広げる新レーベル、“パーティーゲームのパブリッシング”もがっつり支援",
+   "summary": "AWUは12月25日、Steamで展開する3つのゲームブランドを新設した。自社開発だけでなく、作品のパブリッシングを手がけるブランドもあるという。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487132/",
+   "pubDate": "2026-12-25T06:28:34.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487132-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487132/"
     }
    ]
   },
@@ -12038,6 +12499,11 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/25/176520.html"
+    },
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/25/193342.html"
     }
    ]
   },
@@ -12348,6 +12814,34 @@
    ]
   },
   {
+   "title": "最大4人協力・“地球まるごと皮むき”ゲーム『Peel the Earth』発表。緑の大地がどんどん茶色く、素手から始める壮大すぎ環境破壊労働",
+   "summary": "kohlgamesは12月24日、『Peel the Earth』を発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487122/",
+   "pubDate": "2026-12-25T04:36:44.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487122-header-1.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Peel the Earth"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487122/"
+    }
+   ]
+  },
+  {
    "title": "2027年1月放送のTVアニメ『アルカナディア』から「ルミティア」がDesktop Mateに登場！本渡楓さんの録り下ろしボイスを収録し、1月8日リリース決定",
    "summary": "株式会社インフィニットループ(本社：北海道札幌市、代表取締役社長：小野真弘)は、Windows・Mac対応のデスクトップマスコットプラットフォーム「Desktop Mate」において、株式会社壽屋が手掛ける『アルカナディ...",
    "link": "https://prtimes.jp/main/html/rd/p/000000130.000045461.html",
@@ -12434,6 +12928,37 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/25/193335.html"
+    }
+   ]
+  },
+  {
+   "title": "「圧倒的に好評」な個性派ダンスバトル『亜電』の続編、『萌学亜電』発表。今度はダンスの力で学園から脱出",
+   "summary": "鷹館氏は12月25日、『萌学亜電』を発表した。本作は2024年12月にリリースされたSFダンスバトル『亜電』の続編となる。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487112/",
+   "pubDate": "2026-12-25T04:14:38.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487112-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 5,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "亜電",
+    "萌学亜電"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487112/"
     }
    ]
   },
@@ -12525,6 +13050,35 @@
    ]
   },
   {
+   "title": "近日発売予定、猫を並べる3Dパズルゲー『Catomino』が話題に！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbjdiUGg0bmlDb2YwWmlUdlhsTzZ6ODdDSWNwS0owWTN3UldiR1RUYjRhbnZDb19SZE9lbWtLZy1STE9KTVRHUXZ0OUNacEQtRG9jaV90SDd1OTA?oc=5",
+   "pubDate": "2026-12-25T03:59:24.000Z",
+   "firstSeen": "2026-12-25T04:47:36.060Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Catomino"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbjdiUGg0bmlDb2YwWmlUdlhsTzZ6ODdDSWNwS0owWTN3UldiR1RUYjRhbnZDb19SZE9lbWtLZy1STE9KTVRHUXZ0OUNacEQtRG9jaV90SDd1OTA?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
    "title": "【無料】“ハト”のエージェントになって敵を暗殺するゲーム『Pigeon Agents』が配信中。一般ハトに扮して狩るもよし、グレネードで吹き飛ばすもよし",
    "summary": "飛んだりついばんだり、ハトらしく振る舞いながら同業者を探し出す「非常に好評」の対戦ゲーム。有料DLCではカスタムマップも",
    "link": "https://news.denfaminicogamer.jp/news/261225z",
@@ -12551,6 +13105,36 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/261225z"
+    }
+   ]
+  },
+  {
+   "title": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける",
+   "summary": "Quantum Quirksは12月24日、『Zeverland』を2027年2月17日に早期アクセス配信すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487101/",
+   "pubDate": "2026-12-25T03:45:04.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487101-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Zeverland"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487101/"
     }
    ]
   },
@@ -12918,6 +13502,36 @@
    ]
   },
   {
+   "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
+   "summary": "『SNKクロスオーバー』の先行プレイレポートをお届けする。",
+   "link": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/",
+   "pubDate": "2026-12-25T03:11:21.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/snkco-20261225-486817-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 9,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "SNKクロスオーバー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817/"
+    }
+   ]
+  },
+  {
    "title": "『ホグワーツ・レガシー』Steam版、PS4/PS5版、Switch版がセールで1000円以下に！",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zeU5XcW1JSDN5bmo3R2NaNFZ6alVGanBTUndscVVfajYyTDNQdUpMbldyRDlXcWRTQWhkWHI1b3VXRkp1YUZtcllMTXRWaHh0R2tCSUh0R0kyZw?oc=5",
@@ -13214,6 +13828,34 @@
    ]
   },
   {
+   "title": "基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃない。太ももやタイツとスリルが入り混じるガチミステリー",
+   "summary": "『白銀の城』のストーリーやサブクエストの“容赦ない作り”に肝を冷やすことになった。",
+   "link": "https://automaton-media.com/articles/columnjp/20261225-487061/",
+   "pubDate": "2026-12-25T03:00:08.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487061-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "白銀の城"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/columnjp/20261225-487061/"
+    }
+   ]
+  },
+  {
    "title": "【赤字確定】自由なチャット入力で遊べる最新のAI-TRPG『サーガ＆シーカー』に、「インク」3939個が3ドルで買えるスターターパックが登場",
    "summary": "インクは同ゲームのプレイに必要な有料リソース。通常価格のセットと比べて半額以下、売れただけ運営が赤字になる超お得なパック",
    "link": "https://news.denfaminicogamer.jp/news/261225n",
@@ -13329,6 +13971,42 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/25/193329.html"
+    }
+   ]
+  },
+  {
+   "title": "日テレの現実侵食系ミステリーゲーム『流出したドラマ台本』がっつり1650円引きセール中。『Her Story』風の映像検索に“本物の地上波ドラマ”まで絡んでくる不穏な謎解きARG",
+   "summary": "日本テレビが展開するARGブランドMinibreak.は12月25日、ミステリーゲーム『流出したドラマ台本』の年末年始限定セールを開始した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487080/",
+   "pubDate": "2026-12-25T03:00:01.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487080-header2a.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "trailer",
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": null,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "流出したドラマ台本",
+    "Her Story"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487080/"
     }
    ]
   },
@@ -13528,6 +14206,39 @@
    ]
   },
   {
+   "title": "『WHITE ALBUM2』新バージョンはユークスグループ入りで実現。初の多言語化やドラマCD・ノベル一挙収録の経緯を下川直哉氏にインタビュー、『ジャスミン』は近日中に続報も",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ONUlETy1IWWUzckc5NDQ1cWJGT3k0WUdGc0NaaFJ6UEdfQ3NTeVQ0M3pLZlZxLXF6SmlfZnhTVXJUU0ZIcXBXSGRhcjI5LV9YeHlxSEF4MA?oc=5",
+   "pubDate": "2026-12-25T03:00:00.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "update",
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "WHITE ALBUM2",
+    "ジャスミン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ONUlETy1IWWUzckc5NDQ1cWJGT3k0WUdGc0NaaFJ6UEdfQ3NTeVQ0M3pLZlZxLXF6SmlfZnhTVXJUU0ZIcXBXSGRhcjI5LV9YeHlxSEF4MA?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
+  {
    "title": "ファン待望の『MiSide : ミサイド』小説版が2027年2月25日（木）に発売決定！",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kX0pITHF1UXRhUnJ4QU5vWGpJdmZmbkhISXQzVU9hdlJrOE1tYk9YWk5kQW03bFdpSmpRQzlfSXZONnNZbGpybnF5TGZ4R2oxLWk4Sk5xeUllc2s?oc=5",
@@ -13555,6 +14266,41 @@
      "sourceId": "gnews-ps5",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kX0pITHF1UXRhUnJ4QU5vWGpJdmZmbkhISXQzVU9hdlJrOE1tYk9YWk5kQW03bFdpSmpRQzlfSXZONnNZbGpybnF5TGZ4R2oxLWk4Sk5xeUllc2s?oc=5",
      "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサー・齋藤勝氏を迎えて掘り下げる、戦術と戦略の設計哲学",
+   "summary": "Qookka Gamesは12月1日、コーエーテクモゲームス『三國志14』の公式ライセンスを受けた基本プレイ無料のタクティカルRPG『三國志 戦棋版』をiOS/Android/Windows向けに正式リリースした。 『三 […]",
+   "link": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/",
+   "pubDate": "2026-12-25T02:51:29.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/sangokushi-brigandine-20261223-486730-image1.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 13,
+   "categories": [
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc",
+    "mobile"
+   ],
+   "works": [
+    "三國志 戦棋版",
+    "ブリガンダイン アビス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730/"
     }
    ]
   },
@@ -14127,17 +14873,17 @@
   },
   {
    "title": "Nintendo Switch 2/Switchの新作もお安い「新春セール」12月28日より開催へ。激レア『マインクラフト』や、『ゼルダ無双 封印戦記』『FFレゾナンス』などがセール対象に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2MjF6alBjeVN4MG1zajczZ0dMa3VqbmZIbGNxQm9LQXVlX3dpOG1YNjVENjU2S1hyYTBYT1VnaDFVZ3BzakNXdjJDX0dGNld5NlNwMkJieWZaYVR2aS1HNGZ2RmR4RUxyY19BSA?oc=5",
+   "summary": "任天堂は12月25日、ニンテンドーeショップ・Nintendo Storeにて、「ニンテンドーeショップ 新春セール」を12月28日から開催すると発表した。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487050/",
    "pubDate": "2026-12-25T01:43:51.000Z",
    "firstSeen": "2026-12-25T01:47:38.068Z",
-   "image": null,
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487050-header.jpg",
    "source": "AUTOMATON",
-   "sourceId": "gnews-switch2",
+   "sourceId": "automaton",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 22,
+   "score": 25,
    "categories": [
     "new"
    ],
@@ -14155,9 +14901,34 @@
    "sources": [
     {
      "name": "AUTOMATON",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2MjF6alBjeVN4MG1zajczZ0dMa3VqbmZIbGNxQm9LQXVlX3dpOG1YNjVENjU2S1hyYTBYT1VnaDFVZ3BzakNXdjJDX0dGNld5NlNwMkJieWZaYVR2aS1HNGZ2RmR4RUxyY19BSA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487050/"
+    }
+   ]
+  },
+  {
+   "title": "ニンテンドープリペイドカード9000円をコンビニで買うとさらに1000円分もらえるキャンペーン、なんと2年ぶりに開催へ。セブン、ファミマ、ローソンにて",
+   "summary": "セブン‐イレブン、ファミリーマート、ローソンのコンビニエンスストアにて、ニンテンドープリペイドカードを対象とした期間限定キャンペーンが12月28日より開催されることが発表された。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487053/",
+   "pubDate": "2026-12-25T01:40:51.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487053-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487053/"
     }
    ]
   },
@@ -14466,6 +15237,34 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/991/G999101/20261224043/"
+    }
+   ]
+  },
+  {
+   "title": "アクションゲームの「1対多」がなんとかなるのは、実は“見えない順番待ち”があるから。『時オカ』のZ注目にも使われた、殺陣の流儀",
+   "summary": "3Dアクションゲームでは、1対多の状況でも切り抜けられることが多い。袋叩きにされずに済むのは、ゲーム内での工夫があるという。",
+   "link": "https://automaton-media.com/articles/newsjp/20261225-487043/",
+   "pubDate": "2026-12-25T00:41:10.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261225-487043-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "時オカ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20261225-487043/"
     }
    ]
   },
@@ -16879,7 +17678,7 @@
    "firstSeen": "2026-12-24T13:47:38.616Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -16892,9 +17691,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vRFAwclJ0VnktQlI5akpmUGxsVlVJOHE0WkF5OEs0TncwUGlqeEFGTE1JSzJWc3NUcVg1Ql9CSF8wT2w1cG54WXV5cUo1VFMzOVBpX0ZyWQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -16982,6 +17781,38 @@
      "name": "Eurogamer",
      "sourceId": "eurogamer",
      "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods"
+    }
+   ]
+  },
+  {
+   "title": "インディーゲーム座談会＆交流会 第2弾が開催決定。我孫子武丸氏の新作ADV『RDの遠隔推理』の情報も",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX3ZhN2ZWRE1wOGFvSHltRC1fQmg1UVFKM0JUaFg3ajg1dDZJcW5wNS1MQk4xdlc2YmRMUXd5dG42MWdmcDBkVkdsV1l6c1Q1VE92TUk0T2JpUQ?oc=5",
+   "pubDate": "2026-12-24T12:40:00.000Z",
+   "firstSeen": "2026-12-25T07:47:41.489Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new",
+    "indie"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "RDの遠隔推理"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX3ZhN2ZWRE1wOGFvSHltRC1fQmg1UVFKM0JUaFg3ajg1dDZJcW5wNS1MQk4xdlc2YmRMUXd5dG42MWdmcDBkVkdsV1l6c1Q1VE92TUk0T2JpUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -191248,760 +192079,6 @@
      "name": "Eurogamer",
      "sourceId": "eurogamer",
      "link": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026"
-    }
-   ]
-  },
-  {
-   "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
-   "summary": "\"Bliss\" is believed by some to be the most-viewed photograph of all time.",
-   "link": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
-   "pubDate": "2026-12-09T18:42:19.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/VVxYMB4ju8evTtzf4aF9pP-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/"
-    }
-   ]
-  },
-  {
-   "title": "ペットシミュレーション「Wobbledogs」、家計簿など無料アップデートを実施",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95c3o0U3RZVlppaUVkZUdnN2x5RWdoWm9ybFZHYkdCVEsycklJVnlIWDJiTWN1LWtVeVJKVGZfMWVBY2V6NFg3Qk1IYThxdm1LSE55ZmhKVmRuMEw5?oc=5",
-   "pubDate": "2026-12-09T18:32:50.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": null,
-   "source": "게임메카",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Wobbledogs"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "게임메카",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95c3o0U3RZVlppaUVkZUdnN2x5RWdoWm9ybFZHYkdCVEsycklJVnlIWDJiTWN1LWtVeVJKVGZfMWVBY2V6NFg3Qk1IYThxdm1LSE55ZmhKVmRuMEw5?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
-   "summary": "This is – excuse me – a damn fine piece of news. You know, our log told us this would happen one day. Yes, an official video game adaptation…",
-   "link": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2",
-   "pubDate": "2026-12-09T18:00:00.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://images.nintendolife.com/bd4a6d6cb5563/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 16,
-   "categories": [
-    "new",
-    "media"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2"
-    }
-   ]
-  },
-  {
-   "title": "Saltシリーズ第3作『Salt and Sacrilege』が発表。カルト作『The Dishwasher』の荒々しい手描きイラストで動くダークな2Dソウルライク",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcks3dGVSMmU3SzZiOV80eV9PWjAxaHdyZEFreHpCZzNDcFJmdEdpSHJBRnE3aTBCMkRPNEp6STRQY3ZrNnhDZzJPY0VVSG5wdnNIVFJtMA?oc=5",
-   "pubDate": "2026-12-09T18:00:00.000Z",
-   "firstSeen": "2026-12-09T19:47:43.652Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Salt and Sacrilege",
-    "The Dishwasher"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcks3dGVSMmU3SzZiOV80eV9PWjAxaHdyZEFreHpCZzNDcFJmdEdpSHJBRnE3aTBCMkRPNEp6STRQY3ZrNnhDZzJPY0VVSG5wdnNIVFJtMA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
-   "summary": "Story of Seasons and IGN both turn 30. Check out character designer Igusa Matsuyama's anniversary poster, plus enter to win plushies, game k…",
-   "link": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway",
-   "pubDate": "2026-12-09T18:00:00.000Z",
-   "firstSeen": "2026-12-09T22:47:33.570Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/story-1796775403149.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway"
-    }
-   ]
-  },
-  {
-   "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
-   "summary": "It is happening again.",
-   "link": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
-   "pubDate": "2026-12-09T17:56:40.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/ELJMYS5ocYm3CREvBUvrgg-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/"
-    }
-   ]
-  },
-  {
-   "title": "Ben Affleck and Matt Damon Are Producing a Dunkin' Series for Food Network",
-   "summary": "The Food Network is getting a documentary-style series about the world of Dunkin', and of course certified donut lovers Ben Affleck and Matt…",
-   "link": "https://www.ign.com/articles/ben-affleck-and-matt-damon-are-producing-a-dunkin-series-for-food-network",
-   "pubDate": "2026-12-09T17:56:40.000Z",
-   "firstSeen": "2026-12-09T22:47:33.570Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/donutmovie-1796833604903.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/ben-affleck-and-matt-damon-are-producing-a-dunkin-series-for-food-network"
-    }
-   ]
-  },
-  {
-   "title": "MR. RECORDS launches March 25, 2027",
-   "summary": "Rhythm adventure game MR. RECORDS will launch for PlayStation 5, Xbox Series, Switch 2, and PC …",
-   "link": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027",
-   "pubDate": "2026-12-09T17:55:58.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MR-RECORDS-Date_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 13,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027"
-    }
-   ]
-  },
-  {
-   "title": "Taco Bell Makes Nacho Fries Permanent, and They're Celebrating with a Sweepstakes and Nationwide Statue Tour",
-   "summary": "",
-   "link": "https://www.ign.com/articles/taco-bell-makes-nacho-fries-permanent-and-theyre-celebrating-with-a-sweepstakes-and-nationwide-statue-tour",
-   "pubDate": "2026-12-09T17:54:19.000Z",
-   "firstSeen": "2026-12-09T22:47:33.570Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/nacho-fries-forever-1450x850-1796838595399.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/taco-bell-makes-nacho-fries-permanent-and-theyre-celebrating-with-a-sweepstakes-and-nationwide-statue-tour"
-    }
-   ]
-  },
-  {
-   "title": "PixelJunk Monsters 3 limited-time demo now available",
-   "summary": "A limited-time demo for tower defense game sequel PixelJunk Monsters 3 is now available for …",
-   "link": "https://www.gematsu.com/2026/12/pixeljunk-monsters-3-limited-time-demo-now-available",
-   "pubDate": "2026-12-09T17:53:57.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PJM3-Demo_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "new",
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/pixeljunk-monsters-3-limited-time-demo-now-available"
-    }
-   ]
-  },
-  {
-   "title": "Midnight Horde launches in Early Access on February 15, 2027",
-   "summary": "Roguelite action game Midnight Horde will launch in Early Access for PC via Steam on …",
-   "link": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027",
-   "pubDate": "2026-12-09T17:51:03.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Midnight-Horde-Date_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027"
-    }
-   ]
-  },
-  {
-   "title": "PlayStation®Plus 12月のゲームカタログに『アストロボット』『Mass Effect™ Legendary Edition』『真・三國無双 ORIGINS』などが登場！",
-   "summary": "PlayStation®Plus 2026年12月提供コンテンツ情報！ 12月15日（火）から『『アストロボット』『Mass Effect™ Legendary Edition』『真・三國無双 ORIGINS』がゲームカタログに登場！ さらに『LEGO®パーティー！』などが随時配…",
-   "link": "https://blog.ja.playstation.com/2026/12/10/20261210-psplus-game-catalog-o/",
-   "pubDate": "2026-12-09T17:48:42.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://blog.ja.playstation.com/tachyon/sites/7/2026/12/513b34d7ae7f269256f0500d4bf871fd249e0ab4.jpg?fit=1024%2C1024",
-   "source": "PlayStation.Blog",
-   "sourceId": "ps-blog",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "アストロボット",
-    "Mass Effect™ Legendary Edition",
-    "真・三國無双 ORIGINS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PlayStation.Blog",
-     "sourceId": "ps-blog",
-     "link": "https://blog.ja.playstation.com/2026/12/10/20261210-psplus-game-catalog-o/"
-    }
-   ]
-  },
-  {
-   "title": "Here are our PS Plus Premium and Extra games for December",
-   "summary": "Sony has just revealed the games landing on PlayStation Plus Premium and Extra this December, and the newcomers include a good selection of…",
-   "link": "https://www.eurogamer.net/playstation-plus-december-2026-games",
-   "pubDate": "2026-12-09T17:45:40.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://assetsio.gnwcdn.com/astro-bot-looks-with-narrowed-eyes.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 3,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/playstation-plus-december-2026-games"
-    }
-   ]
-  },
-  {
-   "title": "Three-in-one short comedy adventure games collection Quest Quest announced for PC, now available",
-   "summary": "Publisher and developer nap club, and developer WINGS has announced Quest Quest, a three-in-one collection …",
-   "link": "https://www.gematsu.com/2026/12/three-in-one-short-comedy-adventure-games-collection-quest-quest-announced-for-pc-now-available",
-   "pubDate": "2026-12-09T17:43:34.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Quest-Quest-Launch_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/three-in-one-short-comedy-adventure-games-collection-quest-quest-announced-for-pc-now-available"
-    }
-   ]
-  },
-  {
-   "title": "Chaotic online co-op game Dogs vs. Robots announced for PC",
-   "summary": "Tender Claws has announced Dogs vs. Robots, a “chaotic online cooperative game where players take …",
-   "link": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
-   "pubDate": "2026-12-09T17:37:22.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dogs-vs-Robots-Ann_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc"
-    }
-   ]
-  },
-  {
-   "title": "Demi and the Fractured Dream launches February 11, 2027",
-   "summary": "Action adventure game Demi and the Fractured Dream will launch for PlayStation 5, Xbox Series, …",
-   "link": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027",
-   "pubDate": "2026-12-09T17:25:41.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Demi-Fractured-Dream_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 9,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027"
-    }
-   ]
-  },
-  {
-   "title": "Machinarium 2 launches in 2027",
-   "summary": "Hand-drawn adventure game sequel Machinarium 2 will launch for PC via Steam, Epic Games Store, …",
-   "link": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027",
-   "pubDate": "2026-12-09T17:22:52.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Machinarium-2_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 9,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027"
-    }
-   ]
-  },
-  {
-   "title": "『ツイン・ピークス』の公式ゲームが発表！ デイル・クーパー捜査官がブラックロッジをさまようレトロ風探偵アドベンチャー",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92UTRlWkZJTV85WHY1Zkx5Y0hWZXNteDhJY2ZzUndzU3NFbk1leUJtbzBQcXgzR2drUTJJOUhjdFFGa3ZPeHlnZmg4NWRWektKblU5UWF1SQ?oc=5",
-   "pubDate": "2026-12-09T17:20:00.000Z",
-   "firstSeen": "2026-12-09T19:47:43.652Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ツイン・ピークス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92UTRlWkZJTV85WHY1Zkx5Y0hWZXNteDhJY2ZzUndzU3NFbk1leUJtbzBQcXgzR2drUTJJOUhjdFFGa3ZPeHlnZmg4NWRWektKblU5UWF1SQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Twin Peaks game announced for PS5, Xbox Series, Switch 2, and PC",
-   "summary": "Publisher PM Studios and developer Observer Interactive have announced Twin Peaks, a retro-style detective adventure …",
-   "link": "https://www.gematsu.com/2026/12/twin-peaks-game-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "pubDate": "2026-12-09T17:19:35.000Z",
-   "firstSeen": "2026-12-09T18:47:34.159Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Twin-Peaks-Ann_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 28,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "switch",
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/twin-peaks-game-announced-for-ps5-xbox-series-switch-2-and-pc"
-    }
-   ]
-  },
-  {
-   "title": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
-   "summary": "A Mass Effect TV series is in development at Prime Video, and we’ve learned another detail. According to Variety, Greg Rucka, a comic book v…",
-   "link": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/",
-   "pubDate": "2026-12-09T17:16:07.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/MEShow.png?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/"
-    }
-   ]
-  },
-  {
-   "title": "You use this 3D-printed mouse with your foot, and I know it's for people with mobility issues but I really wanna try this in Counter-Strike",
-   "summary": "It's called the FreeStep.",
-   "link": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
-   "pubDate": "2026-12-09T17:14:17.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/49paFRqKL7w5EY7PtXa87C-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/"
-    }
-   ]
-  },
-  {
-   "title": "‘Co-op fishing nightmare’ CHUMS announced for PC",
-   "summary": "Dosa Divas and Thirsty Suitors developer Outerloop Games has announced CHUMS, a “cooperative fishing nightmare in which …",
-   "link": "https://www.gematsu.com/2026/12/co-op-fishing-nightmare-chums-announced-for-pc",
-   "pubDate": "2026-12-09T17:13:22.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/CHUMS_2026_12-09-26_009.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/co-op-fishing-nightmare-chums-announced-for-pc"
-    }
-   ]
-  },
-  {
-   "title": "Monster Chef launches in Q3 2027",
-   "summary": "Roguelite hack-and-slash management game Monster Chef will launch for PC via Steam in Q3 2027, …",
-   "link": "https://www.gematsu.com/2026/12/monster-chef-launches-in-q3-2027",
-   "pubDate": "2026-12-09T17:10:52.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Monster-Chef-Release-Window_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/monster-chef-launches-in-q3-2027"
-    }
-   ]
-  },
-  {
-   "title": "『HOOT』フクロウになって村を気ままに飛びつつ、動物仲間のヘンな注文をお手伝い。チルくてカオスな3Dフライトアクションゲーム",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtWTVuZnlpa1VwTGxEeU9yMWtBZ3NtbjN1QnVFTmllX3ZsLXRVZVBUc3MtSnlqRl8wSHBuWWF6VnQxNmJDTlhGeDQ2MWwxUlJ1el9jcWFsbw?oc=5",
-   "pubDate": "2026-12-09T17:10:00.000Z",
-   "firstSeen": "2026-12-09T21:46:45.710Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 14,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "HOOT"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtWTVuZnlpa1VwTGxEeU9yMWtBZ3NtbjN1QnVFTmllX3ZsLXRVZVBUc3MtSnlqRl8wSHBuWWF6VnQxNmJDTlhGeDQ2MWwxUlJ1el9jcWFsbw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
-   "summary": "My name's Sisyphus, and this is my boulder.",
-   "link": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
-   "pubDate": "2026-12-09T17:08:51.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/DUvvd3HT4Dv8z3wmtrQiHg-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/"
-    }
-   ]
-  },
-  {
-   "title": "ustwo games announces owl adventure game Hoot for consoles, PC",
-   "summary": "Monument Valley and Alba: A Wildlife Adventure developer ustwo games has announced Hoot, a new …",
-   "link": "https://www.gematsu.com/2026/12/ustwo-games-announces-owl-adventure-game-hoot-for-consoles-pc",
-   "pubDate": "2026-12-09T17:04:55.000Z",
-   "firstSeen": "2026-12-09T17:47:37.981Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Hoot-Ann_12-09-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/ustwo-games-announces-owl-adventure-game-hoot-for-consoles-pc"
     }
    ]
   }
