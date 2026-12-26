@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-26T13:48:01.539Z",
+ "generatedAt": "2026-12-26T14:48:01.454Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1483,
+  "exact": 1479,
   "syndicated": 67,
   "similar": 301,
-  "syndicatedTotal": 418,
+  "syndicatedTotal": 417,
   "syndicatedLeft": 26
  },
  "calendar": [
@@ -494,22 +494,6 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
-   "work": "メダロット",
-   "title": "『メダロット』初期8作品入り『メダロット クラシックス プラス』Steam版が12月15日発売へ。対戦・交換オンライン対応でPCでも遊べる",
-   "link": "https://automaton-media.com/articles/newsjp/20261210-483959/",
-   "source": "AUTOMATON",
-   "sources": 2,
-   "categories": [],
-   "platforms": [
-    "pc"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-15",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
    "work": "みんなでダンダンティアー!",
    "title": "ティアー表を作るパーティゲーム「みんなでダンダンティアー！」，Steam版を本日発売。主催者が購入すれば，ほかに最大111人が無料で参加できる",
    "link": "https://www.4gamer.net/games/067/G106734/20261215040/",
@@ -843,6 +827,22 @@
     "collab"
    ],
    "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-15",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "メダロット",
+   "title": "『メダロット』初期8作品入り『メダロット クラシックス プラス』Steam版が12月15日発売へ。対戦・交換オンライン対応でPCでも遊べる",
+   "link": "https://automaton-media.com/articles/newsjp/20261210-483959/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "pc"
+   ],
    "spoiler": false
   },
   {
@@ -11495,8 +11495,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1000,
-   "accepted": 972
+   "archived": 999,
+   "accepted": 971
   },
   {
    "id": "4gamer-sp",
@@ -11517,8 +11517,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 566,
-   "accepted": 560
+   "archived": 565,
+   "accepted": 559
   },
   {
    "id": "denfaminico",
@@ -11550,8 +11550,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1227,
-   "accepted": 1209
+   "archived": 1224,
+   "accepted": 1206
   },
   {
    "id": "inside-games",
@@ -11561,8 +11561,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1993,
-   "accepted": 1506
+   "archived": 1994,
+   "accepted": 1507
   },
   {
    "id": "ps-blog",
@@ -11616,8 +11616,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 583,
-   "accepted": 362
+   "archived": 585,
+   "accepted": 364
   },
   {
    "id": "gnews-newgame",
@@ -11627,8 +11627,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 774,
-   "accepted": 738
+   "archived": 773,
+   "accepted": 737
   },
   {
    "id": "gnews-switch2",
@@ -11638,8 +11638,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1157,
-   "accepted": 950
+   "archived": 1156,
+   "accepted": 949
   },
   {
    "id": "gnews-ps5",
@@ -11649,8 +11649,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 631,
-   "accepted": 575
+   "archived": 628,
+   "accepted": 573
   },
   {
    "id": "gnews-update",
@@ -11660,8 +11660,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 486,
-   "accepted": 376
+   "archived": 484,
+   "accepted": 374
   },
   {
    "id": "prtimes",
@@ -11671,7 +11671,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 27059,
+   "archived": 27019,
    "accepted": 491
   },
   {
@@ -11682,8 +11682,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 394,
-   "accepted": 394
+   "archived": 391,
+   "accepted": 391
   },
   {
    "id": "ign",
@@ -11693,8 +11693,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 1010,
-   "accepted": 1010
+   "archived": 1004,
+   "accepted": 1004
   },
   {
    "id": "eurogamer",
@@ -11704,8 +11704,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 258,
-   "accepted": 258
+   "archived": 255,
+   "accepted": 255
   },
   {
    "id": "gamespot",
@@ -11726,8 +11726,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 360,
-   "accepted": 360
+   "archived": 358,
+   "accepted": 358
   },
   {
    "id": "pcgamer",
@@ -11742,6 +11742,120 @@
   }
  ],
  "items": [
+  {
+   "title": "『ウマ娘』新イベント「レースクロニクル」発表！エイシンフラッシュと同期たちの物語をフルボイスで描くほか、最大100連無料などの最新情報が公開",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/26/193397.html",
+   "pubDate": "2026-12-26T14:30:03.000Z",
+   "firstSeen": "2026-12-26T14:47:39.861Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/26/193397.html"
+    }
+   ]
+  },
+  {
+   "title": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
+   "summary": "The new Jason movie can’t use Crystal Lake, but can it still deliver the Friday the 13th goods in 2027?",
+   "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
+   "pubDate": "2026-12-26T14:00:00.000Z",
+   "firstSeen": "2026-12-26T14:47:39.861Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-jason-blogroll-1797885477725.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods"
+    }
+   ]
+  },
+  {
+   "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
+   "summary": "Yes, really, an Intel chip.",
+   "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+   "pubDate": "2026-12-26T14:00:00.000Z",
+   "firstSeen": "2026-12-26T14:47:39.861Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX-1920-80.png",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/"
+    }
+   ]
+  },
+  {
+   "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+   "summary": "Rise of the Machine.",
+   "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+   "pubDate": "2026-12-26T14:00:00.000Z",
+   "firstSeen": "2026-12-26T14:47:39.861Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/XaX7DkdMjjXCtTcP8dKPjC-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/"
+    }
+   ]
+  },
   {
    "title": "「サンライズ」の誕生秘話に迫る50周年記念特番「跳べ飛べ翔べ サンライズ！スペシャル」が2027年2月1日20時に配信決定。置鮎龍太郎さん、阪口大助さんらが出演",
    "summary": "置鮎龍太郎さん、阪口大助さんらが出演。「矢立肇の秘密」や『機動戦士ガンダム』へと続く制作現場の実情、2027年公開予定の作品などを紹介",
@@ -11863,7 +11977,7 @@
    ]
   },
   {
-   "title": "『ウマ娘』ヴィルシーナとウインバリアシオンの新衣装が公開！ ふたりそろって華やかな和装に",
+   "title": "『ウマ娘』ヴィルシーナとウインバリアシオンの新衣装が公開！ ふたりそろって華やかな和装で、12月28日正午より登場。対象のサポートカードガチャが最大100連無料になるキャンペーンも開催へ",
    "summary": "「青藍なるアネモネ」ヴィルシーナは逃げ・先行、「レゾルート・スワン」ウインバリアシオンは差し・追込の初期適性がA",
    "link": "https://news.denfaminicogamer.jp/news/261226p",
    "pubDate": "2026-12-26T13:06:36.000Z",
@@ -11874,8 +11988,10 @@
    "syndicated": false,
    "kind": "specialist",
    "lang": "ja",
-   "score": 4,
-   "categories": [],
+   "score": 10,
+   "categories": [
+    "mobile"
+   ],
    "deal": null,
    "platforms": [],
    "works": [
@@ -12487,6 +12603,37 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/26/176567.html"
+    }
+   ]
+  },
+  {
+   "title": "『SNKクロスオーバー』配信開始。歴代SNK作品から50名以上のファイターが集結！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QMzZQTTJYX0ctM3lpY25lMVhnSzR2SXhkblByVlpIUEVFSm03TWc4YnNZXy1vc3c5cHlKdURQdzhsazZCbjRQX0EtSVlNTTRRLXBqajBXOFRfQQ?oc=5",
+   "pubDate": "2026-12-26T08:34:00.000Z",
+   "firstSeen": "2026-12-26T14:47:39.861Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "SNKクロスオーバー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QMzZQTTJYX0ctM3lpY25lMVhnSzR2SXhkblByVlpIUEVFSm03TWc4YnNZXy1vc3c5cHlKdURQdzhsazZCbjRQX0EtSVlNTTRRLXBqajBXOFRfQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -13397,6 +13544,35 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RV3JrdFNVU3VoM3dhc0tRSmEzc01IRmJQeHdRcTNwZ05zNzJORFUtdWFIaDJUcDJPZVFQV191ZlFzZ2t2Z0dXZVFNcVdEVFFmSUE2bjM3OWtiS1VLU1RQSUtIaXVCbUdEd1JMTjhhYUVpZTg?oc=5",
      "via": "Googleニュース「PS5 発売」",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "【9.5点】『シュレディンガーズ・コール』誰かの悩みを聞くのが苦手なライターも高評価のADV。21ナノ秒後に“終わる”世界で、魂の“声”に寄り添う切なくも温かい物語【電撃の激押し神ゲー2026冬】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTFlSRy1YNzdsdkN3N0hZeF9TT1IzSTNsM0txTjd1Tjl2anZNSU41V2xUQlBoY1Roa2F5UkJMeXptNHdfT1JrVC0xaXctWTlXS0dHQkdIeDdUQQ?oc=5",
+   "pubDate": "2026-12-26T02:55:00.000Z",
+   "firstSeen": "2026-12-26T14:47:39.861Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "シュレディンガーズ・コール"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTFlSRy1YNzdsdkN3N0hZeF9TT1IzSTNsM0txTjd1Tjl2anZNSU41V2xUQlBoY1Roa2F5UkJMeXptNHdfT1JrVC0xaXctWTlXS0dHQkdIeDdUQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -159917,7 +160093,7 @@
    ]
   },
   {
-   "title": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To Party Cake",
+   "title": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To New Year's Party",
    "summary": "A two-part limited-time event for the Holiday season. The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 2027, brin…",
    "link": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
    "pubDate": "2026-12-11T11:45:00.000Z",
@@ -191873,200 +192049,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/the-murder-of-jonbenet-ramsey-review"
-    }
-   ]
-  },
-  {
-   "title": "『メダロット』シリーズ8作品収録の『メダロット クラシックス プラス』が12月15日よりSteamで発売。カブトとクワガタの2種類で展開",
-   "summary": "ナンバリング1～5にくわえ、「ナビ」「G」「弐ＣＯＲＥ」をプレイ可能。いつでもセーブ＆ロード、倍速、ロボトルスキップなどの機能も搭載",
-   "link": "https://news.denfaminicogamer.jp/news/2612102w",
-   "pubDate": "2026-12-10T08:00:59.000Z",
-   "firstSeen": "2026-12-10T08:47:40.700Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/d77773fc4c436d33539020774eedf7c0-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 13,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "メダロット",
-    "メダロット クラシックス プラス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612102w"
-    }
-   ]
-  },
-  {
-   "title": "Raiden Fighters Remix Collection coming to PC on December 24",
-   "summary": "Publisher H2 Interactive and developer MOSS will release shoot ’em up collection Raiden Fighters Remix …",
-   "link": "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24",
-   "pubDate": "2026-12-10T08:00:44.000Z",
-   "firstSeen": "2026-12-10T13:47:34.655Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Raiden-Fighters-Remix-Steam_12-10-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/raiden-fighters-remix-collection-coming-to-pc-on-december-24"
-    }
-   ]
-  },
-  {
-   "title": "『大神』アマテラスたちがお花見をしている様子を描いたデスクマットが良すぎる。最新グッズ3点の入荷お知らせメール登録受付が開始、「TGS2026」先行グッズの通常販売も",
-   "summary": "「TGS2026」で先行販売されていた「アマテラスとイッスン ぬいぐるみ」などもFangamer Japanにて通常販売をスタート",
-   "link": "https://news.denfaminicogamer.jp/news/2612102h",
-   "pubDate": "2026-12-10T08:00:35.000Z",
-   "firstSeen": "2026-12-10T08:47:40.700Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/product_okami_deskmat_main_jp-1024x683.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "大神"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612102h"
-    }
-   ]
-  },
-  {
-   "title": "必須条件は「1967年4月1日以前に生まれた方」…シニアeスポーツチーム「MATAGI SNIPERS」が格ゲー部門を設立！目標は「EVO Japan」出場",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/10/192431.html",
-   "pubDate": "2026-12-10T08:00:03.000Z",
-   "firstSeen": "2026-12-10T08:47:40.700Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "esports"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/10/192431.html"
-    }
-   ]
-  },
-  {
-   "title": "Steam版『SW バトルフロント』『BFV』などEAゲームの一部からDRM・Denuvo削除。EA買収の影響？と話題になるも、他のパブリッシャーにならっただけかも",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/10/175906.html",
-   "pubDate": "2026-12-10T08:00:02.000Z",
-   "firstSeen": "2026-12-10T08:47:40.700Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "business"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "SW バトルフロント",
-    "BFV"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/10/175906.html"
-    }
-   ]
-  },
-  {
-   "title": "Nintendo Switch 2向けゲームソフト『なめこびより』予約開始記念 Xプレゼントキャンペーン実施中",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rOWpxU1VYMzlSVW5YOWdNTUMxanBjVklKbnVXUzZTTExJVkcxQWVFQXdHT0FNV0gxOTN3b3hNVkZTYUxCdEJseXRGdnNqWmg1VFN5VUJ1ODA3QkVqWFJpdHBFQlhudDdWaFE?oc=5",
-   "pubDate": "2026-12-10T08:00:00.000Z",
-   "firstSeen": "2026-12-10T08:47:40.700Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 30,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [
-    "なめこびより"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rOWpxU1VYMzlSVW5YOWdNTUMxanBjVklKbnVXUzZTTExJVkcxQWVFQXdHT0FNV0gxOTN3b3hNVkZTYUxCdEJseXRGdnNqWmg1VFN5VUJ1ODA3QkVqWFJpdHBFQlhudDdWaFE?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93elZQWTd3QV9PS05EMS1oLTJ5TUZhXy1WVmE1eEJZT1l6c25OUldxcTItejJteDJwSDA2dVQzSG1wV2tQVkZNWUxPZU1rVHFjVzUtUVNOWjhqa1FYa0tQN3ZVMU5LZVNvQktpOHNNUlNPZw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    },
-    {
-     "name": "Infoseek",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lbi1fMVpxME1ocGMxY3R5MFVuZjY4ejVVZUszeXN5MHUyek1TbUNtajZYSVdEOFFvRFZRUjdZbGdRQUpycTYwTGM1VmdSMnFiVkptakdEQjhNSDN3Z1VZbW0zSGNlVVg0UWNhTk5nYXlDUQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」",
-     "syndicated": true
     }
    ]
   }
