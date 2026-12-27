@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T21:47:57.116Z",
+ "generatedAt": "2026-12-27T22:48:04.227Z",
  "count": 6000,
  "dedupe": {
   "exact": 1428,
@@ -11352,8 +11352,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 254,
-   "accepted": 234
+   "archived": 255,
+   "accepted": 235
   },
   {
    "id": "automaton",
@@ -11374,8 +11374,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1177,
-   "accepted": 1005
+   "archived": 1176,
+   "accepted": 1004
   },
   {
    "id": "gamewatch",
@@ -11396,8 +11396,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1185,
-   "accepted": 1169
+   "archived": 1183,
+   "accepted": 1167
   },
   {
    "id": "inside-games",
@@ -11407,8 +11407,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1939,
-   "accepted": 1465
+   "archived": 1936,
+   "accepted": 1462
   },
   {
    "id": "ps-blog",
@@ -11451,8 +11451,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 637,
-   "accepted": 487
+   "archived": 634,
+   "accepted": 485
   },
   {
    "id": "gnews-dengeki",
@@ -11462,7 +11462,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 589,
+   "archived": 588,
    "accepted": 365
   },
   {
@@ -11484,7 +11484,7 @@
    "ok": true,
    "error": null,
    "fetched": 92,
-   "archived": 1105,
+   "archived": 1107,
    "accepted": 905
   },
   {
@@ -11506,7 +11506,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 459,
+   "archived": 458,
    "accepted": 354
   },
   {
@@ -11517,7 +11517,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25524,
+   "archived": 25522,
    "accepted": 458
   },
   {
@@ -11539,8 +11539,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 933,
-   "accepted": 933
+   "archived": 931,
+   "accepted": 931
   },
   {
    "id": "eurogamer",
@@ -11583,11 +11583,39 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 577,
-   "accepted": 577
+   "archived": 575,
+   "accepted": 575
   }
  ],
  "items": [
+  {
+   "title": "4Gamerの1週間を振り返る「Weekly 4Gamer」，2026年12月21日〜12月27日",
+   "summary": "ジングルベルが鳴り響いた2026年12月21日〜12月27日，4Gamerに掲載された記事は238本でした。年内最後となるWeekly4Gamerですが，先週もいつものようにたくさんの記事が掲載されました。なので，こちらも負けずに4Gamerと世界のゲーム業界の1週間を振り返りま…",
+   "link": "https://www.4gamer.net/games/040/G004099/20261227002/",
+   "pubDate": "2026-12-27T22:00:00.000Z",
+   "firstSeen": "2026-12-27T22:47:49.032Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/040/G004099/20261227002/"
+    }
+   ]
+  },
   {
    "title": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
    "summary": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to…",
@@ -191766,37 +191794,6 @@
      "name": "AUTOMATON",
      "sourceId": "automaton",
      "link": "https://automaton-media.com/articles/newsjp/20261210-484057/"
-    }
-   ]
-  },
-  {
-   "title": "インディーゲームレーベル「IndieTech Games」第5弾タイトル【サンセットヒルズ】Nintendo Switch向けに本日発売！",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000000048.000182591.html",
-   "pubDate": "2026-12-10T14:40:02.000Z",
-   "firstSeen": "2026-12-10T14:47:36.654Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 20,
-   "categories": [
-    "release",
-    "indie"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000048.000182591.html"
     }
    ]
   }
