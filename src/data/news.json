@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-27T07:48:08.946Z",
+ "generatedAt": "2026-12-27T08:48:04.418Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1452,
+  "exact": 1449,
   "syndicated": 63,
   "similar": 297,
-  "syndicatedTotal": 399,
+  "syndicatedTotal": 400,
   "syndicatedLeft": 26
  },
  "calendar": [
@@ -1302,25 +1302,6 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
-   "work": "THE FIRST ZOMBIE",
-   "title": "人間をゾンビに変えていくアクションゲーム「THE FIRST ZOMBIE」，PC/Switch向けに本日発売。「水ダウ」の藤井健太郎氏がプロデュース",
-   "link": "https://www.4gamer.net/games/043/G104316/20261217034/",
-   "source": "4Gamer.net",
-   "sources": 2,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "platforms": [
-    "switch"
-   ],
-   "spoiler": false
-  },
-  {
-   "date": "2026-12-17",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
    "work": "なら☆こい 〜古代人なれど恋したひ〜",
    "title": "聖徳太子と恋愛できる乙女ゲーム『なら☆こい 〜古代人なれど恋したひ〜』SwitchとSteamで12月17日に発売。聖徳太子から「壁ドン」ならぬ「笏（しゃく）ドン」されよう",
    "link": "https://news.denfaminicogamer.jp/news/261217x",
@@ -1549,6 +1530,25 @@
    ],
    "platforms": [
     "switch2"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-17",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "THE FIRST ZOMBIE",
+   "title": "人間をゾンビに変えていくアクションゲーム「THE FIRST ZOMBIE」，PC/Switch向けに本日発売。「水ダウ」の藤井健太郎氏がプロデュース",
+   "link": "https://www.4gamer.net/games/043/G104316/20261217034/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "platforms": [
+    "switch"
    ],
    "spoiler": false
   },
@@ -5299,6 +5299,20 @@
    "categories": [
     "sale"
    ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-28",
+   "precision": "day",
+   "verb": "update",
+   "label": "アップデート",
+   "work": "グラブル",
+   "title": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！",
+   "link": "https://news.denfaminicogamer.jp/news/261227e",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -11358,8 +11372,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 976,
-   "accepted": 949
+   "archived": 973,
+   "accepted": 946
   },
   {
    "id": "4gamer-sp",
@@ -11380,8 +11394,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 559,
-   "accepted": 553
+   "archived": 555,
+   "accepted": 550
   },
   {
    "id": "denfaminico",
@@ -11391,8 +11405,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1186,
-   "accepted": 1013
+   "archived": 1187,
+   "accepted": 1015
   },
   {
    "id": "gamewatch",
@@ -11402,8 +11416,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 569,
-   "accepted": 530
+   "archived": 567,
+   "accepted": 528
   },
   {
    "id": "gamespark",
@@ -11413,8 +11427,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1211,
-   "accepted": 1193
+   "archived": 1208,
+   "accepted": 1191
   },
   {
    "id": "inside-games",
@@ -11424,8 +11438,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1965,
-   "accepted": 1486
+   "archived": 1958,
+   "accepted": 1479
   },
   {
    "id": "ps-blog",
@@ -11457,8 +11471,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 153,
-   "accepted": 107
+   "archived": 151,
+   "accepted": 105
   },
   {
    "id": "gnews-famitsu",
@@ -11468,8 +11482,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 644,
-   "accepted": 493
+   "archived": 642,
+   "accepted": 492
   },
   {
    "id": "gnews-dengeki",
@@ -11500,9 +11514,9 @@
    "lang": "ja",
    "ok": true,
    "error": null,
-   "fetched": 92,
-   "archived": 1117,
-   "accepted": 915
+   "fetched": 93,
+   "archived": 1115,
+   "accepted": 914
   },
   {
    "id": "gnews-ps5",
@@ -11512,8 +11526,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 614,
-   "accepted": 557
+   "archived": 610,
+   "accepted": 553
   },
   {
    "id": "gnews-update",
@@ -11523,7 +11537,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 475,
+   "archived": 474,
    "accepted": 367
   },
   {
@@ -11534,8 +11548,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26078,
-   "accepted": 470
+   "archived": 26043,
+   "accepted": 469
   },
   {
    "id": "gematsu",
@@ -11556,8 +11570,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 984,
-   "accepted": 984
+   "archived": 979,
+   "accepted": 979
   },
   {
    "id": "eurogamer",
@@ -11605,6 +11619,215 @@
   }
  ],
  "items": [
+  {
+   "title": "【吉田輝和の絵日記】詰んでる勇者パーティの中から救えるのはただ一人だけ。高湿度・激重感情RPG『勇者パーティはぜんめつしました。』",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/27/176582.html",
+   "pubDate": "2026-12-27T08:45:03.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "勇者パーティはぜんめつしました。"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/27/176582.html"
+    }
+   ]
+  },
+  {
+   "title": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！",
+   "summary": "『グラブル』新リミテッドシリーズ「マプラ（CV:内山昂輝）」が12月28日実装へ！",
+   "link": "https://news.denfaminicogamer.jp/news/261227e",
+   "pubDate": "2026-12-27T08:37:45.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000115-1.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "グラブル",
+    "マプラ(CV:内山昂輝)"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261227e"
+    }
+   ]
+  },
+  {
+   "title": "『仮面ライダーシノビ』『手裏剣戦隊ニンニンジャー』がコラボ！？『シノビ』の“最終回後”を描くスペシャル版がTTFCで制作決定、忍びなれどもパーリナイすぎる",
+   "summary": "『仮面ライダージオウ』で初登場した“架空”の平成ライダー作品『シノビ』と、ニンニンジャー6人がオリキャスで夢の共演。忍びなれどもパーリナイ",
+   "link": "https://news.denfaminicogamer.jp/news/261227g",
+   "pubDate": "2026-12-27T08:32:42.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaYjppfaoAAYwxf-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "仮面ライダーシノビ",
+    "手裏剣戦隊ニンニンジャー",
+    "シノビ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261227g"
+    }
+   ]
+  },
+  {
+   "title": "「一番大きなインスピレーションを受けたもののひとつは、子どもの頃に夢中になって遊んだ『リボルト』」おもちゃの車冒険ADV『Lost Host』【開発者インタビュー】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/27/176581.html",
+   "pubDate": "2026-12-27T08:15:03.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リボルト",
+    "Lost Host"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/27/176581.html"
+    }
+   ]
+  },
+  {
+   "title": "『NIKKE』PCランチャーのドメインの1つが運営管理下にないことを報告。初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず",
+   "summary": "初期調査では当該ドメインに起因するプログラムの改ざんやセキュリティ上の脅威は確認されず。追加の調査と当該ドメインへのアクセスを遮断する対応が進行中。対応の完了は本日中を予定",
+   "link": "https://news.denfaminicogamer.jp/news/261227f",
+   "pubDate": "2026-12-27T08:13:26.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/part1.d845117a-1024x576.webp",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NIKKE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261227f"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】腹筋が美しい『スト6』ジュリに「ホロライブ」ヴィヴィ、『NIKKE』まで！コミケで会えた美女レイヤー10選【写真46枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/27/193419.html",
+   "pubDate": "2026-12-27T08:10:02.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "スト6",
+    "NIKKE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/27/193419.html"
+    }
+   ]
+  },
+  {
+   "title": "『モンハンワイルズ』何があれば復帰する？『アセンダンス』に期待すること＆直してほしい点【意見募集中】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/27/176580.html",
+   "pubDate": "2026-12-27T08:00:03.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "モンスターハンターワイルズ",
+    "アセンダンス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/27/176580.html"
+    }
+   ]
+  },
   {
    "title": "『桜蘭高校ホスト部』や『彼方から』Kindle版が最大50％オフとなるセールが開催中。白泉社から出版されている名作マンガがお得に",
    "summary": "『会長はメイド様！』や『ラストゲーム』も対象。学園ラブコメから壮大な異世界ファンタジーまで、今年で創刊50周年を迎えた『LaLa』の人気作が勢ぞろい",
@@ -11731,6 +11954,13 @@
      "name": "au Webポータル",
      "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xVWMtajhyRUhKcG1ucjZLOGRRVWFVNDQ4VWw2QWx6SzNBMi1Bb2dJX0NmM1ZvdE1Cc0lqSmNoQkoyRk9CTTRjQTFBN1J5VmE3REZBNmxyM05tazVHaDhKZ3dieThsRU42RDBxbjNB?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    },
+    {
+     "name": "Yahoo!ニュース",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNWNNMnNFU3Rldk1KQ3VjWkJXVndOTjlYZ0dxUWVYOUUxSEcyM2g0QWwwSnBkQ3lnNm1hZGpCNjNpMFdvTEFyQUV0SWd2Z0ZQY0xmZ3lsYVM2LUEwdFBnV1RNOGFoYW5uajV2TjJwbms0NHVzV3NLSUN3NFBhMDg?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」",
      "syndicated": true
     }
@@ -12000,6 +12230,43 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/27/193416.html"
+    }
+   ]
+  },
+  {
+   "title": "【最大90％オフ】今週のお得ゲーム10選：『アーマード・コア6』『ダンガンロンパ』『エースコンバット8』など",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBibjhTQ2gySXctdE9ranZ5N0FPWVc2Q2RQZm9qSnFsOWpBMHBaTWZiX2lDc1E0T3lEaXA1d3pJWHVGemVXd2RYR3dwUm1JZEE5YnhQbk1vRHVQQQ?oc=5",
+   "pubDate": "2026-12-27T04:00:00.000Z",
+   "firstSeen": "2026-12-27T08:47:43.378Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 90,
+    "free": false
+   },
+   "platforms": [],
+   "works": [
+    "アーマード・コア6",
+    "ダンガンロンパ",
+    "エースコンバット8"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBibjhTQ2gySXctdE9ranZ5N0FPWVc2Q2RQZm9qSnFsOWpBMHBaTWZiX2lDc1E0T3lEaXA1d3pJWHVGemVXd2RYR3dwUm1JZEE5YnhQbk1vRHVQQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -112917,7 +113184,7 @@
    "syndicated": false,
    "kind": "press",
    "lang": "ja",
-   "score": 10,
+   "score": 6,
    "categories": [
     "new",
     "event"
@@ -191616,233 +191883,6 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-players-are-being-very-normal-about-these-pants-which-are-less-useful-if-youre-a-morning-person/"
-    }
-   ]
-  },
-  {
-   "title": "『THE FIRST ZOMBIE』水ダウ“藤井健太郎”プロデュースのゾンビパニック拡大ACTが12/17発売。音楽は”おかんP”こと藤田晴美が担当",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01NGc2X0trWjhlc1c2SmlXSkdEQ2FlUUQ3SnlHZUJDekw3OHhCTE5tbkljbGg4a2xHM2FOWHJhV1RsMnNmS1huRnlJLTlReHhOUWozckEtMA?oc=5",
-   "pubDate": "2026-12-10T11:30:00.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "THE FIRST ZOMBIE"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01NGc2X0trWjhlc1c2SmlXSkdEQ2FlUUQ3SnlHZUJDekw3OHhCTE5tbkljbGg4a2xHM2FOWHJhV1RsMnNmS1huRnlJLTlReHhOUWozckEtMA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "【実機レビュー】PS5なしでも遊べる？10日発売の新型PSPortal 旧型との違いをかんたんに解説",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeFZzT3dCbjV1QkhnTzItRTJtUy1UNF9aS2VmZ01hNDJXQm9Kb21tSWRBeU5BcDdnS0dNcFV4T0hoUUIzZ3pUWjRHOW5fSEhyaUp6dUdPMzd2aHpWTjZiVVRvRXNCM2s4aWN0aE9IMmJ6bThYcGJZbWtmeUVmZmhGcW1iTGNBR1NtR01feUhCQ1JIWGRsdlVQMkZtN3VEMUxfdlNNZF90US1oUGU1SlJxYUt3VzkxUWdjb2pMcmZ0RTR6a1d4RHN2VFJyeWhaQ3RlSmh3TklVQTl0ZWNBcmNRQzYzZE1meTRJMENKQm5uVFZTaVgySWhvaUdGckNKX0dFNUxOb2dRaUdWZGtiQmpheVl4Rk92WnRUQmoxNmxsU05JeWhJYU1zdXhaWENKcklmd3B2cE1GQWU2eTEyUDRJVFR6Q1ZkMWRkSXFPMlRBa3BaWVpGWVRESENZWQ?oc=5",
-   "pubDate": "2026-12-10T11:26:17.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": null,
-   "source": "株式会社ノジマ",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "hardware",
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "株式会社ノジマ",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeFZzT3dCbjV1QkhnTzItRTJtUy1UNF9aS2VmZ01hNDJXQm9Kb21tSWRBeU5BcDdnS0dNcFV4T0hoUUIzZ3pUWjRHOW5fSEhyaUp6dUdPMzd2aHpWTjZiVVRvRXNCM2s4aWN0aE9IMmJ6bThYcGJZbWtmeUVmZmhGcW1iTGNBR1NtR01feUhCQ1JIWGRsdlVQMkZtN3VEMUxfdlNNZF90US1oUGU1SlJxYUt3VzkxUWdjb2pMcmZ0RTR6a1d4RHN2VFJyeWhaQ3RlSmh3TklVQTl0ZWNBcmNRQzYzZE1meTRJMENKQm5uVFZTaVgySWhvaUdGckNKX0dFNUxOb2dRaUdWZGtiQmpheVl4Rk92WnRUQmoxNmxsU05JeWhJYU1zdXhaWENKcklmd3B2cE1GQWU2eTEyUDRJVFR6Q1ZkMWRkSXFPMlRBa3BaWVpGWVRESENZWQ?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "Batman and Bond Star Robert Pattinson Laughs Off Memes About Him 'Stealing' Roles From Other Actors",
-   "summary": "Robert Pattinson has laughed off the memes claiming he’s \"stealing\" roles from other actors. Pattinson is currently both Batman and Bond, tw…",
-   "link": "https://www.ign.com/articles/robert-pattinson-laughs-off-social-media-memes-about-him-stealing-acting-jobs",
-   "pubDate": "2026-12-10T11:22:11.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/10/pattinson-1796901658182.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/robert-pattinson-laughs-off-social-media-memes-about-him-stealing-acting-jobs"
-    }
-   ]
-  },
-  {
-   "title": "長期メンテ中の『グランブルーファンタジー（グラブル）』、“騎空団長オート総辞職”の危機は回避へ。14日間ログイン不能でも、クビにならないよう対応予定",
-   "summary": "緊急で長期メンテナンスが実施されている『グランブルーファンタジー（グラブル）』にて、メンテナンス終了後も団長権限が維持されるような対応を予定していると発表された。",
-   "link": "https://automaton-media.com/articles/newsjp/20261210-484021/",
-   "pubDate": "2026-12-10T11:04:55.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-484021-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "グランブルーファンタジー(グラブル)"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261210-484021/"
-    }
-   ]
-  },
-  {
-   "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
-   "summary": "The Star Wars: Knights of the Old Republic Remake re-reveal has leaked ahead of The Game Awards - details, screenshots, trailer and all. The…",
-   "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
-   "pubDate": "2026-12-10T11:04:20.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": "https://assetsio.gnwcdn.com/kotor_kQM9BLI.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 7,
-   "categories": [
-    "new",
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots"
-    }
-   ]
-  },
-  {
-   "title": "Fate/EXTRA Record characters trailer – Rani Faction",
-   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, …",
-   "link": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-rani-faction",
-   "pubDate": "2026-12-10T11:00:13.000Z",
-   "firstSeen": "2026-12-10T12:48:06.132Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-Record-PV_12-10-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-rani-faction"
-    }
-   ]
-  },
-  {
-   "title": "『サイバーパンク2077』最新アプデでModderの名前がスタッフロールに追加。CD PROJEKT REDがModコミュニティに敬意",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/10/175916.html",
-   "pubDate": "2026-12-10T11:00:03.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "サイバーパンク2077"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/10/175916.html"
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】ミニスカ×網タイツの脚線美に見惚れちゃう！ゴシックな小悪魔猫ガールのウインクにハートを撃ち抜かれた【写真8枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/10/192444.html",
-   "pubDate": "2026-12-10T11:00:03.000Z",
-   "firstSeen": "2026-12-10T11:47:34.679Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/10/192444.html"
     }
    ]
   }
