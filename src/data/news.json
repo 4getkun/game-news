@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-27T12:47:53.093Z",
+ "generatedAt": "2026-12-27T13:48:26.047Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1433,
+  "exact": 1428,
   "syndicated": 63,
   "similar": 297,
-  "syndicatedTotal": 399,
+  "syndicatedTotal": 397,
   "syndicatedLeft": 26
  },
  "calendar": [
@@ -5166,6 +5166,20 @@
   {
    "date": "2026-12-27",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "NIKKE",
+   "title": "『NIKKE』高級募集チケット×10ほか豪華報酬を獲得できるCDKEYが公開！【12/27新年SP放送】",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13NFJmMGlnUFcwa3VGQ1BvU1JTeS1yak10cFlGelpTNm1jSVUzNUFRMWEwb1J0Q1haMlVRZ2wwSzZrR2E1eG9tWW9BZVRNR2FZOG1MN094NGplUQ?oc=5",
+   "source": "電撃オンライン",
+   "sources": 2,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-27",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -5727,6 +5741,20 @@
   {
    "date": "2027-01-01",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "アナザーエデン",
+   "title": "『アナザーエデン』オルレイア（CV：和氣あず未）のES「フレイヤ」登場＆ナギが星導覚醒！合計101回出逢えるキャンペーンも1月1日から開催",
+   "link": "https://www.inside-games.jp/article/2026/12/27/193428.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-01",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -5919,22 +5947,6 @@
    "sources": 1,
    "categories": [
     "collab"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-01-01",
-   "precision": "day",
-   "verb": "event",
-   "label": "開催・放送",
-   "work": "ポケポケ",
-   "title": "『ポケポケ』メガウツボットex、フォッコなどプロモカード5枚を獲得できるイベントが1月1日開催！イラストをつないだ特別なファイルも入手可能",
-   "link": "https://www.inside-games.jp/article/2026/12/10/192446.html",
-   "source": "インサイド",
-   "sources": 1,
-   "categories": [
-    "event"
    ],
    "platforms": [],
    "spoiler": false
@@ -11351,8 +11363,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 962,
-   "accepted": 935
+   "archived": 961,
+   "accepted": 934
   },
   {
    "id": "4gamer-sp",
@@ -11362,8 +11374,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 255,
-   "accepted": 235
+   "archived": 254,
+   "accepted": 234
   },
   {
    "id": "automaton",
@@ -11385,7 +11397,7 @@
    "error": null,
    "fetched": 50,
    "archived": 1178,
-   "accepted": 1007
+   "accepted": 1006
   },
   {
    "id": "gamewatch",
@@ -11406,8 +11418,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1196,
-   "accepted": 1179
+   "archived": 1193,
+   "accepted": 1177
   },
   {
    "id": "inside-games",
@@ -11417,8 +11429,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1946,
-   "accepted": 1469
+   "archived": 1947,
+   "accepted": 1471
   },
   {
    "id": "ps-blog",
@@ -11472,8 +11484,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 584,
-   "accepted": 363
+   "archived": 585,
+   "accepted": 364
   },
   {
    "id": "gnews-newgame",
@@ -11483,8 +11495,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 768,
-   "accepted": 729
+   "archived": 767,
+   "accepted": 728
   },
   {
    "id": "gnews-switch2",
@@ -11494,8 +11506,8 @@
    "ok": true,
    "error": null,
    "fetched": 92,
-   "archived": 1110,
-   "accepted": 910
+   "archived": 1105,
+   "accepted": 905
   },
   {
    "id": "gnews-ps5",
@@ -11527,8 +11539,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25879,
-   "accepted": 461
+   "archived": 25863,
+   "accepted": 462
   },
   {
    "id": "gematsu",
@@ -11549,8 +11561,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 963,
-   "accepted": 963
+   "archived": 962,
+   "accepted": 962
   },
   {
    "id": "eurogamer",
@@ -11582,8 +11594,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 351,
-   "accepted": 351
+   "archived": 350,
+   "accepted": 350
   },
   {
    "id": "pcgamer",
@@ -11593,11 +11605,156 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 574,
-   "accepted": 574
+   "archived": 573,
+   "accepted": 573
   }
  ],
  "items": [
+  {
+   "title": "GTA 6アップデートで隠し機能追加、プレイヤーは利用不可",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOdmVTcnliS3lHREw4T09RaW9TUmR3ZkpmTV9iMFRyUEdmUk0taUNiMWdodm5tNF9DVERGd3FXb2RydGFSREFIV1Q2QzB0a205QTBaa1NULWp1TFphQnBZMkVrNU9QaWNFZzNucG03QmZlV2tpaGtQbDRneDdVTW1fUGhTTWJ6T1hnbWkyU1V4Nm93WjB1MUtBVy1vblgtRWdIU0ZPd1pPbHcyTXE4RmV1T2dZSkRaUVdlRWJkR1cycVhuYUZYX0l2LTQ2bXJCbXNIQWhOQlR1ZVNaZW94dkNoaVE3cE1MOEthdVJMUWgzSDZZUkd3bHhjLXRPQ0w4UjBBU0Y0bjBNS2gxR0ppbGFiVmt2U3AyQVFFejU3bklteVNQZmhxV3lPTGRlT3d4M2tSNGZTaFFUcElKOTdNXzVpN1lISlNXRkNyZzVRWTVmR2ZUY3FtWjFxbWJwN0dtNVVWbnlHOVMyRFRsM2NLeGRBTjJkUGtSMUgxMURBWWdoNXVhSzZTX2tkcHIwaHlCTlVQMmJQRUFEWEFfVklTOUVkamN3?oc=5",
+   "pubDate": "2026-12-27T13:11:38.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "games.gg",
+   "sourceId": "gnews-update",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "games.gg",
+     "sourceId": "gnews-update",
+     "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOdmVTcnliS3lHREw4T09RaW9TUmR3ZkpmTV9iMFRyUEdmUk0taUNiMWdodm5tNF9DVERGd3FXb2RydGFSREFIV1Q2QzB0a205QTBaa1NULWp1TFphQnBZMkVrNU9QaWNFZzNucG03QmZlV2tpaGtQbDRneDdVTW1fUGhTTWJ6T1hnbWkyU1V4Nm93WjB1MUtBVy1vblgtRWdIU0ZPd1pPbHcyTXE4RmV1T2dZSkRaUVdlRWJkR1cycVhuYUZYX0l2LTQ2bXJCbXNIQWhOQlR1ZVNaZW94dkNoaVE3cE1MOEthdVJMUWgzSDZZUkd3bHhjLXRPQ0w4UjBBU0Y0bjBNS2gxR0ppbGFiVmt2U3AyQVFFejU3bklteVNQZmhxV3lPTGRlT3d4M2tSNGZTaFFUcElKOTdNXzVpN1lISlNXRkNyZzVRWTVmR2ZUY3FtWjFxbWJwN0dtNVVWbnlHOVMyRFRsM2NLeGRBTjJkUGtSMUgxMURBWWdoNXVhSzZTX2tkcHIwaHlCTlVQMmJQRUFEWEFfVklTOUVkamN3?oc=5",
+     "via": "Googleニュース「ゲーム アップデート」"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】スレンダーな美ボディで女神のような立ち姿が眩しすぎる！台湾美女レイヤーが魅せる『リバース：1999』37の気品がすごい【写真7枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/27/193429.html",
+   "pubDate": "2026-12-27T13:00:11.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リバース:1999"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/27/193429.html"
+    }
+   ]
+  },
+  {
+   "title": "『アナザーエデン』オルレイア（CV：和氣あず未）のES「フレイヤ」登場＆ナギが星導覚醒！合計101回出逢えるキャンペーンも1月1日から開催",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/27/193428.html",
+   "pubDate": "2026-12-27T13:00:08.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "アナザーエデン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/27/193428.html"
+    }
+   ]
+  },
+  {
+   "title": "GUの「スヌーピー」コラボ、いよいよ発売！“仲間たちとのパーティ”テーマのルームウェア全8種",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/27/193427.html",
+   "pubDate": "2026-12-27T13:00:03.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/27/193427.html"
+    }
+   ]
+  },
+  {
+   "title": "『グラブル』新情報まとめDAY2。“アシスト召喚石システム（仮）”や“四象降臨”リニューアルなど新たな展開を発表。新キャラクターやコラボイベントの情報も",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGMUlUMjB5SU1IcUVab1BudWxvZFY5SFlyRkxReGVxMGp3bWJZWTFOOUQzNEZOUEl4UDRETDZ4MGZIcHU3RVAyUE01Wnl1SWpuLVJwN2tiUQ?oc=5",
+   "pubDate": "2026-12-27T12:10:00.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "グラブル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGMUlUMjB5SU1IcUVab1BudWxvZFY5SFlyRkxReGVxMGp3bWJZWTFOOUQzNEZOUEl4UDRETDZ4MGZIcHU3RVAyUE01Wnl1SWpuLVJwN2tiUQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
+    }
+   ]
+  },
   {
    "title": "2026年はRPG豊作の年！最新作『DQモンスターズ4』からHD-2D『FF レゾナンス』まで没頭したい大作RPG5選【特集】",
    "summary": "",
@@ -11682,6 +11839,35 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/"
+    }
+   ]
+  },
+  {
+   "title": "『NIKKE』高級募集チケット×10ほか豪華報酬を獲得できるCDKEYが公開！【12/27新年SP放送】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13NFJmMGlnUFcwa3VGQ1BvU1JTeS1yak10cFlGelpTNm1jSVUzNUFRMWEwb1J0Q1haMlVRZ2wwSzZrR2E1eG9tWW9BZVRNR2FZOG1MN094NGplUQ?oc=5",
+   "pubDate": "2026-12-27T11:31:00.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NIKKE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13NFJmMGlnUFcwa3VGQ1BvU1JTeS1yak10cFlGelpTNm1jSVUzNUFRMWEwb1J0Q1haMlVRZ2wwSzZrR2E1eG9tWW9BZVRNR2FZOG1MN094NGplUQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -11886,6 +12072,35 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/27/193422.html"
+    }
+   ]
+  },
+  {
+   "title": "『NIKKE』ティア、D、リター、ユルハに《宝もの》が追加決定！【12/27新年SP放送】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SQlYxejRjSnYtdVN6U01wUDNQcnZxc05HandrMHZIajQ0RXc5dlVhaU1ZQ0JVekdtdlF6RkZrSGlKUFZPWWZNQmRUWDRHQ0ZzWDZZdU1lOXVfZw?oc=5",
+   "pubDate": "2026-12-27T10:37:00.000Z",
+   "firstSeen": "2026-12-27T13:48:10.290Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NIKKE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SQlYxejRjSnYtdVN6U01wUDNQcnZxc05HandrMHZIajQ0RXc5dlVhaU1ZQ0JVekdtdlF6RkZrSGlKUFZPWWZNQmRUWDRHQ0ZzWDZZdU1lOXVfZw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -14995,12 +15210,12 @@
    ]
   },
   {
-   "title": "The 50 best games of 2026, ranked: 50-41",
+   "title": "The 50 best games of 2026, ranked: 40-31",
    "summary": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down ou…",
    "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
    "pubDate": "2026-12-26T13:00:00.000Z",
    "firstSeen": "2026-12-26T13:47:39.945Z",
-   "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_40-31.jpg?width=690&quality=85&format=jpg&auto=webp",
    "source": "Eurogamer",
    "sourceId": "eurogamer",
    "syndicated": false,
@@ -97105,6 +97320,36 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000212.000068357.html"
+    }
+   ]
+  },
+  {
+   "title": "『リバース：1999』Ver4.0「門番は何者か？」開幕ーーログインで30連無料、★6キャラ2体も無料GET",
+   "summary": "BLUEPOCH GAMES CO., LIMITED(以下、BLUEPOCH)は、世紀末タイムリバースRPG『リバース：1999』において、本日12月17日にVer4.0「門番は何者か？」のアップデートを実施したことをお知らせします。 ■ログインで30...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000096.000123449.html",
+   "pubDate": "2026-12-17T21:10:02.000Z",
+   "firstSeen": "2026-12-17T21:32:24.207Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "リバース:1999"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000096.000123449.html"
     }
    ]
   },
@@ -191575,239 +191820,6 @@
      "name": "Eurogamer",
      "sourceId": "eurogamer",
      "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements"
-    }
-   ]
-  },
-  {
-   "title": "【2050円→512円】“ネタバレ厳禁”のホラーカードゲーム『Inscryption』がSteam過去最安の75%オフとなるセール中。デッキ構築と脱出ゲーム、サイコロジカルホラーが融合した名作",
-   "summary": "不気味な小屋で謎の男と森の生き物のカードを使って戦い、脱出を試みる。デッキ構築と脱出ゲーム、サイコロジカルホラーが融合した名作が500円台で買えちゃう",
-   "link": "https://news.denfaminicogamer.jp/news/2612103i",
-   "pubDate": "2026-12-10T12:54:15.000Z",
-   "firstSeen": "2026-12-10T13:47:34.655Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_0191a69b0e94a9a7784f5b81e27f06379910645a.1920x1080-1024x575.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "steam"
-    ],
-    "off": 75,
-    "free": false
-   },
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Inscryption"
-   ],
-   "spoiler": true,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612103i"
-    }
-   ]
-  },
-  {
-   "title": "大人気マルチ対応サバイバルクラフト『ルーンスケープ：ドラゴンワイルズ』正式リリース後初の大型アプデ配信。「神頼み」の新スキルやエルフ実装、壮大な新章の幕開け",
-   "summary": "デベロッパーのJagexは12月9日、サバイバルクラフトゲーム『RuneScape: Dragonwilds』向けに大型アップデートを配信した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261210-484046/",
-   "pubDate": "2026-12-10T12:53:17.000Z",
-   "firstSeen": "2026-12-10T13:47:34.655Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-484046-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "release",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ルーンスケープ:ドラゴンワイルズ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261210-484046/"
-    }
-   ]
-  },
-  {
-   "title": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans",
-   "summary": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans.",
-   "link": "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
-   "pubDate": "2026-12-10T12:46:15.000Z",
-   "firstSeen": "2026-12-10T13:47:34.655Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaksthumb-1796844690837.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction"
-    }
-   ]
-  },
-  {
-   "title": "『ポケポケ』メガウツボットex、フォッコなどプロモカード5枚を獲得できるイベントが1月1日開催！イラストをつないだ特別なファイルも入手可能",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/10/192446.html",
-   "pubDate": "2026-12-10T12:45:03.000Z",
-   "firstSeen": "2026-12-10T12:48:06.132Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ポケポケ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/10/192446.html"
-    }
-   ]
-  },
-  {
-   "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
-   "summary": "The process is said to allow for 9% better performance for the same power.",
-   "link": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
-   "pubDate": "2026-12-10T12:40:05.000Z",
-   "firstSeen": "2026-12-10T12:48:06.132Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/DiHFyxWzVTST2CGsgkBepk-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/"
-    }
-   ]
-  },
-  {
-   "title": "「プロセカ」，A4。さん書き下ろし楽曲「PERFECT GREEN。」を実装",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/476/G047609/20261210055/",
-   "pubDate": "2026-12-10T12:40:04.000Z",
-   "firstSeen": "2026-12-10T12:48:06.132Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/476/G047609/20261210055/"
-    }
-   ]
-  },
-  {
-   "title": "AI時代シリーズ第2弾：元PlayStation CTO・茶谷公之、AI時代の「攻め」と「守り」を語る新連載「AI時代のロマンとそろばん ～これからの時代を、つくる人へ～」をnoteで公開",
-   "summary": "オフィスちゃたに株式会社（東京都大田区、代表取締役：茶谷公之）は、AI時代シリーズの第2弾となる新連載「AI時代のロマンとそろばん ～これからの時代を、つくる人へ～」を、2026年12月8日よりnoteで公開しまし...",
-   "link": "https://prtimes.jp/main/html/rd/p/000000020.000142159.html",
-   "pubDate": "2026-12-10T12:40:02.000Z",
-   "firstSeen": "2026-12-10T12:48:06.132Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000020.000142159.html"
-    }
-   ]
-  },
-  {
-   "title": "「ソニックランブル パーティ」，ハッピーホリデー2026イベントを2027年1月11日まで開催",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/797/G079769/20261210054/",
-   "pubDate": "2026-12-10T12:34:07.000Z",
-   "firstSeen": "2026-12-10T12:48:06.132Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/797/G079769/20261210054/"
     }
    ]
   }
