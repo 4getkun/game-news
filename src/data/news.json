@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T07:48:12.802Z",
+ "generatedAt": "2026-12-29T08:47:53.920Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1483,
-  "syndicated": 61,
+  "exact": 1506,
+  "syndicated": 60,
   "similar": 297,
-  "syndicatedTotal": 388,
+  "syndicatedTotal": 386,
   "syndicatedLeft": 26
  },
  "calendar": [
@@ -5343,6 +5343,22 @@
    "precision": "day",
    "verb": "launch",
    "label": "配信",
+   "work": "NGS ヘッドライン WAVE",
+   "title": "『NGS ヘッドライン WAVE』12月29日（火）21時より配信！ 1月のアップデート情報をお届け！「2027年ロードマップ」も公開",
+   "link": "https://prtimes.jp/main/html/rd/p/000007952.000005397.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "update"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-29",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
    "work": "叫魂",
    "title": "1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
    "link": "https://www.4gamer.net/games/048/G104888/20261225027/",
@@ -5541,6 +5557,22 @@
    "sources": 1,
    "categories": [
     "trailer"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01",
+   "precision": "month",
+   "verb": "update",
+   "label": "アップデート",
+   "work": "NGS ヘッドライン WAVE",
+   "title": "『NGS ヘッドライン WAVE』12月29日（火）21時より配信！ 1月のアップデート情報をお届け！「2027年ロードマップ」も公開",
+   "link": "https://prtimes.jp/main/html/rd/p/000007952.000005397.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "update"
    ],
    "platforms": [],
    "spoiler": false
@@ -5809,6 +5841,22 @@
    "source": "PR TIMES",
    "sources": 1,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-01",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "しまむらで「スヌーピー」グッズが1月1日発売！背中やワンポイントが可愛いアパレル、バッグ類など豊富なデザイン",
+   "link": "http://www.inside-games.jp/article/2026/12/29/193485.html",
+   "source": "インサイド",
+   "sources": 1,
+   "categories": [
+    "collab"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -6943,6 +6991,22 @@
     "media"
    ],
    "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-10",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "お賽銭バトル",
+   "title": "“お賽銭パワー”で相手を倒すゲーム『お賽銭バトル』Steamストアページ公開。オンライン対戦と全6話のストーリーモードを収録し、2027年1月10日に配信予定",
+   "link": "https://news.denfaminicogamer.jp/news/261229r",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "pc"
+   ],
    "spoiler": false
   },
   {
@@ -11579,8 +11643,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 566,
-   "accepted": 561
+   "archived": 565,
+   "accepted": 560
   },
   {
    "id": "denfaminico",
@@ -11612,8 +11676,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1179,
-   "accepted": 1162
+   "archived": 1178,
+   "accepted": 1161
   },
   {
    "id": "inside-games",
@@ -11623,8 +11687,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2002,
-   "accepted": 1522
+   "archived": 2030,
+   "accepted": 1547
   },
   {
    "id": "ps-blog",
@@ -11656,8 +11720,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 148,
-   "accepted": 103
+   "archived": 149,
+   "accepted": 104
   },
   {
    "id": "gnews-famitsu",
@@ -11667,8 +11731,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 645,
-   "accepted": 493
+   "archived": 646,
+   "accepted": 494
   },
   {
    "id": "gnews-dengeki",
@@ -11679,7 +11743,7 @@
    "error": null,
    "fetched": 100,
    "archived": 590,
-   "accepted": 362
+   "accepted": 363
   },
   {
    "id": "gnews-newgame",
@@ -11689,8 +11753,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 786,
-   "accepted": 742
+   "archived": 785,
+   "accepted": 741
   },
   {
    "id": "gnews-switch2",
@@ -11700,8 +11764,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1126,
-   "accepted": 924
+   "archived": 1124,
+   "accepted": 922
   },
   {
    "id": "gnews-ps5",
@@ -11711,8 +11775,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 605,
-   "accepted": 549
+   "archived": 604,
+   "accepted": 548
   },
   {
    "id": "gnews-update",
@@ -11722,8 +11786,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 457,
-   "accepted": 351
+   "archived": 456,
+   "accepted": 350
   },
   {
    "id": "prtimes",
@@ -11733,8 +11797,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26308,
-   "accepted": 471
+   "archived": 26366,
+   "accepted": 473
   },
   {
    "id": "gematsu",
@@ -11804,6 +11868,237 @@
   }
  ],
  "items": [
+  {
+   "title": "【最大50％オフ】『そして誰もいなくなった』『同志少女よ、敵を撃て』など早川書房の電子書籍がKindleにて最大50％オフとなるセール開催中！",
+   "summary": "『オリエント急行の殺人』『ひつじ探偵団』などのミステリから『ネット怪談の民俗学』『カップ焼きそばの謎』まで多数対象",
+   "link": "https://news.denfaminicogamer.jp/news/261229s",
+   "pubDate": "2026-12-29T08:40:41.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/81wuwi21NcL-1-1024x775.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "そして誰もいなくなった",
+    "同志少女よ、敵を撃て"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261229s"
+    }
+   ]
+  },
+  {
+   "title": "1月より連載開始の人気ゲームコミカライズ作品『勝利の女神：NIKKE ～OVER ZONE～』オリジナルPVが、連載に先立ち公開！",
+   "summary": "株式会社KADOKAWA（本社：東京都千代田区）は、累計ダウンロード数4500万回突破の地上奪還ガンガールRPG『勝利の女神：NIKKE』初のゲーム内ストーリーを原作とする本格公式コミカライズ『勝利の女神：NIKKE ～OVE...",
+   "link": "https://prtimes.jp/main/html/rd/p/000020932.000007006.html",
+   "pubDate": "2026-12-29T08:40:32.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "trailer",
+    "business"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "勝利の女神:NIKKE ~OVER ZONE~"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000020932.000007006.html"
+    }
+   ]
+  },
+  {
+   "title": "しまむらで「スヌーピー」グッズが1月1日発売！背中やワンポイントが可愛いアパレル、バッグ類など豊富なデザイン",
+   "summary": "",
+   "link": "http://www.inside-games.jp/article/2026/12/29/193485.html",
+   "pubDate": "2026-12-29T08:30:03.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "http://www.inside-games.jp/article/2026/12/29/193485.html"
+    }
+   ]
+  },
+  {
+   "title": "『NGS ヘッドライン WAVE』12月29日（火）21時より配信！ 1月のアップデート情報をお届け！「2027年ロードマップ」も公開",
+   "summary": "株式会社セガは、好評サービス中のオンラインRPG『PSO2 ニュージェネシス ver.2（以下、NGS ver.2）』について、2026年12月29日（火）21:00より、公式番組『NGS ヘッドライン WAVE』を配信します。",
+   "link": "https://prtimes.jp/main/html/rd/p/000007952.000005397.html",
+   "pubDate": "2026-12-29T08:15:17.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "update"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NGS ヘッドライン WAVE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000007952.000005397.html"
+    }
+   ]
+  },
+  {
+   "title": "“お賽銭パワー”で相手を倒すゲーム『お賽銭バトル』Steamストアページ公開。オンライン対戦と全6話のストーリーモードを収録し、2027年1月10日に配信予定",
+   "summary": "願い事は自由に入力でき、内容によってスキルや必殺技が変化。オンライン対戦と全6話のストーリーモードを収録し、2027年1月10日に配信予定",
+   "link": "https://news.denfaminicogamer.jp/news/261229r",
+   "pubDate": "2026-12-29T08:01:41.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_5a8ef45fa5465c0759250316a90f746eef474186.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "お賽銭バトル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261229r"
+    }
+   ]
+  },
+  {
+   "title": "1位は「GTA6」で一番のお気に入りはエスカトン――2026年を振り返る個人GOTY：渡邉卓也",
+   "summary": "当たり前すぎるがアワードがすべてなわけではない 2026年4月ごろだったか、「しゃべりすぎGAMER」で、今年のゲーム・オブ・ザ・イヤー（GOTY）はどこもおおむね『グランド・セフト・オートVI』だろうと話していた。実際にそうなったし、遊んでみればぶっちぎりの出来栄えで自分も1位…",
+   "link": "https://jp.ign.com/goty-top-10-p-2026/84933/1gta62026goty",
+   "pubDate": "2026-12-29T08:00:35.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": "https://sm.ign.com/ign_jp/screenshot/default/04_254h.jpg",
+   "source": "IGN Japan",
+   "sourceId": "ign-jp",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN Japan",
+     "sourceId": "ign-jp",
+     "link": "https://jp.ign.com/goty-top-10-p-2026/84933/1gta62026goty"
+    }
+   ]
+  },
+  {
+   "title": "40周年の任天堂『ゼルダの伝説』、Switchで遊べる21本を総まとめ / 年末年始はハイラルで過ごそう【Nintendo Switch Online】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxWFZhTDlQT1hNb0JCVVpxREZjQU1QOGQxN3I1aW9BdWVqRG55b1dEaEpzSWlXUjBtT1I1eFlES0NKS1J5WDZ4Um05WQ?oc=5",
+   "pubDate": "2026-12-29T08:00:33.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "ガジェット通信",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 20,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [
+    "ゼルダの伝説"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ガジェット通信",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxWFZhTDlQT1hNb0JCVVpxREZjQU1QOGQxN3I1aW9BdWVqRG55b1dEaEpzSWlXUjBtT1I1eFlES0NKS1J5WDZ4Um05WQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "AI、ってだから何！？2026年末、今からでも間に合う「AIエージェント」入門―使い道から落とし穴まで【年末年始特集】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/29/176613.html",
+   "pubDate": "2026-12-29T08:00:03.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/29/176613.html"
+    }
+   ]
+  },
   {
    "title": "「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中",
    "summary": "サンボーンジャパンは本日（2026年12月29日），シリーズ最新作の協力型PVEシューター「ガールズフロントライン：ブルーコブナント」（PC/iOS/Android）の事前登録受付を公式サイトで開始した。2027年内の配信を予定している。",
@@ -25705,6 +26000,38 @@
    ]
   },
   {
+   "title": "『仮面ライダー電王』×『ベイブレードX』コラボ決定！ ベイバトルも最初からクライマックス!?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FWHRPV0JXU2JNMzBlYVYzdERWbXRWLTJ2OFhVUmVVa01QV3h5eXVZcUF1Rk1iR1BSaUJ5Qy1JcnBPcmIxRGlQSnQyYm1GUFBIQUIyQWVlYlJMdw?oc=5",
+   "pubDate": "2026-12-26T12:31:00.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "仮面ライダー電王",
+    "ベイブレードX"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FWHRPV0JXU2JNMzBlYVYzdERWbXRWLTJ2OFhVUmVVa01QV3h5eXVZcUF1Rk1iR1BSaUJ5Qy1JcnBPcmIxRGlQSnQyYm1GUFBIQUIyQWVlYlJMdw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "Best deals on gaming laptops",
    "summary": "Our regularly curated list of all the best gaming laptop deals you'll find today.",
    "link": "https://www.pcgamer.com/gaming-laptop-deals/",
@@ -34900,7 +35227,7 @@
    "firstSeen": "2026-12-25T08:47:36.084Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -34925,9 +35252,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sSi1TUGl3R2JBeFZlTkZhd3R4YmtyYkYxTXB5T3NqMEFzYWRNcUREbE9LLWJEOU5mU3k2cVptR3VrN3NLaTdjSmUxUHpudE9lc0twNGRPQQ?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -70751,6 +71078,37 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000452.000091165.html"
+    }
+   ]
+  },
+  {
+   "title": "『moon』30周年記念アンケートが開催。「大好きなキャラクター＆アニマルは？」といった人気投票から、今後の企画につながるかもしれない質問まで用意",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xUVl1WnpzbkhXTEY5ZURVVG1mSDVrWVVpY1prcHFtTWQ0bXNMLXhYUGMyQTVjR0R5RjdfLUw0eTdUSmM4WW1MeUx3ZmFVOGs5Y0d6MElzaw?oc=5",
+   "pubDate": "2026-12-22T01:07:00.000Z",
+   "firstSeen": "2026-12-29T08:47:38.151Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "moon"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xUVl1WnpzbkhXTEY5ZURVVG1mSDVrWVVpY1prcHFtTWQ0bXNMLXhYUGMyQTVjR0R5RjdfLUw0eTdUSmM4WW1MeUx3ZmFVOGs5Y0d6MElzaw?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -191604,306 +191962,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/riot-reveals-valorant-animated-short-film-operation-nightfall-with-debut-trailer-at-the-game-awards-2026"
-    }
-   ]
-  },
-  {
-   "title": "CLUTCH launches March 8, 2027",
-   "summary": "Open-world action driving game CLUTCH will launch for PlayStation 5, Xbox Series, and PC via …",
-   "link": "https://www.gematsu.com/2026/12/clutch-launches-march-8-2027",
-   "pubDate": "2026-12-11T02:11:12.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/CLUTCH-Date_12-10-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 9,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/clutch-launches-march-8-2027"
-    }
-   ]
-  },
-  {
-   "title": "「指輪物語」のエルフ、レゴラスの新作『The Lord of the Rings: Legolas』発表！黄金に輝くエルフの都と炎に包まれる戦火を描く映像公開【TGA2026】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/175963.html",
-   "pubDate": "2026-12-11T02:11:11.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Lord of the Rings: Legolas"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/175963.html"
-    }
-   ]
-  },
-  {
-   "title": "「VALORANT」の短編アニメーション映画「OPERATION NIGHTFALL」が発表され，2027年1月25日にYouTubeで公開予定。「Arcane」を手掛けたForticheとの共同制作",
-   "summary": "ライアットゲームズは本日，「VALORANT」の短編アニメーション映画「OPERATIONNIGHTFALL」を発表した。Forticheとの共同制作で，2027年1月25日にYouTubeで公開予定だ。",
-   "link": "https://www.4gamer.net/games/482/G048234/20261211070/",
-   "pubDate": "2026-12-11T02:10:41.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/OPERATION_NIGHTFALL_Endcard_16x9_3-1024x576.jpg",
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "VALORANT",
-    "OPERATION NIGHTFALL",
-    "LoL",
-    "Arcane"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/482/G048234/20261211070/"
-    },
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612113i"
-    }
-   ]
-  },
-  {
-   "title": "Resident Evil Creator Shinji Mikami Reveals His Next Game, And Two More",
-   "summary": "Shinji Mikami, the father of survival horror, revealed his new game at The Game Awards 2026, and it's called Project Sanguis. The vibe isn't…",
-   "link": "https://www.gamespot.com/articles/resident-evil-creator-shinji-mikami-reveals-his-next-game-and-two-more/",
-   "pubDate": "2026-12-11T02:10:33.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-11-015949.png?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/resident-evil-creator-shinji-mikami-reveals-his-next-game-and-two-more/"
-    }
-   ]
-  },
-  {
-   "title": "三上真司氏「UNBOUND」の新作3本「PROJECT SANGUIS」「CODE NAME RAIN」「LUFONA Lior's Nocture」発表！ 【TGA2026】",
-   "summary": "12月11日に開催された「The Game Awards 2026」にて、「UNBOUND」の新作が3本発表された。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2163928.html",
-   "pubDate": "2026-12-11T02:10:08.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2163928.html"
-    }
-   ]
-  },
-  {
-   "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
-   "summary": "FromSoftware has finally announced when The Duskbloods will be released. The PvPvE role-playing action game arrives 18th March exclusively o…",
-   "link": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
-   "pubDate": "2026-12-11T02:09:30.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-from-The-Duskbloods-showing-a-female-character-in-a-blue-jakcet-and-hat-standing-against-the-backdrop-of-a-dark-starry-sky.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [
-    "new",
-    "release",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026"
-    }
-   ]
-  },
-  {
-   "title": "One of the best Tales games ever is getting a remake 20 years later",
-   "summary": "Tales of the Abyss Reprise will launch in 2027.",
-   "link": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
-   "pubDate": "2026-12-11T02:09:19.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/xH6w7AhnA9HAm92MxzKZYQ-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/"
-    }
-   ]
-  },
-  {
-   "title": "「メトロ2039」シリーズ屈指のダークさを匂わす新規映像を公開",
-   "summary": "TheGameAwards2026で，4AGamesは2027年2月5日（日本時間）に発売する新作ゲーム「メトロ2039」の新規映像を公開した。本作は，FPS「メトロ」シリーズの最新作で，シリーズ作品のなかでも最もダークな作品になるとされている。",
-   "link": "https://www.4gamer.net/games/998/G099882/20261211022/",
-   "pubDate": "2026-12-11T02:09:16.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/998/G099882/20261211022/"
-    }
-   ]
-  },
-  {
-   "title": "You can play an hour of Exodus right now on Steam",
-   "summary": "And play as whichever Jun you fancy.",
-   "link": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
-   "pubDate": "2026-12-11T02:09:10.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/kcSfHbRAR4G3mSuxcTAmR7-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/"
-    }
-   ]
-  },
-  {
-   "title": "Exodus Demo Is Out Now, You Can Try the Mass Effect-Like RPG for Free",
-   "summary": "The newly released demo for the spacefaring RPG Exodus covers an entire mission, showing a big chunk of combat and story.",
-   "link": "https://www.ign.com/articles/exodus-demo-is-out-now-you-can-try-the-mass-effect-like-rpg-for-free",
-   "pubDate": "2026-12-11T02:08:56.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assets-prd.ignimgs.com/2026/10/28/exodusthumb-1793209017344.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "release",
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/exodus-demo-is-out-now-you-can-try-the-mass-effect-like-rpg-for-free"
     }
    ]
   }
