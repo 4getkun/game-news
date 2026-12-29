@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T06:47:54.025Z",
+ "generatedAt": "2026-12-29T07:48:12.802Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1482,
+  "exact": 1483,
   "syndicated": 61,
   "similar": 297,
   "syndicatedTotal": 388,
@@ -5195,6 +5195,25 @@
   {
    "date": "2026-12-28",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "Minecraft Dungeons II",
+   "title": "任天堂、「ニンテンドーeショップ 新春セール」を12月28日から開催中 『Minecraft Dungeons II』33％オフなどSwitch 2・Switchソフトが対象",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSi1XQXFScFUtVUtHRWlWbmFaMy0yb3Z0ZjFqSzE0RVZNSG8xM0JZRWlwOFI3OGVGLVRUNVMyX0VxdDVIVWM0R1RJRGVzR1p2QUhPUk5aRl9CTWpheWpRSw?oc=5",
+   "source": "AppBank",
+   "sources": 1,
+   "categories": [
+    "sale"
+   ],
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-28",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -5429,6 +5448,20 @@
    "platforms": [
     "pc"
    ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-30",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "「D2メガテン」，公式番組「9周年記念悪魔登場スペシャル」を12月30日に配信",
+   "link": "https://www.4gamer.net/games/393/G039361/20261225050/",
+   "source": "4Gamer.net（スマホ）",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -7117,6 +7150,20 @@
   {
    "date": "2027-01-13",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "ペルソナ",
+   "title": "『ペルソナ』シリーズ30周年記念 台北ポップアップストアを台湾「ATT 4 FUN」にて2027年1月13日より開催！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000402.000048489.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-13",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -7334,6 +7381,20 @@
    "categories": [
     "collab"
    ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-19",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "機動戦士ガンダムSEED FREEDOM ZERO",
+   "title": "『機動戦士ガンダムSEED FREEDOM ZERO』の正統ノベライズが2027年1月19日に発売。小笠原智史氏の描き下ろし挿絵を20ページ分収録",
+   "link": "https://news.denfaminicogamer.jp/news/261229q",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -11496,8 +11557,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 982,
-   "accepted": 953
+   "archived": 983,
+   "accepted": 954
   },
   {
    "id": "4gamer-sp",
@@ -11507,8 +11568,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 265,
-   "accepted": 246
+   "archived": 267,
+   "accepted": 248
   },
   {
    "id": "automaton",
@@ -11530,7 +11591,7 @@
    "error": null,
    "fetched": 50,
    "archived": 1201,
-   "accepted": 1028
+   "accepted": 1029
   },
   {
    "id": "gamewatch",
@@ -11551,8 +11612,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1177,
-   "accepted": 1160
+   "archived": 1179,
+   "accepted": 1162
   },
   {
    "id": "inside-games",
@@ -11617,8 +11678,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 591,
-   "accepted": 363
+   "archived": 590,
+   "accepted": 362
   },
   {
    "id": "gnews-newgame",
@@ -11628,8 +11689,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 785,
-   "accepted": 741
+   "archived": 786,
+   "accepted": 742
   },
   {
    "id": "gnews-switch2",
@@ -11639,8 +11700,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1123,
-   "accepted": 921
+   "archived": 1126,
+   "accepted": 924
   },
   {
    "id": "gnews-ps5",
@@ -11672,8 +11733,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26236,
-   "accepted": 468
+   "archived": 26308,
+   "accepted": 471
   },
   {
    "id": "gematsu",
@@ -11727,8 +11788,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 355,
-   "accepted": 355
+   "archived": 354,
+   "accepted": 354
   },
   {
    "id": "pcgamer",
@@ -11743,6 +11804,311 @@
   }
  ],
  "items": [
+  {
+   "title": "「ガールズフロントライン：ブルーコブナント」，公式サイトで事前登録の受付を開始。コミックマーケット109にも出展中",
+   "summary": "サンボーンジャパンは本日（2026年12月29日），シリーズ最新作の協力型PVEシューター「ガールズフロントライン：ブルーコブナント」（PC/iOS/Android）の事前登録受付を公式サイトで開始した。2027年内の配信を予定している。",
+   "link": "https://www.4gamer.net/games/009/G100911/20261229001/",
+   "pubDate": "2026-12-29T07:39:40.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "release",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/009/G100911/20261229001/"
+    }
+   ]
+  },
+  {
+   "title": "【読者プレゼント】『パルワールド』Steam版を抽選で3名様に！【Game*Spark20周年プレゼントキャンペーン🎉🎁】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/29/176612.html",
+   "pubDate": "2026-12-29T07:30:03.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 18,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "パルワールド"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/29/176612.html"
+    }
+   ]
+  },
+  {
+   "title": "任天堂、「ニンテンドーeショップ 新春セール」を12月28日から開催中 『Minecraft Dungeons II』33％オフなどSwitch 2・Switchソフトが対象",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSi1XQXFScFUtVUtHRWlWbmFaMy0yb3Z0ZjFqSzE0RVZNSG8xM0JZRWlwOFI3OGVGLVRUNVMyX0VxdDVIVWM0R1RJRGVzR1p2QUhPUk5aRl9CTWpheWpRSw?oc=5",
+   "pubDate": "2026-12-29T07:20:00.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "AppBank",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "nintendo"
+    ],
+    "off": 33,
+    "free": false
+   },
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [
+    "Minecraft Dungeons II"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AppBank",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSi1XQXFScFUtVUtHRWlWbmFaMy0yb3Z0ZjFqSzE0RVZNSG8xM0JZRWlwOFI3OGVGLVRUNVMyX0VxdDVIVWM0R1RJRGVzR1p2QUhPUk5aRl9CTWpheWpRSw?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "『ペルソナ』シリーズ30周年記念 台北ポップアップストアを台湾「ATT 4 FUN」にて2027年1月13日より開催！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000402.000048489.html",
+   "pubDate": "2026-12-29T07:15:21.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ペルソナ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000402.000048489.html"
+    }
+   ]
+  },
+  {
+   "title": "鳥取・米子しんまち天満屋の2027年初売り「お年玉初夢ガチャ」に高さ2.0mの巨大ガチャ「モンスターカプセル」が登場！",
+   "summary": "巨大ガチャ「モンスターカプセル」の企画・運営を行う株式会社グリーグローブ（本社：東京都文京区／代表取締役：上村 正治）は、2027年1月2日（土）に鳥取県米子市の米子しんまち天満屋で開催される新春イベント...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000096.000141920.html",
+   "pubDate": "2026-12-29T07:15:21.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event",
+    "esports",
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000096.000141920.html"
+    }
+   ]
+  },
+  {
+   "title": "『機動戦士ガンダムSEED FREEDOM ZERO』の正統ノベライズが2027年1月19日に発売。小笠原智史氏の描き下ろし挿絵を20ページ分収録",
+   "summary": "前作に引き続き後藤リウ氏が執筆。何者かに強奪された「ストライクフリーダムガンダム」を取り戻すため、シンたちは再び戦いへと身を投じていく",
+   "link": "https://news.denfaminicogamer.jp/news/261229q",
+   "pubDate": "2026-12-29T07:12:39.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HaqZZ6pboAAy_P4-712x1024.jpeg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "機動戦士ガンダムSEED FREEDOM ZERO"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261229q"
+    }
+   ]
+  },
+  {
+   "title": "『GTA6』出演俳優のひとりが“ゲームは無駄な時間”としてプレイせず。でも収録は3年超、台本のスラングも本場仕込みに直す仕事っぷり",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/29/176611.html",
+   "pubDate": "2026-12-29T07:00:03.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "GTA6"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/29/176611.html"
+    }
+   ]
+  },
+  {
+   "title": "移動距離は40万km。2026年の海外取材，1月のソウルから12月のロサンゼルスまでを振り返る",
+   "summary": "2026年，4Gamerのスタッフは海外取材に36回出かけました。行き先は12の国と地域で，移動距離はおよそ40万km。地球から月までの距離を超えました。ゲームショウに開発者会議，スタジオ訪問，発売前のタイトルの先行体験会と，現地で取材して掲載した記事を1月から順に振り返ります。",
+   "link": "https://www.4gamer.net/games/991/G999110/20261228025/",
+   "pubDate": "2026-12-29T07:00:00.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999110/20261228025/"
+    }
+   ]
+  },
+  {
+   "title": "「D2メガテン」，公式番組「9周年記念悪魔登場スペシャル」を12月30日に配信",
+   "summary": "",
+   "link": "https://www.4gamer.net/games/393/G039361/20261225050/",
+   "pubDate": "2026-12-29T07:00:00.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/393/G039361/20261225050/"
+    }
+   ]
+  },
+  {
+   "title": "『ブーメランヒュー』に21の新バトルフィールドと新キャラ2体を追加。Nintendo Switch向け『ストリートフードDLCパック』が税込600円で配信開始",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPcUpaU1JiMGVqOHYzLUtjODRwMExlV1lOMXFtY0dORVBtTnpKODlERkc2WjR2SXItR2pkOExTMVpfamFmMmJickgxcExMVFNZejVCREc2UWU2eWlPeWg1VA?oc=5",
+   "pubDate": "2026-12-29T06:50:00.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "AppBank",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 18,
+   "categories": [
+    "release",
+    "update"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch"
+   ],
+   "works": [
+    "ブーメランヒュー",
+    "ストリートフードDLCパック"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AppBank",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPcUpaU1JiMGVqOHYzLUtjODRwMExlV1lOMXFtY0dORVBtTnpKODlERkc2WjR2SXItR2pkOExTMVpfamFmMmJickgxcExMVFNZejVCREc2UWU2eWlPeWg1VA?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
   {
    "title": "【最大12人】1500種類以上のガラクタからヘンテコ武器を自由につくれる対戦ゲーム『Knicknock』Steamストアページ公開",
    "summary": "隕石を放つ杖やサッカーボールを撃ち出す銃、マグロソードなど組み合わせは無限大。敵を倒したり、探索やクエストで手に入る“星”の数を競い合う",
@@ -11958,6 +12324,36 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/476/G047609/20261225055/"
+    }
+   ]
+  },
+  {
+   "title": "リアルタイム陣取りバトルゲーム「天下統一オンライン」が16周年！皆さまのご愛顧に感謝し「16周年記念キャンペーン」を開催",
+   "summary": "株式会社マイネット（東京都港区、代表取締役社長：岩城 農）は、スマートフォン向けゲームの運営・開発を行う子会社の株式会社マイネットゲームス（東京都港区、代表取締役社長：岩城 農）が運営する「天下統一...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000119.000038544.html",
+   "pubDate": "2026-12-29T06:00:00.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "天下統一オンライン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000119.000038544.html"
     }
    ]
   },
@@ -15895,7 +16291,7 @@
   },
   {
    "title": "「ドルフロ2」，コミックマーケット109の出展ブースの見どころを紹介",
-   "summary": "",
+   "summary": "「ドールズフロントライン2：エクシリウム」が，12月29日〜31日開催の「コミックマーケット109」に出展する。見どころを紹介。",
    "link": "https://www.4gamer.net/games/548/G054848/20261228034/",
    "pubDate": "2026-12-28T11:09:37.000Z",
    "firstSeen": "2026-12-28T11:47:41.226Z",
@@ -34504,7 +34900,7 @@
    "firstSeen": "2026-12-25T08:47:36.084Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -34529,9 +34925,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sSi1TUGl3R2JBeFZlTkZhd3R4YmtyYkYxTXB5T3NqMEFzYWRNcUREbE9LLWJEOU5mU3k2cVptR3VrN3NLaTdjSmUxUHpudE9lc0twNGRPQQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -51297,6 +51693,35 @@
    ]
   },
   {
+   "title": "1/19＆10＆11 Nintendo Switch 2が当たる抽選会！！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWHFSWDZnU1RmM0JhYW53STRWdnlCMzRqc0JwTXJqelFEOEdzbVJoNTRwZ0tfMlJoVWxYY2VHelZLMDhJTWliM09WeGJKdXJLcEtEcXA0ZHVaTDE4aEdQM1R5Ti1GeEktWXc?oc=5",
+   "pubDate": "2026-12-23T11:36:29.000Z",
+   "firstSeen": "2026-12-29T07:47:57.329Z",
+   "image": null,
+   "source": "家サイト",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "家サイト",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZWHFSWDZnU1RmM0JhYW53STRWdnlCMzRqc0JwTXJqelFEOEdzbVJoNTRwZ0tfMlJoVWxYY2VHelZLMDhJTWliM09WeGJKdXJLcEtEcXA0ZHVaTDE4aEdQM1R5Ti1GeEktWXc?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
    "title": "『イナズマイレブン RE』の発売時期が延期へ",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lMUZYX0p2bnI2bHk1dzlUWWRYNm94VEJPNDN4T0VLVWU5eHNIdFBIcV83MnhaN092NXY3UDhmRnBIYWl2MlVGQ2tVQi1vNXllSGxVVFBxNzVFejA?oc=5",
@@ -55717,7 +56142,7 @@
    "firstSeen": "2026-12-23T05:47:36.220Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-switch2",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -55732,9 +56157,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-switch2",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BS0E4akxQSUNaWlpFMUs1bkZ0WWJlcXZLQzZVVnFfdzhBVkdDTGt2dlJ5b0RhdlgtZVI1OUZ1NWRtM3dLQnRHdGNpQTVyNXpJNXZfNDFoOA?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -191479,384 +191904,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/exodus-demo-is-out-now-you-can-try-the-mass-effect-like-rpg-for-free"
-    }
-   ]
-  },
-  {
-   "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
-   "summary": "The Mass Effect-like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo. It's ava…",
-   "link": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
-   "pubDate": "2026-12-11T02:08:30.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg"
-    }
-   ]
-  },
-  {
-   "title": "EXODUS demo now available",
-   "summary": "A demo for science-fiction action adventure RPG EXODUS is now available for all platforms, developer …",
-   "link": "https://www.gematsu.com/2026/12/exodus-demo-now-available",
-   "pubDate": "2026-12-11T02:08:24.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/EXODUS-Demo_12-10-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 2,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/exodus-demo-now-available"
-    }
-   ]
-  },
-  {
-   "title": "The Duskbloods Release Date Trailer Reveals March 2027 Launch",
-   "summary": "FromSoftware invaded The Game Awards 2026 to reveal The Duskbloods March 2027 release date.",
-   "link": "https://www.ign.com/articles/the-duskbloods-release-date-trailer-reveals-march-2027-launch",
-   "pubDate": "2026-12-11T02:08:20.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-duskbloods-release-date-1796954857314.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "new",
-    "release",
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/the-duskbloods-release-date-trailer-reveals-march-2027-launch"
-    }
-   ]
-  },
-  {
-   "title": "TGA26：フロム・ソフトウェアの完全新作「The Duskbloods」の発売日が2027年3月18日に決定、新たなゲームプレイトレーラーも",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QekM0UTE5UjIxS3p2VWtPNGpNem0ySmhSaEVEOXdqUHJBbUgtNjBnVjRjMDc5ZU5OU2s2QTB1RmU4NlRGcDRZRWpiaw?oc=5",
-   "pubDate": "2026-12-11T02:08:09.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "doope!",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 22,
-   "categories": [
-    "new",
-    "release",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Duskbloods"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "doope!",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QekM0UTE5UjIxS3p2VWtPNGpNem0ySmhSaEVEOXdqUHJBbUgtNjBnVjRjMDc5ZU5OU2s2QTB1RmU4NlRGcDRZRWpiaw?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
-   "title": "フロム・ソフトウェアの新作「The Duskbloods」，発売日が2027年3月18日に決定。The Game Awards 2026で最新映像を公開",
-   "summary": "フロム・ソフトウェアは本日（2026年12月11日），世界最大級のゲーム表彰式典「TheGameAwards2026」にて，NintendoSwitch2用ソフト「TheDuskbloods」（ダスクブラッド）の最新トレーラーを公開し，本作の発売日が2027年3月18日に決定した…",
-   "link": "https://www.4gamer.net/games/897/G089770/20261211024/",
-   "pubDate": "2026-12-11T02:08:00.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://sm.ign.com/ign_jp/screenshot/default/maxresdefault-7_8ssf.jpg",
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 30,
-   "categories": [
-    "new",
-    "release",
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Duskbloods",
-    "The Duskbloods(ダスクブラッド)"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/897/G089770/20261211024/"
-    },
-    {
-     "name": "IGN Japan",
-     "sourceId": "ign-jp",
-     "link": "https://jp.ign.com/the-duskbloods/84771/the-duskbloods2027318-the-game-awards-2026"
-    },
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JSlM5dDZMX1dBeHpOYTZKWVdrd0ZhMGpxNGQ3aV9RU0NmV0RKTl8wTC1pREp4UHROY2JMTjA2MDZtM3A1dmE3b1lKRlVBMDBnckZOR1oxQ0JmZw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "三上真司氏の最新作『PROJECT SANGUIS』は謎のホラーゲーム。旧約聖書の「ヨブ記」第1章第7節から謎めいた文章を引用【The Game Awards 2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Xd2pXYVhxaTdEdHRwWEsxdVROWUJ1aUNYcjBKekZqeUk4MmRSM29xeWRkTElJTTI2TzRfNFRsV1RFSGhWeVdGc0hYenhDQ2liU0laMi1nTQ?oc=5",
-   "pubDate": "2026-12-11T02:08:00.000Z",
-   "firstSeen": "2026-12-11T12:48:07.690Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "PROJECT SANGUIS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Xd2pXYVhxaTdEdHRwWEsxdVROWUJ1aUNYcjBKekZqeUk4MmRSM29xeWRkTElJTTI2TzRfNFRsV1RFSGhWeVdGc0hYenhDQ2liU0laMi1nTQ?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
-   "title": "ドラマ『フォールアウト』シーズン3が2027年夏に配信決定。本編の一部をチラ見せする映像も公開",
-   "summary": "人気終末RPGシリーズを原作とする実写ドラマ。文明崩壊から200年後、地下シェルター育ちの女性が父を探すため地上に旅立つ",
-   "link": "https://news.denfaminicogamer.jp/news/261211v",
-   "pubDate": "2026-12-11T02:07:51.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS003660-1024x575.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "release",
-    "update",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "フォールアウト"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/261211v"
-    }
-   ]
-  },
-  {
-   "title": "The Duskbloods Hits Switch 2 On March 18",
-   "summary": "The Switch 2 game The Duskbloods will launch on March 18, 2027, it was announced tonight during The Game Awards. The game was previously set…",
-   "link": "https://www.gamespot.com/articles/the-duskbloods-hits-switch-2-on-march-18/",
-   "pubDate": "2026-12-11T02:07:29.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/duskbloods.png?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 14,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/the-duskbloods-hits-switch-2-on-march-18/"
-    }
-   ]
-  },
-  {
-   "title": "『キングダム ハーツIV』新トレイラー！ソラが「ホーンテッドマンション」へ、『FF7』ヴィンセントや『ズートピア』も登場【TGA2026】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/175962.html",
-   "pubDate": "2026-12-11T02:06:54.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "キングダム ハーツIV",
-    "FF7",
-    "ズートピア"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/175962.html"
-    }
-   ]
-  },
-  {
-   "title": "Crystal Dynamics announces action adventure game The Lord of the Rings: Legolas",
-   "summary": "Tomb Raider series developer Crystal Dynamics has announced The Lord of the Rings: Legolas, an …",
-   "link": "https://www.gematsu.com/2026/12/crystal-dynamics-announces-action-adventure-game-the-lord-of-the-rings-legolas",
-   "pubDate": "2026-12-11T02:05:44.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/LotR-Legolas-Ann_12-10-26.jpg",
-   "source": "Gematsu",
-   "sourceId": "gematsu",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gematsu",
-     "sourceId": "gematsu",
-     "link": "https://www.gematsu.com/2026/12/crystal-dynamics-announces-action-adventure-game-the-lord-of-the-rings-legolas"
-    }
-   ]
-  },
-  {
-   "title": "『バイオハザード』生みの親・三上真司氏による謎の新作『Project Sanguis』発表。かねて伝えられていたUnbound GamesのAAA級タイトル。映像には血に濡れた壁や怪物、聖書からの引用が",
-   "summary": "トレーラーには血に濡れた壁や怪物、聖書・ヨブ記からの引用が。主は言われた、「あなたはどこから来たか」。サタンは答えて言った、「地を行きめぐり、あちこちを歩いてきた」",
-   "link": "https://news.denfaminicogamer.jp/news/2612114f",
-   "pubDate": "2026-12-11T02:05:24.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS003559.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バイオハザード",
-    "PROJECT SANGUIS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612114f"
-    }
-   ]
-  },
-  {
-   "title": "Capcom announces a new Dead Rising, the first in 10 years",
-   "summary": "Looking good, Frank.",
-   "link": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
-   "pubDate": "2026-12-11T02:04:45.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/L869wEdmFp9RFihj8rwbv6-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/"
     }
    ]
   }
