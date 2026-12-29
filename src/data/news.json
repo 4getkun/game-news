@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T02:52:22.326Z",
+ "generatedAt": "2026-12-29T03:47:59.968Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1479,
+  "exact": 1480,
   "syndicated": 61,
   "similar": 296,
   "syndicatedTotal": 389,
@@ -5316,6 +5316,40 @@
     "release",
     "collab"
    ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-29",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "叫魂",
+   "title": "1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
+   "link": "https://www.4gamer.net/games/048/G104888/20261225027/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "new",
+    "release",
+    "demo"
+   ],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2026-12-29",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": "ガッチャ!サバイバー",
+   "title": "『ガッチャ！サバイバー』2026年12月29日（火）発売！FB777氏がプロデュース、べすとまん氏が開発を担当したローグライクアクション！",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WWJSYkhGb1NUcndXMjRRWFlmRzJnTjM5ai1UUXJJbC1zdE1QOUJWV3ppcU54dFJhbzBDWm45ckhUZG4ySzBpeUY5SHZXUjRYcEhrZklpLU1PdTg?oc=5",
+   "source": "GameWith",
+   "sources": 1,
+   "categories": [],
    "platforms": [],
    "spoiler": false
   },
@@ -11466,8 +11500,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 981,
-   "accepted": 952
+   "archived": 982,
+   "accepted": 953
   },
   {
    "id": "4gamer-sp",
@@ -11488,8 +11522,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 565,
-   "accepted": 560
+   "archived": 564,
+   "accepted": 559
   },
   {
    "id": "denfaminico",
@@ -11499,8 +11533,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1189,
-   "accepted": 1018
+   "archived": 1195,
+   "accepted": 1023
   },
   {
    "id": "gamewatch",
@@ -11510,8 +11544,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 572,
-   "accepted": 530
+   "archived": 573,
+   "accepted": 531
   },
   {
    "id": "gamespark",
@@ -11521,8 +11555,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1176,
-   "accepted": 1159
+   "archived": 1175,
+   "accepted": 1158
   },
   {
    "id": "inside-games",
@@ -11533,7 +11567,7 @@
    "error": null,
    "fetched": 50,
    "archived": 2003,
-   "accepted": 1522
+   "accepted": 1523
   },
   {
    "id": "ps-blog",
@@ -11573,9 +11607,9 @@
    "name": "Googleニュース「ファミ通」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
    "archived": 645,
    "accepted": 492
   },
@@ -11584,9 +11618,9 @@
    "name": "Googleニュース「電撃オンライン」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 100,
    "archived": 593,
    "accepted": 366
   },
@@ -11595,44 +11629,44 @@
    "name": "Googleニュース「新作ゲーム」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 780,
-   "accepted": 738
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 782,
+   "accepted": 740
   },
   {
    "id": "gnews-switch2",
    "name": "Googleニュース「Nintendo Switch 2」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 1122,
-   "accepted": 920
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 1123,
+   "accepted": 921
   },
   {
    "id": "gnews-ps5",
    "name": "Googleニュース「PS5 発売」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 603,
-   "accepted": 548
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 605,
+   "accepted": 550
   },
   {
    "id": "gnews-update",
    "name": "Googleニュース「ゲーム アップデート」",
    "kind": "aggregator",
    "lang": "ja",
-   "ok": false,
-   "error": "Status code 503",
-   "fetched": 0,
-   "archived": 453,
-   "accepted": 348
+   "ok": true,
+   "error": null,
+   "fetched": 100,
+   "archived": 454,
+   "accepted": 350
   },
   {
    "id": "prtimes",
@@ -11642,8 +11676,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 26099,
-   "accepted": 461
+   "archived": 26119,
+   "accepted": 463
   },
   {
    "id": "gematsu",
@@ -11664,8 +11698,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 916,
-   "accepted": 916
+   "archived": 914,
+   "accepted": 914
   },
   {
    "id": "eurogamer",
@@ -11708,11 +11742,495 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 570,
-   "accepted": 570
+   "archived": 569,
+   "accepted": 569
   }
  ],
  "items": [
+  {
+   "title": "耳元で「ふーふー」と吐息が…！ヘッドホン推奨の『おかゆにゅ～～む！R』から『けものティータイム』まで、冬の夜に浸るASMR美少女ゲーム5選【特集】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/29/193481.html",
+   "pubDate": "2026-12-29T03:30:03.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "おかゆにゅ~~む!R",
+    "けものティータイム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/29/193481.html"
+    }
+   ]
+  },
+  {
+   "title": "スマホ向け本格オンラインRPG『剣と魔法のログレス いにしえの女神』＜お正月は黄金ヒツジを探していい夢を♪年末の特別なガチャも販売！＞",
+   "summary": "株式会社マーベラス（代表取締役社長：照井 慎一／所在地：東京都品川区）は、スマートフォン向け本格オンラインRPG『剣と魔法のログレス いにしえの女神』において、2026/12/28(月)に「もこもこドリーマー」の開...",
+   "link": "https://prtimes.jp/main/html/rd/p/000002390.000016719.html",
+   "pubDate": "2026-12-29T03:15:18.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "剣と魔法のログレス いにしえの女神"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000002390.000016719.html"
+    }
+   ]
+  },
+  {
+   "title": "『進撃の巨人』エレンとリヴァイの特別なサウナスイートが日田温泉に誕生！「進撃のサウナ旅館」12月29日予約開始！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000015.000097357.html",
+   "pubDate": "2026-12-29T03:15:18.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "進撃の巨人"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000015.000097357.html"
+    }
+   ]
+  },
+  {
+   "title": "「お城EXPO」がお城ファンの熱すぎるお祭りだった。大河ドラマ誘致の署名活動からVRお城バンジー（人力）、『信長の野望 真戦』『三國志 真戦』の甲冑＆ミニチュア展示まで、全国からお城と歴史コンテンツが集結",
+   "summary": "「お城EXPO」がお城ファンの熱すぎるお祭りだった。大河ドラマ誘致の署名活動からVRお城バンジー（人力）、『信長の野望 真戦』『三國志 真戦』の甲冑＆ミニチュア展示まで、全国からお城と歴史コンテンツが集結",
+   "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229a",
+   "pubDate": "2026-12-29T03:00:58.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/x04-1024x575.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "vr"
+   ],
+   "works": [
+    "信長の野望 真戦",
+    "三國志 真戦"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229a"
+    }
+   ]
+  },
+  {
+   "title": "『ファイアーエムブレム 万紫千紅』が終わらない。178時間遊んでようやく気づいた、あまりにも「やり直したくなる」ゲームの異常性について",
+   "summary": "『ファイアーエムブレム 万紫千紅』を178時間遊んで、まだクリアしていない。あまりにも「やり直したくなる」ゲームの異常性について",
+   "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229b",
+   "pubDate": "2026-12-29T03:00:19.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image20-12-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 9,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ファイアーエムブレム 万紫千紅"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229b"
+    }
+   ]
+  },
+  {
+   "title": "コマンド選択式なのに剣戟アクションがあまりにもかっこよすぎる。じっくり考え抜いた一手一手が超高速の殺陣になる剣劇アドベンチャー『剣客道中』がすごい。「大阪ゲームダンジョン2」レポート",
+   "summary": "達人同士の一瞬の攻防を、「静と動」の時間が切り替わるコマンドバトルで表現した剣戟アドベンチャー",
+   "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229t",
+   "pubDate": "2026-12-29T03:00:18.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image10-14-1024x572.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "剣客道中"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229t"
+    }
+   ]
+  },
+  {
+   "title": "“1990年代の中国”が舞台のサイコロジカルホラーゲーム『叫魂』体験版がSteamで配信開始。ポケベルを手に、町の終焉にまつわる謎を追う",
+   "summary": "12月29日、12AM BLACKOUTは、『叫魂（きょうこん）』無料体験版の配信を、Steamにて開始した。 同作は、シネマティックな物語体験を特徴とする一人称視点のサイコロジカルホラーゲームだ。2027年にPC（Steam）およびPlayStation 5向けに発売を予定して…",
+   "link": "https://news.denfaminicogamer.jp/news/2612292k",
+   "pubDate": "2026-12-29T03:00:14.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/20261214184309_1-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 25,
+   "categories": [
+    "release",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "pc"
+   ],
+   "works": [
+    "叫魂"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/2612292k"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】むっちり太もも×くびれたウエストで際立つS字カーブが美しすぎ！クールな視線で射抜く『NTE』クロバネの美女レイヤー【写真8枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/29/193480.html",
+   "pubDate": "2026-12-29T03:00:04.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "NTE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/29/193480.html"
+    }
+   ]
+  },
+  {
+   "title": "1999年12月31日、終焉を迎えた中国の小さな町へ―新作ホラー『叫魂』のまとわりつく恐怖を薄暗い雑居ビルの一室で体験してきた【先行プレイレポ】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/29/176607.html",
+   "pubDate": "2026-12-29T03:00:03.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "叫魂"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/29/176607.html"
+    }
+   ]
+  },
+  {
+   "title": "1990年代の中国を舞台とするホラーゲーム「叫魂」，体験版をSteamで本日配信。翡翠ホテルに隠された過去の秘密に迫る",
+   "summary": "中国・上海を拠点とするゲーム開発チーム12AMBLACKOUTは本日，新作ホラーゲーム「叫魂」のPC向け体験版をSteamで配信した。1990年代の中国を舞台に，当時の暮らしや民間信仰を織り交ぜながら恐怖を描く作品だ。体験版では，翡翠ホテルを探索し，そこに隠された過去の出来事を探…",
+   "link": "https://www.4gamer.net/games/048/G104888/20261225027/",
+   "pubDate": "2026-12-29T03:00:00.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "new",
+    "release",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "叫魂"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/048/G104888/20261225027/"
+    }
+   ]
+  },
+  {
+   "title": "1999年の中国で起きた終焉を追体験するアジアンホラー「叫魂 JIAOHUN」先行プレイレポート信号灯とレンズを頼りに不気味なホテルを探索",
+   "summary": "中国のゲームメーカー、12AM BLACKOUTは、プレイステーション 5/PC用サイコロジカルホラーゲーム「叫魂 JIAOHUN」を2027年に発売する。価格は未定。",
+   "link": "https://game.watch.impress.co.jp/docs/preview/2165365.html",
+   "pubDate": "2026-12-29T03:00:00.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 7,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/preview/2165365.html"
+    }
+   ]
+  },
+  {
+   "title": "任天堂の2026年ダウンロードランキング―Switch 2は『ぽこ あ ポケモン』が首位、売上額で集計",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Sd3JPU3doMUxINEd3TnJVdDVPajlWVlFndEhKSzJxd1dDaEtyZnRxV01JQ214bG9XaVRKalZFNDMzTm5vLVAxdTlHay1Pbk9JZkhSSEZFQWhkTnlXbGhHb2lITdIBaEFVX3lxTFBkYlpWcXRWWjBZbElkalpwb2tyLW5mbExkWHZWZDFSVlM5RndxVExsaU9wZ0l5eWFkY0dPWW5rU2J6aFV2Sy1MX3hLVHFNQXo3eEk1UlIxQUdxRTU4MnMtYXVXejI2MG1f?oc=5",
+   "pubDate": "2026-12-29T02:59:33.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "財経新聞",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "business",
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [
+    "ぽこ あ ポケモン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "財経新聞",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Sd3JPU3doMUxINEd3TnJVdDVPajlWVlFndEhKSzJxd1dDaEtyZnRxV01JQ214bG9XaVRKalZFNDMzTm5vLVAxdTlHay1Pbk9JZkhSSEZFQWhkTnlXbGhHb2lITdIBaEFVX3lxTFBkYlpWcXRWWjBZbElkalpwb2tyLW5mbExkWHZWZDFSVlM5RndxVExsaU9wZ0l5eWFkY0dPWW5rU2J6aFV2Sy1MX3hLVHFNQXo3eEk1UlIxQUdxRTU4MnMtYXVXejI2MG1f?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "放置型農業ゲーム『コトコト農園 〜キーボードで育つちいさな世界〜』発売日が2027年1月14日（木）に決定！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZXhlRlpuSS1KVnF3RlUteEFzUzMwUS1BOE5nM1RWc1ZZTTR4UTRVUkt0OVVELVVneXJoUXFvbGJlbF9MQmpSMk53elZmQ1R5N1o3dGxKeFRzbjg?oc=5",
+   "pubDate": "2026-12-29T02:57:59.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "コトコト農園 〜キーボードで育つちいさな世界〜"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZXhlRlpuSS1KVnF3RlUteEFzUzMwUS1BOE5nM1RWc1ZZTTR4UTRVUkt0OVVELVVneXJoUXFvbGJlbF9MQmpSMk53elZmQ1R5N1o3dGxKeFRzbjg?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "“偉い宣伝担当”は本当に偉かった！ホロライブ「水宮枢」が自作ゲーム企画で見せた完璧すぎる企画力と進行力【#ホロ幸運研究所】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/29/193479.html",
+   "pubDate": "2026-12-29T02:50:02.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/29/193479.html"
+    }
+   ]
+  },
+  {
+   "title": "【無料】名画「落穂拾い」モチーフの爽快すぎるアクションゲーム『落穂拾い2』がブラウザで公開中。多くの人が知る“あの農婦”が絵画を飛び出し麦畑や海、夜空を駆ける",
+   "summary": "多くの人が知る“あの農婦”が絵画を飛び出し麦畑や海、夜空を駆ける。やたらと壮大な音楽とともに大量の落穂を回収していく姿がシュール",
+   "link": "https://news.denfaminicogamer.jp/news/261229h",
+   "pubDate": "2026-12-29T02:46:23.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/2fe54eca35b28ec1325e630506394b02-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 14,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "落穂拾い2"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261229h"
+    }
+   ]
+  },
+  {
+   "title": "ゴールドマン・サックス研究レポート：bilibili新作ゲーム『三国：王道天下』はリリース当初堅調、「買い」格付けを維持。目標株価は17米ドルおよび132香港ドル",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXdRaFZmUElFV2N3WWNpR2VGbDRWTnFkbS1JNm5RbjRIek54MGFqakN1dW1TSG9UU29qeTJhVnpmcmRSenRpTkpIeWlEdlotM0dENlhUTXdfSTBfZHJteWREaV9hMEFXdEZSdWE1T3ptVlJaOV8xNUg0V0pYSm84M1I5WkVJRUx6YmxjVjhFS1o2Tk84Q1lMb1N6blpEdkdnMDROQnlfa2RnRldOSXpBUQ?oc=5",
+   "pubDate": "2026-12-29T02:40:31.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "深潮TechFlow",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 13,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "三国:王道天下"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "深潮TechFlow",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXdRaFZmUElFV2N3WWNpR2VGbDRWTnFkbS1JNm5RbjRIek54MGFqakN1dW1TSG9UU29qeTJhVnpmcmRSenRpTkpIeWlEdlotM0dENlhUTXdfSTBfZHJteWREaV9hMEFXdEZSdWE1T3ptVlJaOV8xNUg0V0pYSm84M1I5WkVJRUx6YmxjVjhFS1o2Tk84Q1lMb1N6blpEdkdnMDROQnlfa2RnRldOSXpBUQ?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
   {
    "title": "なぜ世界は『ストレンジャー ザン ヘヴン』の「Tupac 出演」に熱狂したのか。その答えは「30年前に亡くなったレジェンドすぎるラッパー」がゲームの中で復活するから。2Pacは何度でも蘇る",
    "summary": "スヌープ・ドッグの提案により「30年前に復活した伝説のラッパー」がゲームで復活。実はこの人、何回も復活している。",
@@ -11738,6 +12256,35 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/kikakuthetower/261229z"
+    }
+   ]
+  },
+  {
+   "title": "『ガッチャ！サバイバー』2026年12月29日（火）発売！FB777氏がプロデュース、べすとまん氏が開発を担当したローグライクアクション！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WWJSYkhGb1NUcndXMjRRWFlmRzJnTjM5ai1UUXJJbC1zdE1QOUJWV3ppcU54dFJhbzBDWm45ckhUZG4ySzBpeUY5SHZXUjRYcEhrZklpLU1PdTg?oc=5",
+   "pubDate": "2026-12-29T02:36:33.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "GameWith",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ガッチャ!サバイバー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GameWith",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00WWJSYkhGb1NUcndXMjRRWFlmRzJnTjM5ai1UUXJJbC1zdE1QOUJWV3ppcU54dFJhbzBDWm45ckhUZG4ySzBpeUY5SHZXUjRYcEhrZklpLU1PdTg?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -11858,6 +12405,35 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/759/G075961/20261221054/"
+    }
+   ]
+  },
+  {
+   "title": "エンターグラム、A²機関によるセルフメディアミックス作品「少女死神執行官執行」を題材とした新作ゲームプロジェクトを発表",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBuemdQNmozc3o2ZlhLazB4cG5vTlVtNlVVb1VkdHRSZ1lOOHp4bW83R1FMc3YzcHZGN09oWXpFWmhDVG5k?oc=5",
+   "pubDate": "2026-12-29T02:30:00.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "gamebiz【ゲームビズ】",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "gamebiz【ゲームビズ】",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBuemdQNmozc3o2ZlhLazB4cG5vTlVtNlVVb1VkdHRSZ1lOOHp4bW83R1FMc3YzcHZGN09oWXpFWmhDVG5k?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -12005,6 +12581,35 @@
      "name": "Nintendo Life",
      "sourceId": "nintendolife",
      "link": "https://www.nintendolife.com/news/2026/12/dragon-ball-fighterz-continues-the-fight-in-2027-with-a-new-balance-patch"
+    }
+   ]
+  },
+  {
+   "title": "【ウィズダフネ】インフレはさせない――装備もキャラも使い捨てないバランス設計《2周年インタビュー③》",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IQmFpdTh4Z2oyUVhINGZRZ25ZTk1wb1E0R0FtVGoyUzNSNGI4emtVYWk2dUNIS1RwandrdnVtTXo4U0FKak1iN1NYXzd0a2thbG40eTdfZGwyQQ?oc=5",
+   "pubDate": "2026-12-29T01:50:00.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IQmFpdTh4Z2oyUVhINGZRZ25ZTk1wb1E0R0FtVGoyUzNSNGI4emtVYWk2dUNIS1RwandrdnVtTXo4U0FKak1iN1NYXzd0a2thbG40eTdfZGwyQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -25094,7 +25699,7 @@
    "syndicated": false,
    "kind": "press",
    "lang": "ja",
-   "score": 6,
+   "score": 10,
    "categories": [
     "mobile",
     "review"
@@ -50509,6 +51114,35 @@
    ]
   },
   {
+   "title": "『幻水SP』バルバロッサ＆ヒスイ参戦！ 第4章や装備分離が実装",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0MDhxNEJJc2VEQzVPMmlQLURVLW5hRGJXdHUyS3J0d1RVd2Z0NlpzTE9EZXl3TFVLdV9iaEpKUDA2N3dId2lNT0QtYzlSVlRFdWhTcVZyZDNSQQ?oc=5",
+   "pubDate": "2026-12-23T10:43:00.000Z",
+   "firstSeen": "2026-12-29T03:47:39.409Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "幻水SP"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0MDhxNEJJc2VEQzVPMmlQLURVLW5hRGJXdHUyS3J0d1RVd2Z0NlpzTE9EZXl3TFVLdV9iaEpKUDA2N3dId2lNT0QtYzlSVlRFdWhTcVZyZDNSQQ?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
    "title": "「maimai でらっくす」，第2回キャラクター人気投票の結果を発表",
    "summary": "",
    "link": "https://www.4gamer.net/games/043/G104364/20261223035/",
@@ -52295,6 +52929,37 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000718.000128894.html"
+    }
+   ]
+  },
+  {
+   "title": "『剣客道中』殺陣の駆け引きをコマンドバトルで表現した剣劇アドベンチャーが開発中。「じっくり選んだ一手」が「達人の読み合い」になる",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVUU3dFJyMkFpNEJJTUdnRGNDQm5UamdkR3ZMbEFhbXQxR3ppaEoxYWxaVnJkektZRWtzTC1Ca3k1Q0JYblRGRTVMSDBnRkx4d0FkY0VSSQ?oc=5",
+   "pubDate": "2026-12-23T08:37:00.000Z",
+   "firstSeen": "2026-12-24T04:47:39.851Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "剣客道中"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kVUU3dFJyMkFpNEJJTUdnRGNDQm5UamdkR3ZMbEFhbXQxR3ppaEoxYWxaVnJkektZRWtzTC1Ca3k1Q0JYblRGRTVMSDBnRkx4d0FkY0VSSQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -146012,6 +146677,35 @@
    ]
   },
   {
+   "title": "『三國志 真戦』大型アプデ情報公開。1000連無料のサーバーやAI参軍が登場",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkMndUNHdSbGY2RTVvaDF5ZGVaMmkwTjB5dVJKbG9LTEFNUDA0OTdlYktnNnVUZUhDZDdVWlpIVGt3SmdYY3lNWDd1aGxtWDZaOWxodmJnYmNUUQ?oc=5",
+   "pubDate": "2026-12-15T03:00:00.000Z",
+   "firstSeen": "2026-12-15T17:47:36.340Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-update",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "三國志 真戦"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-update",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkMndUNHdSbGY2RTVvaDF5ZGVaMmkwTjB5dVJKbG9LTEFNUDA0OTdlYktnNnVUZUhDZDdVWlpIVGt3SmdYY3lNWDd1aGxtWDZaOWxodmJnYmNUUQ?oc=5",
+     "via": "Googleニュース「ゲーム アップデート」"
+    }
+   ]
+  },
+  {
    "title": "『ワンピース カードゲーム』4周年パック「世界最強の戦士」が抽選販売！新たなデザインの覇王色SPがカッコ良い",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2026/12/15/192706.html",
@@ -191200,668 +191894,6 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2163922.html"
-    }
-   ]
-  },
-  {
-   "title": "『キングダムハーツ4』新映像にヴィンセントが登場。『ズートピア』のワールドもチラ見せ【The Game Awards 2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HaXpXczVFcFhTNzFpc25MNjhFRkZ0dGF0eGJsejg0OGVGZGxQYU8yc19iQ2l5NjJaSHpFc29HMjdFQW92a1dVNzZ4cEc3eFRhTm1oaUs2TzNndw?oc=5",
-   "pubDate": "2026-12-11T01:53:00.000Z",
-   "firstSeen": "2026-12-11T19:47:35.694Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "キングダムハーツ4",
-    "ズートピア"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HaXpXczVFcFhTNzFpc25MNjhFRkZ0dGF0eGJsejg0OGVGZGxQYU8yc19iQ2l5NjJaSHpFc29HMjdFQW92a1dVNzZ4cEc3eFRhTm1oaUs2TzNndw?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "Metro 2039 sets the scene with a dark new trailer that puts real in-game footage onto 35mm film for authenticity",
-   "summary": "You have to hand it to Deep Silver and 4A Games: the publisher/developer duo don't do things by halves. Today, during the 2026 Game Awards s…",
-   "link": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards",
-   "pubDate": "2026-12-11T01:52:00.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assetsio.gnwcdn.com/Metro-2039-header_idyG4WE.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "trailer",
-    "media"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards"
-    }
-   ]
-  },
-  {
-   "title": "Who is Aurelia Vanderhoff in The Witcher 4?",
-   "summary": "She's no vegetarian, I'll tell you that much.",
-   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-aurelia-vanderhoff/",
-   "pubDate": "2026-12-11T01:51:38.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/bhHmnmpMY44tWKuMhtZft8-1920-80.png",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-aurelia-vanderhoff/"
-    }
-   ]
-  },
-  {
-   "title": "三上真司氏のUNBOUND×SHIFT UPによる『Codename: Rain』発表。少女が暗闇の中を手探りで進んでいく【The Game Awards 2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VeGw5WHJ2SENPRjVQUmt3UFZZeGlHMDRRT3Z5blJZTGRqYnRiN252aDFmZmZlTFgtbVRGVU5WUE9XNHhjWXlTMVdudDFBWEljeXVfWkYtMA?oc=5",
-   "pubDate": "2026-12-11T01:51:00.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Codename: Rain"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VeGw5WHJ2SENPRjVQUmt3UFZZeGlHMDRRT3Z5blJZTGRqYnRiN252aDFmZmZlTFgtbVRGVU5WUE9XNHhjWXlTMVdudDFBWEljeXVfWkYtMA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "『バイオハザード』生みの親・三上真司氏の新作『PROJECT SANGUIS』発表―スタジオでは新作3本が進行中【TGA2026】",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/175955.html",
-   "pubDate": "2026-12-11T01:50:58.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バイオハザード",
-    "PROJECT SANGUIS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/175955.html"
-    }
-   ]
-  },
-  {
-   "title": "Project Sanguis Revealed, New Horror Game from Original Resident Evil Director Shinji Mikami",
-   "summary": "Blood-bending and bible verses take center stage in the reveal of Shinji Mikami's next horror game called Project Sanguis.",
-   "link": "https://www.ign.com/articles/project-sanguis-revealed-new-horror-game-from-original-resident-evil-director-shinji-mikami",
-   "pubDate": "2026-12-11T01:50:22.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/project-sanguis-thumbnail-1796950338050.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/project-sanguis-revealed-new-horror-game-from-original-resident-evil-director-shinji-mikami"
-    }
-   ]
-  },
-  {
-   "title": "クリスマスはこのセーターでデュエル！「遊☆戯☆王 デュエルモンスターズ」の迫力ありすぎるアグリーセーターが発売中",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/11/192475.html",
-   "pubDate": "2026-12-11T01:50:03.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192475.html"
-    }
-   ]
-  },
-  {
-   "title": "『FF7リベレーション』最新映像に『FF7AC』カダージュの姿が！【The Game Awards 2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EeVUtTWl4dDZTRDF5SHUtR2ZVa0wxeHpibHhWaEpWS1FJRU9QY3hiY21SYkdJV2haWWNkMktxMzFITHhickw1bndNS3EzNVBhYm9oOVRZcElqUQ?oc=5",
-   "pubDate": "2026-12-11T01:50:00.000Z",
-   "firstSeen": "2026-12-11T05:47:34.020Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FF7 リベレーション",
-    "FF7AC"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EeVUtTWl4dDZTRDF5SHUtR2ZVa0wxeHpibHhWaEpWS1FJRU9QY3hiY21SYkdJV2haWWNkMktxMzFITHhickw1bndNS3EzNVBhYm9oOVRZcElqUQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    },
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01RHNralZqMGhqX1Z0WHV6MV9ELS10NThUVDJ2ZTBvX29ISjc4ekpaalp5TXozczZxcmhMOGNtdTFsVHY4ZmdTdTd0MWdSdXY3aVVKM1hwRQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "『FF7 リベレーション』最新映像で『アドベントチルドレン』のシーンが！対峙するのは「ザックス」と「カダージュ」",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/11/192474.html",
-   "pubDate": "2026-12-11T01:49:54.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FF7 リベレーション",
-    "アドベントチルドレン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192474.html"
-    }
-   ]
-  },
-  {
-   "title": "Fallout Season 3 Gets Summer 2027 Release and First Look at Liberty Prime",
-   "summary": "At long last, Amazon has shared a first look at the next season of Fallout, which is confirmed to release on Prime Video in summer 2027.",
-   "link": "https://www.ign.com/articles/fallout-season-3-gets-summer-2027-release-and-first-look-liberty-prime",
-   "pubDate": "2026-12-11T01:49:49.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/screenshot-2026-12-11-015320-1796954036291.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/fallout-season-3-gets-summer-2027-release-and-first-look-liberty-prime"
-    }
-   ]
-  },
-  {
-   "title": "『キングダム ハーツ4』に『ズートピア』が登場決定！ニックとジュディが、狼風になったソラと出会う。また『ホーンテッドマンション』のワールドでは『FF7』のヴィンセントとも出会う",
-   "summary": "さまざまな種族が集うズートピアンたちの楽園で、ふたりの捜査に協力できるのか？グラフィックがもふもふすぎて期待大 #TheGameAwards",
-   "link": "https://news.denfaminicogamer.jp/news/2612112s",
-   "pubDate": "2026-12-11T01:49:21.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS003282-1024x568.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "キングダム ハーツ4",
-    "ズートピア",
-    "ホーンテッドマンション",
-    "FF7"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612112s"
-    }
-   ]
-  },
-  {
-   "title": "Who is Tankred in The Witcher 4?",
-   "summary": "Once upon a time, Ciri's husband-to-be. Less importantly, king of Kovir.",
-   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen/",
-   "pubDate": "2026-12-11T01:49:20.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/dY545xdtmNiHSDHEAxmPyZ-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen/"
-    }
-   ]
-  },
-  {
-   "title": "『バイオショック』シリーズ約13年ぶりの完全新作『メメントモリ』が発表。新たな都市が舞台",
-   "summary": "プレイヤーは生と死、そして人間の野望がもたらす代償に向き合う。ティザー映像では、雪深い地でひとりの男性が目を覚ます様子が確認できる",
-   "link": "https://news.denfaminicogamer.jp/news/2612113n",
-   "pubDate": "2026-12-11T01:49:19.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000043.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バイオショック",
-    "メメントモリ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612113n"
-    }
-   ]
-  },
-  {
-   "title": "New Kingdom Hearts 4 Trailer Shows Furry Sora in Zootopia",
-   "summary": "Square Enix debuted a new trailer for Kingdom Hearts IV at The Game Awards 2026, which showed some of the new worlds we'll be visiting when…",
-   "link": "https://www.ign.com/articles/kingdom-hearts-4-is-finally-going-to-zootopia-with-vincent-valentine",
-   "pubDate": "2026-12-11T01:48:42.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/screenshot-2026-12-10-at-21-04-34-1796954690341.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/kingdom-hearts-4-is-finally-going-to-zootopia-with-vincent-valentine"
-    }
-   ]
-  },
-  {
-   "title": "Who is Iorveth in The Witcher 4?",
-   "summary": "He was The Witcher 2's best character and sadly absent from The Witcher 3, but The Game Awards' trailer revealed he's back.",
-   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/",
-   "pubDate": "2026-12-11T01:48:38.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/aoHzjFrukYMUtbcowJDxYW-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 7,
-   "categories": [
-    "new",
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/"
-    }
-   ]
-  },
-  {
-   "title": "Final Fantasy 7 Revelation Trailer Leans Heavily Into Advent Children",
-   "summary": "The Unknown Journey is nearly at its end, with Final Fantasy 7 Revelation set to launch next year on PC and console. As the last part of the…",
-   "link": "https://www.gamespot.com/articles/final-fantasy-7-revelation-trailer-leans-heavily-into-advent-children/",
-   "pubDate": "2026-12-11T01:48:25.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/06/FFVII_Revelation_Switch_2_June_Screenshots_3.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/final-fantasy-7-revelation-trailer-leans-heavily-into-advent-children/"
-    }
-   ]
-  },
-  {
-   "title": "デッドライジングシリーズ最新作「デッドライジング レコニング」が発表に。映画スタジオを舞台にフランク・ウェストが再び暴れまわる",
-   "summary": "本日開催されたゲームアワードイベント「TheGameAwards2026」にて，ゾンビアクションゲーム「デッドライジング」シリーズの最新作「デッドライジングレコニング」が発表された。対応プラットフォームはPC/PS5/XBOXSeriesX|S/NintendoSwitch2で，…",
-   "link": "https://www.4gamer.net/games/066/G106616/20261211017/",
-   "pubDate": "2026-12-11T01:48:17.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 13,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5"
-   ],
-   "works": [
-    "デッドライジング レコニング"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/066/G106616/20261211017/"
-    }
-   ]
-  },
-  {
-   "title": "『ファイナルファンタジーVII リベレーション』、「ザックス」の新映像お披露目。“カダージュ”との緊迫戦闘シーン",
-   "summary": "スクウェア・エニックスは8月26日、『ファイナルファンタジーVII リベレーション』の最新映像を公開した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261211-484169/",
-   "pubDate": "2026-12-11T01:48:02.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484169-header2.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "FF7 リベレーション"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261211-484169/"
-    }
-   ]
-  },
-  {
-   "title": "『キングダム ハーツIV』では「ホーンテッドマンション」「ズートピア」参戦へ。2027年下旬発売",
-   "summary": "スクウェア・エニックスは12月11日、『キングダム ハーツIV』の新映像を公開。",
-   "link": "https://automaton-media.com/articles/newsjp/kh4-20261211-484167/",
-   "pubDate": "2026-12-11T01:47:11.000Z",
-   "firstSeen": "2026-12-11T01:47:33.844Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-104228-133.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "キングダム ハーツIV"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/kh4-20261211-484167/"
-    }
-   ]
-  },
-  {
-   "title": "The Witcher 4 got a new trailer at The Game Awards, revealing new characters, celebrity actors, and a returning fan favourite from The Witcher 2",
-   "summary": "My elf boy is back.",
-   "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
-   "pubDate": "2026-12-11T01:46:56.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/wABM4JG3jkF9YeDdjw5vN3-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 14,
-   "categories": [
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/"
-    }
-   ]
-  },
-  {
-   "title": "「The Witcher IV」の最新トレイラー公開。シリやゲラルトに加えて，レディー・ガガさん演じるアウレリアなどのキャラが登場",
-   "summary": "CDPROJEKTREDは，本日（2026年12月11日）開催された「TheGameAwards2026」で，2028年のリリースを目指して開発中の新作「TheWitcherIV」の最新トレイラーを公開した。シリやゲラルトに加えて，レディー・ガガさん演じるアウレリアなどの登場キャ…",
-   "link": "https://www.4gamer.net/games/623/G062332/20261211005/",
-   "pubDate": "2026-12-11T01:45:40.000Z",
-   "firstSeen": "2026-12-11T01:47:33.844Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 1,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/623/G062332/20261211005/"
-    }
-   ]
-  },
-  {
-   "title": "「セフィロス」が『フォートナイト』に登場！『ファイナルファンタジー7 リメイク』とのコラボが2027年1月より始動",
-   "summary": "「セフィロス」が『フォートナイト』に登場！『ファイナルファンタジー7 リメイク』とのコラボが2027年1月より始動",
-   "link": "https://news.denfaminicogamer.jp/news/2612112i",
-   "pubDate": "2026-12-11T01:45:34.000Z",
-   "firstSeen": "2026-12-11T02:48:05.254Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/WS000002-1-1024x576.jpg",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "フォートナイト",
-    "FF7リメイク"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612112i"
     }
    ]
   }
