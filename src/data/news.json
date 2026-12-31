@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-31T01:47:49.966Z",
+ "generatedAt": "2026-12-31T02:48:08.226Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1515,
-  "syndicated": 56,
-  "similar": 291,
-  "syndicatedTotal": 374,
+  "exact": 1520,
+  "syndicated": 55,
+  "similar": 292,
+  "syndicatedTotal": 372,
   "syndicatedLeft": 28
  },
  "calendar": [
@@ -5723,6 +5723,26 @@
   {
    "date": "2027-01-07",
    "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "作って!ステーキ",
+   "title": "2027年最初の新作はステーキ！人気の「作って！」シリーズ最新作『作って！ステーキ』がNintendo Switch/Steamで予約受付中！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000173.000009163.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "new",
+    "release"
+   ],
+   "platforms": [
+    "switch",
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-07",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "ヘレの海底都市計画",
@@ -6872,38 +6892,20 @@
    "spoiler": false
   },
   {
-   "date": "2027-01-21",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": "Forza Horizon 6",
-   "title": "『Forza Horizon 6』沖縄が舞台のDLC“Racers Paradise”が2027年1月21日配信。南国で新たなレースが幕開け【The Game Awards 2026】",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wZzU2UWs5QWE2UVZYb0tsNmdaSDhIRVN5bjlhQjctc1pMdnFTeUtGeXNlcUxYaFRlZy1iOU9CQXByWGNUaUpJSS1ZTE5RYmFzWEs0aUdnVQ?oc=5",
-   "source": "ファミ通",
-   "sources": 1,
-   "categories": [
-    "update",
-    "event"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-01-22",
    "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": "Forza Horizon 6",
-   "title": "舞台は沖縄。「Forza Horizon 6」のDLC「Racers Paradise」が2027年1月22日配信に",
-   "link": "https://www.4gamer.net/games/948/G094864/20261211054/",
-   "source": "4Gamer.net",
-   "sources": 6,
+   "title": "『Forza Horizon 6』で“沖縄”を走れるDLC「Racers Paradise」のプレイ映像が公開。シリーズで過去最大の拡張マップになると宣言され、実在する波上宮も登場",
+   "link": "https://news.denfaminicogamer.jp/news/261215m",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
    "categories": [
-    "update"
+    "update",
+    "trailer"
    ],
-   "platforms": [
-    "xbox"
-   ],
+   "platforms": [],
    "spoiler": false
   },
   {
@@ -9932,22 +9934,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-04-27",
-   "precision": "day",
-   "verb": "launch",
-   "label": "配信",
-   "work": null,
-   "title": "「Injustice 3」，2027年4月27日リリース。DCユニバースのキャラが激突する対戦格闘ゲームの最新作",
-   "link": "https://www.4gamer.net/games/066/G106610/20261211047/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [
-    "new"
-   ],
-   "platforms": [],
-   "spoiler": false
-  },
-  {
    "date": "2027-04-28",
    "precision": "day",
    "verb": "release",
@@ -10458,8 +10444,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 969,
-   "accepted": 940
+   "archived": 968,
+   "accepted": 939
   },
   {
    "id": "4gamer-sp",
@@ -10469,8 +10455,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 254,
-   "accepted": 238
+   "archived": 255,
+   "accepted": 239
   },
   {
    "id": "automaton",
@@ -10480,8 +10466,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 555,
-   "accepted": 551
+   "archived": 553,
+   "accepted": 549
   },
   {
    "id": "denfaminico",
@@ -10502,8 +10488,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 550,
-   "accepted": 512
+   "archived": 548,
+   "accepted": 511
   },
   {
    "id": "gamespark",
@@ -10524,8 +10510,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2050,
-   "accepted": 1571
+   "archived": 2048,
+   "accepted": 1575
   },
   {
    "id": "ps-blog",
@@ -10535,8 +10521,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 50,
-   "accepted": 50
+   "archived": 49,
+   "accepted": 49
   },
   {
    "id": "xbox-wire",
@@ -10557,8 +10543,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 145,
-   "accepted": 101
+   "archived": 146,
+   "accepted": 102
   },
   {
    "id": "gnews-famitsu",
@@ -10569,7 +10555,7 @@
    "error": null,
    "fetched": 100,
    "archived": 651,
-   "accepted": 494
+   "accepted": 491
   },
   {
    "id": "gnews-dengeki",
@@ -10579,8 +10565,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 588,
-   "accepted": 360
+   "archived": 589,
+   "accepted": 361
   },
   {
    "id": "gnews-newgame",
@@ -10590,8 +10576,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 757,
-   "accepted": 716
+   "archived": 755,
+   "accepted": 714
   },
   {
    "id": "gnews-switch2",
@@ -10601,8 +10587,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1101,
-   "accepted": 901
+   "archived": 1098,
+   "accepted": 900
   },
   {
    "id": "gnews-ps5",
@@ -10612,8 +10598,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 599,
-   "accepted": 544
+   "archived": 597,
+   "accepted": 542
   },
   {
    "id": "gnews-update",
@@ -10623,8 +10609,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 443,
-   "accepted": 337
+   "archived": 441,
+   "accepted": 336
   },
   {
    "id": "prtimes",
@@ -10634,7 +10620,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 25217,
+   "archived": 25182,
    "accepted": 457
   },
   {
@@ -10645,8 +10631,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 385,
-   "accepted": 385
+   "archived": 384,
+   "accepted": 384
   },
   {
    "id": "ign",
@@ -10656,8 +10642,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 864,
-   "accepted": 864
+   "archived": 865,
+   "accepted": 865
   },
   {
    "id": "eurogamer",
@@ -10706,6 +10692,317 @@
  ],
  "items": [
   {
+   "title": "Switch2やPS5を初売り！ ヨドバシカメラ、初売り情報を公開1月1日8時より販売スタート",
+   "summary": "ヨドバシカメラは、初売りセール情報を公開した。1月1日8時より販売開始で、数量限定。当日の状況によっては事前に整理券を配る場合もあるとしている。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2168800.html",
+   "pubDate": "2026-12-31T02:38:06.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2168800.html"
+    }
+   ]
+  },
+  {
+   "title": "男性アイドルの“実在性”に極振りしてる新作アイドルゲーム『スタートゥユー』が、本気（ガチ）だから見てくれ！「顔がいい」のはもちろん、カメラワーク、表情管理、衣装、振り付け……どれをとっても仕上がりすぎてる",
+   "summary": "実在性を描くことに明確に本気なので、カメラワーク、表情管理、衣装、振り付け、どれをとっても圧巻の仕上がり。歌って踊る、顔がいい男に陶酔しよう！",
+   "link": "https://news.denfaminicogamer.jp/kikakuthetower/261231a",
+   "pubDate": "2026-12-31T02:30:39.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PHX_KV-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "スタートゥユー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/kikakuthetower/261231a"
+    }
+   ]
+  },
+  {
+   "title": "「1枚の地図とわずかな計器だけを使い、どれほどの緊迫感を生み出せるかに挑戦したかった」シンプル潜水艦シミュレーター『Silent Shark』【開発者インタビュー】",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2026/12/31/176646.html",
+   "pubDate": "2026-12-31T02:30:02.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Silent Shark"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/31/176646.html"
+    }
+   ]
+  },
+  {
+   "title": "プロジェクト発表から『FF7 リベレーション』発売まで約12年……「早かった」のか「待たされた」のか─全193票の過半数が、3択のひとつに集中【アンケ結果】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/31/193551.html",
+   "pubDate": "2026-12-31T02:30:02.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "FF7 リベレーション"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/31/193551.html"
+    }
+   ]
+  },
+  {
+   "title": "ステージの舞台裏に触れ，彼らの素顔を垣間見る。「スタートゥユー（StarToU）」の新アイドルグループ「PH:X（PHtoX／ファイトゥエックス）」の5人を紹介。CBT参加者も募集中",
+   "summary": "Elementaが開発中の没入型共感3Dアイドルゲーム「スタートゥユー（StarToU）」に，新グループ「PH:X（フィックス）」が登場した。本稿では，5人のプロフィールやグループのコンセプトを紹介するほか，現在参加者を募集中のCBT情報もお届けする。",
+   "link": "https://www.4gamer.net/games/979/G097904/20261209009/",
+   "pubDate": "2026-12-31T02:30:00.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "4Gamer.net（スマホ）",
+   "sourceId": "4gamer-sp",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "new",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net（スマホ）",
+     "sourceId": "4gamer-sp",
+     "link": "https://www.4gamer.net/games/979/G097904/20261209009/"
+    }
+   ]
+  },
+  {
+   "title": "【SCP】Dクラス職員として「サイト-13」を調査する協力型ホラーゲーム『SCP: Insanity』発表。2027年第1四半期にSteamにて早期アクセスを予定",
+   "summary": "「カント計数機」「現実錨」で不安定な現実を復元し、アノマリーの収容や物品の回収といった任務をこなす。2027年第1四半期に早期アクセスを予定",
+   "link": "https://news.denfaminicogamer.jp/news/261231f",
+   "pubDate": "2026-12-31T02:26:57.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_f86d64daa98225cb9c5e521adcf7e52712a66150.1920x1080-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 22,
+   "categories": [
+    "release",
+    "ranking"
+   ],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "SCP: Insanity"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/261231f"
+    }
+   ]
+  },
+  {
+   "title": "「STAR WARS」グローグーが可愛い！しまむらの2027初売りにてボーイズ「福袋」販売ー「スパイダーマン」「ミッキーマウス」デザインも",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/31/193550.html",
+   "pubDate": "2026-12-31T02:10:03.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/31/193550.html"
+    }
+   ]
+  },
+  {
+   "title": "『ファイアーエムブレム』におけるマイユニットの功罪――プレイヤーの分身は、いかにして物語と調和したのか",
+   "summary": "没入感を高めるはずのマイユニットが、かえって物語への没入を妨げてしまう。シリーズが抱えてきた矛盾を、「風花雪月」と「万紫千紅」はいかに克服したのか ※本記事には「ファイアーエムブレム」シリーズ、とりわけ「風花雪月」、「万紫千紅」の物語に関するネタバレが含まれる。 「ファイアーエム…",
+   "link": "https://jp.ign.com/fire-emblem-fortunes-weave/84937/",
+   "pubDate": "2026-12-31T02:00:33.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": "https://sm.ign.com/ign_jp/screenshot/default/2026092102425100-c_pfrb.jpg",
+   "source": "IGN Japan",
+   "sourceId": "ign-jp",
+   "syndicated": false,
+   "kind": "general",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ファイアーエムブレム"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN Japan",
+     "sourceId": "ign-jp",
+     "link": "https://jp.ign.com/fire-emblem-fortunes-weave/84937/"
+    }
+   ]
+  },
+  {
+   "title": "「ちいかわ」チョコレートがキュート！リボン付きポーチや小物入れにピッタリな缶など5商品",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/31/193549.html",
+   "pubDate": "2026-12-31T02:00:03.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/31/193549.html"
+    }
+   ]
+  },
+  {
+   "title": "男色ディーノのゲイムヒヒョー ゼロ：第922回「どれだけ楽しい時間を増やせるか」",
+   "summary": "2026年最後の「男色ディーノのゲイムヒヒョーゼロ」は，来年50歳を迎えるディーノ選手が，人生における時間の使い方について語ります。プロレスや愛犬ハクに費やす時間が増え，ゲイムをプレイする時間はずいぶん減ったそうですが，そんな今だからこそ思うことがあるようです。",
+   "link": "https://www.4gamer.net/games/040/G004083/20261230001/",
+   "pubDate": "2026-12-31T02:00:00.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 1,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/040/G004083/20261230001/"
+    }
+   ]
+  },
+  {
+   "title": "Hamster Corporation Releases Its Final Arcade Archives Game Of 2026",
+   "summary": "Experience non-stop thrills with Kung-Fu Taikun. Hamster Corporation had another amazing year reviving retro releases, and to end the year,…",
+   "link": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026",
+   "pubDate": "2026-12-31T02:00:00.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": "https://images.nintendolife.com/89028a0e0d06e/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/hamster-corporation-releases-its-final-arcade-archives-game-of-2026"
+    }
+   ]
+  },
+  {
    "title": "オカルトサスペンス『覗怪』限定版特典オリジナルサウンドトラック「赤い音色」試聴ムービー公開のお知らせ",
    "summary": "株式会社MAGES.（東京都港区 代表取締役社長：浅田誠）は、2027年2月25日（木）発売のオカルトサスペンスアドベンチャー『覗怪』（シカイ）パッケージ限定版（Nintendo Switch(TM) 2 / PlayStation(R)5）の同梱...",
    "link": "https://prtimes.jp/main/html/rd/p/000000280.000046985.html",
@@ -10732,6 +11029,32 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000280.000046985.html"
+    }
+   ]
+  },
+  {
+   "title": "「サンリオキャラクターズ」ハローキティ、クロミたちがプラモに！クリアカラー版含む全8種ラインナップ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2026/12/31/193548.html",
+   "pubDate": "2026-12-31T01:40:02.000Z",
+   "firstSeen": "2026-12-31T02:47:48.429Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2026/12/31/193548.html"
     }
    ]
   },
@@ -10765,17 +11088,17 @@
   },
   {
    "title": "2027年最初の新作はステーキ！人気の「作って！」シリーズ最新作『作って！ステーキ』がNintendo Switch/Steamで予約受付中！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WcGxocUIxaTdHSEVPdXpaZEFUZmR1clVaUlJyaVRHNkxta2FlazNQazFlR3pkM0dqNFV6Tkw5c1F5S3FVeUdYbXJYQ0lvSmRDcWtFWHFkMW1iMi10WE9VeHBYRWNpZEc1WVpj?oc=5",
+   "summary": "SAT-BOX株式会社は、Nintendo Switch向け新作ゲーム『作って！ステーキ』を、2027年1月7日（木）に配信いたします。",
+   "link": "https://prtimes.jp/main/html/rd/p/000000173.000009163.html",
    "pubDate": "2026-12-31T01:30:02.000Z",
    "firstSeen": "2026-12-31T01:47:38.215Z",
    "image": null,
    "source": "PR TIMES",
-   "sourceId": "gnews-newgame",
+   "sourceId": "prtimes",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "press",
    "lang": "ja",
-   "score": 16,
+   "score": 22,
    "categories": [
     "new",
     "release"
@@ -10792,9 +11115,8 @@
    "sources": [
     {
      "name": "PR TIMES",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WcGxocUIxaTdHSEVPdXpaZEFUZmR1clVaUlJyaVRHNkxta2FlazNQazFlR3pkM0dqNFV6Tkw5c1F5S3FVeUdYbXJYQ0lvSmRDcWtFWHFkMW1iMi10WE9VeHBYRWNpZEc1WVpj?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000173.000009163.html"
     }
    ]
   },
@@ -13041,6 +13363,11 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/30/193528.html"
+    },
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2026/12/31/176645.html"
     }
    ]
   },
@@ -92695,36 +93022,6 @@
    ]
   },
   {
-   "title": "『シャニマス』リフラクションズライブDay2リポート。アイキューフルメンバーによる『カウントダウンラブ』で夢見心地に。アレンジカバー曲はガラリとチェンジ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjOGltZkw2Y3FTUjdPcjZMTWM2RUNldjNuZFdkOXJPV0VqYTM1TWxKUERBcHVRYWdpcnlrNkRGX0o0YnNobm8yUEMyV0g0R3lEenB5eDMwdw?oc=5",
-   "pubDate": "2026-12-20T14:05:00.000Z",
-   "firstSeen": "2026-12-21T00:47:41.373Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "シャニマス",
-    "カウントダウンラブ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjOGltZkw2Y3FTUjdPcjZMTWM2RUNldjNuZFdkOXJPV0VqYTM1TWxKUERBcHVRYWdpcnlrNkRGX0o0YnNobm8yUEMyV0g0R3lEenB5eDMwdw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
    "title": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity",
    "summary": "As we look ahead to the release of Avengers: Secret Wars in 2027, we explore why Battleworld is both Marvel's greatest asset and its biggest…",
    "link": "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
@@ -96842,36 +97139,6 @@
      "name": "電ファミニコゲーマー",
      "sourceId": "denfaminico",
      "link": "https://news.denfaminicogamer.jp/news/2612192h"
-    }
-   ]
-  },
-  {
-   "title": "『シャニマス』リフラクションズライブDay1リポート。全ユニットが新曲&アレンジカバー曲をたっぷりと披露した『シャニソン』発7ユニットの1stライブ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YSVZVOUZzcVliejdReVRkMXI0OFNzS3hkNTVMbGVVV3ZvRDJCaEVVdFUwWlZaWDYwcHdVUWplUkh4cG9COExVUWx5cVNDU2JkSUxiNUJjaw?oc=5",
-   "pubDate": "2026-12-19T14:07:00.000Z",
-   "firstSeen": "2026-12-21T07:47:58.355Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "シャニマス",
-    "シャニソン"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YSVZVOUZzcVliejdReVRkMXI0OFNzS3hkNTVMbGVVV3ZvRDJCaEVVdFUwWlZaWDYwcHdVUWplUkh4cG9COExVUWx5cVNDU2JkSUxiNUJjaw?oc=5",
-     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -119958,7 +120225,7 @@
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
-   "score": 20,
+   "score": 16,
    "categories": [
     "sale"
    ],
@@ -133146,7 +133413,7 @@
    "syndicated": false,
    "kind": "press",
    "lang": "ja",
-   "score": 22,
+   "score": 18,
    "categories": [
     "new",
     "sale"
@@ -190233,342 +190500,6 @@
      "name": "GameSpot",
      "sourceId": "gamespot",
      "link": "https://www.gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out/"
-    }
-   ]
-  },
-  {
-   "title": "Exclusive: Nakwon: Lost Paradise Executive Producer Reveals More About the PvPvE Extraction Survival Game, Its Beta, and Release Window",
-   "summary": "Nakwon: Lost Paradise is an upcoming PvPvE extraction survival game that sets players loose in Seoul, Korea, during a zombie apocalypse. It…",
-   "link": "https://www.ign.com/articles/exclusive-nakwon-lost-paradise-executive-producer-reveals-more-about-the-pvpve-extraction-survival-game-its-beta-and-release-window",
-   "pubDate": "2026-12-11T04:15:06.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/nakwonlastparadise-blogroll-1796962500763.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 4,
-   "categories": [
-    "demo"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/exclusive-nakwon-lost-paradise-executive-producer-reveals-more-about-the-pvpve-extraction-survival-game-its-beta-and-release-window"
-    }
-   ]
-  },
-  {
-   "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
-   "summary": "Nintendo picked up some awards as well. The Game Awards has wrapped up for another year, and unsurprisingly, Grand Theft Auto 6 by Rockstar…",
-   "link": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
-   "pubDate": "2026-12-11T04:15:00.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": "https://images.nintendolife.com/dc55af86abea6/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 12,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6"
-    },
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/"
-    }
-   ]
-  },
-  {
-   "title": "メカアクションゲーム「ARMORED CORE」シリーズの最新作「ARMORED CORE PRISONER’S VIGIL」が2027年にPS5/Xbox Series X|S/Steamで発売決定！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDOWVGYkpKeFRIby16NVZaU2NPQXlEdXFtU0pWM2pGazR4TExHNHRIejV1V0xONzZheUhvX0ppZmRRckZVang5a1hqbVdGbk9sSENuTA?oc=5",
-   "pubDate": "2026-12-11T04:14:00.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": null,
-   "source": "Gamer",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 38,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "ps5",
-    "xbox",
-    "pc"
-   ],
-   "works": [
-    "ARMORED CORE",
-    "ARMORED CORE PRISONER’S VIGIL"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Gamer",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDOWVGYkpKeFRIby16NVZaU2NPQXlEdXFtU0pWM2pGazR4TExHNHRIejV1V0xONzZheUhvX0ppZmRRckZVang5a1hqbVdGbk9sSENuTA?oc=5",
-     "via": "Googleニュース「PS5 発売」"
-    }
-   ]
-  },
-  {
-   "title": "舞台は沖縄。「Forza Horizon 6」のDLC「Racers Paradise」が2027年1月22日配信に",
-   "summary": "XboxGameStudiosは本日，「ForzaHorizon6」の第1弾DLC「RacersParadise」を太平洋標準時の2027年1月21日（日本国内は1月22日）に配信すると発表した。舞台は沖縄で，10台の特別な新車や4つのレースシーンなどが登場するという。",
-   "link": "https://www.4gamer.net/games/948/G094864/20261211054/",
-   "pubDate": "2026-12-11T04:13:51.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/massive_FH_6_Exp1_Racers_Paradise_Key_Art_HORIZ_3840x2160_651d484b21-1024x576.webp",
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [
-    "Forza Horizon 6",
-    "Forza Horizon 6: Racers Paradise"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/948/G094864/20261211054/"
-    },
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612114r"
-    },
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176005.html"
-    },
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192506.html"
-    },
-    {
-     "name": "Xbox Wire",
-     "sourceId": "xbox-wire",
-     "link": "https://news.xbox.com/ja-jp/2026/12/11/forza-horizon-6-dlc-racers-paradise/"
-    }
-   ]
-  },
-  {
-   "title": "「スターウォーズ」のゲーム「STAR WARS Knights of the Old Republic」リメイクが発表【TGA2026】",
-   "summary": "プレイステーション 5/Xbox Series X|S/Nintendo Switch 2/PC用アクション「STAR WARS Knights of the Old Republic REMAKE」が発表された。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2164008.html",
-   "pubDate": "2026-12-11T04:13:47.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 28,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "ps5",
-    "xbox"
-   ],
-   "works": [
-    "Star Wars: Knights of the Old Republic"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2164008.html"
-    }
-   ]
-  },
-  {
-   "title": "「Forza Horizon 6」第1弾拡張パック「Racers PARADISE」は沖縄が舞台！ 最新映像が公開【TGA2026】",
-   "summary": "12月11日に開催された「The Game Awards 2026」にて、「Forza Horizon 6」第1弾拡張パック「Racers PARADISE」の最新映像が公開された。",
-   "link": "https://game.watch.impress.co.jp/docs/news/2164027.html",
-   "pubDate": "2026-12-11T04:13:02.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update",
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/news/2164027.html"
-    }
-   ]
-  },
-  {
-   "title": "「グランド・セフト・オートVI」がゲーム・オブ・ザ・イヤーに輝く。The Game Awards 2026の受賞作品発表",
-   "summary": "2026年12月11日，世界最大級のゲーム表彰式典「TheGameAwards2026」の授賞式がアメリカ・ロサンゼルスで開催され，GameoftheYearをはじめとする各部門の受賞作品が発表された。",
-   "link": "https://www.4gamer.net/games/758/G075801/20261210040/",
-   "pubDate": "2026-12-11T04:11:59.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/758/G075801/20261210040/"
-    }
-   ]
-  },
-  {
-   "title": "「Injustice 3」，2027年4月27日リリース。DCユニバースのキャラが激突する対戦格闘ゲームの最新作",
-   "summary": "WarnerBros.InteractiveEntertainmentは，本日（2026年12月11日）開催されたTheGameAwards2026で，NetherRealmStudiosが開発する新作「Injustice3」を発表した。発売は2027年4月27日の予定。本作は，…",
-   "link": "https://www.4gamer.net/games/066/G106610/20261211047/",
-   "pubDate": "2026-12-11T04:11:55.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/066/G106610/20261211047/"
-    }
-   ]
-  },
-  {
-   "title": "『Forza Horizon 6』沖縄が舞台のDLC“Racers Paradise”が2027年1月21日配信。南国で新たなレースが幕開け【The Game Awards 2026】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wZzU2UWs5QWE2UVZYb0tsNmdaSDhIRVN5bjlhQjctc1pMdnFTeUtGeXNlcUxYaFRlZy1iOU9CQXByWGNUaUpJSS1ZTE5RYmFzWEs0aUdnVQ?oc=5",
-   "pubDate": "2026-12-11T04:11:00.000Z",
-   "firstSeen": "2026-12-11T05:47:34.020Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 26,
-   "categories": [
-    "update",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Forza Horizon 6"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wZzU2UWs5QWE2UVZYb0tsNmdaSDhIRVN5bjlhQjctc1pMdnFTeUtGeXNlcUxYaFRlZy1iOU9CQXByWGNUaUpJSS1ZTE5RYmFzWEs0aUdnVQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "『リトルナイトメア』や『スレスパ』『メタルスラッグ』が映像作品に！Amazonが贈る「シークレット・レベル」2027年夏の新シーズンが発表",
-   "summary": "『Halo』『ウォークラフト』なども含む全10作品がラインナップ。人気ゲームの世界で独自の物語を描くアニメシリーズ",
-   "link": "https://news.denfaminicogamer.jp/news/2612114h",
-   "pubDate": "2026-12-11T04:10:19.000Z",
-   "firstSeen": "2026-12-11T04:47:36.741Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Secret-Level-Season-2-Teaser-_-Prime-00-00-16.68.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "リトルナイトメア",
-    "スレスパ",
-    "メタルスラッグ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612114h"
     }
    ]
   }
