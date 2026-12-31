@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T17:47:40.535Z",
+ "generatedAt": "2026-12-31T18:48:09.827Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1467,
+  "exact": 1468,
   "syndicated": 49,
   "similar": 279,
   "syndicatedTotal": 355,
@@ -5517,6 +5517,23 @@
   {
    "date": "2027-01-06",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "Fate/Grand Order(FGO)",
+   "title": "『Fate/Grand Order（FGO）』、『魔法使いの夜』コラボイベント復刻決定、1月6日から。「まほよ」のキャラクターたちのその後が、再び読める",
+   "link": "https://automaton-media.com/articles/newsjp/20270101-488048/",
+   "source": "AUTOMATON",
+   "sources": 1,
+   "categories": [
+    "event",
+    "collab"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-06",
+   "precision": "day",
    "verb": "launch",
    "label": "配信",
    "work": null,
@@ -7308,6 +7325,22 @@
    "precision": "month",
    "verb": "launch",
    "label": "配信",
+   "work": "Risen Isles",
+   "title": "マルチ対応・海に浮かぶ街づくりゲーム『Risen Isles』発表、来年2月配信へ。クリックだけで小さな島に街を作る、フレンドと一緒に散策可能",
+   "link": "https://automaton-media.com/articles/newsjp/risen-isles-20261231-487986/",
+   "source": "AUTOMATON",
+   "sources": 2,
+   "categories": [],
+   "platforms": [
+    "pc"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-02",
+   "precision": "month",
+   "verb": "launch",
+   "label": "配信",
    "work": "Vampire Survivors",
    "title": "『Vampire Survivors』にて『テラリア』とのコラボDLCが2027年2月に配信予定！",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sTDh0SDM4b0ZZY3h6SFhZYUxtYlZUUmdqVm5BU3dXc05pNkdYYVk1ZVM1SjlCcmdONUNFYlM5bDVuc053OXluUk1UUF81U2t3TVJPZFpwWEJ4QQ?oc=5",
@@ -7365,22 +7398,6 @@
     "review"
    ],
    "platforms": [],
-   "spoiler": false
-  },
-  {
-   "date": "2027-02",
-   "precision": "month",
-   "verb": "launch",
-   "label": "配信",
-   "work": "Risen Isles",
-   "title": "海の上に浮かぶ島と街を作るサンドボックスゲーム「Risen Isles」，2027年2月にリリース。プレイテスト参加者を募集中",
-   "link": "https://www.4gamer.net/games/069/G106909/20261222018/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [],
-   "platforms": [
-    "pc"
-   ],
    "spoiler": false
   },
   {
@@ -10344,8 +10361,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 532,
-   "accepted": 529
+   "archived": 539,
+   "accepted": 536
   },
   {
    "id": "denfaminico",
@@ -10421,8 +10438,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 140,
-   "accepted": 99
+   "archived": 139,
+   "accepted": 98
   },
   {
    "id": "gnews-famitsu",
@@ -10465,8 +10482,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1055,
-   "accepted": 864
+   "archived": 1056,
+   "accepted": 865
   },
   {
    "id": "gnews-ps5",
@@ -10498,7 +10515,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 24217,
+   "archived": 24131,
    "accepted": 439
   },
   {
@@ -10509,8 +10526,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 350,
-   "accepted": 350
+   "archived": 351,
+   "accepted": 351
   },
   {
    "id": "ign",
@@ -10520,8 +10537,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 841,
-   "accepted": 841
+   "archived": 840,
+   "accepted": 840
   },
   {
    "id": "eurogamer",
@@ -10542,8 +10559,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 203,
-   "accepted": 203
+   "archived": 202,
+   "accepted": 202
   },
   {
    "id": "nintendolife",
@@ -10553,8 +10570,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 341,
-   "accepted": 341
+   "archived": 342,
+   "accepted": 342
   },
   {
    "id": "pcgamer",
@@ -10564,11 +10581,89 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 551,
-   "accepted": 551
+   "archived": 549,
+   "accepted": 549
   }
  ],
  "items": [
+  {
+   "title": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
+   "summary": "\"Everyone's waiting for you\". It's 2027 in Japan, and companies, developers, and people across the world are beginning to ring in the New Ye…",
+   "link": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream",
+   "pubDate": "2026-12-31T18:30:00.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://images.nintendolife.com/d9cd1b2c8e2c6/large.jpg",
+   "source": "Nintendo Life",
+   "sourceId": "nintendolife",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "sourceId": "nintendolife",
+     "link": "https://www.nintendolife.com/news/2026/12/the-music-of-mother-will-celebrate-mother-3s-20th-anniversary-with-concert-livestream"
+    }
+   ]
+  },
+  {
+   "title": "Games industry New Year 2027 cards and messages",
+   "summary": "As 2027 arrives around the globe, game publishers, developers, and creators have begun to share …",
+   "link": "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages",
+   "pubDate": "2026-12-31T18:02:41.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/New-Years-Cards-2027_ATLUS-Header.jpg",
+   "source": "Gematsu",
+   "sourceId": "gematsu",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Gematsu",
+     "sourceId": "gematsu",
+     "link": "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages"
+    }
+   ]
+  },
+  {
+   "title": "Sony Sues U.S. Government to Get Full Tariff Refund Back",
+   "summary": "Sony is taking legal action against the United States government to get its tariff refund in full.",
+   "link": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
+   "pubDate": "2026-12-31T17:46:48.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/31/trump-main-1798739040706.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back"
+    }
+   ]
+  },
   {
    "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
    "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
@@ -10733,6 +10828,76 @@
      "name": "4Gamer.net（スマホ）",
      "sourceId": "4gamer-sp",
      "link": "https://www.4gamer.net/games/390/G039084/20270101001/"
+    }
+   ]
+  },
+  {
+   "title": "『Fate/Grand Order（FGO）』、『魔法使いの夜』コラボイベント復刻決定、1月6日から。「まほよ」のキャラクターたちのその後が、再び読める",
+   "summary": "FGO PROJECTは1月1日、『Fate/Grand Order（FGO）』の最新情報を公開した。『魔法使いの夜』とのコラボイベント「魔法使いの夜アフターナイト／隈乃温泉殺人事件 ～駒鳥は見た！ 魔法使いは二度死ぬ～」の復刻開催が決定。1月6日18時から開幕予定となっている。",
+   "link": "https://automaton-media.com/articles/newsjp/20270101-488048/",
+   "pubDate": "2026-12-31T16:22:17.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2027/01/20270101-488048-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Fate/Grand Order(FGO)",
+    "魔法使いの夜"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20270101-488048/"
+    }
+   ]
+  },
+  {
+   "title": "マルチ強盗FPS『PAYDAY 3』期間限定で無料配布中、Epic Gamesストアにて。定価3500円のゲーム",
+   "summary": "Epic Gamesストアにて1月1日、『PAYDAY 3』の無料配布が開始された。配布期間は1月8日午前1時まで。",
+   "link": "https://automaton-media.com/articles/newsjp/20270101-488042/",
+   "pubDate": "2026-12-31T16:01:21.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2027/01/20270101-488042-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 20,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [
+     "epic"
+    ],
+    "off": null,
+    "free": true
+   },
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "PAYDAY 3"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20270101-488042/"
     }
    ]
   },
@@ -10915,6 +11080,34 @@
    ]
   },
   {
+   "title": "『Fate/Grand Order（FGO）』蒼崎橙子が、星5キャスターとしてついに登場。宝具「伽藍の洞」を携え、2027年のお正月サーヴァントに",
+   "summary": "FGO PROJECTは12月31日、『Fate/Grand Order（FGO）』の最新情報を公開。2027年のお正月のサーヴァントとして、蒼崎橙子が星5キャスターとして登場する。",
+   "link": "https://automaton-media.com/articles/newsjp/20270101-488035/",
+   "pubDate": "2026-12-31T15:31:58.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2027/01/20270101-488035-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "Fate/Grand Order(FGO)"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20270101-488035/"
+    }
+   ]
+  },
+  {
    "title": "しまむらで「スヌーピー」グッズが発売！背中やワンポイントが可愛いアパレル、バッグ類など豊富なデザイン",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2027/01/01/193577.html",
@@ -10993,6 +11186,34 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2027/01/01/193575.html"
+    }
+   ]
+  },
+  {
+   "title": "『ウマ娘』モーリスがいきなり育成ウマ娘として実装。マイルで活躍した優駿が、突然ウマ娘化してゲーム内に",
+   "summary": "Cygamesは2026年12月31日、『ウマ娘 プリティーダービー』の最新情報を公開した。育成ウマ娘としてモーリスがサプライズ実装された。",
+   "link": "https://automaton-media.com/articles/newsjp/20270101-487887/",
+   "pubDate": "2026-12-31T15:00:35.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20270101-487887-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 15,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "ウマ娘"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/20270101-487887/"
     }
    ]
   },
@@ -11801,6 +12022,36 @@
    ]
   },
   {
+   "title": "Nintendo Switch 2でWindows向けPCゲームが動作 Steam連携やRDR2の起動にも成功",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53NmNOOEp5UDVHNHNfNXAzS3hBNjg1ZjlRU3AtVy1Ra3dHaHFCR2tiSjh0Njd3emt6WHM5eFJWT3NtbV9RVGxldQ?oc=5",
+   "pubDate": "2026-12-31T13:32:52.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": null,
+   "source": "スマホダイジェスト",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 36,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2",
+    "pc"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "スマホダイジェスト",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53NmNOOEp5UDVHNHNfNXAzS3hBNjg1ZjlRU3AtVy1Ra3dHaHFCR2tiSjh0Njd3emt6WHM5eFJWT3NtbV9RVGxldQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
    "title": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
    "summary": "\"We were gonna probably not approach sequels ever\". It's safe to say that Queen's Domain has been a hit, selling 500,000 copies in just a fe…",
    "link": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
@@ -12438,6 +12689,32 @@
    ]
   },
   {
+   "title": "AUTOMATONライター陣が選ぶ「ゲーム・オブ・ザ・イヤー 2026」",
+   "summary": "大晦日を飾る本稿では、1年の総括として各ライターの個人的なゲーム・オブ・ザ・イヤーを紹介する。",
+   "link": "https://automaton-media.com/articles/columnjp/20261231-487997/",
+   "pubDate": "2026-12-31T09:30:04.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2025/12/20251231-393860-header.jpg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/columnjp/20261231-487997/"
+    }
+   ]
+  },
+  {
    "title": "『バイオ』に『プラグマタ』、20年ぶりの『鬼武者』も！2026年は「カプコンの年」だった【年末年始特集】",
    "summary": "",
    "link": "http://www.gamespark.jp/article/2026/12/31/176660.html",
@@ -12678,22 +12955,24 @@
   },
   {
    "title": "Nintendo Switch 2/Switch向けセールに年末も約360本追加。『地球防衛軍5』や『鬼武者2』など最安値級続々、『オーバークック 王国のフルコース』75％オフに",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNFpERGFEZDVTSDN3czByemtGN09PUXFJMmdLQWd0cjNmdDBjWmZMTWJOanpPeGdZd29PS0ZVdlBJWlRrZzRpV1dQM3JrVnBnUF8wUC1iRkxFRFhabHFzdDF3djJHYkhVVlNIQXVYdmFmODVlMlpJdjg3OUE?oc=5",
+   "summary": "ニンテンドーeショップにて12月31日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルは約360本。",
+   "link": "https://automaton-media.com/articles/newsjp/switch-sale-20261231-488014/",
    "pubDate": "2026-12-31T08:55:15.000Z",
    "firstSeen": "2026-12-31T09:47:34.679Z",
-   "image": null,
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/switch-sale-20261231-488014-header.jpg",
    "source": "AUTOMATON",
-   "sourceId": "gnews-switch2",
+   "sourceId": "automaton",
    "syndicated": false,
-   "kind": "aggregator",
+   "kind": "specialist",
    "lang": "ja",
-   "score": 16,
+   "score": 20,
    "categories": [
     "sale"
    ],
    "deal": {
-    "stores": [],
+    "stores": [
+     "nintendo"
+    ],
     "off": 75,
     "free": false
    },
@@ -12710,9 +12989,8 @@
    "sources": [
     {
      "name": "AUTOMATON",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNFpERGFEZDVTSDN3czByemtGN09PUXFJMmdLQWd0cjNmdDBjWmZMTWJOanpPeGdZd29PS0ZVdlBJWlRrZzRpV1dQM3JrVnBnUF8wUC1iRkxFRFhabHFzdDF3djJHYkhVVlNIQXVYdmFmODVlMlpJdjg3OUE?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/switch-sale-20261231-488014/"
     }
    ]
   },
@@ -13034,6 +13312,36 @@
      "name": "Game*Spark",
      "sourceId": "gamespark",
      "link": "http://www.gamespark.jp/article/2026/12/31/176654.html"
+    }
+   ]
+  },
+  {
+   "title": "マルチ対応・海に浮かぶ街づくりゲーム『Risen Isles』発表、来年2月配信へ。クリックだけで小さな島に街を作る、フレンドと一緒に散策可能",
+   "summary": "デベロッパーのNext Visualsは12月22日、街づくりシミュレーションゲーム『Risen Isles』を発表した。対応プラットフォームはPC（Steam）で、2027年2月配信予定。",
+   "link": "https://automaton-media.com/articles/newsjp/risen-isles-20261231-487986/",
+   "pubDate": "2026-12-31T06:42:52.000Z",
+   "firstSeen": "2026-12-31T18:47:55.513Z",
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/risen-isles-20261231-487986-header.jpeg",
+   "source": "AUTOMATON",
+   "sourceId": "automaton",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 13,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "Risen Isles"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "AUTOMATON",
+     "sourceId": "automaton",
+     "link": "https://automaton-media.com/articles/newsjp/risen-isles-20261231-487986/"
     }
    ]
   },
@@ -189768,303 +190076,6 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000211.000069446.html"
-    }
-   ]
-  },
-  {
-   "title": "『ぷよぷよ！！クエスト』 “超特急でお届けです！聖夜のプレゼントキャンペーン” 開催！ “ぷよクエクリスマスフルパワーガチャ” も開催中！",
-   "summary": "",
-   "link": "https://prtimes.jp/main/html/rd/p/000007895.000005397.html",
-   "pubDate": "2026-12-11T08:41:39.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ぷよぷよ!!クエスト"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000007895.000005397.html"
-    }
-   ]
-  },
-  {
-   "title": "ジャンルの常識を覆すカバーと移動アクションを備えたAAAシングルプレイヤー・アクションアドベンチャー『Crossfire』、新たなストーリートレーラーを公開",
-   "summary": "【ロサンゼルス発 2026年12月10日】 - ゲーム業界で最も知名度が高く、高い評価を受けてきたクリエイティブチームの出身者たちが設立した独立系AAAゲーム開発スタジオ「That's No Moon Entertainment(",
-   "link": "https://prtimes.jp/main/html/rd/p/000000021.000169400.html",
-   "pubDate": "2026-12-11T08:41:39.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "trailer",
-    "business"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Crossfire"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000000021.000169400.html"
-    }
-   ]
-  },
-  {
-   "title": "世界的大ヒットRPGゲーム『原神』初の常設カフェ「原神CAFE」が有楽町マルイにオープン！",
-   "summary": "有楽町マルイ（株式会社丸井、本社：東京都中野区、代表取締役社長：青野 真博）3Fに、世界中で愛されるオープンワールドRPG『原神（げんしん）』初の常設カフェ「原神CAFE」が2027年1月20日（水）にオープンいた...",
-   "link": "https://prtimes.jp/main/html/rd/p/000004282.000003860.html",
-   "pubDate": "2026-12-11T08:41:39.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 15,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "原神"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000004282.000003860.html"
-    }
-   ]
-  },
-  {
-   "title": "破壊上等・物理演算レース『レックフェスト2』、大型アプデで「コース制作」解禁。手作りコースを“マルチ”で爆走、“独自3Dモデル”も取り込める本格エディター",
-   "summary": "THQ Nordicは12月11日、Bugbear Entertainmentが手がける『Wreckfest 2（レックフェスト2）』向けにアップデートを配信した。同アップデートでは、Mod制作ツールとしてコース制作が解禁されている。",
-   "link": "https://automaton-media.com/articles/newsjp/20261211-484471/",
-   "pubDate": "2026-12-11T08:36:52.000Z",
-   "firstSeen": "2026-12-11T08:47:40.781Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484471-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 5,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "レックフェスト2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261211-484471/"
-    }
-   ]
-  },
-  {
-   "title": "【50％還元】『ホーリーランド』Kindleにて50％還元＆9巻まで50％オフのセール開催中！全18巻を「1万242円」で購入できて「5130ポイント」還元",
-   "summary": "「ワン・ツー」を鍛え上げた引きこもりが“ケンカ”にのめり込んでいく格闘マンガ。数々の格闘技知識は作者の経験に基づいている",
-   "link": "https://news.denfaminicogamer.jp/news/2612115g",
-   "pubDate": "2026-12-11T08:35:08.000Z",
-   "firstSeen": "2026-12-11T08:47:40.781Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/71S2hYnB2iL._SL1200_.avif",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ホーリーランド"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612115g"
-    }
-   ]
-  },
-  {
-   "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
-   "summary": "The internet's most-wanted remake/remaster/revival is really, finally, real. Activision announced \"a modern take\" on The Simpsons: Hit & Run…",
-   "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
-   "pubDate": "2026-12-11T08:34:40.000Z",
-   "firstSeen": "2026-12-11T08:47:40.781Z",
-   "image": "https://assetsio.gnwcdn.com/Simpsons-hit-and-run-remake.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
-    }
-   ]
-  },
-  {
-   "title": "大和田伸也さん，深澤辰哉さんらが「Pokémon Champions」で激突！ 「ひいらぎの王者決定戦」12月16日19：00に配信",
-   "summary": "ポケモンは本日（2026年12月11日），12月16日19：00から「『PokémonChampions』ひいらぎの王者決定戦」を配信すると発表した。番組には，大和田伸也さん，本郷奏多さん，深澤辰哉さん（SnowMan），バンビーさんをはじめとする8名が出演する。",
-   "link": "https://www.4gamer.net/games/886/G088682/20261211076/",
-   "pubDate": "2026-12-11T08:31:22.000Z",
-   "firstSeen": "2026-12-11T08:47:40.781Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/886/G088682/20261211076/"
-    }
-   ]
-  },
-  {
-   "title": "「死にかけていたジャンルに生命を吹き込む作品」海外レビューハイスコア『Warhammer 40,000: Dawn of War IV』",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/176026.html",
-   "pubDate": "2026-12-11T08:30:03.000Z",
-   "firstSeen": "2026-12-11T08:47:40.781Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "Warhammer 40,000: Dawn of War IV"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176026.html"
-    }
-   ]
-  },
-  {
-   "title": "モバイルゲーム『コナステ メダルコーナー』アプリが大型アップデート！ ～期間限定のクリスマス&カムバックキャンペーンも開催中！～ | 株式会社コナミアーケードゲームス",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ0Vlc2xiR1E4cnI5RkNfb3JsVE5laUdzMWhEbWVWUGhuMEE5dnotNGxOODVNa2VqUzNsSmktaS1COWllZmkwWFJpNGU4V1l3eEhvM2NhNzk0TDlVUTB5VUNqVXdBdVBMUGgtdkRLdW5SZk5xRXc?oc=5",
-   "pubDate": "2026-12-11T08:30:00.000Z",
-   "firstSeen": "2026-12-14T21:47:38.759Z",
-   "image": null,
-   "source": "KONAMI GROUP CORPORATION",
-   "sourceId": "gnews-update",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 20,
-   "categories": [
-    "update",
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [
-    "mobile"
-   ],
-   "works": [
-    "コナステ メダルコーナー"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "KONAMI GROUP CORPORATION",
-     "sourceId": "gnews-update",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQ0Vlc2xiR1E4cnI5RkNfb3JsVE5laUdzMWhEbWVWUGhuMEE5dnotNGxOODVNa2VqUzNsSmktaS1COWllZmkwWFJpNGU4V1l3eEhvM2NhNzk0TDlVUTB5VUNqVXdBdVBMUGgtdkRLdW5SZk5xRXc?oc=5",
-     "via": "Googleニュース「ゲーム アップデート」"
-    }
-   ]
-  },
-  {
-   "title": "マインスイーパーにピンボール、Windows標準搭載ゲームにはすべて“隠された使命”あり。元マイクロソフト開発者が語る、暇つぶし以上の存在意義",
-   "summary": "元マイクロソフトの開発者であるDave W Plummer氏が、Windowsに標準搭載されていたゲームの「真の目的」を改めて明かしている。",
-   "link": "https://automaton-media.com/articles/newsjp/20261211-484463/",
-   "pubDate": "2026-12-11T08:23:07.000Z",
-   "firstSeen": "2026-12-11T08:47:40.781Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484463-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261211-484463/"
     }
    ]
   }
