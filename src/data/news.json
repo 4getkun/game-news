@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T03:47:54.730Z",
+ "generatedAt": "2027-01-01T04:47:51.281Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1452,
+  "exact": 1448,
   "syndicated": 49,
   "similar": 275,
-  "syndicatedTotal": 351,
+  "syndicatedTotal": 349,
   "syndicatedLeft": 30
  },
  "calendar": [
@@ -4133,6 +4133,25 @@
   {
    "date": "2027-01-01",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "雨のちハレ女",
+   "title": "ゲームフリークの洗濯ゲーム『雨のちハレ女』×「おもちゃのハローマック」コラボを本日より開催！",
+   "link": "https://prtimes.jp/main/html/rd/p/000000010.000046977.html",
+   "source": "PR TIMES",
+   "sources": 1,
+   "categories": [
+    "mobile",
+    "collab"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-01",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": null,
@@ -5507,6 +5526,24 @@
    "source": "AUTOMATON",
    "sources": 2,
    "categories": [
+    "demo"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-12",
+   "precision": "day",
+   "verb": "demo",
+   "label": "体験版・テスト",
+   "work": "スタートゥユー",
+   "title": "新作アイドルゲーム『スタートゥユー』の新グループ「PH:X」がお披露目。初のプレイ映像も公開され、2027年1月12日からはクローズドβテストも開催",
+   "link": "https://news.denfaminicogamer.jp/news/270101f",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "new",
+    "trailer",
     "demo"
    ],
    "platforms": [],
@@ -8303,25 +8340,6 @@
    "spoiler": false
   },
   {
-   "date": "2027-04-08",
-   "precision": "day",
-   "verb": "release",
-   "label": "発売",
-   "work": null,
-   "title": "1990年代のアーケードゲームを思わせる新作STG「ゼランフォースAE」，Switch版が2027年4月8日に発売決定。天神英貴氏によるキービジュアルも公開",
-   "link": "https://www.4gamer.net/games/066/G106672/20261211086/",
-   "source": "4Gamer.net",
-   "sources": 1,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "platforms": [
-    "switch"
-   ],
-   "spoiler": false
-  },
-  {
    "date": "2027-04-15",
    "precision": "day",
    "verb": "release",
@@ -9467,8 +9485,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 914,
-   "accepted": 885
+   "archived": 911,
+   "accepted": 882
   },
   {
    "id": "4gamer-sp",
@@ -9478,8 +9496,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 247,
-   "accepted": 233
+   "archived": 246,
+   "accepted": 232
   },
   {
    "id": "automaton",
@@ -9489,8 +9507,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 533,
-   "accepted": 530
+   "archived": 532,
+   "accepted": 529
   },
   {
    "id": "denfaminico",
@@ -9511,8 +9529,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 531,
-   "accepted": 490
+   "archived": 527,
+   "accepted": 486
   },
   {
    "id": "gamespark",
@@ -9522,8 +9540,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1103,
-   "accepted": 1087
+   "archived": 1100,
+   "accepted": 1084
   },
   {
    "id": "inside-games",
@@ -9533,7 +9551,7 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2041,
+   "archived": 2042,
    "accepted": 1584
   },
   {
@@ -9566,8 +9584,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 140,
-   "accepted": 99
+   "archived": 138,
+   "accepted": 98
   },
   {
    "id": "gnews-famitsu",
@@ -9577,7 +9595,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 640,
+   "archived": 639,
    "accepted": 478
   },
   {
@@ -9588,8 +9606,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 579,
-   "accepted": 347
+   "archived": 576,
+   "accepted": 345
   },
   {
    "id": "gnews-newgame",
@@ -9610,8 +9628,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1043,
-   "accepted": 854
+   "archived": 1040,
+   "accepted": 851
   },
   {
    "id": "gnews-ps5",
@@ -9621,8 +9639,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 583,
-   "accepted": 528
+   "archived": 580,
+   "accepted": 526
   },
   {
    "id": "gnews-update",
@@ -9632,8 +9650,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 417,
-   "accepted": 312
+   "archived": 415,
+   "accepted": 310
   },
   {
    "id": "prtimes",
@@ -9643,8 +9661,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 23766,
-   "accepted": 437
+   "archived": 23814,
+   "accepted": 442
   },
   {
    "id": "gematsu",
@@ -9654,8 +9672,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 350,
-   "accepted": 350
+   "archived": 349,
+   "accepted": 349
   },
   {
    "id": "ign",
@@ -9698,8 +9716,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 339,
-   "accepted": 339
+   "archived": 338,
+   "accepted": 338
   },
   {
    "id": "pcgamer",
@@ -9714,6 +9732,287 @@
   }
  ],
  "items": [
+  {
+   "title": "探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000000003.000176394.html",
+   "pubDate": "2027-01-01T04:40:31.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 10,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "Aiya Desire"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000003.000176394.html"
+    }
+   ]
+  },
+  {
+   "title": "ゲームフリークの洗濯ゲーム『雨のちハレ女』×「おもちゃのハローマック」コラボを本日より開催！",
+   "summary": "株式会社ゲームフリーク（本社：東京都千代田区、代表取締役：田尻 智）は、好評配信中のモバイルゲーム『雨のちハレ女』（あめのちはれおんな・iOS / Android向け配信タイトル）において、株式会社チヨダ（本社...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000010.000046977.html",
+   "pubDate": "2027-01-01T04:40:31.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "mobile",
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "雨のちハレ女"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000010.000046977.html"
+    }
+   ]
+  },
+  {
+   "title": "公式パズルゲーム『【推しの子】Puzzle Star』本日より新ピックアップガチャ[謹賀新年2027]アイ開催！アイとアクアが登場",
+   "summary": "株式会社KADOKAWA（本社：東京都千代田区、取締役 代表執行役社長 CEO：夏野剛、以下 KADOKAWA）は、TVアニメ『【推しの子】』の公式パズルゲーム『【推しの子】Puzzle Star』（開発：NHN／国内パブリッシング...",
+   "link": "https://prtimes.jp/main/html/rd/p/000020963.000007006.html",
+   "pubDate": "2027-01-01T04:40:31.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "mobile",
+    "media"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "【推しの子】Puzzle Star"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000020963.000007006.html"
+    }
+   ]
+  },
+  {
+   "title": "【最大84％オフ】正月のお得マルチゲーム10選：『マインクラフト』『桃太郎電鉄２』『ホロの花札』などSwitch・Switch2ソフトまとめ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYVVFoSFppZ05SMXhKR0VDRUtqemxVOEZpcXNKaTEzYXhrZVVIcHR0T0RzNm1zdjVLYmprV254Qkhzcmp5dUhjcFhwTm9HNWZKNWd2ZVIzSmxwQQ?oc=5",
+   "pubDate": "2027-01-01T04:30:00.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 84,
+    "free": false
+   },
+   "platforms": [
+    "switch2",
+    "switch"
+   ],
+   "works": [
+    "マインクラフト",
+    "桃太郎電鉄2",
+    "ホロの花札"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYVVFoSFppZ05SMXhKR0VDRUtqemxVOEZpcXNKaTEzYXhrZVVIcHR0T0RzNm1zdjVLYmprV254Qkhzcmp5dUhjcFhwTm9HNWZKNWd2ZVIzSmxwQQ?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
+  {
+   "title": "マブラヴ最新作『マブラヴ ガールズガーデン』新イベント【募る想いに酔いしれて】前半開始！新SSR「ドロテア・カークランド」登場！",
+   "summary": "",
+   "link": "https://prtimes.jp/main/html/rd/p/000006698.000032953.html",
+   "pubDate": "2027-01-01T04:15:17.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "new",
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "マブラヴ ガールズガーデン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000006698.000032953.html"
+    }
+   ]
+  },
+  {
+   "title": "『テイルズ オブ』7作品のパッケージが、ガシャポンチャームになって登場！開閉も可能、開けてディスクを取り出せる",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/01/193605.html",
+   "pubDate": "2027-01-01T04:15:03.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "テイルズ オブ"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/01/193605.html"
+    }
+   ]
+  },
+  {
+   "title": "「バック・トゥ・ザ・フューチャー」名シーンが蘇る！ナンバープレート、ホバーボードなど全5種の作中アイテムコレクション",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/01/193604.html",
+   "pubDate": "2027-01-01T04:00:03.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/01/193604.html"
+    }
+   ]
+  },
+  {
+   "title": "で，それ何MB？ ロゼッタストーンからPS5まで，石に刻んでSSDに泣く「ストレージ」の歴史",
+   "summary": "石に刻み，竹を束ね，紙に書き，穴を開け，テープに録り，円盤に焼いた。人類はいつの時代も「置き場所が足りない」と言い続けてきた。その変遷をたどってみよう。",
+   "link": "https://www.4gamer.net/games/991/G999101/20261228008/",
+   "pubDate": "2027-01-01T04:00:00.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "hardware"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999101/20261228008/"
+    }
+   ]
+  },
+  {
+   "title": "新作アイドルゲーム『スタートゥユー』の新グループ「PH:X」がお披露目。初のプレイ映像も公開され、2027年1月12日からはクローズドβテストも開催",
+   "summary": "『白銀の城』開発元の新作でクローズドβテストは1月12日から。公開されたゲームプレイ映像ではメンバーの日常やSNSで交流する様子も",
+   "link": "https://news.denfaminicogamer.jp/news/270101f",
+   "pubDate": "2027-01-01T03:49:13.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/01/1-PHtoX-KV-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "new",
+    "trailer",
+    "demo"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "スタートゥユー"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/270101f"
+    }
+   ]
+  },
   {
    "title": "制作13年超、『オブリビオン』再現Mod「Skyblivion」ついに2027年3月20日リリース！『スカイリムSE』と原作があれば無料で遊べる",
    "summary": "",
@@ -9894,38 +10193,6 @@
    ]
   },
   {
-   "title": "enish、『五等分の花嫁』 の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」 制作決定！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9icUN1Z3ZGNjM5SWJFa096NTRsTWFqQndZZ3N5a1JqSzFQMVpTTy00MURUUlZHVWhEZl9yZ0NiU2g?oc=5",
-   "pubDate": "2027-01-01T03:16:00.000Z",
-   "firstSeen": "2027-01-01T03:47:40.100Z",
-   "image": null,
-   "source": "ゲームハック",
-   "sourceId": "gnews-newgame",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "五等分の花嫁",
-    "五等分の花嫁 クインテットメモリアル"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ゲームハック",
-     "sourceId": "gnews-newgame",
-     "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9icUN1Z3ZGNjM5SWJFa096NTRsTWFqQndZZ3N5a1JqSzFQMVpTTy00MURUUlZHVWhEZl9yZ0NiU2g?oc=5",
-     "via": "Googleニュース「新作ゲーム」"
-    }
-   ]
-  },
-  {
    "title": "『異世界のんびりライフ』×『狼と香辛料 MERCHANT MEETS THE WISE WOLF』コラボ開催！SSR「ホロ」が無料で仲間に！合計60回分の無料抽選券やお正月限定着物スキンも登場！",
    "summary": "異世界経営シミュレーションRPG『異世界のんびりライフ』では、2027年1月1日（金）より、人気アニメ『狼と香辛料 MERCHANT MEETS THE WISE WOLF』とのコラボを開催いたします。 今回のコラボでは、『狼と香辛料ME...",
    "link": "https://prtimes.jp/main/html/rd/p/000000106.000073033.html",
@@ -9983,6 +10250,51 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000000213.000068357.html"
+    }
+   ]
+  },
+  {
+   "title": "enish、『五等分の花嫁』 の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」 制作決定！",
+   "summary": "株式会社enish（本社：東京都港区、代表取締役社長：安徳 孝平、以下 enish）は、本日、人気アニメ『五等分の花嫁』の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」の制作決定をお知らせします。あわせ...",
+   "link": "https://prtimes.jp/main/html/rd/p/000001127.000012086.html",
+   "pubDate": "2027-01-01T03:08:06.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 14,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "五等分の花嫁",
+    "五等分の花嫁 クインテットメモリアル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000001127.000012086.html"
+    },
+    {
+     "name": "ゲームハック",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9icUN1Z3ZGNjM5SWJFa096NTRsTWFqQndZZ3N5a1JqSzFQMVpTTy00MURUUlZHVWhEZl9yZ0NiU2g?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    },
+    {
+     "name": "株式会社enish",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TX0hFTllJZ0ZUVUlkY285bEpybnlXUXJvUk16UGxnNjJFdjc3Y2dCNEdxRGlZYWN3LThvM3Fnc2w0cG93WXdNVDdmN1o?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -10158,6 +10470,33 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/025/G102515/20261225028/"
+    }
+   ]
+  },
+  {
+   "title": "2027年ゲームメーカー129社の年賀状を一挙公開！ 人気キャラクターや未年にちなんだイラストを、熱いメッセージとともにお届け【年始特別企画】",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zY3BsV2taOGVzZ0FHRVdHTjBJRXFON05STklhdm5IZENnbHpSSlZ1bjkyS3ZVRFk5bUJLYjdqbElzUmJ0UVNCNnA2eGo0Q2hiTjczUllkbw?oc=5",
+   "pubDate": "2027-01-01T03:00:00.000Z",
+   "firstSeen": "2027-01-01T04:47:36.697Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zY3BsV2taOGVzZ0FHRVdHTjBJRXFON05STklhdm5IZENnbHpSSlZ1bjkyS3ZVRFk5bUJLYjdqbElzUmJ0UVNCNnA2eGo0Q2hiTjczUllkbw?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
     }
    ]
   },
@@ -188860,289 +189199,6 @@
      "name": "IGN",
      "sourceId": "ign",
      "link": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards"
-    }
-   ]
-  },
-  {
-   "title": "「プロセカ」，新イベント「Grotesque in the Mirror」を12月19日まで開催",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/476/G047609/20261211094/",
-   "pubDate": "2026-12-11T11:14:04.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/476/G047609/20261211094/"
-    }
-   ]
-  },
-  {
-   "title": "「Ｄ2メガテン」，12月14日20時から「師走の9周年直前放送！」を配信",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/393/G039361/20261211093/",
-   "pubDate": "2026-12-11T11:06:47.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/393/G039361/20261211093/"
-    }
-   ]
-  },
-  {
-   "title": "「ペルソナ５: The Phantom X」Ver.5.0アップデートを配信。第5章「追想と真実」や，新★5キャラ「新井 素羽」登場",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/840/G084066/20261211092/",
-   "pubDate": "2026-12-11T11:03:43.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 2,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/840/G084066/20261211092/"
-    }
-   ]
-  },
-  {
-   "title": "人気協力ゲーム『Big Walk』開発者、受賞スピーチで「XBOXのボイコット」を訴え波紋広げる。パレスチナ問題を巡る抗議に、マイクロソフトもすぐさま声明",
-   "summary": "マイクロソフトとXBOXのボイコットを呼びかけたHouse Houseの共同創設者。このスピーチを巡り、マイクロソフトは声明を発表した。",
-   "link": "https://automaton-media.com/articles/newsjp/20261211-484544/",
-   "pubDate": "2026-12-11T11:02:25.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484544-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 16,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [
-    "Big Walk"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261211-484544/"
-    }
-   ]
-  },
-  {
-   "title": "「勝利の女神：NIKKE」，PARCO GAMESコラボイベントを開幕",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/685/G068576/20261211089/",
-   "pubDate": "2026-12-11T11:01:44.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "event",
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/685/G068576/20261211089/"
-    }
-   ]
-  },
-  {
-   "title": "「チェンクロ」，メインストーリー「ミレニアムの未来II」の配信を開始",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/223/G022384/20261211090/",
-   "pubDate": "2026-12-11T11:01:35.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/223/G022384/20261211090/"
-    }
-   ]
-  },
-  {
-   "title": "荒らしがDiscord上で“児童ポルノ”にあたる画像を貼って自ら通報か…『ニディガ』にゃるら氏のディスコサーバー削除で約2万人の参加者にメッセージ制限かかる",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/176036.html",
-   "pubDate": "2026-12-11T11:00:03.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ニディガ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176036.html"
-    }
-   ]
-  },
-  {
-   "title": "【コスプレ】へそ出し×美くびれで小悪魔な魅力全開！「着せ恋」喜多川海夢のガーリーコーデで魅せるキュートな美ボディに注目【写真8枚】",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/11/192533.html",
-   "pubDate": "2026-12-11T11:00:03.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192533.html"
-    }
-   ]
-  },
-  {
-   "title": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser",
-   "summary": "Come for the tease, stay for the music. We honestly weren't expecting Persona 6 to actually show up during The Game Awards, but there it was…",
-   "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
-   "pubDate": "2026-12-11T11:00:00.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": "https://images.nintendolife.com/f3d74721b603a/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "trailer",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser"
-    }
-   ]
-  },
-  {
-   "title": "1990年代のアーケードゲームを思わせる新作STG「ゼランフォースAE」，Switch版が2027年4月8日に発売決定。天神英貴氏によるキービジュアルも公開",
-   "summary": "ピクセルは本日，縦スクロールシューティングゲーム「ゼランフォースAE」のSwitch版を2027年4月8日に発売すると発表し，予約受付を開始した。8bit風の「ゼランフォース」が1990年代にアーケードで復活したら，という架空の設定のもとで開発された作品だ。",
-   "link": "https://www.4gamer.net/games/066/G106672/20261211086/",
-   "pubDate": "2026-12-11T10:54:10.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "release"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/066/G106672/20261211086/"
     }
    ]
   }
