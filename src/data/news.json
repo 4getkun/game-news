@@ -1,12 +1,12 @@
 {
- "generatedAt": "2027-01-01T02:48:03.019Z",
+ "generatedAt": "2027-01-01T03:47:54.730Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1458,
+  "exact": 1452,
   "syndicated": 49,
   "similar": 275,
   "syndicatedTotal": 351,
-  "syndicatedLeft": 29
+  "syndicatedLeft": 30
  },
  "calendar": [
   {
@@ -5769,6 +5769,22 @@
   {
    "date": "2027-01-15",
    "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": "【推しの子】Puzzle Star",
+   "title": "『【推しの子】Puzzle Star』に描き下ろしの「アイ」「アクア」が新春の装いで登場。ログインすると“お年玉”として今回のガチャにも使えるチケット10枚がもらえる",
+   "link": "https://news.denfaminicogamer.jp/news/270101k",
+   "source": "電ファミニコゲーマー",
+   "sources": 1,
+   "categories": [
+    "mobile"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-15",
+   "precision": "day",
    "verb": "release",
    "label": "発売",
    "work": "STRANGER THAN HEAVEN",
@@ -7855,6 +7871,20 @@
    "spoiler": false
   },
   {
+   "date": "2027-03-20",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": "オブリビオン",
+   "title": "制作13年超、『オブリビオン』再現Mod「Skyblivion」ついに2027年3月20日リリース！『スカイリムSE』と原作があれば無料で遊べる",
+   "link": "http://www.gamespark.jp/article/2027/01/01/176671.html",
+   "source": "Game*Spark",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
    "date": "2027-03-24",
    "precision": "day",
    "verb": "release",
@@ -9377,6 +9407,22 @@
    "spoiler": false
   },
   {
+   "date": "2027-10-09",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "「ぶいすぽっ！フェス 2027」が10月9日から11日にかけて開催へ。会場はGMOアリーナさいたま",
+   "link": "https://www.4gamer.net/games/991/G999111/20270101003/",
+   "source": "4Gamer.net",
+   "sources": 1,
+   "categories": [
+    "event"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
    "date": "2027-11",
    "precision": "month",
    "verb": "release",
@@ -9421,8 +9467,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 917,
-   "accepted": 888
+   "archived": 914,
+   "accepted": 885
   },
   {
    "id": "4gamer-sp",
@@ -9443,8 +9489,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 536,
-   "accepted": 533
+   "archived": 533,
+   "accepted": 530
   },
   {
    "id": "denfaminico",
@@ -9454,8 +9500,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1144,
-   "accepted": 972
+   "archived": 1143,
+   "accepted": 970
   },
   {
    "id": "gamewatch",
@@ -9465,8 +9511,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 534,
-   "accepted": 493
+   "archived": 531,
+   "accepted": 490
   },
   {
    "id": "gamespark",
@@ -9476,8 +9522,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1104,
-   "accepted": 1088
+   "archived": 1103,
+   "accepted": 1087
   },
   {
    "id": "inside-games",
@@ -9498,8 +9544,8 @@
    "ok": true,
    "error": null,
    "fetched": 10,
-   "archived": 47,
-   "accepted": 47
+   "archived": 46,
+   "accepted": 46
   },
   {
    "id": "xbox-wire",
@@ -9531,8 +9577,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 643,
-   "accepted": 481
+   "archived": 640,
+   "accepted": 478
   },
   {
    "id": "gnews-dengeki",
@@ -9542,8 +9588,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 582,
-   "accepted": 350
+   "archived": 579,
+   "accepted": 347
   },
   {
    "id": "gnews-newgame",
@@ -9553,8 +9599,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 692,
-   "accepted": 653
+   "archived": 691,
+   "accepted": 652
   },
   {
    "id": "gnews-switch2",
@@ -9564,8 +9610,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1046,
-   "accepted": 857
+   "archived": 1043,
+   "accepted": 854
   },
   {
    "id": "gnews-ps5",
@@ -9575,7 +9621,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 584,
+   "archived": 583,
    "accepted": 528
   },
   {
@@ -9586,8 +9632,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 420,
-   "accepted": 316
+   "archived": 417,
+   "accepted": 312
   },
   {
    "id": "prtimes",
@@ -9597,7 +9643,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 23808,
+   "archived": 23766,
    "accepted": 437
   },
   {
@@ -9605,9 +9651,9 @@
    "name": "Gematsu",
    "kind": "specialist",
    "lang": "en",
-   "ok": false,
-   "error": "Status code 403",
-   "fetched": 0,
+   "ok": true,
+   "error": null,
+   "fetched": 20,
    "archived": 350,
    "accepted": 350
   },
@@ -9649,11 +9695,11 @@
    "name": "Nintendo Life",
    "kind": "specialist",
    "lang": "en",
-   "ok": false,
-   "error": "Status code 403",
-   "fetched": 0,
-   "archived": 340,
-   "accepted": 340
+   "ok": true,
+   "error": null,
+   "fetched": 25,
+   "archived": 339,
+   "accepted": 339
   },
   {
    "id": "pcgamer",
@@ -9663,11 +9709,486 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 547,
-   "accepted": 547
+   "archived": 546,
+   "accepted": 546
   }
  ],
  "items": [
+  {
+   "title": "制作13年超、『オブリビオン』再現Mod「Skyblivion」ついに2027年3月20日リリース！『スカイリムSE』と原作があれば無料で遊べる",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2027/01/01/176671.html",
+   "pubDate": "2027-01-01T03:43:46.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "オブリビオン",
+    "スカイリムSE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2027/01/01/176671.html"
+    }
+   ]
+  },
+  {
+   "title": "『勝利の女神：NIKKE』コミックマーケット109出展レポート！新SSRニケ「ドロシー：ゴッデス」の特殊募集が本日スタート！",
+   "summary": "高品質で魅力的なインタラクティブエンターテインメントを提供するグローバルゲームブランドLevel Infiniteは、2026年12月29日（火）から31日（木）まで東京ビッグサイトで開催された「コミックマーケット109」（...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000154.000145037.html",
+   "pubDate": "2027-01-01T03:40:34.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "勝利の女神:NIKKE"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000154.000145037.html"
+    }
+   ]
+  },
+  {
+   "title": "2027年も“話題作・注目作”ラッシュ！ RGGスタジオ最新作から3部作リメイクシリーズの完結編まで、春先だけでも大作が相次ぐ",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/01/193602.html",
+   "pubDate": "2027-01-01T03:30:03.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/01/193602.html"
+    }
+   ]
+  },
+  {
+   "title": "2027年発売予定のPS5/PS4新作ゲーム29選。『バイオハザード RE:ベロニカ』『FF7 リベレーション』『キングダム ハーツ4』『アイアンマン』など",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFVlZNR1luaVR5bkJOOFdsdTBvdmhNS3Fmb0JMZnpQeDR6bzdyZGo5LTQyQkVGc1p5dlBCUzVoZHdBdDFPT1hoNUY4ZU1FdWZpVGdqN2l5cw?oc=5",
+   "pubDate": "2027-01-01T03:30:00.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 30,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [
+    "ps5",
+    "ps4"
+   ],
+   "works": [
+    "バイオハザード RE:ベロニカ",
+    "FF7 リベレーション",
+    "キングダム ハーツ4",
+    "アイアンマン"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFVlZNR1luaVR5bkJOOFdsdTBvdmhNS3Fmb0JMZnpQeDR6bzdyZGo5LTQyQkVGc1p5dlBCUzVoZHdBdDFPT1hoNUY4ZU1FdWZpVGdqN2l5cw?oc=5",
+     "via": "Googleニュース「PS5 発売」"
+    }
+   ]
+  },
+  {
+   "title": "ｅｎｉｓｈが『五等分の花嫁』新作ゲーム制作を決定",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hU29OQ3pFQ1lXRktHZWVMR3ZTZkhYVlEzakRNTE5iYzF3c3F2RTFzU1pkQ01fRzNveFlMNUI1eTducnkxVDZWUDJwYk5wMkJPWXlF?oc=5",
+   "pubDate": "2027-01-01T03:21:37.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "ニュースメディアVOIX",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "五等分の花嫁"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ニュースメディアVOIX",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hU29OQ3pFQ1lXRktHZWVMR3ZTZkhYVlEzakRNTE5iYzF3c3F2RTFzU1pkQ01fRzNveFlMNUI1eTducnkxVDZWUDJwYk5wMkJPWXlF?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "ユニクロ「集英社100周年UT」の 「カグラバチ」Tシャツは千鉱VS座村の大迫力なワンシーン！",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/01/193601.html",
+   "pubDate": "2027-01-01T03:20:02.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/01/193601.html"
+    }
+   ]
+  },
+  {
+   "title": "enish、『五等分の花嫁』 の完全新作ゲーム「五等分の花嫁 クインテットメモリアル」 制作決定！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9icUN1Z3ZGNjM5SWJFa096NTRsTWFqQndZZ3N5a1JqSzFQMVpTTy00MURUUlZHVWhEZl9yZ0NiU2g?oc=5",
+   "pubDate": "2027-01-01T03:16:00.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "ゲームハック",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "五等分の花嫁",
+    "五等分の花嫁 クインテットメモリアル"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ゲームハック",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9icUN1Z3ZGNjM5SWJFa096NTRsTWFqQndZZ3N5a1JqSzFQMVpTTy00MURUUlZHVWhEZl9yZ0NiU2g?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "『異世界のんびりライフ』×『狼と香辛料 MERCHANT MEETS THE WISE WOLF』コラボ開催！SSR「ホロ」が無料で仲間に！合計60回分の無料抽選券やお正月限定着物スキンも登場！",
+   "summary": "異世界経営シミュレーションRPG『異世界のんびりライフ』では、2027年1月1日（金）より、人気アニメ『狼と香辛料 MERCHANT MEETS THE WISE WOLF』とのコラボを開催いたします。 今回のコラボでは、『狼と香辛料ME...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000106.000073033.html",
+   "pubDate": "2027-01-01T03:15:17.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 9,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "異世界のんびりライフ",
+    "狼と香辛料 MERCHANT MEETS THE WISE WOLF"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000106.000073033.html"
+    }
+   ]
+  },
+  {
+   "title": "『黒子のバスケ Street Rivals』新年イベント開催！「LAST GAME 紫原」の期間限定スキン登場！さらに、クーポン消費で超お得なクーポン還元も！",
+   "summary": "株式会社ファイブクロスは、アニメ『黒子のバスケ』の3Dバスケゲーム『黒子のバスケ Street Rivals』（黒バスSR）において、日頃よりご愛顧いただいている皆様への感謝を込めて、2027年1月1日（金）0時0分より、...",
+   "link": "https://prtimes.jp/main/html/rd/p/000000213.000068357.html",
+   "pubDate": "2027-01-01T03:15:17.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "PR TIMES",
+   "sourceId": "prtimes",
+   "syndicated": false,
+   "kind": "press",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "黒子のバスケ Street Rivals"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PR TIMES",
+     "sourceId": "prtimes",
+     "link": "https://prtimes.jp/main/html/rd/p/000000213.000068357.html"
+    }
+   ]
+  },
+  {
+   "title": "『STRANGER THAN HEAVEN』や『メトロイド ラヴェナス』が登場……2027年1月注目のゲーム作品たち（リアルサウンド）",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hQUcxODZhTy1mTW40bTllZkRDZDc4S3FHZFZpY1hncVBwbVZ4LUJmY1doRGd3ZjNlUnc4UjBJUG9IN3BacnNtR1hoV1VQRVVxNk1wZ3ZYS0trb3RfM2dvc1NoSUxqejUtQ19WeWZlZkI2VUxiU0J3UHBQTHZHZkE?oc=5",
+   "pubDate": "2027-01-01T03:04:36.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "リアルサウンド（Yahoo!ニュース）",
+   "sourceId": "gnews-switch2",
+   "syndicated": true,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "STRANGER THAN HEAVEN",
+    "メトロイド ラヴェナス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "リアルサウンド（Yahoo!ニュース）",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hQUcxODZhTy1mTW40bTllZkRDZDc4S3FHZFZpY1hncVBwbVZ4LUJmY1doRGd3ZjNlUnc4UjBJUG9IN3BacnNtR1hoV1VQRVVxNk1wZ3ZYS0trb3RfM2dvc1NoSUxqejUtQ19WeWZlZkI2VUxiU0J3UHBQTHZHZkE?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」",
+     "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "中国の仙人伝説をテーマにしたローグライトARPG『一紙登仙』Steamストアページが公開。平面の景色を奥行きのある切り絵の世界に切り替え、父の足跡をたどる旅に出る",
+   "summary": "平面の景色を奥行きのある切り絵の世界に切り替え、父の足跡をたどる旅に出る。旅で出会った人々とは縁を結ぶことができ、選択によって物語の結末が変化",
+   "link": "https://news.denfaminicogamer.jp/news/270101a",
+   "pubDate": "2027-01-01T03:00:53.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Paper_Ascension_7_town-1024x576.jpg",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 12,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "pc"
+   ],
+   "works": [
+    "一紙登仙"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/270101a"
+    }
+   ]
+  },
+  {
+   "title": "日本語で「友達です」、台湾では下ネタ！？『FF14』の語呂合わせキャラ名が利用停止に―プレイヤーが約236万円求め提訴",
+   "summary": "",
+   "link": "http://www.gamespark.jp/article/2027/01/01/176670.html",
+   "pubDate": "2027-01-01T03:00:45.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "Game*Spark",
+   "sourceId": "gamespark",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "trouble"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "FF14"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Game*Spark",
+     "sourceId": "gamespark",
+     "link": "http://www.gamespark.jp/article/2027/01/01/176670.html"
+    }
+   ]
+  },
+  {
+   "title": "『【推しの子】Puzzle Star』に描き下ろしの「アイ」「アクア」が新春の装いで登場。ログインすると“お年玉”として今回のガチャにも使えるチケット10枚がもらえる",
+   "summary": "ピックアップガチャ「[謹賀新年2027]アイ」を1月15日10:59まで開催。ログインすると“お年玉”として今回のガチャにも使えるチケット10枚がもらえる",
+   "link": "https://news.denfaminicogamer.jp/news/270101k",
+   "pubDate": "2027-01-01T03:00:41.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2027/01/722785c8ab4e7bd341a1d05b03340ac8-1024x576.png",
+   "source": "電ファミニコゲーマー",
+   "sourceId": "denfaminico",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 10,
+   "categories": [
+    "mobile"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "【推しの子】Puzzle Star"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電ファミニコゲーマー",
+     "sourceId": "denfaminico",
+     "link": "https://news.denfaminicogamer.jp/news/270101k"
+    }
+   ]
+  },
+  {
+   "title": "【コスプレ】凛々しい表情にスマートな立ち姿がかっこよすぎる！セーラウラヌスの美女レイヤーはまるで実写版のような美しさだった【写真8枚】",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/01/193600.html",
+   "pubDate": "2027-01-01T03:00:03.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/01/193600.html"
+    }
+   ]
+  },
+  {
+   "title": "食べようお寿司，遊ぼうお寿司！ あけましておめでとうな今こそお届けしたい，世界各地で続々と握られている“おすしのゲーム”特集",
+   "summary": "おすしを握る，食べる，走らせる，戦わせる。ここ何年かで，とくにインディーゲーム界隈でちょっとした盛り上がりを見せているおすしのゲーム。あけましておめでたいこの機会に，世界各地で握られた個性豊かな10本を紹介しよう。",
+   "link": "https://www.4gamer.net/games/025/G102515/20261225028/",
+   "pubDate": "2027-01-01T03:00:00.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 8,
+   "categories": [
+    "indie"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/025/G102515/20261225028/"
+    }
+   ]
+  },
+  {
+   "title": "「ぶいすぽっ！フェス 2027」が10月9日から11日にかけて開催へ。会場はGMOアリーナさいたま",
+   "summary": "Bravegroupは本日（2027年1月1日），VTuberグループ「ぶいすぽっ！」のイベント「ぶいすぽっ！フェス2027」を，10月9日から11日にかけてGMOアリーナさいたまで開催すると発表した。グループ初の全国キャラバンでは，7月に北海道，8月に福岡，9月に名古屋で参加無…",
+   "link": "https://www.4gamer.net/games/991/G999111/20270101003/",
+   "pubDate": "2027-01-01T02:52:23.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "4Gamer.net",
+   "sourceId": "4gamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [
+    "event"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "4Gamer.net",
+     "sourceId": "4gamer",
+     "link": "https://www.4gamer.net/games/991/G999111/20270101003/"
+    }
+   ]
+  },
   {
    "title": "『牧場物語』シリーズの「ウシ」にだけ注目しためじるしアクセサリーがユニーク！初期のドット絵、リアル寄りな姿まで全6種",
    "summary": "",
@@ -10067,6 +10588,33 @@
      "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PaXZlNW1tRzJ3T043b09sMWJ3Rkhuai1KbXhiQ011TmZtTUtuMXAwVTBpV1M4VjdNYzFiUlNZQVFzSWJQeWVjV3FDbjFLdnByX1kzRjkycjNsUQ?oc=5",
      "via": "Googleニュース「電撃オンライン」"
+    }
+   ]
+  },
+  {
+   "title": "2026年発売のプレイすべきゲーム10選",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83d3QxSnZMN19CWmQ3QjY1NzZiNEJVYTBsczRvUFpNaGhPNXAwMnltSDRvQzFKSWpIRGh4N2RXOGVlTjVtSnZQWUF1WDNVR2pHMlIySXQ3OUFPYnNwcjA5endETV8?oc=5",
+   "pubDate": "2027-01-01T00:17:31.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "GIGAZINE",
+   "sourceId": "gnews-ps5",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GIGAZINE",
+     "sourceId": "gnews-ps5",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83d3QxSnZMN19CWmQ3QjY1NzZiNEJVYTBsczRvUFpNaGhPNXAwMnltSDRvQzFKSWpIRGh4N2RXOGVlTjVtSnZQWUF1WDNVR2pHMlIySXQ3OUFPYnNwcjA5endETV8?oc=5",
+     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -23828,6 +24376,35 @@
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYS1R3SXZsNFBXUHE2Q1pCNVVnMHY3dHZYYkdJd1poZHRvSlRPZXdnc2txel82NEk4S2ZocHc0QUtPd0VMNEM5VDN6YUh3ZTVfWUtJQ2tHQVcwNGlYa2pLWFh3?oc=5",
      "via": "Googleニュース「Nintendo Switch 2」",
      "syndicated": true
+    }
+   ]
+  },
+  {
+   "title": "ホラー作家・雨穴による恋愛ゲームが無料公開。おせちと付き合う『おせちプリンセス』には関西娘の“エビ”、お局系子持ちお姉さん“かずのこ”など6名（？）のクセつよヒロイン登場",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kbGZNVDFzY1R6a1ZET1V3dW5LcWtnUzFwLUMwbmQ4a3J0VmNvcGMwWXBoQWxmZWhTZzh6UWlFb3VFZFNHNXdhOTRSN1ZVMFdKLWF0SzlFRQ?oc=5",
+   "pubDate": "2026-12-29T10:50:00.000Z",
+   "firstSeen": "2027-01-01T03:47:40.100Z",
+   "image": null,
+   "source": "ファミ通",
+   "sourceId": "gnews-famitsu",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [
+    "おせちプリンセス"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "ファミ通",
+     "sourceId": "gnews-famitsu",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kbGZNVDFzY1R6a1ZET1V3dW5LcWtnUzFwLUMwbmQ4a3J0VmNvcGMwWXBoQWxmZWhTZzh6UWlFb3VFZFNHNXdhOTRSN1ZVMFdKLWF0SzlFRQ?oc=5",
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -52255,34 +52832,6 @@
      "name": "PR TIMES",
      "sourceId": "prtimes",
      "link": "https://prtimes.jp/main/html/rd/p/000006685.000032953.html"
-    }
-   ]
-  },
-  {
-   "title": "『AION2』英雄級防具がドロップ！ 新たな遠征「死んだドラマタの巣」を実装！第二回 カスタマイズコンテストを開催！",
-   "summary": "NC Corporation (本社:韓国 板橋(パンギョ)、共同代表:金 澤辰(キム テクジン)/朴 炳武(パク ビョンム)、以下NC)は、『AION2』に関する情報をお知らせします。 ■新たな遠征「死んだドラマタの巣」が登場！ [画像...",
-   "link": "https://prtimes.jp/main/html/rd/p/000003129.000001868.html",
-   "pubDate": "2026-12-24T15:10:03.000Z",
-   "firstSeen": "2026-12-24T15:47:40.400Z",
-   "image": null,
-   "source": "PR TIMES",
-   "sourceId": "prtimes",
-   "syndicated": false,
-   "kind": "press",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "AION2"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PR TIMES",
-     "sourceId": "prtimes",
-     "link": "https://prtimes.jp/main/html/rd/p/000003129.000001868.html"
     }
    ]
   },
@@ -188594,527 +189143,6 @@
      "name": "4Gamer.net",
      "sourceId": "4gamer",
      "link": "https://www.4gamer.net/games/066/G106672/20261211086/"
-    }
-   ]
-  },
-  {
-   "title": "「ぷよクエ」，超特急でお届けです！聖夜のプレゼントキャンペーンを開始",
-   "summary": "",
-   "link": "https://www.4gamer.net/games/202/G020261/20261211088/",
-   "pubDate": "2026-12-11T10:47:28.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "4Gamer.net（スマホ）",
-   "sourceId": "4gamer-sp",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net（スマホ）",
-     "sourceId": "4gamer-sp",
-     "link": "https://www.4gamer.net/games/202/G020261/20261211088/"
-    }
-   ]
-  },
-  {
-   "title": "「クリエイターとプレイヤーが意見を表明する権利を尊重する」マイクロソフト『Big Walk』開発者のTGAでの「XBOXボイコット」呼びかけに声明―イスラエル国防省への一部サービス停止に言及",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/176035.html",
-   "pubDate": "2026-12-11T10:45:03.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 14,
-   "categories": [
-    "review"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [
-    "Big Walk"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176035.html"
-    }
-   ]
-  },
-  {
-   "title": "しまむらパークで「ちいかわ」グッズが12月12日12時より受注販売！寝そべったポーズのクッション、疲れを癒すリラックスピローも",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/11/192532.html",
-   "pubDate": "2026-12-11T10:45:03.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "collab"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192532.html"
-    }
-   ]
-  },
-  {
-   "title": "楽天で『桃太郎電鉄2』が37％オフ、『サイレントヒル f』が53％オフ、『ロストジャッジメント』が58％オフで買えるセールが開催中",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRc0pRZllHQ1JjNkwyZ2pTdkdIRVNtWF9udlZvTGtfV2JaTnVmSGthUnV0YUpGWi1BaXAySC1nOEZ5cVJRZi0xckF2d2dSaFZkTFFLakNZMA?oc=5",
-   "pubDate": "2026-12-11T10:45:00.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [],
-    "off": 58,
-    "free": false
-   },
-   "platforms": [],
-   "works": [
-    "桃太郎電鉄2",
-    "サイレントヒルf",
-    "ロストジャッジメント"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRc0pRZllHQ1JjNkwyZ2pTdkdIRVNtWF9udlZvTGtfV2JaTnVmSGthUnV0YUpGWi1BaXAySC1nOEZ5cVJRZi0xckF2d2dSaFZkTFFLakNZMA?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
-   "summary": "Warrants takes you to Ready or Not’s fictionalized L.A., Los Sueños, casting you as a lone warrants officer in a dystopian, underfunded poli…",
-   "link": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6",
-   "pubDate": "2026-12-11T10:39:19.000Z",
-   "firstSeen": "2026-12-11T11:47:39.237Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/warrants-screenshot-04-1796985435851.png",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6"
-    }
-   ]
-  },
-  {
-   "title": "『原神』“璃月”キャラが強化か？ 公式Xの“啓導玄奥秘録”という投稿が話題に",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tWEJCcWhxcDBQZkNWREJzODRwQUN6OV80QWx0UHhmd2JfNElJbVo3aG84N1F5ZU5fcU9pUWtlbUNWcHRaMFFNXzdtSi1UU2ozRzdWMHF2MjhwQQ?oc=5",
-   "pubDate": "2026-12-11T10:37:00.000Z",
-   "firstSeen": "2026-12-12T01:47:36.143Z",
-   "image": null,
-   "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "原神"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tWEJCcWhxcDBQZkNWREJzODRwQUN6OV80QWx0UHhmd2JfNElJbVo3aG84N1F5ZU5fcU9pUWtlbUNWcHRaMFFNXzdtSi1UU2ozRzdWMHF2MjhwQQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "緻密なピクセルアートが美しい。寒い土地に温かな街を築くインクリメンタルゲーム「Courtyard」，2027年に発売",
-   "summary": "DigiTalesInteractiveは，アーティストの6VCR氏が開発する日本語対応のPCゲーム「Courtyard」を2027年に発売する。本作は，ミニマルな街づくりが楽しめるインクリメンタルゲームだ。フルスクリーンはもちろん，PC画面の片隅に表示することもできる。",
-   "link": "https://www.4gamer.net/games/066/G106671/20261211085/",
-   "pubDate": "2026-12-11T10:34:21.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": null,
-   "source": "4Gamer.net",
-   "sourceId": "4gamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 12,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [
-    "Courtyard"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "4Gamer.net",
-     "sourceId": "4gamer",
-     "link": "https://www.4gamer.net/games/066/G106671/20261211085/"
-    }
-   ]
-  },
-  {
-   "title": "【1,700円→0円】巨大建造物を粉砕する物理パズル『ABRISS』Amazonプライム会員向けに無料配布！破壊マシンを自由に作ろう",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/176034.html",
-   "pubDate": "2026-12-11T10:30:03.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "sale"
-   ],
-   "deal": {
-    "stores": [
-     "other"
-    ],
-    "off": null,
-    "free": true
-   },
-   "platforms": [],
-   "works": [
-    "ABRISS"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176034.html"
-    }
-   ]
-  },
-  {
-   "title": "『ドットアビス』最大200連無料のハーフアニバーサリーキャンペーン開催中。新SSRアイドル・フレア＆アクアのWピックアップガチャも実施",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54RHBZTVl4cE1qNnd1aGgwN2ZIWHpFdGgtUUNITGRELTZPUzVkbUM3TUg4NUNFNW8wOFV0U2VpcEJfZjUwSjFpSDdUYng1N194aW5XZ0F6RQ?oc=5",
-   "pubDate": "2026-12-11T10:30:00.000Z",
-   "firstSeen": "2026-12-12T17:47:36.156Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 12,
-   "categories": [
-    "mobile"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドットアビス"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54RHBZTVl4cE1qNnd1aGgwN2ZIWHpFdGgtUUNITGRELTZPUzVkbUM3TUg4NUNFNW8wOFV0U2VpcEJfZjUwSjFpSDdUYng1N194aW5XZ0F6RQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "Why GTA 6 Fans Think an Easter Egg Hints at a GTA 4 Remaster or Liberty City Expansion",
-   "summary": "There's a pretty significant GTA 4 Easter egg in GTA 6, and some fans believe it may hint at a remaster or Liberty City expansion in the not…",
-   "link": "https://www.ign.com/articles/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster-or-liberty-city-expansion",
-   "pubDate": "2026-12-11T10:28:24.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/10/gta-4-1796945751678.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [
-    "new",
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster-or-liberty-city-expansion"
-    }
-   ]
-  },
-  {
-   "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
-   "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony…",
-   "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-   "pubDate": "2026-12-11T10:26:50.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://assetsio.gnwcdn.com/A-sunset-in-Big-Walk.png?width=690&quality=85&format=jpg&auto=webp",
-   "source": "Eurogamer",
-   "sourceId": "eurogamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 20,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [
-    "xbox"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Eurogamer",
-     "sourceId": "eurogamer",
-     "link": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
-    }
-   ]
-  },
-  {
-   "title": "ツクールシリーズ最新作『RPGツクールU2U』のバトルシステム紹介映像が公開。高さや奥行きをもつ自作の“P2Dマップ”がそのまま戦闘背景に",
-   "summary": "ライティングや霧、カメラの動きも細かく調整可能。キャラクターの移動や迫力のあるアニメーションを使った新たな戦闘演出モードも搭載",
-   "link": "https://news.denfaminicogamer.jp/news/2612115n",
-   "pubDate": "2026-12-11T10:18:12.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/1d3eb10353751b8c3acc7676a919fbbc-1024x576.png",
-   "source": "電ファミニコゲーマー",
-   "sourceId": "denfaminico",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 9,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "RPGツクールU2U"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "電ファミニコゲーマー",
-     "sourceId": "denfaminico",
-     "link": "https://news.denfaminicogamer.jp/news/2612115n"
-    }
-   ]
-  },
-  {
-   "title": "『鳴潮』Ver4.0先行体験会の「会場」が面白かった。フェラーリ、薔薇、お姉さん系新キャラ「アンナ」が奏でるゴージャスな世界",
-   "summary": "『鳴潮』の大型アップデートVer4.0「永遠に灯る残り火」が12月22日に配信されることを記念して、メディア向け試遊イベントが中国・広州で開催された。",
-   "link": "https://automaton-media.com/articles/reportjp/wuwa-20261211-484521/",
-   "pubDate": "2026-12-11T10:16:38.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/wuwa-20261211-484521-000.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "update",
-    "demo",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "鳴潮"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/reportjp/wuwa-20261211-484521/"
-    }
-   ]
-  },
-  {
-   "title": "『The Duskbloods』より「夜の館の主、テローミス」amiibo2027年発売決定。フロム作品としては2018年に登場した「太陽の戦士 ソラール」以来",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/176033.html",
-   "pubDate": "2026-12-11T10:15:02.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "release"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "The Duskbloods"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176033.html"
-    }
-   ]
-  },
-  {
-   "title": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
-   "summary": "Another one? Hazelight popped up at The Game Awards to announce that it has another co-op game in the works for Switch 2, and it's an It Tak…",
-   "link": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
-   "pubDate": "2026-12-11T10:15:00.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://images.nintendolife.com/3adbc8a9e9426/large.jpg",
-   "source": "Nintendo Life",
-   "sourceId": "nintendolife",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 14,
-   "categories": [
-    "new",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Nintendo Life",
-     "sourceId": "nintendolife",
-     "link": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028"
-    }
-   ]
-  },
-  {
-   "title": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
-   "summary": "Capcom came out swinging at The Game Awards, and amid several announcements, the company also revealed a first look at Resident Evil Requiem…",
-   "link": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors/",
-   "pubDate": "2026-12-11T10:11:51.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Echoes-of-Spencer.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 16,
-   "categories": [
-    "new",
-    "update",
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors/"
-    }
-   ]
-  },
-  {
-   "title": "「11月はSwitch 2もPS5もXBOX Series X|Sも売れまくり」との米アナリスト分析。『GTA6』『時オカ』のダブル特需で、コンソール市場が絶好調",
-   "summary": "米国のアナリスト分析を見ると『GTA6』『ゼルダの伝説 時のオカリナ』発売によるコンソール機の好調ぶりがうかがえる。",
-   "link": "https://automaton-media.com/articles/newsjp/20261211-484519/",
-   "pubDate": "2026-12-11T10:10:03.000Z",
-   "firstSeen": "2026-12-11T10:47:33.262Z",
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261211-484519-header.jpg",
-   "source": "AUTOMATON",
-   "sourceId": "automaton",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 28,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2",
-    "ps5",
-    "xbox"
-   ],
-   "works": [
-    "GTA6",
-    "時オカ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "AUTOMATON",
-     "sourceId": "automaton",
-     "link": "https://automaton-media.com/articles/newsjp/20261211-484519/"
     }
    ]
   }
