@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T20:47:59.217Z",
+ "generatedAt": "2027-01-01T21:47:47.902Z",
  "count": 6000,
  "dedupe": {
   "exact": 1418,
   "syndicated": 48,
   "similar": 274,
-  "syndicatedTotal": 343,
+  "syndicatedTotal": 342,
   "syndicatedLeft": 29
  },
  "calendar": [
@@ -5856,6 +5856,22 @@
   {
    "date": "2027-01-16",
    "precision": "day",
+   "verb": "release",
+   "label": "発売",
+   "work": null,
+   "title": "GUNDAM ROGUE ORBIT：HG ガンダムヘリックス 新作ゲームのガンプラ 1月16日発売",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52NmlIRXRoalhaOGRVSEFEaUhVZ3RqcmZzM1QzYS1jcWhPSmt1SC1WQ0RLaTJnSk50LWdlQ0hUaFIyMkVqeEUxQ1Q5TmxwcW44VW9rYTkxMThjWndjZW9EWTM5dnlCMmFrNVBr?oc=5",
+   "source": "MANTAN WEB",
+   "sources": 1,
+   "categories": [
+    "new"
+   ],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-16",
+   "precision": "day",
    "verb": "event",
    "label": "開催・放送",
    "work": null,
@@ -9584,8 +9600,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1067,
-   "accepted": 1050
+   "archived": 1065,
+   "accepted": 1048
   },
   {
    "id": "inside-games",
@@ -9595,8 +9611,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2022,
-   "accepted": 1566
+   "archived": 2024,
+   "accepted": 1568
   },
   {
    "id": "ps-blog",
@@ -9628,8 +9644,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 132,
-   "accepted": 94
+   "archived": 131,
+   "accepted": 93
   },
   {
    "id": "gnews-famitsu",
@@ -9650,8 +9666,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 570,
-   "accepted": 340
+   "archived": 568,
+   "accepted": 339
   },
   {
    "id": "gnews-newgame",
@@ -9673,7 +9689,7 @@
    "error": null,
    "fetched": 100,
    "archived": 992,
-   "accepted": 807
+   "accepted": 806
   },
   {
    "id": "gnews-ps5",
@@ -9694,8 +9710,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 403,
-   "accepted": 303
+   "archived": 402,
+   "accepted": 302
   },
   {
    "id": "prtimes",
@@ -9705,7 +9721,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 23068,
+   "archived": 23060,
    "accepted": 430
   },
   {
@@ -9727,8 +9743,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 812,
-   "accepted": 812
+   "archived": 808,
+   "accepted": 808
   },
   {
    "id": "eurogamer",
@@ -9771,11 +9787,94 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 533,
-   "accepted": 533
+   "archived": 532,
+   "accepted": 532
   }
  ],
  "items": [
+  {
+   "title": "パルコで「ジョジョ」タイアップの「グランバザール」開催！歴代主人公・ボス集合の描き下ろしやグッズ、抽選会など盛りだくさん",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/02/193622.html",
+   "pubDate": "2027-01-01T21:30:03.000Z",
+   "firstSeen": "2027-01-01T21:47:33.564Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [
+    "collab"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/02/193622.html"
+    }
+   ]
+  },
+  {
+   "title": "GUNDAM ROGUE ORBIT：HG ガンダムヘリックス 新作ゲームのガンプラ 1月16日発売",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52NmlIRXRoalhaOGRVSEFEaUhVZ3RqcmZzM1QzYS1jcWhPSmt1SC1WQ0RLaTJnSk50LWdlQ0hUaFIyMkVqeEUxQ1Q5TmxwcW44VW9rYTkxMThjWndjZW9EWTM5dnlCMmFrNVBr?oc=5",
+   "pubDate": "2027-01-01T21:21:00.000Z",
+   "firstSeen": "2027-01-01T21:47:33.564Z",
+   "image": null,
+   "source": "MANTAN WEB",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 12,
+   "categories": [
+    "new"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "MANTAN WEB",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52NmlIRXRoalhaOGRVSEFEaUhVZ3RqcmZzM1QzYS1jcWhPSmt1SC1WQ0RLaTJnSk50LWdlQ0hUaFIyMkVqeEUxQ1Q5TmxwcW44VW9rYTkxMThjWndjZW9EWTM5dnlCMmFrNVBr?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "ユニクロ「集英社100周年UT」の 「ダンダダン」Tシャツはコミカル＆ダークで魅力満点！",
+   "summary": "",
+   "link": "https://www.inside-games.jp/article/2027/01/02/193621.html",
+   "pubDate": "2027-01-01T21:10:03.000Z",
+   "firstSeen": "2027-01-01T21:47:33.564Z",
+   "image": null,
+   "source": "インサイド",
+   "sourceId": "inside-games",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 2,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "インサイド",
+     "sourceId": "inside-games",
+     "link": "https://www.inside-games.jp/article/2027/01/02/193621.html"
+    }
+   ]
+  },
   {
    "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
    "summary": "Place your bets.",
@@ -11635,7 +11734,7 @@
    "firstSeen": "2027-01-01T04:47:36.697Z",
    "image": null,
    "source": "電撃オンライン",
-   "sourceId": "gnews-dengeki",
+   "sourceId": "gnews-switch2",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -11661,9 +11760,9 @@
    "sources": [
     {
      "name": "電撃オンライン",
-     "sourceId": "gnews-dengeki",
+     "sourceId": "gnews-switch2",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYVVFoSFppZ05SMXhKR0VDRUtqemxVOEZpcXNKaTEzYXhrZVVIcHR0T0RzNm1zdjVLYmprV254Qkhzcmp5dUhjcFhwTm9HNWZKNWd2ZVIzSmxwQQ?oc=5",
-     "via": "Googleニュース「電撃オンライン」"
+     "via": "Googleニュース「Nintendo Switch 2」"
     }
    ]
   },
@@ -189186,94 +189285,6 @@
      "name": "GAME Watch",
      "sourceId": "gamewatch",
      "link": "https://game.watch.impress.co.jp/docs/news/2162026.html"
-    }
-   ]
-  },
-  {
-   "title": "採算度外視「ゲーセンに恩返しをしたい」――「M2ShotTriggers ARCADE」で39年ぶりにゲーセンに復活「究極TIGER」開発秘話",
-   "summary": "セガ フェイブが配信する、アーケード用ビデオゲームのコンテンツダウンロードシステム「ALL.Net P-ras MULTI バージョン3（オールネットプラスマルチ バージョン3）」(※以下「APM3」)の配信タイトルに、10月15日から新たに「M2ShotTriggers ARC…",
-   "link": "https://game.watch.impress.co.jp/docs/interview/2160587.html",
-   "pubDate": "2026-12-11T15:00:00.000Z",
-   "firstSeen": "2026-12-11T15:47:34.850Z",
-   "image": null,
-   "source": "GAME Watch",
-   "sourceId": "gamewatch",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 10,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GAME Watch",
-     "sourceId": "gamewatch",
-     "link": "https://game.watch.impress.co.jp/docs/interview/2160587.html"
-    }
-   ]
-  },
-  {
-   "title": "ファミコン版『ドラえもん』40周年。『のび太の海底鬼岩城』など3つの大長編映画を題材にした名作キャラゲー。ジャイアンの歌声でボスも一撃!?【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43bDl6cTU2R1BsSnhPc1VDN25zTWdYNHB6Q3M5SkJkSllROVYySnlBTnlGVUl3LURqNE51eHFHUzU3dlJneUFveWYtd3hJT1ZxOWlWdExTdw?oc=5",
-   "pubDate": "2026-12-11T15:00:00.000Z",
-   "firstSeen": "2026-12-12T03:47:34.014Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラえもん",
-    "のび太の海底鬼岩城"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43bDl6cTU2R1BsSnhPc1VDN25zTWdYNHB6Q3M5SkJkSllROVYySnlBTnlGVUl3LURqNE51eHFHUzU3dlJneUFveWYtd3hJT1ZxOWlWdExTdw?oc=5",
-     "via": "Googleニュース「ファミ通」"
-    }
-   ]
-  },
-  {
-   "title": "メガCD発売35周年。『LUNAR』や『シルフィード』が彩った憧れのCD-ROMユニット。一体型マシン“ワンダーメガ”やカラオケ機能も懐かしすぎる【今日は何の日？】",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EZlA5YXFaNGxDRFJURnFPR2dNdnlxLWppdzV6am0zMmFyQkV6UXNMUDAtUnpNc2lzZXhsbFZXWTgwLVhRNnlmUDlraE13cTFqcTljTm9MWQ?oc=5",
-   "pubDate": "2026-12-11T15:00:00.000Z",
-   "firstSeen": "2026-12-12T06:47:43.315Z",
-   "image": null,
-   "source": "ファミ通",
-   "sourceId": "gnews-famitsu",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 2,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "LUNAR",
-    "シルフィード"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "ファミ通",
-     "sourceId": "gnews-famitsu",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EZlA5YXFaNGxDRFJURnFPR2dNdnlxLWppdzV6am0zMmFyQkV6UXNMUDAtUnpNc2lzZXhsbFZXWTgwLVhRNnlmUDlraE13cTFqcTljTm9MWQ?oc=5",
-     "via": "Googleニュース「ファミ通」"
     }
    ]
   }
