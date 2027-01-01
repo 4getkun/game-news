@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-01T14:47:54.005Z",
+ "generatedAt": "2027-01-01T15:47:54.990Z",
  "count": 6000,
  "dedupe": {
-  "exact": 1423,
-  "syndicated": 49,
+  "exact": 1417,
+  "syndicated": 48,
   "similar": 274,
-  "syndicatedTotal": 345,
+  "syndicatedTotal": 343,
   "syndicatedLeft": 29
  },
  "calendar": [
@@ -4498,6 +4498,37 @@
    "source": "Game*Spark",
    "sources": 2,
    "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-02",
+   "precision": "day",
+   "verb": "launch",
+   "label": "配信",
+   "work": null,
+   "title": "「ザ・スーパーマリオギャラクシー・ムービー」が本日1月2日からプライムビデオで見放題配信スタート",
+   "link": "https://game.watch.impress.co.jp/docs/news/2168258.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [],
+   "platforms": [],
+   "spoiler": false
+  },
+  {
+   "date": "2027-01-02",
+   "precision": "day",
+   "verb": "event",
+   "label": "開催・放送",
+   "work": null,
+   "title": "アニメ「ジョジョの奇妙な冒険」とコラボした冬の大型セール「PARCO GRAND BAZAR」が本日1月2日から開催全国9エリアのPARCOで「ジョジョ」POP UPが期間限定オープン",
+   "link": "https://game.watch.impress.co.jp/docs/news/2167718.html",
+   "source": "GAME Watch",
+   "sources": 1,
+   "categories": [
+    "collab",
+    "sale"
+   ],
    "platforms": [],
    "spoiler": false
   },
@@ -9515,8 +9546,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 879,
-   "accepted": 852
+   "archived": 878,
+   "accepted": 851
   },
   {
    "id": "4gamer-sp",
@@ -9548,8 +9579,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1118,
-   "accepted": 949
+   "archived": 1117,
+   "accepted": 948
   },
   {
    "id": "gamewatch",
@@ -9559,8 +9590,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 522,
-   "accepted": 481
+   "archived": 520,
+   "accepted": 479
   },
   {
    "id": "gamespark",
@@ -9570,8 +9601,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1072,
-   "accepted": 1055
+   "archived": 1069,
+   "accepted": 1052
   },
   {
    "id": "inside-games",
@@ -9636,8 +9667,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 572,
-   "accepted": 342
+   "archived": 570,
+   "accepted": 341
   },
   {
    "id": "gnews-newgame",
@@ -9658,8 +9689,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 1001,
-   "accepted": 818
+   "archived": 992,
+   "accepted": 807
   },
   {
    "id": "gnews-ps5",
@@ -9669,8 +9700,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 570,
-   "accepted": 518
+   "archived": 569,
+   "accepted": 515
   },
   {
    "id": "gnews-update",
@@ -9680,7 +9711,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 404,
+   "archived": 403,
    "accepted": 303
   },
   {
@@ -9691,8 +9722,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 23315,
-   "accepted": 433
+   "archived": 23248,
+   "accepted": 431
   },
   {
    "id": "gematsu",
@@ -9702,8 +9733,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 342,
-   "accepted": 342
+   "archived": 340,
+   "accepted": 340
   },
   {
    "id": "ign",
@@ -9713,8 +9744,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 823,
-   "accepted": 823
+   "archived": 821,
+   "accepted": 821
   },
   {
    "id": "eurogamer",
@@ -9724,8 +9755,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 216,
-   "accepted": 216
+   "archived": 214,
+   "accepted": 214
   },
   {
    "id": "gamespot",
@@ -9735,8 +9766,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 201,
-   "accepted": 201
+   "archived": 199,
+   "accepted": 199
   },
   {
    "id": "nintendolife",
@@ -9746,8 +9777,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 334,
-   "accepted": 334
+   "archived": 331,
+   "accepted": 331
   },
   {
    "id": "pcgamer",
@@ -9757,11 +9788,152 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 542,
-   "accepted": 542
+   "archived": 540,
+   "accepted": 540
   }
  ],
  "items": [
+  {
+   "title": "【特集】「10ギガの光回線」って実際どうなの？ゼロから10ギガ環境を構築してみた【年始特集】",
+   "summary": "ロマンのスピードテスト。10ギガ化による思わぬ効果も",
+   "link": "https://game.watch.impress.co.jp/docs/feature/2168630.html",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/feature/2168630.html"
+    }
+   ]
+  },
+  {
+   "title": "「ザ・スーパーマリオギャラクシー・ムービー」が本日1月2日からプライムビデオで見放題配信スタート",
+   "summary": "Amazon Prime Videoにて映画「ザ・スーパーマリオギャラクシー・ムービー」の見放題配信が本日1月2日より開始される。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2168258.html",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2168258.html"
+    }
+   ]
+  },
+  {
+   "title": "Switch2の中古も対象！ ゲオの「初売り 2027」は明日1月3日まで。終了迫る「ぽこポケ」や「トモコレ わくわく生活」もお安く",
+   "summary": "ゲオストアは、全国のゲオショップ・ゲオモバイルにて「ゲオの初売り 2027」を1月3日まで開催している。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2168196.html",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2168196.html"
+    }
+   ]
+  },
+  {
+   "title": "アニメ「ジョジョの奇妙な冒険」とコラボした冬の大型セール「PARCO GRAND BAZAR」が本日1月2日から開催全国9エリアのPARCOで「ジョジョ」POP UPが期間限定オープン",
+   "summary": "パルコは、2027年に15周年を迎えるアニメシリーズ「ジョジョの奇妙な冒険」とタッグを組んだ、冬の大型セール「PARCO GRAND BAZAR（パルコグランバザール）」を本日1月2日から開催する。",
+   "link": "https://game.watch.impress.co.jp/docs/news/2167718.html",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": null,
+   "source": "GAME Watch",
+   "sourceId": "gamewatch",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "ja",
+   "score": 1,
+   "categories": [
+    "collab",
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": null,
+    "free": false
+   },
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "GAME Watch",
+     "sourceId": "gamewatch",
+     "link": "https://game.watch.impress.co.jp/docs/news/2167718.html"
+    }
+   ]
+  },
+  {
+   "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+   "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month.",
+   "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+   "pubDate": "2027-01-01T15:00:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
+   "source": "PC Gamer",
+   "sourceId": "pcgamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 4,
+   "categories": [
+    "release"
+   ],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "sourceId": "pcgamer",
+     "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/"
+    }
+   ]
+  },
   {
    "title": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
    "summary": "Nintendo's friend machine. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors…",
@@ -9839,6 +10011,32 @@
      "name": "PC Gamer",
      "sourceId": "pcgamer",
      "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/"
+    }
+   ]
+  },
+  {
+   "title": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
+   "summary": "",
+   "link": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
+   "pubDate": "2027-01-01T14:00:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": "https://assets-prd.ignimgs.com/2026/12/31/ff-resonance-guide-map-ign-1798686027736.jpg",
+   "source": "IGN",
+   "sourceId": "ign",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 0,
+   "categories": [],
+   "deal": null,
+   "platforms": [],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "IGN",
+     "sourceId": "ign",
+     "link": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion"
     }
    ]
   },
@@ -10467,6 +10665,45 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2027/01/01/193614.html"
+    }
+   ]
+  },
+  {
+   "title": "Switch版『風来のシレン6』が最安の65％オフに。スマホ版『6 plus』も初セール",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05cVZDRDJYRVluRTR5MllLWHdTZ3BodDBEd3VKY1NETkNLR1JIRDdxMDhsaXZXbURkcW9VNjlQTGJidUVDcGtjbkozNHlmWXpsTmUzN2dORmw2Zw?oc=5",
+   "pubDate": "2027-01-01T08:15:00.000Z",
+   "firstSeen": "2027-01-01T15:47:36.716Z",
+   "image": null,
+   "source": "電撃オンライン",
+   "sourceId": "gnews-dengeki",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 4,
+   "categories": [
+    "sale"
+   ],
+   "deal": {
+    "stores": [],
+    "off": 65,
+    "free": false
+   },
+   "platforms": [
+    "switch",
+    "mobile"
+   ],
+   "works": [
+    "風来のシレン6",
+    "6 plus"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "電撃オンライン",
+     "sourceId": "gnews-dengeki",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05cVZDRDJYRVluRTR5MllLWHdTZ3BodDBEd3VKY1NETkNLR1JIRDdxMDhsaXZXbURkcW9VNjlQTGJidUVDcGtjbkozNHlmWXpsTmUzN2dORmw2Zw?oc=5",
+     "via": "Googleニュース「電撃オンライン」"
     }
    ]
   },
@@ -17523,7 +17760,7 @@
    "firstSeen": "2026-12-31T10:47:38.307Z",
    "image": null,
    "source": "ファミ通",
-   "sourceId": "gnews-ps5",
+   "sourceId": "gnews-famitsu",
    "syndicated": false,
    "kind": "aggregator",
    "lang": "ja",
@@ -17539,9 +17776,9 @@
    "sources": [
     {
      "name": "ファミ通",
-     "sourceId": "gnews-ps5",
+     "sourceId": "gnews-famitsu",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KTHFRR2JjR0gyUXVzNzRKRnNzcTN3ZjRWcExxWVJ5SlRyQkg1cDhqSWdnWllITEJoV2F6TDdkYWxrM2w5bUR4eTlPMjRUQXhleXNRaG1VYw?oc=5",
-     "via": "Googleニュース「PS5 発売」"
+     "via": "Googleニュース「ファミ通」"
     }
    ]
   },
@@ -82348,37 +82585,6 @@
    ]
   },
   {
-   "title": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』公式サイトにて各種映像が一挙公開！",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUFNiSUxtZklCWVhvUVg3SFNxR3NaQjBjLWxCUE9CbjlPSTFFcWF2QWl5Q3lpQXFqSHBMMGNLQlQyYXNVcE9tWXBESkx3Wjk4ZjkxbGxVam5XaDg?oc=5",
-   "pubDate": "2026-12-22T08:48:29.000Z",
-   "firstSeen": "2026-12-22T09:36:14.398Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-switch2",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 4,
-   "categories": [
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-switch2",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NUFNiSUxtZklCWVhvUVg3SFNxR3NaQjBjLWxCUE9CbjlPSTFFcWF2QWl5Q3lpQXFqSHBMMGNLQlQyYXNVcE9tWXBESkx3Wjk4ZjkxbGxVam5XaDg?oc=5",
-     "via": "Googleニュース「Nintendo Switch 2」"
-    }
-   ]
-  },
-  {
    "title": "虚無顔がたまらない！「はむにぎり」抽選販売の“とり”シリーズ、着せ替えグッズが順次受付開始",
    "summary": "",
    "link": "https://www.inside-games.jp/article/2026/12/22/193166.html",
@@ -102324,37 +102530,6 @@
      "sourceId": "gnews-dengeki",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SHZLMXFtSmRZY1g3NlNIYzI4UzVzN3lqcUl2ZE1ZYlJFUHRhNGRUbndNQ0N1N2lfLVprRjdaU3RkRzB0bG5BXzZhR3lSVENONUV1bUNEYnhhdw?oc=5",
      "via": "Googleニュース「電撃オンライン」"
-    }
-   ]
-  },
-  {
-   "title": "『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』無料アップデートを2027年1月上旬に実施決定！高ランクモンスター3種や闘技場の新要素、ランダムダンジョンなどを追加",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZnplckdxdXhuTEhUVzBMd05Xa1EyYkdRR0RfbS1hdloyRUpHZUV1SnptSVgtMXhKRWo4UGpCczJnM3Z2X3RNb2NFMlBlZFFpcEswODZEV1B1Zlk?oc=5",
-   "pubDate": "2026-12-20T03:36:45.000Z",
-   "firstSeen": "2026-12-20T09:47:36.502Z",
-   "image": null,
-   "source": "GameWith",
-   "sourceId": "gnews-ps5",
-   "syndicated": false,
-   "kind": "aggregator",
-   "lang": "ja",
-   "score": 6,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameWith",
-     "sourceId": "gnews-ps5",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wZnplckdxdXhuTEhUVzBMd05Xa1EyYkdRR0RfbS1hdloyRUpHZUV1SnptSVgtMXhKRWo4UGpCczJnM3Z2X3RNb2NFMlBlZFFpcEswODZEV1B1Zlk?oc=5",
-     "via": "Googleニュース「PS5 発売」"
     }
    ]
   },
@@ -189115,146 +189290,6 @@
      "name": "Nintendo Life",
      "sourceId": "nintendolife",
      "link": "https://www.nintendolife.com/news/2026/12/gallery-the-golden-idol-saga-deluxe-physical-is-irresistable-for-detective-fans"
-    }
-   ]
-  },
-  {
-   "title": "GTA 6 Is Now The Biggest Winner In TGA History, But With A Big Asterisk",
-   "summary": "Rockstar's GTA 6 won eight total awards at The Game Awards, including overall Game of the Year. Combined with GTA 6's wins for Most Anticipa…",
-   "link": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
-   "pubDate": "2026-12-11T14:13:12.000Z",
-   "firstSeen": "2026-12-11T14:47:35.814Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_17_ad0113.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 6,
-   "categories": [
-    "event"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/"
-    }
-   ]
-  },
-  {
-   "title": "You Can Now Look Like You’re Living In Cyberpunk 2077, For $599",
-   "summary": "This week marked the sixth anniversary of Cyberpunk 2077's (infamous) launch, and as part of the celebration, CD Projekt Red and Viture reve…",
-   "link": "https://www.gamespot.com/articles/you-can-now-look-like-youre-living-in-cyberpunk-2077-for-599/",
-   "pubDate": "2026-12-11T14:11:22.000Z",
-   "firstSeen": "2026-12-11T14:47:35.814Z",
-   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/02_VITURE_LumaCyberUltra_Hero_16x9_NoLogo.jpg?w=300",
-   "source": "GameSpot",
-   "sourceId": "gamespot",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "GameSpot",
-     "sourceId": "gamespot",
-     "link": "https://www.gamespot.com/articles/you-can-now-look-like-youre-living-in-cyberpunk-2077-for-599/"
-    }
-   ]
-  },
-  {
-   "title": "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far",
-   "summary": "Star Wars: Knights of the Old Republic Remake aims to faithfully recreate the original game, but judging from the first proper trailer, ther…",
-   "link": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
-   "pubDate": "2026-12-11T14:08:35.000Z",
-   "firstSeen": "2026-12-11T14:47:35.814Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 3,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far"
-    }
-   ]
-  },
-  {
-   "title": "リメイク版『バイオショック』とオリジナル版を比較した映像が公開―約20年でここまで変わった",
-   "summary": "",
-   "link": "http://www.gamespark.jp/article/2026/12/11/176044.html",
-   "pubDate": "2026-12-11T14:07:19.000Z",
-   "firstSeen": "2026-12-11T14:47:35.814Z",
-   "image": null,
-   "source": "Game*Spark",
-   "sourceId": "gamespark",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 8,
-   "categories": [
-    "new",
-    "trailer"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [
-    "バイオショック"
-   ],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "Game*Spark",
-     "sourceId": "gamespark",
-     "link": "http://www.gamespark.jp/article/2026/12/11/176044.html"
-    }
-   ]
-  },
-  {
-   "title": "日産で「限定ミニカー3車種」が抽選販売中！トミカの「MOTUL Niterra Z」、ホットウィールの「スカイラインGT-R」も",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/11/192542.html",
-   "pubDate": "2026-12-11T14:00:03.000Z",
-   "firstSeen": "2026-12-11T14:47:35.814Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/11/192542.html"
     }
    ]
   }
