@@ -1,10 +1,10 @@
 {
- "generatedAt": "2027-01-02T13:47:49.698Z",
+ "generatedAt": "2027-01-02T14:48:15.469Z",
  "count": 6000,
  "dedupe": {
   "exact": 1422,
   "syndicated": 48,
-  "similar": 260,
+  "similar": 259,
   "syndicatedTotal": 327,
   "syndicatedLeft": 29
  },
@@ -7299,6 +7299,22 @@
    "precision": "day",
    "verb": "release",
    "label": "発売",
+   "work": null,
+   "title": "Nintendo Switch 2 星のカービィ ワールドビヨンド 3月4日発売!",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMamJJWmd5VWNLX0I5YVNJelZyWmFlRUdBZEhpaE1FT1V4OEs3N0dfZ1ZreUY1bmt1VWp4RjFUeTdBdU9ZU2l0WC1xUHB2eEdDYnkzLUEwQ0dRQU1fbXBOeHZmZ2tMYldUdlgwbGxnOXZJcEF6ZmxRSF9yeEM?oc=5",
+   "source": "コラボカフェ",
+   "sources": 1,
+   "categories": [],
+   "platforms": [
+    "switch2"
+   ],
+   "spoiler": false
+  },
+  {
+   "date": "2027-03-04",
+   "precision": "day",
+   "verb": "release",
+   "label": "発売",
    "work": "ドタバタペイント!",
    "title": "巨大なキャンバスの上で“ぬり絵”をする協力ゲーム『ドタバタペイント！』が3月4日発売へ。何を描いていたのかはカメラが引いてからのお楽しみ",
    "link": "https://news.denfaminicogamer.jp/news/2612152h",
@@ -9190,8 +9206,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 841,
-   "accepted": 815
+   "archived": 838,
+   "accepted": 812
   },
   {
    "id": "4gamer-sp",
@@ -9212,8 +9228,8 @@
    "ok": true,
    "error": null,
    "fetched": 60,
-   "archived": 510,
-   "accepted": 508
+   "archived": 509,
+   "accepted": 507
   },
   {
    "id": "denfaminico",
@@ -9223,8 +9239,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1091,
-   "accepted": 930
+   "archived": 1088,
+   "accepted": 927
   },
   {
    "id": "gamewatch",
@@ -9234,8 +9250,8 @@
    "ok": true,
    "error": null,
    "fetched": 29,
-   "archived": 501,
-   "accepted": 462
+   "archived": 500,
+   "accepted": 461
   },
   {
    "id": "gamespark",
@@ -9245,8 +9261,8 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 1033,
-   "accepted": 1016
+   "archived": 1031,
+   "accepted": 1014
   },
   {
    "id": "inside-games",
@@ -9256,17 +9272,17 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 2052,
-   "accepted": 1596
+   "archived": 2051,
+   "accepted": 1595
   },
   {
    "id": "ps-blog",
    "name": "PlayStation.Blog",
    "kind": "specialist",
    "lang": "ja",
-   "ok": true,
-   "error": null,
-   "fetched": 10,
+   "ok": false,
+   "error": "Status code 502",
+   "fetched": 0,
    "archived": 45,
    "accepted": 45
   },
@@ -9289,8 +9305,8 @@
    "ok": true,
    "error": null,
    "fetched": 40,
-   "archived": 124,
-   "accepted": 87
+   "archived": 123,
+   "accepted": 86
   },
   {
    "id": "gnews-famitsu",
@@ -9301,7 +9317,7 @@
    "error": null,
    "fetched": 100,
    "archived": 619,
-   "accepted": 461
+   "accepted": 460
   },
   {
    "id": "gnews-dengeki",
@@ -9311,7 +9327,7 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 564,
+   "archived": 565,
    "accepted": 334
   },
   {
@@ -9322,8 +9338,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 689,
-   "accepted": 647
+   "archived": 690,
+   "accepted": 648
   },
   {
    "id": "gnews-switch2",
@@ -9333,8 +9349,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 949,
-   "accepted": 767
+   "archived": 948,
+   "accepted": 766
   },
   {
    "id": "gnews-ps5",
@@ -9344,8 +9360,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 541,
-   "accepted": 491
+   "archived": 542,
+   "accepted": 492
   },
   {
    "id": "gnews-update",
@@ -9366,8 +9382,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 22249,
-   "accepted": 419
+   "archived": 22179,
+   "accepted": 416
   },
   {
    "id": "gematsu",
@@ -9377,8 +9393,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 332,
-   "accepted": 332
+   "archived": 328,
+   "accepted": 328
   },
   {
    "id": "ign",
@@ -9388,8 +9404,8 @@
    "ok": true,
    "error": null,
    "fetched": 20,
-   "archived": 796,
-   "accepted": 796
+   "archived": 792,
+   "accepted": 792
   },
   {
    "id": "eurogamer",
@@ -9399,8 +9415,8 @@
    "ok": true,
    "error": null,
    "fetched": 100,
-   "archived": 206,
-   "accepted": 206
+   "archived": 205,
+   "accepted": 205
   },
   {
    "id": "gamespot",
@@ -9410,8 +9426,8 @@
    "ok": true,
    "error": null,
    "fetched": 30,
-   "archived": 193,
-   "accepted": 193
+   "archived": 192,
+   "accepted": 192
   },
   {
    "id": "nintendolife",
@@ -9421,8 +9437,8 @@
    "ok": true,
    "error": null,
    "fetched": 25,
-   "archived": 326,
-   "accepted": 326
+   "archived": 324,
+   "accepted": 324
   },
   {
    "id": "pcgamer",
@@ -9432,11 +9448,68 @@
    "ok": true,
    "error": null,
    "fetched": 50,
-   "archived": 524,
-   "accepted": 524
+   "archived": 523,
+   "accepted": 523
   }
  ],
  "items": [
+  {
+   "title": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
+   "summary": "Sony is suing the US government to get back all of the tariffs it paid while President Trump's 2025 import taxes were in effect. Read more",
+   "link": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
+   "pubDate": "2027-01-02T14:42:40.000Z",
+   "firstSeen": "2027-01-02T14:47:57.861Z",
+   "image": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp",
+   "source": "Eurogamer",
+   "sourceId": "eurogamer",
+   "syndicated": false,
+   "kind": "specialist",
+   "lang": "en",
+   "score": 8,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "ps5"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "Eurogamer",
+     "sourceId": "eurogamer",
+     "link": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation"
+    }
+   ]
+  },
+  {
+   "title": "Nintendo Switch 2 星のカービィ ワールドビヨンド 3月4日発売!",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMamJJWmd5VWNLX0I5YVNJelZyWmFlRUdBZEhpaE1FT1V4OEs3N0dfZ1ZreUY1bmt1VWp4RjFUeTdBdU9ZU2l0WC1xUHB2eEdDYnkzLUEwQ0dRQU1fbXBOeHZmZ2tMYldUdlgwbGxnOXZJcEF6ZmxRSF9yeEM?oc=5",
+   "pubDate": "2027-01-02T13:55:18.000Z",
+   "firstSeen": "2027-01-02T14:47:57.861Z",
+   "image": null,
+   "source": "コラボカフェ",
+   "sourceId": "gnews-switch2",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 16,
+   "categories": [],
+   "deal": null,
+   "platforms": [
+    "switch2"
+   ],
+   "works": [],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "コラボカフェ",
+     "sourceId": "gnews-switch2",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMamJJWmd5VWNLX0I5YVNJelZyWmFlRUdBZEhpaE1FT1V4OEs3N0dfZ1ZreUY1bmt1VWp4RjFUeTdBdU9ZU2l0WC1xUHB2eEdDYnkzLUEwQ0dRQU1fbXBOeHZmZ2tMYldUdlgwbGxnOXZJcEF6ZmxRSF9yeEM?oc=5",
+     "via": "Googleニュース「Nintendo Switch 2」"
+    }
+   ]
+  },
   {
    "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
    "summary": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advanc…",
@@ -9494,6 +9567,39 @@
      "name": "gamebiz【ゲームビズ】",
      "sourceId": "gnews-newgame",
      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5LSXBGWlI2cjhGVHBWaHdtbWRVc3dlbU1WekkyRnUxQ1RLRzlITXJ1ZjFTcnF4WU9BUEhoM0Y3VHBfU3lm?oc=5",
+     "via": "Googleニュース「新作ゲーム」"
+    }
+   ]
+  },
+  {
+   "title": "個人ゲーム開発者のOG氏、ジャンプアクション『Meco(メコ)』をApp Storeでリリース",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OOWtyX295RWV6QlQ4R1lCTnRIUTMybGdaZUVubnMwczV6R3l3WjFkTWIwdmRnNUI3ZWdZOEdDamJublFN?oc=5",
+   "pubDate": "2027-01-02T12:19:00.000Z",
+   "firstSeen": "2027-01-02T14:47:57.861Z",
+   "image": null,
+   "source": "gamebiz【ゲームビズ】",
+   "sourceId": "gnews-newgame",
+   "syndicated": false,
+   "kind": "aggregator",
+   "lang": "ja",
+   "score": 6,
+   "categories": [
+    "review"
+   ],
+   "deal": null,
+   "platforms": [
+    "mobile"
+   ],
+   "works": [
+    "Meco(メコ)"
+   ],
+   "spoiler": false,
+   "sources": [
+    {
+     "name": "gamebiz【ゲームビズ】",
+     "sourceId": "gnews-newgame",
+     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9OOWtyX295RWV6QlQ4R1lCTnRIUTMybGdaZUVubnMwczV6R3l3WjFkTWIwdmRnNUI3ZWdZOEdDamJublFN?oc=5",
      "via": "Googleニュース「新作ゲーム」"
     }
    ]
@@ -189017,92 +189123,6 @@
      "name": "インサイド",
      "sourceId": "inside-games",
      "link": "https://www.inside-games.jp/article/2026/12/12/192550.html"
-    }
-   ]
-  },
-  {
-   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
-   "summary": "",
-   "link": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
-   "pubDate": "2026-12-11T20:57:41.000Z",
-   "firstSeen": "2026-12-11T21:47:54.357Z",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg",
-   "source": "IGN",
-   "sourceId": "ign",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [],
-   "deal": null,
-   "platforms": [
-    "switch2"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "IGN",
-     "sourceId": "ign",
-     "link": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder"
-    }
-   ]
-  },
-  {
-   "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-   "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
-   "link": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-   "pubDate": "2026-12-11T20:56:18.000Z",
-   "firstSeen": "2026-12-11T21:29:25.615Z",
-   "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
-   "source": "PC Gamer",
-   "sourceId": "pcgamer",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "en",
-   "score": 8,
-   "categories": [
-    "update"
-   ],
-   "deal": null,
-   "platforms": [
-    "pc"
-   ],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "PC Gamer",
-     "sourceId": "pcgamer",
-     "link": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
-    }
-   ]
-  },
-  {
-   "title": "しまむら・バースデイで「ミッフィー」新作アイテムが発売！お顔デザインのマナーポーチやキッズアパレルなど盛りだくさん",
-   "summary": "",
-   "link": "https://www.inside-games.jp/article/2026/12/12/192549.html",
-   "pubDate": "2026-12-11T20:30:03.000Z",
-   "firstSeen": "2026-12-11T20:47:35.400Z",
-   "image": null,
-   "source": "インサイド",
-   "sourceId": "inside-games",
-   "syndicated": false,
-   "kind": "specialist",
-   "lang": "ja",
-   "score": 0,
-   "categories": [
-    "new"
-   ],
-   "deal": null,
-   "platforms": [],
-   "works": [],
-   "spoiler": false,
-   "sources": [
-    {
-     "name": "インサイド",
-     "sourceId": "inside-games",
-     "link": "https://www.inside-games.jp/article/2026/12/12/192549.html"
     }
    ]
   }
